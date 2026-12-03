@@ -1,14 +1,14 @@
 # Validation status
 
-Most recent validation `2026-12-03T02:20:56Z` · congen-metadata-tools 0.5.1.
+Most recent validation `2026-12-03T02:32:38Z` · congen-metadata-tools 0.5.1.
 
 | State | Species |
 |---|---|
 | **FAIL** | 5 |
-| **PASS WITH WARNINGS** | 2 |
+| **PASS WITH WARNINGS** | 1 |
 | **PASS WITH NOTES** | 3 |
 | **PENDING** | 1 |
-| **PASS** | 98 |
+| **PASS** | 99 |
 
 ## Species
 
@@ -92,7 +92,7 @@ Most recent validation `2026-12-03T02:20:56Z` · congen-metadata-tools 0.5.1.
 | [mammals/balaenoptera-musculus](species/mammals/balaenoptera-musculus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/balaenoptera-physalus](species/mammals/balaenoptera-physalus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/balaenoptera-ricei](species/mammals/balaenoptera-ricei/VALIDATION.md) | FAIL | 2026-12-03 | 1 error |
-| [mammals/camelus-dromedarius](species/mammals/camelus-dromedarius/VALIDATION.md) | PASS WITH WARNINGS | 2026-12-03 | 1 warning |
+| [mammals/camelus-dromedarius](species/mammals/camelus-dromedarius/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/capra-hircus](species/mammals/capra-hircus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/cervus-elaphus](species/mammals/cervus-elaphus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/dasypus-novemcinctus](species/mammals/dasypus-novemcinctus/VALIDATION.md) | PASS | 2026-12-03 | — |

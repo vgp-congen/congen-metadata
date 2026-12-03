@@ -1,7 +1,7 @@
 {
   "subject": "mammals/camelus-dromedarius",
-  "state": "PASS WITH WARNINGS",
-  "validated_at": "2026-12-03T02:20:56Z",
+  "state": "PASS",
+  "validated_at": "2026-12-03T02:32:38Z",
   "tool_version": "0.5.1",
   "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
@@ -69,53 +69,7 @@
       "digest": "sha256:9c1f8c8bb5555dfec7617fe1d2bb8e7455b2ec60e6663e011c82e163b94224e4"
     }
   },
-  "findings": [
-    {
-      "id": "X001",
-      "severity": "warn",
-      "subject": "mammals/camelus-dromedarius",
-      "message": "SRA lookup failed: IncompleteRead(31275 bytes read)",
-      "detail": "a gather step failed, so some checks were skipped",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "E001",
-      "severity": "skipped",
-      "subject": "mammals/camelus-dromedarius",
-      "message": "skipped: each srr input belongs to the biosample the sheet claims",
-      "detail": "needs sra",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "E002",
-      "severity": "skipped",
-      "subject": "mammals/camelus-dromedarius",
-      "message": "skipped: every run's bioproject is listed in README.txt",
-      "detail": "needs sra",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "E003",
-      "severity": "skipped",
-      "subject": "mammals/camelus-dromedarius",
-      "message": "skipped: every README.txt bioproject contributes runs",
-      "detail": "needs sra",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "R017",
-      "severity": "skipped",
-      "subject": "mammals/camelus-dromedarius",
-      "message": "skipped: srr inputs identify exactly one run each",
-      "detail": "needs sra",
-      "path": null,
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "mammals/camelus-dromedarius",
     "state": "complete",

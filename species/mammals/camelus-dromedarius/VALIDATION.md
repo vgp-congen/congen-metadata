@@ -1,24 +1,18 @@
 # Validation — Camelus dromedarius
 
-**PASS WITH WARNINGS** · 2026-12-03 · GCA_036321535.1
+**PASS** · 2026-12-03 · GCA_036321535.1
 
-Metadata agrees with the data published on GenomeArk, with points to note.
+Metadata agrees with the data published on GenomeArk.
 
 109 samples in the sheet · 109 BAMs · 109 samples in the VCF
-
-## Warnings
-
-- **[X001](../../../CHECKS.md#x001)** SRA lookup failed: IncompleteRead(31275 bytes read)
-  - a gather step failed, so some checks were skipped
 
 ## What was checked
 
 - 43 of 43 checks
-- 4 skipped: needs sra
 
 ## Provenance
 
-- validated `2026-12-03T02:20:56Z` by congen-metadata-tools 0.5.1
+- validated `2026-12-03T02:32:38Z` by congen-metadata-tools 0.5.1
 - data: `GCA_036321535.1`
 - `README.txt` `sha256:11d3d8e7e6bce5c2055888359167b10387a16d795f44bd6521578b3c5e572e65`
 - `config.yaml` `sha256:a9c0bf3e74a1c58b6641689f84078647d4200548274b1e144c05168c594a369e`
