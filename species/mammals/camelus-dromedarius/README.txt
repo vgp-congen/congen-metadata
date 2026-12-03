@@ -1,0 +1,22 @@
+Species: Camelus_dromedarius
+Accession number: GCA_036321535.1
+
+Samples included in this dataset come from the following NCBI bioproject(s).
+Please cite them when using this dataset:
+PRJEB15365
+PRJEB66318
+PRJEB67314
+PRJEB75021
+PRJEB82798
+PRJNA1141624
+PRJNA1141699
+PRJNA234474
+PRJNA269274
+PRJNA276064
+PRJNA310822
+PRJNA383081
+PRJNA416695
+PRJNA416700
+PRJNA510735
+PRJNA801784
+PRJNA808262
