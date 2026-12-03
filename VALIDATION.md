@@ -1,21 +1,14 @@
 # Validation status
 
-Most recent validation `2026-12-03T01:25:40Z` · congen-metadata-tools 0.5.1.
+Most recent validation `2026-12-03T02:20:56Z` · congen-metadata-tools 0.5.1.
 
 | State | Species |
 |---|---|
 | **FAIL** | 5 |
-| **PASS WITH WARNINGS** | 1 |
+| **PASS WITH WARNINGS** | 2 |
 | **PASS WITH NOTES** | 3 |
 | **PENDING** | 1 |
-| **PASS** | 95 |
-
-## Corpus
-
-- **G020** GCA_030020395.1 (Manis pentadactyla) is published and in the VGP list, but has no species directory
-- **G020** GCA_036321535.1 (Camelus dromedarius) is published and in the VGP list, but has no species directory
-- **G020** GCA_902167405.1 (Gadus morhua) is published and in the VGP list, but has no species directory
-- **G020** GCA_965194825.1 (Balaenoptera physalus) is published and in the VGP list, but has no species directory
+| **PASS** | 98 |
 
 ## Species
 
@@ -66,6 +59,7 @@ Most recent validation `2026-12-03T01:25:40Z` · congen-metadata-tools 0.5.1.
 | [fishes/coregonus-lavaretus](species/fishes/coregonus-lavaretus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/cyclopterus-lumpus](species/fishes/cyclopterus-lumpus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/esox-lucius](species/fishes/esox-lucius/VALIDATION.md) | PASS | 2026-12-03 | — |
+| [fishes/gadus-morhua](species/fishes/gadus-morhua/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/gasterosteus-aculeatus](species/fishes/gasterosteus-aculeatus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/haplochromis-burtoni](species/fishes/haplochromis-burtoni/VALIDATION.md) | FAIL | 2026-12-03 | 1 error |
 | [fishes/hemiscyllium-ocellatum](species/fishes/hemiscyllium-ocellatum/VALIDATION.md) | PASS | 2026-12-03 | — |
@@ -96,7 +90,9 @@ Most recent validation `2026-12-03T01:25:40Z` · congen-metadata-tools 0.5.1.
 | [mammals/arvicola-amphibius](species/mammals/arvicola-amphibius/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/balaenoptera-acutorostrata](species/mammals/balaenoptera-acutorostrata/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/balaenoptera-musculus](species/mammals/balaenoptera-musculus/VALIDATION.md) | PASS | 2026-12-03 | — |
+| [mammals/balaenoptera-physalus](species/mammals/balaenoptera-physalus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/balaenoptera-ricei](species/mammals/balaenoptera-ricei/VALIDATION.md) | FAIL | 2026-12-03 | 1 error |
+| [mammals/camelus-dromedarius](species/mammals/camelus-dromedarius/VALIDATION.md) | PASS WITH WARNINGS | 2026-12-03 | 1 warning |
 | [mammals/capra-hircus](species/mammals/capra-hircus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/cervus-elaphus](species/mammals/cervus-elaphus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/dasypus-novemcinctus](species/mammals/dasypus-novemcinctus/VALIDATION.md) | PASS | 2026-12-03 | — |
@@ -104,6 +100,7 @@ Most recent validation `2026-12-03T01:25:40Z` · congen-metadata-tools 0.5.1.
 | [mammals/hyperoodon-ampullatus](species/mammals/hyperoodon-ampullatus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/lemur-catta](species/mammals/lemur-catta/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/lycaon-pictus](species/mammals/lycaon-pictus/VALIDATION.md) | PASS | 2026-12-03 | — |
+| [mammals/manis-pentadactyla](species/mammals/manis-pentadactyla/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/megaptera-novaeangliae](species/mammals/megaptera-novaeangliae/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/monodon-monoceros](species/mammals/monodon-monoceros/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/muntiacus-reevesi](species/mammals/muntiacus-reevesi/VALIDATION.md) | PASS | 2026-12-03 | — |

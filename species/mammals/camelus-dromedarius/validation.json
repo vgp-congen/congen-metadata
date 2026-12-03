@@ -1,0 +1,145 @@
+{
+  "subject": "mammals/camelus-dromedarius",
+  "state": "PASS WITH WARNINGS",
+  "validated_at": "2026-12-03T02:20:56Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:a9c0bf3e74a1c58b6641689f84078647d4200548274b1e144c05168c594a369e",
+    "sample_sheet.csv": "sha256:e83d9d66626bae73c976c218d91a846ead4d22d6b25d32102863993b1c4891aa",
+    "README.txt": "sha256:11d3d8e7e6bce5c2055888359167b10387a16d795f44bd6521578b3c5e572e65"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_036321535.1",
+    "objects": {
+      "raw.vcf.gz": "etag:df37f7a6d3fd31cdb6f8ca79fb5e7560-2410",
+      "raw.vcf.gz.tbi": "etag:65c5166942f0e9fb2561420ce8757121",
+      "filtered.vcf.gz": "etag:e96c0353e6bf021cb71385887d112f1e-3453",
+      "sample_sheet.csv": "etag:de3bd5d666331db8fa5053b1312f3edf"
+    },
+    "bams": {
+      "count": 109,
+      "digest": "sha256:9c1f8c8bb5555dfec7617fe1d2bb8e7455b2ec60e6663e011c82e163b94224e4"
+    }
+  },
+  "findings": [
+    {
+      "id": "X001",
+      "severity": "warn",
+      "subject": "mammals/camelus-dromedarius",
+      "message": "SRA lookup failed: IncompleteRead(31275 bytes read)",
+      "detail": "a gather step failed, so some checks were skipped",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "E001",
+      "severity": "skipped",
+      "subject": "mammals/camelus-dromedarius",
+      "message": "skipped: each srr input belongs to the biosample the sheet claims",
+      "detail": "needs sra",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "E002",
+      "severity": "skipped",
+      "subject": "mammals/camelus-dromedarius",
+      "message": "skipped: every run's bioproject is listed in README.txt",
+      "detail": "needs sra",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "E003",
+      "severity": "skipped",
+      "subject": "mammals/camelus-dromedarius",
+      "message": "skipped: every README.txt bioproject contributes runs",
+      "detail": "needs sra",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "R017",
+      "severity": "skipped",
+      "subject": "mammals/camelus-dromedarius",
+      "message": "skipped: srr inputs identify exactly one run each",
+      "detail": "needs sra",
+      "path": null,
+      "line": null
+    }
+  ],
+  "status": {
+    "subject": "mammals/camelus-dromedarius",
+    "state": "complete",
+    "accession": "GCA_036321535.1",
+    "declared_accession": "GCA_036321535.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "filtered_vcf",
+      "published_readme",
+      "qc",
+      "raw_vcf",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [],
+    "missing_optional": [],
+    "counts": {
+      "sheet_samples": 109,
+      "bams": 109,
+      "vcf_samples": 109
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

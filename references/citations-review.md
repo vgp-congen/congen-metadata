@@ -54,6 +54,17 @@ LMU Munich · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA614488)
 - ★ [10.1126/sciadv.adl5255](https://doi.org/10.1126/sciadv.adl5255) — Merondun J et al. (2024) Evolution and genetic architecture of sex-limited polymorphism in cuckoos
 - NO PUBLICATION FOUND
 
+## PRJNA663624 — 154 samples · fishes/gadus-morhua
+
+Genomic coalescent-based evidence of sweepstakes reproduction in Atlantic cod
+University of Iceland · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA663624)
+
+<!-- considered: 10.7554/elife.80781 -->
+
+- NOT YET REVIEWED
+- ★ [10.7554/elife.80781](https://doi.org/10.7554/elife.80781) — Árnason E et al. (2023) Sweepstakes reproductive success via pervasive and recurrent selective sweeps
+- NO PUBLICATION FOUND
+
 ## PRJNA1008404 — 147 samples · reptiles/podarcis-muralis
 
 WGS of Podarcis muralis from Italy
@@ -145,6 +156,17 @@ Wellcome Sanger Institute · [BioProject](https://www.ncbi.nlm.nih.gov/bioprojec
 - [10.1016/j.isci.2023.108669](https://doi.org/10.1016/j.isci.2023.108669) — Liu Z et al. (2024) Nuclear environmental DNA resolves fine-scale population genetic structure in an aquatic habitat
 - NO PUBLICATION FOUND
 
+## PRJEB12803 — 104 samples · fishes/gadus-morhua
+
+Two adjacent inversions maintain genomic differentiation between migratory and stationary ecotypes of Atlantic cod
+CIGENE · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB12803)
+
+<!-- considered: 10.1038/s41598-018-36748-8 -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s41598-018-36748-8](https://doi.org/10.1038/s41598-018-36748-8) — Kirubakaran TG et al. (2019) Characterization of a male specific region containing a candidate sex determining gene in Atlantic cod
+- NO PUBLICATION FOUND
+
 ## PRJNA485198 — 99 samples · fishes/haplochromis-burtoni
 
 whole-genome resequencing data of Astatotilapia burtoni, Haplochromis stappersii and Ctenochromis horei
@@ -155,6 +177,19 @@ University of Basel · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJN
 - NOT YET REVIEWED
 - ★ [10.1093/g3journal/jkad011](https://doi.org/10.1093/g3journal/jkad011) — Lichilín N et al. (2023) No evidence for sex chromosomes in natural populations of the cichlid fish Astatotilapia burtoni
 - [10.1093/gbe/evag223](https://doi.org/10.1093/gbe/evag223) — Smith SH et al. (2026) Same Sex Chromosomes With Independent Origins in Haplochromine Cichlids
+- NO PUBLICATION FOUND
+
+## PRJEB29231 — 98 samples · fishes/gadus-morhua
+
+Disentangling structural genomic and behavioral barriers in a sea of connectivity
+University of Oslo · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB29231)
+
+<!-- considered: 10.1126/sciadv.adp3342 10.1098/rsbl.2022.0021 10.1111/mec.15010 -->
+
+- NOT YET REVIEWED
+- ★ [10.1126/sciadv.adp3342](https://doi.org/10.1126/sciadv.adp3342) — Helmerson C et al. (2025) A century of anthropogenic perturbations impact genomic signatures of the iconic migratory Atlantic cod
+- ★ [10.1098/rsbl.2022.0021](https://doi.org/10.1098/rsbl.2022.0021) — Martínez-García L et al. (2022) Ancient DNA reveals a southern presence of the Northeast Arctic cod during the Holocene
+- ★ [10.1111/mec.15010](https://doi.org/10.1111/mec.15010) — Barth JMI et al. (2019) Disentangling structural genomic and behavioural barriers in a sea of connectivity
 - NO PUBLICATION FOUND
 
 ## PRJEB57283 — 93 samples · birds/haliaeetus-albicilla
@@ -379,6 +414,17 @@ China Agricultural University · [BioProject](https://www.ncbi.nlm.nih.gov/biopr
 - ★ [10.3390/ani13233608](https://doi.org/10.3390/ani13233608) — Wen J et al. (2023) Genomic Analysis Reveals Candidate Genes Underlying Sex-Linked Eyelid Coloboma, Feather Color Traits, and Climatic Adaptation in Huoyan Geese
 - NO PUBLICATION FOUND
 
+## PRJEB83307 — 52 samples · fishes/gadus-morhua
+
+A century of anthropogenic perturbations impact genomic signatures of the iconic migratory Atlantic cod (2)
+MARine MAnagement and Ecosystem Dynamics under Climate Change · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB83307)
+
+<!-- considered: 10.1126/sciadv.adp3342 -->
+
+- NOT YET REVIEWED
+- [10.1126/sciadv.adp3342](https://doi.org/10.1126/sciadv.adp3342) — Helmerson C et al. (2025) A century of anthropogenic perturbations impact genomic signatures of the iconic migratory Atlantic cod
+- NO PUBLICATION FOUND
+
 ## PRJEB88594 — 52 samples · fishes/platichthys-flesus
 
 Whole genome sequence of Platichthys flesus
@@ -427,6 +473,17 @@ Genome-wide methylation in the panmictic European eel (Anguilla anguilla)
 Aarhus University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA812038)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA938516 — 50 samples · mammals/balaenoptera-physalus
+
+Fin whale whole genome resequencing
+University of California, Los Angeles · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA938516)
+
+<!-- considered: 10.1038/s41467-023-40052-z -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s41467-023-40052-z](https://doi.org/10.1038/s41467-023-40052-z) — Nigenda-Morales SF et al. (2023) The genomic footprint of whaling and isolation in fin whale populations
 - NO PUBLICATION FOUND
 
 ## PRJNA1189519 — 49 samples · fishes/amblyraja-radiata
@@ -523,6 +580,17 @@ BGI · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA167554)
 - [10.1186/s13742-014-0038-1](https://doi.org/10.1186/s13742-014-0038-1) — Jarvis ED et al. (2015) Phylogenomic analyses data of the avian phylogenomics project
 - NO PUBLICATION FOUND
 
+## PRJNA740292 — 38 samples · mammals/balaenoptera-physalus
+
+Genomic impact of whaling in North Atlantic fin whales.
+Senckenberg BiK-F · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA740292)
+
+<!-- considered: 10.1093/molbev/msac094 -->
+
+- NOT YET REVIEWED
+- ★ [10.1093/molbev/msac094](https://doi.org/10.1093/molbev/msac094) — Wolf M et al. (2022) Genomic Impact of Whaling in North Atlantic Fin Whales
+- NO PUBLICATION FOUND
+
 ## PRJDB7253 — 37 samples · fishes/betta-splendens
 
 The genome sequences of betta splendens
@@ -534,6 +602,19 @@ Molecular Population Genetics Group, Temasek Lifesciences Laboratory · [BioProj
 - [10.24272/j.issn.2095-8137.2021.266](https://doi.org/10.24272/j.issn.2095-8137.2021.266) — Wang L et al. (2022) Whole-genome resequencing infers genomic basis of giant phenotype in Siamese fighting fish ( <i>Betta splendens</i>)
 - [10.1093/molbev/msab110](https://doi.org/10.1093/molbev/msab110) — Wang L et al. (2021) Genomic Basis of Striking Fin Shapes and Colors in the Fighting Fish
 - [10.1186/s12915-021-01205-y](https://doi.org/10.1186/s12915-021-01205-y) — Wang L et al. (2022) Transposon-induced epigenetic silencing in the X chromosome as a novel form of dmrt1 expression regulation during sex determination in the fighting fish
+- NO PUBLICATION FOUND
+
+## PRJEB41431 — 37 samples · fishes/gadus-morhua
+
+Genomic stability through time despite decades of exploitation in cod on both sides of the Atlantic
+IBV, CEES · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB41431)
+
+<!-- considered: 10.1126/sciadv.adp3342 10.1098/rsbl.2022.0021 10.1073/pnas.2025453118 -->
+
+- NOT YET REVIEWED
+- ★ [10.1098/rsbl.2022.0021](https://doi.org/10.1098/rsbl.2022.0021) — Martínez-García L et al. (2022) Ancient DNA reveals a southern presence of the Northeast Arctic cod during the Holocene
+- [10.1126/sciadv.adp3342](https://doi.org/10.1126/sciadv.adp3342) — Helmerson C et al. (2025) A century of anthropogenic perturbations impact genomic signatures of the iconic migratory Atlantic cod
+- [10.1073/pnas.2025453118](https://doi.org/10.1073/pnas.2025453118) — Pinsky ML et al. (2021) Genomic stability through time despite decades of exploitation in cod on both sides of the Atlantic
 - NO PUBLICATION FOUND
 
 ## PRJNA741250 — 37 samples · birds/taeniopygia-guttata
@@ -551,6 +632,14 @@ Max Planck Institute for Ornithology · [BioProject](https://www.ncbi.nlm.nih.go
 
 Whole-genome resequencing of 37 wild and domestic goose individuals
 South China Agricultural University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA813978)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA1144830 — 35 samples · mammals/manis-pentadactyla
+
+Manis pentadactyla Raw sequence reads
+yunnan university · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1144830)
 
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
@@ -603,6 +692,18 @@ WAGENINGEN UNIVERSITY · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PR
 - NOT YET REVIEWED
 - ★ [10.1186/s12862-023-02103-3](https://doi.org/10.1186/s12862-023-02103-3) — Ottenburghs J et al. (2023) Highly differentiated loci resolve phylogenetic relationships in the Bean Goose complex
 - ★ [10.1038/s41437-020-0322-z](https://doi.org/10.1038/s41437-020-0322-z) — Ottenburghs J et al. (2020) Recent introgression between Taiga Bean Goose and Tundra Bean Goose results in a largely homogeneous landscape of genetic differentiation
+- NO PUBLICATION FOUND
+
+## PRJEB67314 — 30 samples · mammals/camelus-dromedarius
+
+dromedary samples from the Southeast Arabian Peninsula in Oman; 10 from Muscat, 14 from Al-Batinah, and 5 from Al-Sharqiya, were investigated to assess their genetic relationship and to define candidate signatures of positive selection.
+mohammed al abri · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB67314)
+
+<!-- considered: 10.1016/j.heliyon.2024.e34343 10.3389/fvets.2023.1296610 -->
+
+- NOT YET REVIEWED
+- [10.1016/j.heliyon.2024.e34343](https://doi.org/10.1016/j.heliyon.2024.e34343) — Bahbahani H (2024) Long-range linkage disequilibrium events on the genome of dromedary camels as a signal of epistatic and directional positive selection
+- [10.3389/fvets.2023.1296610](https://doi.org/10.3389/fvets.2023.1296610) — Al Abri M et al. (2023) Assessing genetic diversity and defining signatures of positive selection on the genome of dromedary camels from the southeast of the Arabian Peninsula
 - NO PUBLICATION FOUND
 
 ## PRJNA1043102 — 30 samples · fishes/coregonus-lavaretus
@@ -875,6 +976,18 @@ Thuenen-Institute of Fisheries Ecology · [BioProject](https://www.ncbi.nlm.nih.
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
+## PRJEB66318 — 21 samples · mammals/camelus-dromedarius
+
+signatures of selection on dromedary genome
+Kuwait university · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB66318)
+
+<!-- considered: 10.1016/j.heliyon.2024.e34343 10.1038/s41598-024-77773-0 -->
+
+- NOT YET REVIEWED
+- ★ [10.1016/j.heliyon.2024.e34343](https://doi.org/10.1016/j.heliyon.2024.e34343) — Bahbahani H (2024) Long-range linkage disequilibrium events on the genome of dromedary camels as a signal of epistatic and directional positive selection
+- ★ [10.1038/s41598-024-77773-0](https://doi.org/10.1038/s41598-024-77773-0) — Bahbahani H et al. (2024) A comprehensive map of copy number variations in dromedary camels based on whole genome sequence data
+- NO PUBLICATION FOUND
+
 ## PRJNA1162521 — 21 samples · birds/caprimulgus-europaeus
 
 Ancient demographic reconstruction and spat temporal population genomics of European nightjar
@@ -893,6 +1006,21 @@ Sturnus vulgaris Random survey
 Deakin University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA214891)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA529540 — 21 samples · mammals/manis-pentadactyla
+
+Asian pangolin Genome sequencing
+Yunnan University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA529540)
+
+<!-- considered: 10.3390/ani16071052 10.1093/gigascience/giaf003 10.1098/rsbl.2022.0464 10.1101/2022.10.04.510846 10.1038/s42003-022-03757-3 -->
+
+- NOT YET REVIEWED
+- [10.3390/ani16071052](https://doi.org/10.3390/ani16071052) — Zhao J et al. (2026) A Genomic Method for Combating Wildlife Trafficking: SNP-Based Traceability of Four Endangered Species in China
+- [10.1093/gigascience/giaf003](https://doi.org/10.1093/gigascience/giaf003) — Lan T et al. (2025) Enhancing inbreeding estimation and global conservation insights through chromosome-level assemblies of the Chinese and Malayan pangolin
+- [10.1098/rsbl.2022.0464](https://doi.org/10.1098/rsbl.2022.0464) — Nino Barreat JG et al. (2023) Discovery of novel papillomaviruses in the critically endangered Malayan and Chinese pangolins
+- [10.1101/2022.10.04.510846](https://doi.org/10.1101/2022.10.04.510846) — Barreat JGN et al. (2022) Discovery of novel papillomaviruses in the critically-endangered Malayan and Chinese pangolins
+- [10.1038/s42003-022-03757-3](https://doi.org/10.1038/s42003-022-03757-3) — Wang Q et al. (2022) Whole-genome resequencing of Chinese pangolins reveals a population structure and provides insights into their conservation
 - NO PUBLICATION FOUND
 
 ## PRJNA608290 — 21 samples · fishes/mastacembelus-armatus
@@ -1050,6 +1178,17 @@ Uppsala University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA
 - ★ [10.1038/s41467-024-53079-7](https://doi.org/10.1038/s41467-024-53079-7) — Jamsandekar M et al. (2024) The origin and maintenance of supergenes contributing to ecological adaptation in Atlantic herring
 - NO PUBLICATION FOUND
 
+## PRJNA689357 — 19 samples · fishes/gadus-morhua
+
+WG North Sea Skagerrak Atlantic cod
+Institute of Marine Research · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA689357)
+
+<!-- considered: 10.1073/pnas.2114904119 -->
+
+- NOT YET REVIEWED
+- ★ [10.1073/pnas.2114904119](https://doi.org/10.1073/pnas.2114904119) — Sodeland M et al. (2022) Stabilizing selection on Atlantic cod supergenes through a millennium of extensive exploitation
+- NO PUBLICATION FOUND
+
 ## PRJNA513877 — 18 samples · birds/columba-livia
 
 C.  livia genome resquencing
@@ -1157,6 +1296,17 @@ Tetrao_urogallus_Popgen
 Wellcome Sanger Institute · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB58761)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJEB75021 — 15 samples · mammals/camelus-dromedarius
+
+Copy number variations on the genome of dromedary camels
+Kuwait university · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB75021)
+
+<!-- considered: 10.1038/s41598-024-77773-0 -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s41598-024-77773-0](https://doi.org/10.1038/s41598-024-77773-0) — Bahbahani H et al. (2024) A comprehensive map of copy number variations in dromedary camels based on whole genome sequence data
 - NO PUBLICATION FOUND
 
 ## PRJNA260715 — 15 samples · fishes/astyanax-mexicanus
@@ -1330,6 +1480,14 @@ Saint Marys University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/P
 
 Anadromy in Esox lucius in the southern Baltic Sea
 university of oldenburg · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB59012)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJEB82798 — 11 samples · mammals/camelus-dromedarius
+
+signatures of selection in racing camels
+Kuwait university · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB82798)
 
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
@@ -1547,6 +1705,40 @@ China Agricultural University · [BioProject](https://www.ncbi.nlm.nih.gov/biopr
 - [10.1093/gbe/evae090](https://doi.org/10.1093/gbe/evae090) — Atağ G et al. (2024) Population Genomic History of the Endangered Anatolian and Cyprian Mouflons in Relation to Worldwide Wild, Feral, and Domestic Sheep Lineages
 - NO PUBLICATION FOUND
 
+## PRJEB15365 — 9 samples · mammals/camelus-dromedarius
+
+A frameshift mutation in KIT is associated with white spotting in the Arabian camel.
+BROOKSUF · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB15365)
+
+<!-- considered: 10.3390/genes8030102 -->
+
+- NOT YET REVIEWED
+- [10.3390/genes8030102](https://doi.org/10.3390/genes8030102) — Holl H et al. (2017) A Frameshift Mutation in KIT is Associated with  White Spotting in the Arabian Camel
+- NO PUBLICATION FOUND
+
+## PRJEB43149 — 9 samples · fishes/gadus-morhua
+
+Origin and fate of supergenes in Atlantic cod
+University of Oslo · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB43149)
+
+<!-- considered: 10.1038/s41559-022-01661-x -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s41559-022-01661-x](https://doi.org/10.1038/s41559-022-01661-x) — Matschiner M et al. (2022) Supergene origin and maintenance in Atlantic cod
+- NO PUBLICATION FOUND
+
+## PRJNA276064 — 9 samples · mammals/camelus-dromedarius
+
+Genome resequencing of Old World camels
+Vetmeduni Vienna · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA276064)
+
+<!-- considered: 10.1371/journal.pcbi.1007837 10.1038/s42003-020-1039-5 -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s42003-020-1039-5](https://doi.org/10.1038/s42003-020-1039-5) — Fitak RR et al. (2020) Genomic signatures of domestication in Old World camels
+- [10.1371/journal.pcbi.1007837](https://doi.org/10.1371/journal.pcbi.1007837) — Bhardwaj V et al. (2020) Automated analysis of immunosequencing datasets reveals novel immunoglobulin D genes across diverse species
+- NO PUBLICATION FOUND
+
 ## PRJNA428271 — 9 samples · birds/columba-livia
 
 Genetics of wing pigment patterning in rock pigeon
@@ -1671,6 +1863,17 @@ Cuculus Migratory Genetics
 LMU Munich · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1170948)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA1268741 — 7 samples · mammals/balaenoptera-physalus
+
+Balaenoptera physalus Genome sequencing and assembly
+University of Ferrara · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1268741)
+
+<!-- considered: 10.1093/gbe/evag084 -->
+
+- NOT YET REVIEWED
+- ★ [10.1093/gbe/evag084](https://doi.org/10.1093/gbe/evag084) — Biello R et al. (2026) One Sea, Different Whales: Genomics Sheds Light on a Small Population of Fin Whales
 - NO PUBLICATION FOUND
 
 ## PRJNA1327819 — 7 samples · fishes/gasterosteus-aculeatus
@@ -1999,6 +2202,14 @@ East Carolina University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject
 
 - NOT YET REVIEWED
 - [10.1111/mec.70271](https://doi.org/10.1111/mec.70271) — Baran NM et al. (2026) Massive Genomic and Transcriptomic Changes Within a Young Inversion Polymorphism in the Absence of Degeneration
+- NO PUBLICATION FOUND
+
+## PRJNA383081 — 4 samples · mammals/camelus-dromedarius
+
+Bactrian camel genome sequencing
+Shanghai Institutes for Biological Sciences · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA383081)
+
+- NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
 ## PRJNA416843 — 4 samples · fishes/betta-splendens
@@ -2795,6 +3006,14 @@ Yunnan Agricultural University · [BioProject](https://www.ncbi.nlm.nih.gov/biop
 - [10.1186/s12864-026-12966-7](https://doi.org/10.1186/s12864-026-12966-7) — Sun X et al. (2026) Whole-genome resequencing revealed genetic diversity and the haplotype containing MC1R associated with black coat color in Liangshan sheep
 - NO PUBLICATION FOUND
 
+## PRJNA808262 — 2 samples · mammals/camelus-dromedarius
+
+Camel genome sequencing; introgression
+University of Mohaghegh Ardabili · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA808262)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA956953 — 2 samples · mammals/notamacropus-eugenii
 
 Tammar Wallaby (M. eugenii) T2T Genome
@@ -3221,6 +3440,17 @@ BIOPOLIS/CIBIO-InBIO · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJ
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
+## PRJNA1114675 — 1 sample · mammals/manis-pentadactyla
+
+Manis javanica and Manis pentadactyla Genome sequencing and assembly
+Northeast Forestry University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1114675)
+
+<!-- considered: 10.1093/gigascience/giaf003 -->
+
+- NOT YET REVIEWED
+- ★ [10.1093/gigascience/giaf003](https://doi.org/10.1093/gigascience/giaf003) — Lan T et al. (2025) Enhancing inbreeding estimation and global conservation insights through chromosome-level assemblies of the Chinese and Malayan pangolin
+- NO PUBLICATION FOUND
+
 ## PRJNA1130443 — 1 sample · birds/catharus-ustulatus
 
 Comparative phylogeography of North American migratory birds
@@ -3245,6 +3475,22 @@ Vertebrate Genomes Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioproje
 
 Chlamydotis macqueenii (MacQueen's bustard) genome, bChlMac3, sequence data
 Vertebrate Genomes Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1140158)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA1141624 — 1 sample · mammals/camelus-dromedarius
+
+Camelus dromedarius (Arabian camel) genome, mCamDro2, sequence data
+Vertebrate Genomes Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1141624)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA1141699 — 1 sample · mammals/camelus-dromedarius
+
+Camelus dromedarius (Arabian camel) genome, mCamDro3, sequence data
+Vertebrate Genomes Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1141699)
 
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
@@ -3421,6 +3667,20 @@ Anser cygnoides Genome consortium · [BioProject](https://www.ncbi.nlm.nih.gov/b
 - [10.1038/s41598-020-71210-8](https://doi.org/10.1038/s41598-020-71210-8) — Yang Y et al. (2020) Exploring the genetic basis of fatty liver development in geese
 - NO PUBLICATION FOUND
 
+## PRJNA20331 — 1 sample · mammals/manis-pentadactyla
+
+Chinese pangolin, sometimes referred to as the spiny anteater
+Washington University (WashU) · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA20331)
+
+<!-- considered: 10.3390/ani16071052 10.1093/gigascience/giaf003 10.1038/s42003-022-03757-3 10.1101/gr.203521.115 -->
+
+- NOT YET REVIEWED
+- [10.3390/ani16071052](https://doi.org/10.3390/ani16071052) — Zhao J et al. (2026) A Genomic Method for Combating Wildlife Trafficking: SNP-Based Traceability of Four Endangered Species in China
+- [10.1093/gigascience/giaf003](https://doi.org/10.1093/gigascience/giaf003) — Lan T et al. (2025) Enhancing inbreeding estimation and global conservation insights through chromosome-level assemblies of the Chinese and Malayan pangolin
+- [10.1038/s42003-022-03757-3](https://doi.org/10.1038/s42003-022-03757-3) — Wang Q et al. (2022) Whole-genome resequencing of Chinese pangolins reveals a population structure and provides insights into their conservation
+- [10.1101/gr.203521.115](https://doi.org/10.1101/gr.203521.115) — Choo SW et al. (2016) Pangolin genomes and the evolution of mammalian scales and immunity
+- NO PUBLICATION FOUND
+
 ## PRJNA20367 — 1 sample · mammals/tursiops-truncatus
 
 Tursiops truncatus Genome sequencing and assembly
@@ -3500,6 +3760,20 @@ BGI · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA212896)
 - [10.1146/annurev-animal-090414-014900](https://doi.org/10.1146/annurev-animal-090414-014900) — Koepfli KP et al. (2015) The Genome 10K Project: a way forward
 - NO PUBLICATION FOUND
 
+## PRJNA234474 — 1 sample · mammals/camelus-dromedarius
+
+Camelus dromedarius breed:Arabia Genome sequencing and assembly
+King Abdulaziz City for Science and Technology · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA234474)
+
+<!-- considered: 10.1016/j.dib.2017.08.002 10.1371/journal.pone.0204028 10.3389/fgene.2019.00620 10.1146/annurev-animal-090414-014900 -->
+
+- NOT YET REVIEWED
+- [10.1016/j.dib.2017.08.002](https://doi.org/10.1016/j.dib.2017.08.002) — Antonacci R et al. (2017) Data characterizing the genomic structure of the T cell receptor (TRB) locus in <i>Camelus dromedarius</i>
+- [10.1371/journal.pone.0204028](https://doi.org/10.1371/journal.pone.0204028) — Khalkhali-Evrigh R et al. (2018) Genetic variants analysis of three dromedary camels using whole genome sequencing data
+- [10.3389/fgene.2019.00620](https://doi.org/10.3389/fgene.2019.00620) — Futas J et al. (2019) Natural Killer Cell Receptor Genes in Camels: Another Mammalian Model
+- [10.1146/annurev-animal-090414-014900](https://doi.org/10.1146/annurev-animal-090414-014900) — Koepfli KP et al. (2015) The Genome 10K Project: a way forward
+- NO PUBLICATION FOUND
+
 ## PRJNA238851 — 1 sample · mammals/sus-scrofa-domesticus
 
 Sus scrofa scrofa strain:Tongcheng pigs Genome sequencing
@@ -3513,6 +3787,21 @@ Huazhong Agricultural University · [BioProject](https://www.ncbi.nlm.nih.gov/bi
 - [10.3390/biology12040500](https://doi.org/10.3390/biology12040500) — Xie Q et al. (2023) Integration of Selection Signatures and Protein Interactions Reveals <i>NR6A1</i>, <i>PAPPA2</i>, and <i>PIK3C2B</i> as the Promising Candidate Genes Underlying the Characteristics of Licha Black Pig
 - [10.3389/fgene.2019.01067](https://doi.org/10.3389/fgene.2019.01067) — Zhang J et al. (2019) Landscape of Loci and Candidate Genes for Muscle Fatty Acid Composition in Pigs Revealed by Multiple Population Association Analysis
 - [10.1186/s12711-016-0204-2](https://doi.org/10.1186/s12711-016-0204-2) — Groenen MA (2016) A decade of pig genome sequencing: a window on pig domestication and evolution
+- NO PUBLICATION FOUND
+
+## PRJNA269274 — 1 sample · mammals/camelus-dromedarius
+
+Camelus dromedarius breed:African Genome sequencing and assembly
+Vetmeduni Vienna · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269274)
+
+<!-- considered: 10.1038/s42003-025-09124-2 10.1371/journal.pone.0204028 10.1038/s41598-018-20223-5 10.1111/1755-0998.12443 10.3389/fgene.2019.00620 -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s42003-025-09124-2](https://doi.org/10.1038/s42003-025-09124-2) — Alvira-Iraizoz F et al. (2025) Reconstruction of the transcriptional regulatory networks in the kidney of desert-adapted species
+- ★ [10.1038/s41598-018-20223-5](https://doi.org/10.1038/s41598-018-20223-5) — Perelman PL et al. (2018) Construction of two whole genome radiation hybrid panels for dromedary (Camelus dromedarius): 5000&lt;sub&gt;RAD&lt;/sub&gt; and 15000&lt;sub&gt;RAD&lt;/sub&gt;
+- ★ [10.1111/1755-0998.12443](https://doi.org/10.1111/1755-0998.12443) — Fitak RR et al. (2016) The de novo genome assembly and annotation of a female domestic dromedary of North African origin
+- ★ [10.3389/fgene.2019.00620](https://doi.org/10.3389/fgene.2019.00620) — Futas J et al. (2019) Natural Killer Cell Receptor Genes in Camels: Another Mammalian Model
+- [10.1371/journal.pone.0204028](https://doi.org/10.1371/journal.pone.0204028) — Khalkhali-Evrigh R et al. (2018) Genetic variants analysis of three dromedary camels using whole genome sequencing data
 - NO PUBLICATION FOUND
 
 ## PRJNA284903 — 1 sample · birds/cyanistes-caeruleus
@@ -3531,6 +3820,14 @@ Starling Genome Consortium · [BioProject](https://www.ncbi.nlm.nih.gov/bioproje
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
+## PRJNA298142 — 1 sample · mammals/manis-pentadactyla
+
+Pangoling genome sequencing
+Yunnan University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA298142)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA304409 — 1 sample · birds/sturnus-vulgaris
 
 Tectonic collision and uplift of Wallacea triggered the global songbird radiation
@@ -3541,6 +3838,20 @@ Louisiana State University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproje
 - NOT YET REVIEWED
 - ★ [10.1073/pnas.1813206116](https://doi.org/10.1073/pnas.1813206116) — Oliveros CH et al. (2019) Earth history and the passerine superradiation
 - [10.3390/ijms27167433](https://doi.org/10.3390/ijms27167433) — Lombardo G et al. (2026) Mitogenomes Reveal Novel Phylogeographic Patterns and Temporal Evolutionary History of Barn Swallows and Close Relatives
+- NO PUBLICATION FOUND
+
+## PRJNA310822 — 1 sample · mammals/camelus-dromedarius
+
+Camelus dromedarius  Genome sequencing
+University of Bristol · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA310822)
+
+<!-- considered: 10.1371/journal.pone.0216679 10.3389/fgene.2019.00692 10.1038/s42003-021-02327-3 10.3389/fgene.2019.00620 -->
+
+- NOT YET REVIEWED
+- ★ [10.1371/journal.pone.0216679](https://doi.org/10.1371/journal.pone.0216679) — Alim FZD et al. (2019) Seasonal adaptations of the hypothalamo-neurohypophyseal system of the dromedary camel
+- ★ [10.1038/s42003-021-02327-3](https://doi.org/10.1038/s42003-021-02327-3) — Alvira-Iraizoz F et al. (2021) Multiomic analysis of the Arabian camel (Camelus dromedarius) kidney reveals a role for cholesterol in water conservation
+- [10.3389/fgene.2019.00692](https://doi.org/10.3389/fgene.2019.00692) — Khalkhali-Evrigh R et al. (2019) Genome-Wide Identification of Microsatellites and Transposable Elements in the Dromedary Camel Genome Using Whole-Genome Sequencing Data
+- [10.3389/fgene.2019.00620](https://doi.org/10.3389/fgene.2019.00620) — Futas J et al. (2019) Natural Killer Cell Receptor Genes in Camels: Another Mammalian Model
 - NO PUBLICATION FOUND
 
 ## PRJNA313495 — 1 sample · birds/anser-cygnoides
@@ -3716,6 +4027,22 @@ College of Ocean and Earth Sciences, Xiamen University · [BioProject](https://w
 - [10.3390/ijms252212098](https://doi.org/10.3390/ijms252212098) — Liu C et al. (2024) Integration of mRNA and miRNA Analysis Sheds New Light on the Muscle Response to Heat Stress in Spotted Sea Bass (<i>Lateolabrax maculatus</i>)
 - NO PUBLICATION FOUND
 
+## PRJNA416695 — 1 sample · mammals/camelus-dromedarius
+
+Camelus dromedarius isolate:Yazd Station | breed:Yazdi Raw sequence reads
+university of mohaghegh ardabili · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA416695)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA416700 — 1 sample · mammals/camelus-dromedarius
+
+Camelus dromedarius breed:Trodi Raw sequence reads
+university of mohaghegh ardabili · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA416700)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA416845 — 1 sample · fishes/sparus-aurata
 
 Sparus aurata genome assembly
@@ -3875,6 +4202,14 @@ Arizona Cancer Evolution Center (ACE) · [BioProject](https://www.ncbi.nlm.nih.g
 - [10.1093/molbev/msz099](https://doi.org/10.1093/molbev/msz099) — Tollis M et al. (2019) Return to the Sea, Get Huge, Beat Cancer: An Analysis of Cetacean Genomes Including an Assembly for the Humpback Whale (Megaptera novaeangliae)
 - NO PUBLICATION FOUND
 
+## PRJNA510735 — 1 sample · mammals/camelus-dromedarius
+
+Camelus bactrianus Raw sequence reads
+The International Camel Consortium · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA510735)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA514887 — 1 sample · fishes/esox-lucius
 
 Esox lucius Genome sequencing and assembly
@@ -3907,6 +4242,20 @@ Institute of Ecology and Evolution · [BioProject](https://www.ncbi.nlm.nih.gov/
 
 - NOT YET REVIEWED
 - ★ [10.3390/genes10060426](https://doi.org/10.3390/genes10060426) — Berner D et al. (2019) <i>De Novo</i> Sequencing, Assembly, and Annotation of Four Threespine Stickleback Genomes Based on Microfluidic Partitioned DNA Libraries
+- NO PUBLICATION FOUND
+
+## PRJNA529512 — 1 sample · mammals/manis-pentadactyla
+
+Manis javanica isolate:MJ74 Genome sequencing and assembly
+Yunnan University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA529512)
+
+<!-- considered: 10.1098/rsbl.2022.0464 10.1101/2022.10.04.510846 10.1073/pnas.2304096120 10.1093/nsr/nwaa031 -->
+
+- NOT YET REVIEWED
+- ★ [10.1073/pnas.2304096120](https://doi.org/10.1073/pnas.2304096120) — Gu TT et al. (2023) Genomic analysis reveals a cryptic pangolin species
+- ★ [10.1093/nsr/nwaa031](https://doi.org/10.1093/nsr/nwaa031) — Hu JY et al. (2020) Genomic consequences of population decline in critically endangered pangolins and their demographic histories
+- [10.1098/rsbl.2022.0464](https://doi.org/10.1098/rsbl.2022.0464) — Nino Barreat JG et al. (2023) Discovery of novel papillomaviruses in the critically endangered Malayan and Chinese pangolins
+- [10.1101/2022.10.04.510846](https://doi.org/10.1101/2022.10.04.510846) — Barreat JGN et al. (2022) Discovery of novel papillomaviruses in the critically-endangered Malayan and Chinese pangolins
 - NO PUBLICATION FOUND
 
 ## PRJNA542137 — 1 sample · mammals/muntiacus-reevesi
@@ -4263,6 +4612,17 @@ Whole genome sequencing data from Iraq and Pakistan goats
 Northwest A&F University, Yangling, Shaanxi 712100, China · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA801057)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA801784 — 1 sample · mammals/camelus-dromedarius
+
+Whole genome sequencing of camels
+University of Mohaghegh Ardabili · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA801784)
+
+<!-- considered: 10.1038/s41598-022-14376-7 -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s41598-022-14376-7](https://doi.org/10.1038/s41598-022-14376-7) — Khalkhali-Evrigh R et al. (2022) Identification of selection signatures in Iranian dromedary and Bactrian camels using whole genome sequencing data
 - NO PUBLICATION FOUND
 
 ## PRJNA805080 — 1 sample · birds/gallus-gallus

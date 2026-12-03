@@ -1,0 +1,99 @@
+{
+  "subject": "fishes/gadus-morhua",
+  "state": "PASS",
+  "validated_at": "2026-12-03T02:20:56Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:67e1dc8e67e1463412bc83061cdafbde44c743caf130117d507aa767644bd477",
+    "sample_sheet.csv": "sha256:7143344b6c92619ab9c7b3504eb3e3c26472c8050cfcff4e6eaaae2f81c1509b",
+    "README.txt": "sha256:054542bed01f06a0bdb0e4e85dc2c2ffe4031078a8bb328587019073897078e4"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_902167405.1",
+    "objects": {
+      "raw.vcf.gz": "etag:679ceee9a66f35e631d94e17e69a41d6-5273",
+      "raw.vcf.gz.tbi": "etag:3559a10ac865c1df5de93cc9d7e713c4",
+      "filtered.vcf.gz": "etag:131d78398d0efdaf7713713eb5305fe7-8372",
+      "sample_sheet.csv": "etag:bbc142100fdacb6a4d88680df123a689"
+    },
+    "bams": {
+      "count": 473,
+      "digest": "sha256:60e26022b5116bdef26c597b171fc52f67bb3dea96e1724826687b18147c961f"
+    }
+  },
+  "findings": [],
+  "status": {
+    "subject": "fishes/gadus-morhua",
+    "state": "complete",
+    "accession": "GCA_902167405.1",
+    "declared_accession": "GCA_902167405.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "filtered_vcf",
+      "published_readme",
+      "qc",
+      "raw_vcf",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [],
+    "missing_optional": [],
+    "counts": {
+      "sheet_samples": 473,
+      "bams": 473,
+      "vcf_samples": 473
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

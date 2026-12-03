@@ -1,0 +1,99 @@
+{
+  "subject": "mammals/balaenoptera-physalus",
+  "state": "PASS",
+  "validated_at": "2026-12-03T02:20:56Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:f2f08d91e405a53a1e49177fa95e858a76ee90b12e9d04508e107fc531788d43",
+    "sample_sheet.csv": "sha256:cc2f806cf9f25de8063c81ad31645268311bb8bed45664cc4c9e2c6cde2cc864",
+    "README.txt": "sha256:0de5415338183ba58f429c078b6b59f02f1f56aa4b15950d7be66f4edd6eb1c5"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_965194825.1",
+    "objects": {
+      "raw.vcf.gz": "etag:ffb14d8c240674ef0b7db56e6131fcb7-4204",
+      "raw.vcf.gz.tbi": "etag:e2881e723e4a3f090b84f8ce0d3d5b80",
+      "filtered.vcf.gz": "etag:60b7a706ff2fb06c26608dcb5b5ee4cc-6082",
+      "sample_sheet.csv": "etag:f9d3af3cc2c5afb059961b4f8da5dc8c"
+    },
+    "bams": {
+      "count": 99,
+      "digest": "sha256:0be2a5449e8749241f5d41103ebe273cc1a41d62102efcda1b40f7b7f8a3d613"
+    }
+  },
+  "findings": [],
+  "status": {
+    "subject": "mammals/balaenoptera-physalus",
+    "state": "complete",
+    "accession": "GCA_965194825.1",
+    "declared_accession": "GCA_965194825.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "filtered_vcf",
+      "published_readme",
+      "qc",
+      "raw_vcf",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [],
+    "missing_optional": [],
+    "counts": {
+      "sheet_samples": 99,
+      "bams": 99,
+      "vcf_samples": 99
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

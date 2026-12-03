@@ -1,0 +1,99 @@
+{
+  "subject": "mammals/manis-pentadactyla",
+  "state": "PASS",
+  "validated_at": "2026-12-03T02:20:56Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:a396a2abd25b6ea9ed06f25dd0a5896866e19496cd63150253f62ba93b889e47",
+    "sample_sheet.csv": "sha256:a468f22d50a237fe91b87340f693882c4a6402bb111bcd36a0123e47f0ebd5c1",
+    "README.txt": "sha256:820f97a1766bac0b44f47caa38ef7d7abcc44f1e495564e578736b626377f818"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_030020395.1",
+    "objects": {
+      "raw.vcf.gz": "etag:c654ebecb41bdec573e0926b2d70dfcf-4135",
+      "raw.vcf.gz.tbi": "etag:362cb1c3b4c3daa53be69091d5474fd5",
+      "filtered.vcf.gz": "etag:0b769da61c67adebe530081269bdb5a9-6121",
+      "sample_sheet.csv": "etag:84ab2dbc094a0cc39de47b8845b62413"
+    },
+    "bams": {
+      "count": 60,
+      "digest": "sha256:fa540c7bbf9e8d821731a0c50bb003e376fb8b668712d1ff997770313b0d1d36"
+    }
+  },
+  "findings": [],
+  "status": {
+    "subject": "mammals/manis-pentadactyla",
+    "state": "complete",
+    "accession": "GCA_030020395.1",
+    "declared_accession": "GCA_030020395.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "filtered_vcf",
+      "published_readme",
+      "qc",
+      "raw_vcf",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [],
+    "missing_optional": [],
+    "counts": {
+      "sheet_samples": 60,
+      "bams": 60,
+      "vcf_samples": 60
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}
