@@ -5,6 +5,7 @@ Samples included in this dataset come from the following NCBI bioproject(s).
 Please cite them when using this dataset:
 PRJEB39374
 PRJEB51909
+PRJEB71922
 PRJNA1147173
 PRJNA238851
 PRJNA418771
