@@ -4,7 +4,7 @@
 Population-genomic variant calls for 58 *Anguilla anguilla* samples ([NCBI taxon 7936](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7936)), produced by snpArcher against `GCA_013347855.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-11-02 · `GCA_013347855.1`
+> **PASS** · validated 2026-12-03 · `GCA_013347855.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

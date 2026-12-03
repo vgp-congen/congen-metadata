@@ -4,7 +4,7 @@
 Population-genomic variant calls for 65 *Muntiacus reevesi* samples ([NCBI taxon 9886](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9886)), produced by snpArcher against `GCA_963930625.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-28 · `GCA_963930625.2`
+> **PASS** · validated 2026-12-03 · `GCA_963930625.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

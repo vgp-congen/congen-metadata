@@ -1,6 +1,6 @@
 # Validation — Serinus canaria
 
-**PASS** · 2026-09-10 · GCA_055764355.1
+**PASS** · 2026-12-03 · GCA_055764355.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_055764355.1`
 - `README.txt` `sha256:c0c1c33714bb4baebfd4fc0d7218fd732c6a50b826d4d4f73e2ed7d9008d1a31`
 - `config.yaml` `sha256:50edb86cb43660b11088cb6c15e44bbba14ef9d071779d0b29ec3db80b5364bb`

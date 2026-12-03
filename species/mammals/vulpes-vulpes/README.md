@@ -4,7 +4,7 @@
 Population-genomic variant calls for 43 *Vulpes vulpes* samples ([NCBI taxon 9627](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9627)), produced by snpArcher against `GCA_964106825.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-11-12 · `GCA_964106825.2`
+> **PASS** · validated 2026-12-03 · `GCA_964106825.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

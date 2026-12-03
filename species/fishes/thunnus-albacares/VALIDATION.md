@@ -1,10 +1,16 @@
 # Validation — Thunnus albacares
 
-**PASS** · 2026-09-10 · GCA_914725855.1
+**PASS WITH NOTES** · 2026-12-03 · GCA_914725855.1
 
-Metadata agrees with the data published on GenomeArk.
+Metadata agrees with the data published on GenomeArk. There is some tidying to do, but nothing that affects whether it can be relied on.
 
 11 samples in the sheet · 11 BAMs · 11 samples in the VCF
+
+## Notes
+
+- **[F025](../../../CHECKS.md#f025)** GCA_914725855.1 is on the older congen list but not the VGP ordinal list
+  - the ordinal list gives GCA_914725855.3, GCF_914725855.1
+  - at `species/fishes/thunnus-albacares/config.yaml`
 
 ## Optional files not present
 
@@ -14,11 +20,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_914725855.1`
 - `README.txt` `sha256:c1d1e1751c837b64384ced2bca79b5e05f1dd3e58112cdf40144e83bc5df1963`
 - `config.yaml` `sha256:09d716c12d4e403cba731bc709044554363ec914e6cb7910a078c5ea1fe77464`

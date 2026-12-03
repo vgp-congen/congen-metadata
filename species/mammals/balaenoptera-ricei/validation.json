@@ -1,9 +1,9 @@
 {
   "subject": "mammals/balaenoptera-ricei",
   "state": "FAIL",
-  "validated_at": "2026-09-11T16:34:01Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,7 +49,7 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:ee61de3ac16eee81b932c83d7ad040a92662870934f83eb6fb5743525b574695",
     "sample_sheet.csv": "sha256:fc78e91f0834cad1cc3a155ab88ad9a31f6cc42d777bcbdf21a5bc9253d89e4e",
@@ -79,15 +78,6 @@
       "detail": "SRR32988783, SRR32988784, SRR32988785, SRR32988786, SRR32988787 (+19 more)",
       "path": "species/mammals/balaenoptera-ricei/sample_sheet.csv",
       "line": null
-    },
-    {
-      "id": "E003",
-      "severity": "warn",
-      "subject": "mammals/balaenoptera-ricei",
-      "message": "README.txt cites 1 bioproject(s) that contribute no runs to the sheet",
-      "detail": "PRJNA1246661",
-      "path": "species/mammals/balaenoptera-ricei/README.txt",
-      "line": null
     }
   ],
   "status": {
@@ -103,8 +93,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [],

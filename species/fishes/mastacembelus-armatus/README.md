@@ -4,7 +4,7 @@
 Population-genomic variant calls for 28 *Mastacembelus armatus* samples ([NCBI taxon 205130](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=205130)), produced by snpArcher against `GCA_900324485.3` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_900324485.3`
+> **PASS** · validated 2026-12-03 · `GCA_900324485.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

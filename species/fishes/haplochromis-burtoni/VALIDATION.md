@@ -1,6 +1,6 @@
 # Validation — Haplochromis burtoni
 
-**FAIL** · 2026-09-28 · GCA_054824465.1
+**FAIL** · 2026-12-03 · GCA_054824465.1
 
 Problems were found. See below before relying on this metadata.
 
@@ -12,12 +12,6 @@ Problems were found. See below before relying on this metadata.
   - SRR12844190, SRR12844191
   - at `species/fishes/haplochromis-burtoni/sample_sheet.csv`
 
-## Warnings
-
-- **[E003](../../../CHECKS.md#e003)** README.txt cites 1 bioproject(s) that contribute no runs to the sheet
-  - PRJNA669839
-  - at `species/fishes/haplochromis-burtoni/README.txt`
-
 ## Optional files not present
 
 Recorded for information. Supplying these needs a pipeline run rather than a metadata edit, so they are not findings.
@@ -26,11 +20,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:26:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_054824465.1`
 - `README.txt` `sha256:ce6b8819f608dc5d92354e54062f3e056b3c240e9538e2cbb17c2e6ea4547cac`
 - `config.yaml` `sha256:51d4425457200c875d9f25f5ed8fb5da618c6ea5ea290c0cde0c4d6ebb22949f`

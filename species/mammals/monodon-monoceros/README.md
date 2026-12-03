@@ -4,7 +4,7 @@
 Population-genomic variant calls for 65 *Monodon monoceros* samples ([NCBI taxon 40151](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40151)), produced by snpArcher against `GCA_005190385.4` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-28 · `GCA_005190385.4`
+> **PASS** · validated 2026-12-03 · `GCA_005190385.4`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

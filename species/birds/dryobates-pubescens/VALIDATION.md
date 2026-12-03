@@ -1,19 +1,10 @@
 # Validation — Dryobates pubescens
 
-**PASS WITH WARNINGS** · 2026-09-10 · GCA_014839835.1
+**PASS** · 2026-12-03 · GCA_014839835.1
 
-Metadata agrees with the data published on GenomeArk, with points to note.
+Metadata agrees with the data published on GenomeArk.
 
 21 samples in the sheet · 21 BAMs · 21 samples in the VCF
-
-## Warnings
-
-- **[E002](../../../CHECKS.md#e002)** 1 bioproject(s) contribute runs but are not in README.txt
-  - PRJNA1462765; README lists PRJNA1264660, PRJNA212874, PRJNA464344, PRJNA561991, PRJNA917637
-  - at `species/birds/dryobates-pubescens/README.txt`
-- **[E003](../../../CHECKS.md#e003)** README.txt cites 1 bioproject(s) that contribute no runs to the sheet
-  - PRJNA561991
-  - at `species/birds/dryobates-pubescens/README.txt`
 
 ## Optional files not present
 
@@ -23,13 +14,13 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_014839835.1`
-- `README.txt` `sha256:8d555e611438deeeb6fe01938389698c8fbe21b6a598ab833df80c5d76031109`
+- `README.txt` `sha256:0692eb19db19da88135c8a3db32b36affadb6cab8b26507314ac12917f2c6dce`
 - `config.yaml` `sha256:8b0d945f6ac2a8f1ec09f3f5d16c8b7057e0c08a05e603201a84cc11f68eed11`
 - `sample_sheet.csv` `sha256:945659da877838dfc138cd7667951ff3a0088713ba2f7662a8f99306dbb44dfc`
 

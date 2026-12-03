@@ -4466,26 +4466,10 @@ CIBIO, University of Porto · [BioProject](https://www.ncbi.nlm.nih.gov/bioproje
 - ★ [10.1038/s41559-023-02094-w](https://doi.org/10.1038/s41559-023-02094-w) — L Rocha J et al. (2023) North African fox genomes show signatures of repeated introgression and adaptation to life in deserts
 - NO PUBLICATION FOUND
 
-## PRJNA1164936 — 0 samples · birds/sturnus-vulgaris
-
-Population genetics and invasion history of the European Starling across Aotearoa, New Zealand: Batch 1 samples
-University of Auckland · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164936)
-
-- NOT YET REVIEWED
-- NO PUBLICATION FOUND
-
 ## PRJNA1246661 — 0 samples · mammals/balaenoptera-ricei
 
 Rice's whales resequencing
 University of California Los Angeles · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1246661)
-
-- NOT YET REVIEWED
-- NO PUBLICATION FOUND
-
-## PRJNA561991 — 0 samples · birds/dryobates-pubescens
-
-Dryobates pubescens (Downy Woodpecker) genome, bDryPub1, primary haplotype
-Vertebrate Genomes Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA561991)
 
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
@@ -4560,6 +4544,14 @@ Albert Ludwig University Freiburg · [BioProject](https://www.ncbi.nlm.nih.gov/b
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
+## PRJNA1164936 — 0 samples
+
+Population genetics and invasion history of the European Starling across Aotearoa, New Zealand: Batch 1 samples
+University of Auckland · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164936)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA1241434 — 0 samples
 
 Taeniopygia guttata (zebra finch) genome, bTaeGut8, sequence data
@@ -4580,6 +4572,14 @@ Vertebrate Genomes Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioproje
 
 - NOT YET REVIEWED
 - [10.1016/j.cell.2026.07.018](https://doi.org/10.1016/j.cell.2026.07.018) — Formenti G et al. (2026) The complete genome of a songbird
+- NO PUBLICATION FOUND
+
+## PRJNA561991 — 0 samples
+
+Dryobates pubescens (Downy Woodpecker) genome, bDryPub1, primary haplotype
+Vertebrate Genomes Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA561991)
+
+- NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
 ## PRJNA909969 — 0 samples

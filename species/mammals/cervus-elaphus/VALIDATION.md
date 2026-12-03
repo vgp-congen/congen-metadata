@@ -1,6 +1,6 @@
 # Validation — Cervus elaphus
 
-**PASS** · 2026-11-02 · GCA_910594005.2
+**PASS** · 2026-12-03 · GCA_910594005.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_910594005.2`
 - `README.txt` `sha256:1c0e0a30a0f8a92c3b7c30e502746d4f3d1b033ca421836d3659869b8ac24910`
 - `config.yaml` `sha256:a522b5df2ca659f249797077b95506381b822a84596ddd1efd8e9cba202add47`

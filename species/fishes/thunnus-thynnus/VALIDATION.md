@@ -1,6 +1,6 @@
 # Validation — Thunnus thynnus
 
-**FAIL** · 2026-11-02 · GCA_963924715.1
+**FAIL** · 2026-12-03 · GCA_963924715.1
 
 Problems were found. See below before relying on this metadata.
 
@@ -22,11 +22,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_963924715.1`
 - `README.txt` `sha256:7fb80b3ca7e16e3f2781e901ff9c8a954db72c3b8c0ff282e8fc439db703282f`
 - `config.yaml` `sha256:3b3a2d2721ca9faab4f3db001e1682f1e989d34da09effa16e8fcd3c8c73a978`

@@ -1,6 +1,6 @@
 # Validation — Vulpes vulpes
 
-**PASS** · 2026-11-12 · GCA_964106825.2
+**PASS** · 2026-12-03 · GCA_964106825.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_964106825.2`
 - `README.txt` `sha256:fc8519dbc6c956d547c50f045c2939f443e0984abb409138af9880a79f48fcf9`
 - `config.yaml` `sha256:41dba000961a4e0a599109e052696d4a30832845234796011020edcf1265c272`

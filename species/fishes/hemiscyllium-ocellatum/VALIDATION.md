@@ -1,6 +1,6 @@
 # Validation — Hemiscyllium ocellatum
 
-**PASS** · 2026-11-12 · GCA_020745735.1
+**PASS** · 2026-12-03 · GCA_020745735.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_020745735.1`
 - `README.txt` `sha256:730e9b47ca84ac3559a37df02fda775e90226c85b791807111b2d49e1ceb83b1`
 - `config.yaml` `sha256:3ad2d25ea8d9455ff319ee449b14f0cdf94744d8cebb6fa1da841dc99ef6d9a1`

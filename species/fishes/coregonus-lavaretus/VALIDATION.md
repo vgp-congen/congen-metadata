@@ -1,6 +1,6 @@
 # Validation — Coregonus lavaretus
 
-**PASS** · 2026-09-11 · GCA_964263955.1
+**PASS** · 2026-12-03 · GCA_964263955.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_964263955.1`
 - `README.txt` `sha256:907370becdadee5d550090def823b70482bbfbd72875716aed4f3a4fbdd4f005`
 - `config.yaml` `sha256:80443940242913e9804113111d1332ac0d7ec473e18ff75b54ba187f22617858`

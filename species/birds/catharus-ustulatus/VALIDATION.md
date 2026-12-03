@@ -1,6 +1,6 @@
 # Validation — Catharus ustulatus
 
-**PASS** · 2026-09-11 · GCA_009819885.2
+**PASS** · 2026-12-03 · GCA_009819885.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_009819885.2`
 - `README.txt` `sha256:17e5e4f6db5cad194e14b21cd159ffb18be0b0f0c92060995d012441b774093a`
 - `config.yaml` `sha256:e174f8723bc5a8cfb16434ec600b77b01b7a9586d33d40b9f014f8c334e1cffa`

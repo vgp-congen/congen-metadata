@@ -1,6 +1,6 @@
 # Validation — Neofelis nebulosa
 
-**PASS** · 2026-09-11 · GCA_028018385.1
+**PASS** · 2026-12-03 · GCA_028018385.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_028018385.1`
 - `README.txt` `sha256:4abbdf51efb045fb437887a3dc55f4310ae1705c5d32972ffa4d6c06aeb619f2`
 - `config.yaml` `sha256:5337a85ac67d2d5644aa0c6a644fcea084ad2e458fc2a265880f7f726a2c72e7`

@@ -4,7 +4,7 @@
 Population-genomic variant calls for 65 *Erithacus rubecula* samples ([NCBI taxon 37610](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37610)), produced by snpArcher against `GCA_903797595.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-11-12 · `GCA_903797595.2`
+> **PASS** · validated 2026-12-03 · `GCA_903797595.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

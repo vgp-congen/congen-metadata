@@ -1,9 +1,9 @@
 {
   "subject": "fishes/cyclopterus-lumpus",
-  "state": "PASS WITH WARNINGS",
-  "validated_at": "2026-09-10T19:51:47Z",
-  "tool_version": "0.1.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,11 +49,11 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:78c4bda38d3ce10b2c3ef5664e9988a2c950f37460b47223d476466a6e8618c6",
     "sample_sheet.csv": "sha256:f8a50f741acffa2deec5ce6a1c967eb87b91aa584c3fb36da4543288ea42630c",
-    "README.txt": "sha256:3007e2efac3bf56dbd5356001c4032bc81ceab8a45fbefeca15bc076878b0a70"
+    "README.txt": "sha256:eeffbdea5691f0204b9f6d84cd56ae2df28b565a080e6ecc75675289c28c4540"
   },
   "data": {
     "published": true,
@@ -69,26 +68,7 @@
       "digest": "sha256:62064da3b90e4a89323b2e8b535f2c154dd9b90f80c04689830935baa4e4cc8e"
     }
   },
-  "findings": [
-    {
-      "id": "E002",
-      "severity": "warn",
-      "subject": "fishes/cyclopterus-lumpus",
-      "message": "1 bioproject(s) contribute runs but are not in README.txt",
-      "detail": "PRJNA1462766; README lists PRJNA1218516, PRJNA562003, PRJNA781657",
-      "path": "species/fishes/cyclopterus-lumpus/README.txt",
-      "line": null
-    },
-    {
-      "id": "E003",
-      "severity": "warn",
-      "subject": "fishes/cyclopterus-lumpus",
-      "message": "README.txt cites 1 bioproject(s) that contribute no runs to the sheet",
-      "detail": "PRJNA562003",
-      "path": "species/fishes/cyclopterus-lumpus/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "fishes/cyclopterus-lumpus",
     "state": "complete",
@@ -101,8 +81,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [

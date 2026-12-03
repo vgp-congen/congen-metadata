@@ -4,7 +4,7 @@
 Population-genomic variant calls for 70 *Phocoena phocoena* samples ([NCBI taxon 9742](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9742)), produced by snpArcher against `GCA_963924675.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-28 · `GCA_963924675.1`
+> **PASS** · validated 2026-12-03 · `GCA_963924675.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

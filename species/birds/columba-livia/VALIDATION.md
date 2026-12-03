@@ -1,6 +1,6 @@
 # Validation — Columba livia
 
-**PASS** · 2026-09-28 · GCA_036013475.2
+**PASS** · 2026-12-03 · GCA_036013475.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:33:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_036013475.2`
 - `README.txt` `sha256:c29ce67d6754d94393d3076e374647709bdea9b37dbcd367995e422745a90742`
 - `config.yaml` `sha256:d504162aac1922e2b1471c538b0b97a2ebce471ceb83c8a9c95fa4d59075b338`

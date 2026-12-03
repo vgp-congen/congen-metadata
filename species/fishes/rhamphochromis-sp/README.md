@@ -4,7 +4,7 @@
 Population-genomic variant calls for 11 *Rhamphochromis sp* samples ([NCBI taxon 454631](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=454631)), produced by snpArcher against `GCA_963969265.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_963969265.1`
+> **PASS** · validated 2026-12-03 · `GCA_963969265.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

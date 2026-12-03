@@ -4,7 +4,7 @@
 Population-genomic variant calls for 35 *Poecile atricapillus* samples ([NCBI taxon 48891](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48891)), produced by snpArcher against `GCA_030490865.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_030490865.1`
+> **PASS** · validated 2026-12-03 · `GCA_030490865.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

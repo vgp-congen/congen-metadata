@@ -4,7 +4,7 @@
 Population-genomic variant calls for 28 *Lycaon pictus* samples ([NCBI taxon 9622](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9622)), produced by snpArcher against `GCA_040955705.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_040955705.1`
+> **PASS** · validated 2026-12-03 · `GCA_040955705.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

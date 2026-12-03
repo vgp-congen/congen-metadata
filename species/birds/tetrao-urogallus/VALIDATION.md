@@ -1,6 +1,6 @@
 # Validation — Tetrao urogallus
 
-**PASS** · 2026-09-10 · GCA_951394365.1
+**PASS** · 2026-12-03 · GCA_951394365.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_951394365.1`
 - `README.txt` `sha256:ba6d745429567aa587f3a460c28f13621c7a3da888f58a2883627aac9cb391e4`
 - `config.yaml` `sha256:717e32e726dbb80140eac055865cf72842690ac471101caa28f256f25d113dad`

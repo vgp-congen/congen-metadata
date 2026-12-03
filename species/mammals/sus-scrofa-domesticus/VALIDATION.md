@@ -1,16 +1,10 @@
 # Validation — Sus scrofa domesticus
 
-**PASS WITH WARNINGS** · 2026-09-10 · GCA_048338725.1
+**PASS** · 2026-12-03 · GCA_048338725.1
 
-Metadata agrees with the data published on GenomeArk, with points to note.
+Metadata agrees with the data published on GenomeArk.
 
 14 samples in the sheet · 14 BAMs · 14 samples in the VCF
-
-## Warnings
-
-- **[E002](../../../CHECKS.md#e002)** 1 bioproject(s) contribute runs but are not in README.txt
-  - PRJEB71922; README lists PRJEB39374, PRJEB51909, PRJNA1147173, PRJNA238851, PRJNA418771 (+3 more)
-  - at `species/mammals/sus-scrofa-domesticus/README.txt`
 
 ## Optional files not present
 
@@ -20,13 +14,13 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:48Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_048338725.1`
-- `README.txt` `sha256:ab6b454298c33c8e47b9085ee8259fb9a2c0546fab4b7c766d396e0aa3c2e620`
+- `README.txt` `sha256:faf1e0dcb61efe6f005362cdb5bf5c7f26cfcfa58b3bae2f4a1e770437a07a74`
 - `config.yaml` `sha256:9277ea56a814c7e55388e9aed08575ffd2a90b17bf24dcf2ff3efcc102356fed`
 - `sample_sheet.csv` `sha256:03aa1abc88b45a066d1f3f8358f1a2fd920ce5f74d94ee352668fc4c18c4355c`
 

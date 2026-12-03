@@ -4,7 +4,7 @@
 Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 8932](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8932)), produced by snpArcher against `GCA_036013475.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-28 · `GCA_036013475.2`
+> **PASS** · validated 2026-12-03 · `GCA_036013475.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

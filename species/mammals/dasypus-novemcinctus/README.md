@@ -4,7 +4,7 @@
 Population-genomic variant calls for 11 *Dasypus novemcinctus* samples ([NCBI taxon 9361](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9361)), produced by snpArcher against `GCA_030445035.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_030445035.2`
+> **PASS** · validated 2026-12-03 · `GCA_030445035.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

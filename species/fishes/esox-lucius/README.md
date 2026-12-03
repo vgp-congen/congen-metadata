@@ -4,7 +4,7 @@
 Population-genomic variant calls for 65 *Esox lucius* samples ([NCBI taxon 8010](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8010)), produced by snpArcher against `GCA_011004845.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-11 · `GCA_011004845.1`
+> **PASS** · validated 2026-12-03 · `GCA_011004845.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

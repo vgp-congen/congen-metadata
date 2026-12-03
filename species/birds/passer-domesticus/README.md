@@ -4,7 +4,7 @@
 Population-genomic variant calls for 27 *Passer domesticus* samples ([NCBI taxon 48849](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48849)), produced by snpArcher against `GCA_036417665.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_036417665.1`
+> **PASS** · validated 2026-12-03 · `GCA_036417665.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

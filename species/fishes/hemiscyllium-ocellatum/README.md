@@ -4,7 +4,7 @@
 Population-genomic variant calls for 12 *Hemiscyllium ocellatum* samples ([NCBI taxon 170820](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=170820)), produced by snpArcher against `GCA_020745735.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-11-12 · `GCA_020745735.1`
+> **PASS** · validated 2026-12-03 · `GCA_020745735.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

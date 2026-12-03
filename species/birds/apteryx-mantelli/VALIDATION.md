@@ -1,6 +1,6 @@
 # Validation — Apteryx mantelli
 
-**PASS** · 2026-09-10 · GCA_036417845.1
+**PASS** · 2026-12-03 · GCA_036417845.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_036417845.1`
 - `README.txt` `sha256:ad1f56f9eb4baef78f56f120408fca5d54c84cd11423b901609743699272170f`
 - `config.yaml` `sha256:f640e96b9beb4b04bf8d6aba66ebccad27767feac6dde5401d80ed06cd127a19`

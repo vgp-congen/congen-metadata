@@ -1,6 +1,6 @@
 # Validation — Sparus aurata
 
-**PASS** · 2026-09-28 · GCA_900880675.2
+**PASS** · 2026-12-03 · GCA_900880675.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:33:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_900880675.2`
 - `README.txt` `sha256:825032bd716c0d8dd3959a89f56ba39766dec2f9231e12dbd6df3a22793ba3f2`
 - `config.yaml` `sha256:5d7debca2cb530e74599997cc600eee0ce2effe1185ca92c40bbce7ebb8f367b`

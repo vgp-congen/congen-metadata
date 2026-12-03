@@ -1,9 +1,9 @@
 {
   "subject": "mammals/arvicola-amphibius",
-  "state": "PASS WITH WARNINGS",
-  "validated_at": "2026-09-28T23:26:04Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,11 +49,11 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:a7ad13e0deb17540eb5d90a495a35fc6e25b90d6181e6a8339c2295d35a9024c",
     "sample_sheet.csv": "sha256:2935eb4a875d13c2decf14722bc5ef189564d2bf8dd4a6f6715e42f7927ce463",
-    "README.txt": "sha256:a55313502e38563e16ea9b7d7702cd4565454f3d8bae48aa1147e20951d6178f"
+    "README.txt": "sha256:275b7d9688abab11973b5454d17cdd2c4446016b1a1971ae61b2bd67431407d8"
   },
   "data": {
     "published": true,
@@ -69,17 +68,7 @@
       "digest": "sha256:8c6104849bc4eaf784fb858b0d153c49846073da0b705589e6feae0f9c4b2626"
     }
   },
-  "findings": [
-    {
-      "id": "E002",
-      "severity": "warn",
-      "subject": "mammals/arvicola-amphibius",
-      "message": "1 bioproject(s) contribute runs but are not in README.txt",
-      "detail": "PRJEB94947; README lists PRJEB22206, PRJEB86998",
-      "path": "species/mammals/arvicola-amphibius/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "mammals/arvicola-amphibius",
     "state": "complete",
@@ -92,8 +81,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [

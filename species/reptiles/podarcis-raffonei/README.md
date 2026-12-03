@@ -4,7 +4,7 @@
 Population-genomic variant calls for 21 *Podarcis raffonei* samples ([NCBI taxon 65483](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=65483)), produced by snpArcher against `GCA_027172205.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_027172205.1`
+> **PASS** · validated 2026-12-03 · `GCA_027172205.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

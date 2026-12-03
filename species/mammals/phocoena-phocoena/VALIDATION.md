@@ -1,6 +1,6 @@
 # Validation — Phocoena phocoena
 
-**PASS** · 2026-09-28 · GCA_963924675.1
+**PASS** · 2026-12-03 · GCA_963924675.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:33:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_963924675.1`
 - `README.txt` `sha256:83186d4093a3cf5bb7a6668cab17d4e83447286f7f8f690ebd7ac2dff694ef0e`
 - `config.yaml` `sha256:180ba5c307a3114c9bae336c96e70e65bc880d447197d82cefa2b7103dd0087d`

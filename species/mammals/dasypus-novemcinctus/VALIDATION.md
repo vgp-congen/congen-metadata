@@ -1,6 +1,6 @@
 # Validation — Dasypus novemcinctus
 
-**PASS** · 2026-09-10 · GCA_030445035.2
+**PASS** · 2026-12-03 · GCA_030445035.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_030445035.2`
 - `README.txt` `sha256:5a2c05727b530aa19bb59bab54509239b6abcfa458ee2727978d42caca8cb9b7`
 - `config.yaml` `sha256:77bf15cdbcca13ea6abeac13a8975a821689bc2026ff6822d2a5f29d34ae1d51`

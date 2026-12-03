@@ -1,6 +1,6 @@
 # Validation — Haliaeetus albicilla
 
-**PASS** · 2026-09-11 · GCA_947461875.1
+**PASS** · 2026-12-03 · GCA_947461875.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_947461875.1`
 - `README.txt` `sha256:8848e8f259087fec80e7c8ddb2ab389d28dcd9060db7f5a1746904c02fb66f2f`
 - `config.yaml` `sha256:2b704bdf5419a2593060c344b5c97a644c0644630194efe82e1e1f17ca47be72`

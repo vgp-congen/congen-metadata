@@ -1,6 +1,6 @@
 # Validation — Lycaon pictus
 
-**PASS** · 2026-09-10 · GCA_040955705.1
+**PASS** · 2026-12-03 · GCA_040955705.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:48Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_040955705.1`
 - `README.txt` `sha256:6d6b0c89127b7e82a227dc27989eb6b745c6a110ce2fcdf3707e36a53c9e3f90`
 - `config.yaml` `sha256:897597bdfb6a393ea34e1d2f4e8c2dfe09c5257e28fa6f7c3e4cb39daaa9672c`

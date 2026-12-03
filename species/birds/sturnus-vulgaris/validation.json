@@ -1,9 +1,9 @@
 {
   "subject": "birds/sturnus-vulgaris",
-  "state": "PASS WITH WARNINGS",
-  "validated_at": "2026-09-11T16:34:01Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,11 +49,11 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:d17ef0520223c8be11cac7fe1fcbe2d63143ac2cfc0fa7d5af64c135b54c8a6d",
     "sample_sheet.csv": "sha256:32dd243b1163e7ce63a1f8aeb2bb4378e24d40e470cbd234c0329bbde6fa923a",
-    "README.txt": "sha256:ee25bdaf69f93e9b0ec315ebf2d57ab9079b4be1664c4df0ed9de6a59583d1c5"
+    "README.txt": "sha256:54cbb60f5be6e3bd3167e2fb34a0bc744f7b43472696c2163a35e235225731d9"
   },
   "data": {
     "published": true,
@@ -70,26 +69,7 @@
       "digest": "sha256:1f1ab39f9e0a4761e6c07d8274cd3e886cbd523218ebfb53a7d4cb43d777277a"
     }
   },
-  "findings": [
-    {
-      "id": "E002",
-      "severity": "warn",
-      "subject": "birds/sturnus-vulgaris",
-      "message": "1 bioproject(s) contribute runs but are not in README.txt",
-      "detail": "PRJNA214891; README lists PRJNA1164936, PRJNA1165315, PRJNA293892, PRJNA706841, PRJNA935977 (+1 more)",
-      "path": "species/birds/sturnus-vulgaris/README.txt",
-      "line": null
-    },
-    {
-      "id": "E003",
-      "severity": "warn",
-      "subject": "birds/sturnus-vulgaris",
-      "message": "README.txt cites 1 bioproject(s) that contribute no runs to the sheet",
-      "detail": "PRJNA1164936",
-      "path": "species/birds/sturnus-vulgaris/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "birds/sturnus-vulgaris",
     "state": "complete",
@@ -103,8 +83,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [],

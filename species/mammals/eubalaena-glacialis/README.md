@@ -4,7 +4,7 @@
 Population-genomic variant calls for 15 *Eubalaena glacialis* samples ([NCBI taxon 27606](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27606)), produced by snpArcher against `GCA_028564815.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-11 · `GCA_028564815.2`
+> **PASS** · validated 2026-12-03 · `GCA_028564815.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

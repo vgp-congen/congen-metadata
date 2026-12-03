@@ -1,26 +1,20 @@
 # Validation — Podarcis muralis
 
-**PASS WITH WARNINGS** · 2026-11-02 · GCA_964188315.1
+**PASS** · 2026-12-03 · GCA_964188315.1
 
-Metadata agrees with the data published on GenomeArk, with points to note.
+Metadata agrees with the data published on GenomeArk.
 
 312 samples in the sheet · 312 BAMs · 312 samples in the VCF
 
-## Warnings
-
-- **[E002](../../../CHECKS.md#e002)** 3 bioproject(s) contribute runs but are not in README.txt
-  - PRJNA1268171, PRJNA1284928, PRJNA662234; README lists PRJEB63068, PRJNA1008404, PRJNA515813, PRJNA715201
-  - at `species/reptiles/podarcis-muralis/README.txt`
-
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_964188315.1`
-- `README.txt` `sha256:27090f9d6544b2eeede847d1912cee1f0e1fcaccce421da31fb1f848a9dd52d1`
+- `README.txt` `sha256:1155b1df5626eb878283fe71e2fbba513f2148b81914dccaf52491f215a2325e`
 - `config.yaml` `sha256:6b554051137aea037d4617fe6a53e7bd2e718992c1e4a8202ac8254281ba593b`
 - `sample_sheet.csv` `sha256:c05eb02eab1f1e2ff36a8e0c5e74396ae3260d04df355bfbb6cc38fe6d38a194`
 

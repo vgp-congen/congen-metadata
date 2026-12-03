@@ -1,6 +1,6 @@
 # Validation — Muntiacus reevesi
 
-**PASS** · 2026-09-28 · GCA_963930625.2
+**PASS** · 2026-12-03 · GCA_963930625.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:33:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_963930625.2`
 - `README.txt` `sha256:e20adfeda9c5292302410f8694d0f649424556c138f0199a5cea4b18ff4dbc85`
 - `config.yaml` `sha256:30368938d421f6f55b969a9af9d1d972fd94751b4f3fb40cb2a2212f116d36ea`

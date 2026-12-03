@@ -4,7 +4,7 @@
 Population-genomic variant calls for 12 *Trachurus trachurus* samples ([NCBI taxon 36212](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36212)), produced by snpArcher against `GCA_905171665.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_905171665.2`
+> **PASS** · validated 2026-12-03 · `GCA_905171665.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

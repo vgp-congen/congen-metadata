@@ -4,7 +4,7 @@
 Population-genomic variant calls for 25 *Fringilla coelebs* samples ([NCBI taxon 37598](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37598)), produced by snpArcher against `GCA_963513975.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_963513975.1`
+> **PASS** · validated 2026-12-03 · `GCA_963513975.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

@@ -1,6 +1,6 @@
 # Validation — Eublepharis macularius
 
-**PASS** · 2026-09-11 · GCA_028583425.1
+**PASS** · 2026-12-03 · GCA_028583425.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_028583425.1`
 - `README.txt` `sha256:c252a523b9f7a144e2eadb037e340b808c405854c02850745484c56fac344702`
 - `config.yaml` `sha256:d3c36b003c29871fb52c9127ab433faaa7aa98e9c6886bb69069c4f9cd75a316`

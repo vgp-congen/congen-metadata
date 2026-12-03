@@ -1,9 +1,9 @@
 {
   "subject": "birds/zonotrichia-albicollis",
-  "state": "FAIL",
-  "validated_at": "2026-11-02T18:03:37Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,7 +49,7 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:9016f0517bf56b8622d198847f26576f3549200bfaeceb0a2917fb9de72731f7",
     "sample_sheet.csv": "sha256:9e6cb5720c97c9a9b7e57b8ab41fe435fda8b8cc3a800c5965d0f11cf36810d6",
@@ -70,26 +69,7 @@
       "digest": "sha256:8b681125b930ec6c2cc425fbf8fe169a0e402b1a4685a0ce2c6d78479110f118"
     }
   },
-  "findings": [
-    {
-      "id": "F021",
-      "severity": "error",
-      "subject": "birds/zonotrichia-albicollis",
-      "message": "config declares GCF_047830755.1; the VGP accession is GCA_047830755.1",
-      "detail": "same assembly, non-canonical accession namespace; confirmed by NCBI paired_assembly",
-      "path": "species/birds/zonotrichia-albicollis/config.yaml",
-      "line": null
-    },
-    {
-      "id": "R020",
-      "severity": "warn",
-      "subject": "birds/zonotrichia-albicollis",
-      "message": "README.txt says GCA_047830755.1, config says GCF_047830755.1",
-      "detail": null,
-      "path": "species/birds/zonotrichia-albicollis/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "birds/zonotrichia-albicollis",
     "state": "complete",
@@ -103,8 +83,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [],

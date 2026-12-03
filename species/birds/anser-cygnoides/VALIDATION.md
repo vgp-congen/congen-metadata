@@ -1,26 +1,20 @@
 # Validation — Anser cygnoides
 
-**PASS WITH WARNINGS** · 2026-11-12 · GCA_040182565.1
+**PASS** · 2026-12-03 · GCA_040182565.1
 
-Metadata agrees with the data published on GenomeArk, with points to note.
+Metadata agrees with the data published on GenomeArk.
 
 302 samples in the sheet · 302 BAMs · 302 samples in the VCF
 
-## Warnings
-
-- **[E002](../../../CHECKS.md#e002)** 5 bioproject(s) contribute runs but are not in README.txt
-  - PRJNA575503, PRJNA656093, PRJNA722049, PRJNA835238, PRJNA835242; README lists PRJNA1103430, PRJNA1152750, PRJNA183603, PRJNA313495, PRJNA554206 (+11 more)
-  - at `species/birds/anser-cygnoides/README.txt`
-
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_040182565.1`
-- `README.txt` `sha256:2cb45bf0232ca0e38bb860318991ff1f2ca6eb924ca135a7f4eff46bd17d2247`
+- `README.txt` `sha256:7afbdf529e5391be9768621f7c828cf583a9038c9c092e59bac7377c4faa5322`
 - `config.yaml` `sha256:48c3aaba5bf29ac765f85ddcbb798c496ef27b0a5af60c37b3108565d64955c6`
 - `sample_sheet.csv` `sha256:cd468ee470909885c157183ee92c68c00f84390b810725dcbbdc70cb90c3878d`
 

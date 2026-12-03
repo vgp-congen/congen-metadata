@@ -4,7 +4,7 @@
 Population-genomic variant calls for 131 *Labrus bergylta* samples ([NCBI taxon 56723](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=56723)), produced by snpArcher against `GCA_963930695.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_963930695.1`
+> **PASS** · validated 2026-12-03 · `GCA_963930695.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

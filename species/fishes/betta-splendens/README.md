@@ -4,7 +4,7 @@
 Population-genomic variant calls for 150 *Betta splendens* samples ([NCBI taxon 158456](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=158456)), produced by snpArcher against `GCA_900634795.4` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_900634795.4`
+> **PASS** · validated 2026-12-03 · `GCA_900634795.4`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

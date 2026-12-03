@@ -4,7 +4,7 @@
 Population-genomic variant calls for 26 *Ovis aries* samples ([NCBI taxon 9940](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9940)), produced by snpArcher against `GCA_040805955.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_040805955.1`
+> **PASS** · validated 2026-12-03 · `GCA_040805955.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

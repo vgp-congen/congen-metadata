@@ -4,7 +4,7 @@
 Population-genomic variant calls for 148 *Salvelinus alpinus* samples ([NCBI taxon 8036](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8036)), produced by snpArcher against `GCA_054100595.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-11-12 · `GCA_054100595.1`
+> **PASS** · validated 2026-12-03 · `GCA_054100595.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

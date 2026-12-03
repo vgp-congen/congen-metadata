@@ -1,6 +1,6 @@
 # Validation — Salmo trutta
 
-**PENDING** · 2026-11-12 · GCA_901001165.2
+**PENDING** · 2026-12-03 · GCA_901001165.2
 
 Not yet validated against published data. This is an expected state: metadata is often committed before a run is published.
 
@@ -19,7 +19,7 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 - 11 skipped: needs vcf_header
 - 1 skipped: needs contig_map, vcf_header
 - 1 skipped: needs qc_samples, vcf_header
@@ -27,7 +27,7 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_901001165.2`
 - `README.txt` `sha256:38cbe32b9948435a220e11ae55e9cc12b5f20fc2556095f7bddae8032ea7f128`
 - `config.yaml` `sha256:1bcda53e4a52e2e690817b36ecd6fc5c3f06b5620a6b0d8d8e623b0e14c5be7b`

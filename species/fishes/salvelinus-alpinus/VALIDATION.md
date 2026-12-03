@@ -1,6 +1,6 @@
 # Validation — Salvelinus alpinus
 
-**PASS** · 2026-11-12 · GCA_054100595.1
+**PASS** · 2026-12-03 · GCA_054100595.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_054100595.1`
 - `README.txt` `sha256:2d79c7730415526f667daf75dceb0a1276080627d8fc788d03766eca5efe3511`
 - `config.yaml` `sha256:f0dbf735920329112ef6e8a896a5ca4b802cd4584c64e68c8de521194310e34c`

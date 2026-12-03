@@ -1,6 +1,6 @@
 # Validation — Esox lucius
 
-**PASS** · 2026-09-11 · GCA_011004845.1
+**PASS** · 2026-12-03 · GCA_011004845.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_011004845.1`
 - `README.txt` `sha256:c27a9d1a7036401550e171a2bb7bbad9ced98e3bbfdf19b074705cda884571cf`
 - `config.yaml` `sha256:2ec5e7dfa5b5876d4cd4f1a5a4500088f1e9f7a486cf5a125c3b2ead4f9266dc`

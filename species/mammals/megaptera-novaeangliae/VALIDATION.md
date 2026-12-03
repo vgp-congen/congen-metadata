@@ -1,6 +1,6 @@
 # Validation — Megaptera novaeangliae
 
-**PASS** · 2026-11-12 · GCA_041834305.1
+**PASS** · 2026-12-03 · GCA_041834305.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_041834305.1`
 - `README.txt` `sha256:6d27ceedad3ff3af9cdf0a955db9c7db9bd5298f9c640f3777decd603dd0393e`
 - `config.yaml` `sha256:6f1ac8e36fc37e568cc1a04e9b80be1c4f32fd5538dd5b4a633ac91a468ca5bb`

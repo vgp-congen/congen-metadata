@@ -1,6 +1,6 @@
 # Validation — Erithacus rubecula
 
-**PASS** · 2026-11-12 · GCA_903797595.2
+**PASS** · 2026-12-03 · GCA_903797595.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_903797595.2`
 - `README.txt` `sha256:6b8298cb500f1892dc183b190055fa383538cf3ec15c30a46b07e3b5321e7d67`
 - `config.yaml` `sha256:0b822a06bafe709e9147f25448bd3184a93fa1cd4e6c5048813dba957352f255`

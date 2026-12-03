@@ -1,6 +1,6 @@
 # Validation — Panthera onca
 
-**PASS** · 2026-09-11 · GCA_046562875.2
+**PASS** · 2026-12-03 · GCA_046562875.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_046562875.2`
 - `README.txt` `sha256:a626fae41ab9c30f5499619a719e6143fcb50ac3413313a7b79ba7ecd4c6e2cf`
 - `config.yaml` `sha256:37f5c3c7329d473cc8ceb6751c75577c3551e84733645f7bb8f15dd555b25121`

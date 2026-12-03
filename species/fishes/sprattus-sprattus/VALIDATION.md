@@ -1,6 +1,6 @@
 # Validation — Sprattus sprattus
 
-**PASS** · 2026-09-10 · GCA_963457725.1
+**PASS** · 2026-12-03 · GCA_963457725.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_963457725.1`
 - `README.txt` `sha256:145f8841c8ca74a0debea98d72d8aa63ffdb0c8be3580fc07dccb55dfe0b3bbd`
 - `config.yaml` `sha256:c599b080c5d9cfb3dae1afe8aa654d2cc9ac9a7d083e40dc4dd5bf30fc37171f`

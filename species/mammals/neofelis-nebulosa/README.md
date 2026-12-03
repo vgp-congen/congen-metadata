@@ -4,7 +4,7 @@
 Population-genomic variant calls for 31 *Neofelis nebulosa* samples ([NCBI taxon 61452](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=61452)), produced by snpArcher against `GCA_028018385.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-11 · `GCA_028018385.1`
+> **PASS** · validated 2026-12-03 · `GCA_028018385.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

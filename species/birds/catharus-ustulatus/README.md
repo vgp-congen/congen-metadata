@@ -4,7 +4,7 @@
 Population-genomic variant calls for 50 *Catharus ustulatus* samples ([NCBI taxon 91951](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=91951)), produced by snpArcher against `GCA_009819885.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-11 · `GCA_009819885.2`
+> **PASS** · validated 2026-12-03 · `GCA_009819885.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

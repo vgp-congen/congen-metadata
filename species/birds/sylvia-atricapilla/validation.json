@@ -1,9 +1,9 @@
 {
   "subject": "birds/sylvia-atricapilla",
-  "state": "FAIL",
-  "validated_at": "2026-11-02T18:03:37Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,11 +49,11 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:f5f1ba89eedf249dfd85f773c0a645de1a4d4fbde6f8787fb5143a13ead84a52",
     "sample_sheet.csv": "sha256:a7277b713912e9e65490f9d0c022518f1f538fe752ace667a99d4728a4dc6b2f",
-    "README.txt": "sha256:e847120404939049f9ce05828d7b343dd34ed5a692dbd90cf3ec9534556c5223"
+    "README.txt": "sha256:8f51a6afd6b2f650d078a9acd7c7d3af6e5cf36632746b727172bbe7cf77c457"
   },
   "data": {
     "published": true,
@@ -70,35 +69,7 @@
       "digest": "sha256:e1a1d28988a7fdc542c5da356962cd86e4a9935aa1153c62781773f16146f7fa"
     }
   },
-  "findings": [
-    {
-      "id": "F021",
-      "severity": "error",
-      "subject": "birds/sylvia-atricapilla",
-      "message": "config declares GCF_009819655.1; the VGP accession is GCA_009819655.1",
-      "detail": "same assembly, non-canonical accession namespace; confirmed by NCBI paired_assembly",
-      "path": "species/birds/sylvia-atricapilla/config.yaml",
-      "line": null
-    },
-    {
-      "id": "E002",
-      "severity": "warn",
-      "subject": "birds/sylvia-atricapilla",
-      "message": "1 bioproject(s) contribute runs but are not in README.txt",
-      "detail": "PRJNA607895; README lists PRJEB65115, PRJEB66075, PRJNA545868, PRJNA579268, PRJNA616371",
-      "path": "species/birds/sylvia-atricapilla/README.txt",
-      "line": null
-    },
-    {
-      "id": "R020",
-      "severity": "warn",
-      "subject": "birds/sylvia-atricapilla",
-      "message": "README.txt says GCA_009819655.1, config says GCF_009819655.1",
-      "detail": null,
-      "path": "species/birds/sylvia-atricapilla/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "birds/sylvia-atricapilla",
     "state": "complete",
@@ -112,8 +83,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [],

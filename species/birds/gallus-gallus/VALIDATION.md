@@ -1,6 +1,6 @@
 # Validation — Gallus gallus
 
-**FAIL** · 2026-11-12 · GCA_016700215.2
+**FAIL** · 2026-12-03 · GCA_016700215.2
 
 Problems were found. See below before relying on this metadata.
 
@@ -19,11 +19,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_016700215.2`
 - `README.txt` `sha256:f3ceeab08cda834907465589c4e02ea47bfbe052a9e01d0f29cdb7253ee05cf2`
 - `config.yaml` `sha256:4e750a352d2c4a20ac8a15fd4626d3cbc4c69f01505a04224ab5298338901780`

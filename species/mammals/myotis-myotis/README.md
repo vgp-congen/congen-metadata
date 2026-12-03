@@ -4,7 +4,7 @@
 Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 51298](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=51298)), produced by snpArcher against `GCA_014108235.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_014108235.2`
+> **PASS** · validated 2026-12-03 · `GCA_014108235.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

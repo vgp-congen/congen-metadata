@@ -4,7 +4,7 @@
 Population-genomic variant calls for 24 *Rhinolophus affinis* samples ([NCBI taxon 59477](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=59477)), produced by snpArcher against `GCA_043728065.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_043728065.1`
+> **PASS** · validated 2026-12-03 · `GCA_043728065.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

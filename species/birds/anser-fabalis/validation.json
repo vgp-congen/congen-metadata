@@ -1,9 +1,9 @@
 {
   "subject": "birds/anser-fabalis",
-  "state": "PASS",
-  "validated_at": "2026-10-28T14:42:45Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS WITH NOTES",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,7 +49,7 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:fb6b524f2a6802be72a1c306d5c501a146c12c5064006e3344f12b7788bafad1",
     "sample_sheet.csv": "sha256:ae3f0f8ea773ac1101a90155835395cd9b940dccac1073d6399fa295fa1a9594",
@@ -71,57 +70,12 @@
   },
   "findings": [
     {
-      "id": "F001",
-      "severity": "skipped",
+      "id": "F025",
+      "severity": "info",
       "subject": "birds/anser-fabalis",
-      "message": "skipped: every VCF contig exists in the declared assembly",
-      "detail": "needs assembly_report",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "F002",
-      "severity": "skipped",
-      "subject": "birds/anser-fabalis",
-      "message": "skipped: VCF contig lengths match the assembly",
-      "detail": "needs assembly_report",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "F003",
-      "severity": "skipped",
-      "subject": "birds/anser-fabalis",
-      "message": "skipped: contig names use one consistent naming scheme",
-      "detail": "needs assembly_report",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "F009",
-      "severity": "skipped",
-      "subject": "birds/anser-fabalis",
-      "message": "skipped: assembly sequences absent from the VCF",
-      "detail": "needs assembly_report",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "F011",
-      "severity": "skipped",
-      "subject": "birds/anser-fabalis",
-      "message": "skipped: no whole assembled molecule is absent from the VCF",
-      "detail": "needs assembly_report",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "F024",
-      "severity": "skipped",
-      "subject": "birds/anser-fabalis",
-      "message": "skipped: the assembly's NCBI taxid matches the VGP list",
-      "detail": "needs ncbi",
-      "path": null,
+      "message": "GCA_965250395.1 is on the older congen list but not the VGP ordinal list",
+      "detail": "the ordinal list gives GCA_990024436.1",
+      "path": "species/birds/anser-fabalis/config.yaml",
       "line": null
     }
   ],
@@ -137,8 +91,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [

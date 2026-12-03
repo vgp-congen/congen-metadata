@@ -1,34 +1,20 @@
 # Validation — Sylvia atricapilla
 
-**FAIL** · 2026-11-02 · GCA_009819655.1
+**PASS** · 2026-12-03 · GCA_009819655.1
 
-Problems were found. See below before relying on this metadata.
+Metadata agrees with the data published on GenomeArk.
 
 262 samples in the sheet · 262 BAMs · 262 samples in the VCF
 
-## Errors
-
-- **[F021](../../../CHECKS.md#f021)** config declares GCF_009819655.1; the VGP accession is GCA_009819655.1
-  - same assembly, non-canonical accession namespace; confirmed by NCBI paired_assembly
-  - at `species/birds/sylvia-atricapilla/config.yaml`
-
-## Warnings
-
-- **[E002](../../../CHECKS.md#e002)** 1 bioproject(s) contribute runs but are not in README.txt
-  - PRJNA607895; README lists PRJEB65115, PRJEB66075, PRJNA545868, PRJNA579268, PRJNA616371
-  - at `species/birds/sylvia-atricapilla/README.txt`
-- **[R020](../../../CHECKS.md#r020)** README.txt says GCA_009819655.1, config says GCF_009819655.1
-  - at `species/birds/sylvia-atricapilla/README.txt`
-
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_009819655.1`
-- `README.txt` `sha256:e847120404939049f9ce05828d7b343dd34ed5a692dbd90cf3ec9534556c5223`
+- `README.txt` `sha256:8f51a6afd6b2f650d078a9acd7c7d3af6e5cf36632746b727172bbe7cf77c457`
 - `config.yaml` `sha256:f5f1ba89eedf249dfd85f773c0a645de1a4d4fbde6f8787fb5143a13ead84a52`
 - `sample_sheet.csv` `sha256:a7277b713912e9e65490f9d0c022518f1f538fe752ace667a99d4728a4dc6b2f`
 

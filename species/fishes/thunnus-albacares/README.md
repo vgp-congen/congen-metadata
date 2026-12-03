@@ -3,10 +3,10 @@
 
 Population-genomic variant calls for 11 *Thunnus albacares* samples ([NCBI taxon 8236](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8236)), produced by snpArcher against `GCA_914725855.1` and published on GenomeArk.
 
-> [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_914725855.1`
+> [!NOTE]
+> **PASS WITH NOTES** · validated 2026-12-03 · `GCA_914725855.1`
 >
-> Metadata agrees with the data published on GenomeArk.
+> Metadata agrees with the data published on GenomeArk, with 1 note to note.
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -19,6 +19,7 @@ Population-genomic variant calls for 11 *Thunnus albacares* samples ([NCBI taxon
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 11 across 31 sheet rows, all from SRA runs |
 | Variant sites | 25,562,549 |
+| ⚠︎ Not on the VGP ordinal list | the ordinal list gives `GCA_914725855.3`, `GCF_914725855.1` for this species |
 
 <details>
 <summary>Assembly and pipeline detail</summary>

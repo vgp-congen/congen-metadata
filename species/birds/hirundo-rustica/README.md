@@ -4,7 +4,7 @@
 Population-genomic variant calls for 149 *Hirundo rustica* samples ([NCBI taxon 43150](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43150)), produced by snpArcher against `GCA_015227805.3` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-11 · `GCA_015227805.3`
+> **PASS** · validated 2026-12-03 · `GCA_015227805.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

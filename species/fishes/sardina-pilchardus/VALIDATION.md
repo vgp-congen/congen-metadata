@@ -1,6 +1,6 @@
 # Validation — Sardina pilchardus
 
-**PASS** · 2026-09-28 · GCA_963854185.1
+**PASS** · 2026-12-03 · GCA_963854185.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:26:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_963854185.1`
 - `README.txt` `sha256:339fd04cbe688dea4c633bc34316b648d699d65d36cdfe19ef3e9a67e05dbb2f`
 - `config.yaml` `sha256:a8031019be09441cd33814e47e3aee8d2a3d8d2c04b6b9b4efadf0b0a9d05e9f`

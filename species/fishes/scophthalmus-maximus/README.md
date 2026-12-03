@@ -4,7 +4,7 @@
 Population-genomic variant calls for 15 *Scophthalmus maximus* samples ([NCBI taxon 52904](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52904)), produced by snpArcher against `GCA_963854745.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_963854745.1`
+> **PASS** · validated 2026-12-03 · `GCA_963854745.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

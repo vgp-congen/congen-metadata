@@ -1,6 +1,6 @@
 # Validation — Cyanistes caeruleus
 
-**PASS** · 2026-11-12 · GCA_971803275.1
+**PASS** · 2026-12-03 · GCA_971803275.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-12T23:31:43Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_971803275.1`
 - `README.txt` `sha256:3fa889eef335fca95e1a02529a64cf8a31c17d089609a8e12ce6e85d596acf53`
 - `config.yaml` `sha256:2a4adc7462ab44e2320864592d77f7cb23ac8cef4781c559ca48b58421e8c005`

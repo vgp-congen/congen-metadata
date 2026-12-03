@@ -4,7 +4,7 @@
 *Haplochromis burtoni* — 149 samples. **This dataset cannot be used as it stands.** See below.
 
 > [!CAUTION]
-> **FAIL** · validated 2026-09-28 · `GCA_054824465.1`
+> **FAIL** · validated 2026-12-03 · `GCA_054824465.1`
 >
 > Validation found errors (`E001`). **Do not use this dataset** until they are resolved.
 >

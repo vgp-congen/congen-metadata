@@ -1,29 +1,20 @@
 # Validation — Sminthopsis crassicaudata
 
-**FAIL** · 2026-11-02 · GCA_048593235.1
+**PASS** · 2026-12-03 · GCA_048593235.1
 
-Problems were found. See below before relying on this metadata.
+Metadata agrees with the data published on GenomeArk.
 
-13 samples in the sheet · 13 BAMs · 13 samples in the VCF · publication partial
-
-## Errors
-
-- **[G011](../../../CHECKS.md#g011)** no vcfs/raw.vcf.gz.tbi
-
-## Warnings
-
-- **[G017](../../../CHECKS.md#g017)** GenomeArk publishes a README.txt that is not in the repo
-  - copy it into the species directory
+13 samples in the sheet · 13 BAMs · 13 samples in the VCF
 
 ## What was checked
 
-- 44 of 44 checks
-- 3 skipped: needs readme
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_048593235.1`
+- `README.txt` `sha256:a248c1553dd683805fe0a623632d234a98530af03f7fd22831acc017b05d8228`
 - `config.yaml` `sha256:42c57cb611d5b098d053a523de2140f2525b249fb047093dbe6502fc549c2e3e`
 - `sample_sheet.csv` `sha256:6a2624e35c6a97cbcee85fd4c0cc059ae09bb2d42b0ff03466a4630584736176`
 

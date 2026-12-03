@@ -1,6 +1,6 @@
 # Validation — Passer domesticus
 
-**PASS** · 2026-09-10 · GCA_036417665.1
+**PASS** · 2026-12-03 · GCA_036417665.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_036417665.1`
 - `README.txt` `sha256:687b1116cb7ac1cf87d313f80f26e7f52b177adf03973ceec62e555f8ba865bb`
 - `config.yaml` `sha256:0253956a891b253d644aa82245de226aacbc6e7c4188d77f1ade00f240d797cc`

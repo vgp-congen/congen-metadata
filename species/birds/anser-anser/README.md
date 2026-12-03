@@ -4,7 +4,7 @@
 Population-genomic variant calls for 40 *Anser anser* samples ([NCBI taxon 8843](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8843)), produced by snpArcher against `GCA_964211835.1` and published on GenomeArk.
 
 > [!NOTE]
-> **PASS WITH NOTES** · validated 2026-09-10 · `GCA_964211835.1`
+> **PASS WITH NOTES** · validated 2026-12-03 · `GCA_964211835.1`
 >
 > Metadata agrees with the data published on GenomeArk, with 1 note to note.
 >

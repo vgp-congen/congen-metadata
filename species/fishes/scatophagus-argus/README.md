@@ -4,7 +4,7 @@
 Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon 75038](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=75038)), produced by snpArcher against `GCA_020382885.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_020382885.1`
+> **PASS** · validated 2026-12-03 · `GCA_020382885.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

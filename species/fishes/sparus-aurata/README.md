@@ -4,7 +4,7 @@
 Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 8175](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8175)), produced by snpArcher against `GCA_900880675.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-28 · `GCA_900880675.2`
+> **PASS** · validated 2026-12-03 · `GCA_900880675.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

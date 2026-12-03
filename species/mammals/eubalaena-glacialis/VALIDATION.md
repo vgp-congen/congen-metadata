@@ -1,6 +1,6 @@
 # Validation — Eubalaena glacialis
 
-**PASS** · 2026-09-11 · GCA_028564815.2
+**PASS** · 2026-12-03 · GCA_028564815.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_028564815.2`
 - `README.txt` `sha256:f275d9ff25b9a8abe5bd4b297ff394c0bf59c42a781f841ca432813c649d357d`
 - `config.yaml` `sha256:26ed9ecd457e0626f93b967b3f4a38b6ea1e69cb370884b288b3ac473bb3e0b9`

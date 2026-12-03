@@ -1,6 +1,6 @@
 # Validation — Ovis aries
 
-**PASS** · 2026-09-10 · GCA_040805955.1
+**PASS** · 2026-12-03 · GCA_040805955.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:48Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_040805955.1`
 - `README.txt` `sha256:7250a0d6a76fe59e2830cfb3a61b8a7ebfaecbfffb527af669b6456dfcef683d`
 - `config.yaml` `sha256:23b7c3ddb5f38040a1005611835198cd88ddb547a330c6002b785547c10ce427`

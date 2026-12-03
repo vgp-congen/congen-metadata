@@ -1,29 +1,20 @@
 # Validation — Sturnus vulgaris
 
-**PASS WITH WARNINGS** · 2026-09-11 · GCA_052056855.1
+**PASS** · 2026-12-03 · GCA_052056855.1
 
-Metadata agrees with the data published on GenomeArk, with points to note.
+Metadata agrees with the data published on GenomeArk.
 
 78 samples in the sheet · 78 BAMs · 78 samples in the VCF
 
-## Warnings
-
-- **[E002](../../../CHECKS.md#e002)** 1 bioproject(s) contribute runs but are not in README.txt
-  - PRJNA214891; README lists PRJNA1164936, PRJNA1165315, PRJNA293892, PRJNA706841, PRJNA935977 (+1 more)
-  - at `species/birds/sturnus-vulgaris/README.txt`
-- **[E003](../../../CHECKS.md#e003)** README.txt cites 1 bioproject(s) that contribute no runs to the sheet
-  - PRJNA1164936
-  - at `species/birds/sturnus-vulgaris/README.txt`
-
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_052056855.1`
-- `README.txt` `sha256:ee25bdaf69f93e9b0ec315ebf2d57ab9079b4be1664c4df0ed9de6a59583d1c5`
+- `README.txt` `sha256:54cbb60f5be6e3bd3167e2fb34a0bc744f7b43472696c2163a35e235225731d9`
 - `config.yaml` `sha256:d17ef0520223c8be11cac7fe1fcbe2d63143ac2cfc0fa7d5af64c135b54c8a6d`
 - `sample_sheet.csv` `sha256:32dd243b1163e7ce63a1f8aeb2bb4378e24d40e470cbd234c0329bbde6fa923a`
 

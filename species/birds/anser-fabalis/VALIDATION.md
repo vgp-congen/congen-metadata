@@ -1,10 +1,16 @@
 # Validation — Anser fabalis
 
-**PASS** · 2026-10-28 · GCA_965250395.1
+**PASS WITH NOTES** · 2026-12-03 · GCA_965250395.1
 
-Metadata agrees with the data published on GenomeArk.
+Metadata agrees with the data published on GenomeArk. There is some tidying to do, but nothing that affects whether it can be relied on.
 
 10 samples in the sheet · 10 BAMs · 10 samples in the VCF
+
+## Notes
+
+- **[F025](../../../CHECKS.md#f025)** GCA_965250395.1 is on the older congen list but not the VGP ordinal list
+  - the ordinal list gives GCA_990024436.1
+  - at `species/birds/anser-fabalis/config.yaml`
 
 ## Optional files not present
 
@@ -14,13 +20,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
-- 5 skipped: needs assembly_report
-- 1 skipped: needs ncbi
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-10-28T14:42:45Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_965250395.1`
 - `README.txt` `sha256:cc440775f5dd68a7b36ca7562e4a2a9864e18b9975598c3fd7e95849c1ac3999`
 - `config.yaml` `sha256:fb6b524f2a6802be72a1c306d5c501a146c12c5064006e3344f12b7788bafad1`

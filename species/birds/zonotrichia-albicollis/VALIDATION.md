@@ -1,29 +1,18 @@
 # Validation — Zonotrichia albicollis
 
-**FAIL** · 2026-11-02 · GCA_047830755.1
+**PASS** · 2026-12-03 · GCA_047830755.1
 
-Problems were found. See below before relying on this metadata.
+Metadata agrees with the data published on GenomeArk.
 
 146 samples in the sheet · 146 BAMs · 146 samples in the VCF
 
-## Errors
-
-- **[F021](../../../CHECKS.md#f021)** config declares GCF_047830755.1; the VGP accession is GCA_047830755.1
-  - same assembly, non-canonical accession namespace; confirmed by NCBI paired_assembly
-  - at `species/birds/zonotrichia-albicollis/config.yaml`
-
-## Warnings
-
-- **[R020](../../../CHECKS.md#r020)** README.txt says GCA_047830755.1, config says GCF_047830755.1
-  - at `species/birds/zonotrichia-albicollis/README.txt`
-
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_047830755.1`
 - `README.txt` `sha256:b131e8bc463bfbe8392b7369a29f02fd478766eb38ea9af3c097fec86bbd00ff`
 - `config.yaml` `sha256:9016f0517bf56b8622d198847f26576f3549200bfaeceb0a2917fb9de72731f7`

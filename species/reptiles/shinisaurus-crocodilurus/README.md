@@ -4,7 +4,7 @@
 Population-genomic variant calls for 11 *Shinisaurus crocodilurus* samples ([NCBI taxon 52224](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52224)), produced by snpArcher against `GCA_021292165.1` and published on GenomeArk.
 
 > [!NOTE]
-> **PASS WITH WARNINGS** · validated 2026-09-10 · `GCA_021292165.1`
+> **PASS WITH WARNINGS** · validated 2026-12-03 · `GCA_021292165.1`
 >
 > Metadata agrees with the data published on GenomeArk, with 2 warnings to note.
 >

@@ -1,16 +1,10 @@
 # Validation — Arvicola amphibius
 
-**PASS WITH WARNINGS** · 2026-09-28 · GCA_903992535.2
+**PASS** · 2026-12-03 · GCA_903992535.2
 
-Metadata agrees with the data published on GenomeArk, with points to note.
+Metadata agrees with the data published on GenomeArk.
 
 29 samples in the sheet · 29 BAMs · 29 samples in the VCF
-
-## Warnings
-
-- **[E002](../../../CHECKS.md#e002)** 1 bioproject(s) contribute runs but are not in README.txt
-  - PRJEB94947; README lists PRJEB22206, PRJEB86998
-  - at `species/mammals/arvicola-amphibius/README.txt`
 
 ## Optional files not present
 
@@ -20,13 +14,13 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:26:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_903992535.2`
-- `README.txt` `sha256:a55313502e38563e16ea9b7d7702cd4565454f3d8bae48aa1147e20951d6178f`
+- `README.txt` `sha256:275b7d9688abab11973b5454d17cdd2c4446016b1a1971ae61b2bd67431407d8`
 - `config.yaml` `sha256:a7ad13e0deb17540eb5d90a495a35fc6e25b90d6181e6a8339c2295d35a9024c`
 - `sample_sheet.csv` `sha256:2935eb4a875d13c2decf14722bc5ef189564d2bf8dd4a6f6715e42f7927ce463`
 

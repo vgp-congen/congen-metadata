@@ -1,6 +1,6 @@
 # Validation — Mastacembelus armatus
 
-**PASS** · 2026-09-10 · GCA_900324485.3
+**PASS** · 2026-12-03 · GCA_900324485.3
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_900324485.3`
 - `README.txt` `sha256:03a1c928bd37d187846f54cfefdcc6203e97333f97f70b715cb3bba7e7974ff8`
 - `config.yaml` `sha256:1b8ccf5bca84e7847ef75a50f391480bca64f8b51f1eacc74b16905814ceb483`

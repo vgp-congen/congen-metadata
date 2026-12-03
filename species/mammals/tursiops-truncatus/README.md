@@ -4,7 +4,7 @@
 Population-genomic variant calls for 65 *Tursiops truncatus* samples ([NCBI taxon 9739](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9739)), produced by snpArcher against `GCA_011762595.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-28 · `GCA_011762595.2`
+> **PASS** · validated 2026-12-03 · `GCA_011762595.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

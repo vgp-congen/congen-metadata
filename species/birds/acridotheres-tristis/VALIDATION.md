@@ -1,6 +1,6 @@
 # Validation — Acridotheres tristis
 
-**PASS** · 2026-09-11 · GCA_027559615.1
+**PASS** · 2026-12-03 · GCA_027559615.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_027559615.1`
 - `README.txt` `sha256:20ae29a19054fd6ca81d41537ed2685a057908b348bcfd772000864f1124bda7`
 - `config.yaml` `sha256:377ef37f86e888fbd3a0d01f6b6270a8d33c788c695ac3cc2b72bb2276c5c442`

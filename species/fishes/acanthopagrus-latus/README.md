@@ -4,7 +4,7 @@
 Population-genomic variant calls for 142 *Acanthopagrus latus* samples ([NCBI taxon 8177](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8177)), produced by snpArcher against `GCA_904848185.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_904848185.1`
+> **PASS** · validated 2026-12-03 · `GCA_904848185.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

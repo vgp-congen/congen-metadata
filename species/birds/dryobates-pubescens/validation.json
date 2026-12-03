@@ -1,9 +1,9 @@
 {
   "subject": "birds/dryobates-pubescens",
-  "state": "PASS WITH WARNINGS",
-  "validated_at": "2026-09-10T19:51:47Z",
-  "tool_version": "0.1.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,11 +49,11 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:8b0d945f6ac2a8f1ec09f3f5d16c8b7057e0c08a05e603201a84cc11f68eed11",
     "sample_sheet.csv": "sha256:945659da877838dfc138cd7667951ff3a0088713ba2f7662a8f99306dbb44dfc",
-    "README.txt": "sha256:8d555e611438deeeb6fe01938389698c8fbe21b6a598ab833df80c5d76031109"
+    "README.txt": "sha256:0692eb19db19da88135c8a3db32b36affadb6cab8b26507314ac12917f2c6dce"
   },
   "data": {
     "published": true,
@@ -69,26 +68,7 @@
       "digest": "sha256:a5f42dd9059c09111a2e6d801f420d9aac54e14ae4a8887b03c86ef3c5c118d4"
     }
   },
-  "findings": [
-    {
-      "id": "E002",
-      "severity": "warn",
-      "subject": "birds/dryobates-pubescens",
-      "message": "1 bioproject(s) contribute runs but are not in README.txt",
-      "detail": "PRJNA1462765; README lists PRJNA1264660, PRJNA212874, PRJNA464344, PRJNA561991, PRJNA917637",
-      "path": "species/birds/dryobates-pubescens/README.txt",
-      "line": null
-    },
-    {
-      "id": "E003",
-      "severity": "warn",
-      "subject": "birds/dryobates-pubescens",
-      "message": "README.txt cites 1 bioproject(s) that contribute no runs to the sheet",
-      "detail": "PRJNA561991",
-      "path": "species/birds/dryobates-pubescens/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "birds/dryobates-pubescens",
     "state": "complete",
@@ -101,8 +81,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [

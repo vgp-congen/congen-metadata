@@ -4,7 +4,7 @@
 Population-genomic variant calls for 22 *Balaenoptera musculus* samples ([NCBI taxon 9771](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9771)), produced by snpArcher against `GCA_009873245.3` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_009873245.3`
+> **PASS** · validated 2026-12-03 · `GCA_009873245.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

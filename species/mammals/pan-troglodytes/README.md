@@ -4,7 +4,7 @@
 Population-genomic variant calls for 10 *Pan troglodytes* samples ([NCBI taxon 9598](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9598)), produced by snpArcher against `GCA_028858775.3` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_028858775.3`
+> **PASS** · validated 2026-12-03 · `GCA_028858775.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

@@ -1,6 +1,6 @@
 # Validation — Lemur catta
 
-**PASS** · 2026-09-11 · GCA_020740605.1
+**PASS** · 2026-12-03 · GCA_020740605.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_020740605.1`
 - `README.txt` `sha256:378724f2439b69893994fb4cf86cfa9edf17b89a0c3b7e064b565cd0232a3205`
 - `config.yaml` `sha256:ae979d28a67bac7c3076588b016bf567ae30d4306a6fde4ca53a3048999901a3`

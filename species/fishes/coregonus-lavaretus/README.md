@@ -4,7 +4,7 @@
 Population-genomic variant calls for 61 *Coregonus lavaretus* samples ([NCBI taxon 59291](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=59291)), produced by snpArcher against `GCA_964263955.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-11 · `GCA_964263955.1`
+> **PASS** · validated 2026-12-03 · `GCA_964263955.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

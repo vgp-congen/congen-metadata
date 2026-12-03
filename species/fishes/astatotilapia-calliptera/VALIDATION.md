@@ -1,6 +1,6 @@
 # Validation — Astatotilapia calliptera
 
-**PASS** · 2026-09-11 · GCA_964374335.1
+**PASS** · 2026-12-03 · GCA_964374335.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_964374335.1`
 - `README.txt` `sha256:aeb5e8ab80c6c5a68f70e97cd4e50a39a8e70551eb57b7bfad242a0ab5c0d3c6`
 - `config.yaml` `sha256:375c0b0d48b44830da467d13ce8af2c5b9d5ad344ac951d0f3bc52174d9f572a`

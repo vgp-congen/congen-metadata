@@ -1,6 +1,6 @@
 # Validation — Tursiops truncatus
 
-**PASS** · 2026-09-28 · GCA_011762595.2
+**PASS** · 2026-12-03 · GCA_011762595.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-28T23:33:04Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_011762595.2`
 - `README.txt` `sha256:ff2af6d8cff7d5cf9437aa2560cb06fd40b79534bfb92fff7b56472056173bd0`
 - `config.yaml` `sha256:342a1bafdbe6a89bc82e01dac2b9ce5d16c625334c72d083aacb865d9d9b353a`

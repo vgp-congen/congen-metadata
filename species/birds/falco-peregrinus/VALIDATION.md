@@ -1,6 +1,6 @@
 # Validation — Falco peregrinus
 
-**PASS** · 2026-09-11 · GCA_023634155.1
+**PASS** · 2026-12-03 · GCA_023634155.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_023634155.1`
 - `README.txt` `sha256:b67f7fe1f8f985a135baf25cc4a36b2ad3e9a295b0bc19dc99f5bc8f4fbaeae5`
 - `config.yaml` `sha256:904f6df6c5b3890f1ee92175d9181fe611c68549af24fd7b1f89fb7068f6218a`

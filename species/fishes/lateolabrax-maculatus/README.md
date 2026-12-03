@@ -4,7 +4,7 @@
 Population-genomic variant calls for 105 *Lateolabrax maculatus* samples ([NCBI taxon 315492](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=315492)), produced by snpArcher against `GCA_031216445.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_031216445.1`
+> **PASS** · validated 2026-12-03 · `GCA_031216445.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

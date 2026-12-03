@@ -4,7 +4,7 @@
 *Anser albifrons* — 10 samples. **This dataset cannot be used as it stands.** See below.
 
 > [!CAUTION]
-> **FAIL** · validated 2026-09-10 · `GCA_976913865.1`
+> **FAIL** · validated 2026-12-03 · `GCA_976913865.1`
 >
 > Validation found errors (`S001` and `S002`). **Do not use this dataset** until they are resolved.
 >

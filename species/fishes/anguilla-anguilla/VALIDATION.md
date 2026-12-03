@@ -1,6 +1,6 @@
 # Validation — Anguilla anguilla
 
-**PASS** · 2026-11-02 · GCA_013347855.1
+**PASS** · 2026-12-03 · GCA_013347855.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_013347855.1`
 - `README.txt` `sha256:2b4ee871646abb79d45524b450217cbd4a6857895e72b05c6467a39b2589f8f0`
 - `config.yaml` `sha256:203b4f6de69e5c07d65b388c04937191cfc7fae4998229d593c8a42777a6e0a1`

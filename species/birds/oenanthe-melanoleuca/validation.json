@@ -1,9 +1,9 @@
 {
   "subject": "birds/oenanthe-melanoleuca",
-  "state": "FAIL",
-  "validated_at": "2026-11-02T18:03:37Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,7 +49,7 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:a0fa5fada6ff04bde1b9bd88d2f765a3e21c428cc91c8912c55fa11bee1a26e9",
     "sample_sheet.csv": "sha256:82313c99c0cf606ac494501b704a5d7fa99fb455874392091119517aa9740ea5",
@@ -70,26 +69,7 @@
       "digest": "sha256:c73e7341f5dd7b01abdcbe9db0e79cf78047d14857d017c286e5f287e6ca0736"
     }
   },
-  "findings": [
-    {
-      "id": "F021",
-      "severity": "error",
-      "subject": "birds/oenanthe-melanoleuca",
-      "message": "config declares GCF_029582105.1; the VGP accession is GCA_029582105.1",
-      "detail": "same assembly, non-canonical accession namespace; confirmed by NCBI paired_assembly",
-      "path": "species/birds/oenanthe-melanoleuca/config.yaml",
-      "line": null
-    },
-    {
-      "id": "R020",
-      "severity": "warn",
-      "subject": "birds/oenanthe-melanoleuca",
-      "message": "README.txt says GCA_029582105.1, config says GCF_029582105.1",
-      "detail": null,
-      "path": "species/birds/oenanthe-melanoleuca/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "birds/oenanthe-melanoleuca",
     "state": "complete",
@@ -103,8 +83,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [],

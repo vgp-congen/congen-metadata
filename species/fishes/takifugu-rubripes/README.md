@@ -4,7 +4,7 @@
 Population-genomic variant calls for 62 *Takifugu rubripes* samples ([NCBI taxon 31033](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=31033)), produced by snpArcher against `GCA_901000725.3` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_901000725.3`
+> **PASS** · validated 2026-12-03 · `GCA_901000725.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

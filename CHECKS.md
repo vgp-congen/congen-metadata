@@ -2,7 +2,7 @@
 
 Every finding in a `VALIDATION.md` carries an ID. This is what they mean.
 
-Generated from congen-metadata-tools 0.4.0; 44 checks.
+Generated from congen-metadata-tools 0.5.1; 43 checks.
 
 Severities:
 
@@ -68,6 +68,18 @@ Error when it expands to more than one run — that is a genuine ambiguity about
 
 **warn** — README.txt accession matches the config
 
+GCA in one and GCF in the other is the same assembly, so it agrees.
+
+### R022
+
+**error** — the species directory has a README.txt
+
+The repo `README.txt` is the bioproject list, and so every citation.
+
+Only the repo copy counts. Whether GenomeArk publishes one is irrelevant: the published copy is downstream of this one, and without this one `E002`/`E003` have nothing to check the sheet against.
+
+Fires for unpublished species too. The bioprojects come from the sample sheet, so writing the README does not wait on the data.
+
 ## Publication on GenomeArk
 
 ### G001
@@ -84,7 +96,13 @@ The tool cannot know whether a publication was supposed to have finished, so cal
 
 ### G011
 
-**error** — the raw VCF has an index
+**error** — a published VCF has a .tbi or .csi index
+
+At least one VCF can be queried by region.
+
+Either index form is acceptable, and either VCF may carry it. snpArcher's long-contig mode indexes with CSI, because tabix cannot address positions past 2^29 bp, and publishes only ``filtered.vcf.gz.csi`` — an unindexed ``raw.vcf.gz`` alongside it is expected, not a defect.
+
+Presence is all that can honestly be checked. An earlier version also compared LastModified, but S3 timestamps record upload order, not generation order: hirundo-rustica's index is stamped one second before its VCF simply because that is the order they were pushed.
 
 ### G012
 
@@ -97,26 +115,6 @@ The tool cannot know whether a publication was supposed to have finished, so cal
 ### G014
 
 **error** — no zero-byte data objects
-
-### G017
-
-**warn** — the repo and GenomeArk READMEs agree
-
-The repo copy and the published copy have drifted apart.
-
-The structural analogue of `S006` for the sample sheet: two copies of one document, and one of them is behind. Almost always a sync gap rather than a disagreement — across the corpus, eleven species have a README on GenomeArk that was never copied back, and none have differing content — so the fix is usually mechanical.
-
-Silent when neither side has one; that is `G018`.
-
-### G018
-
-**warn** — a README.txt exists somewhere
-
-Nobody has documented this dataset, on either side.
-
-The README is where the contributing bioprojects are recorded, so without one there is nothing telling a user what to cite. Distinct from `G017`: that one says the two copies disagree, this one says there is no copy to disagree with, which `G017` would read as being trivially in sync.
-
-Fires for unpublished species too. Writing a README does not need the data to exist — the bioprojects come from the sample sheet — so waiting on a run is not a reason to be undocumented.
 
 ## Sample identity
 
@@ -216,19 +214,11 @@ A missing unplaced scaffold is unremarkable; a missing chromosome is not, howeve
 
 ### F020
 
-**error** — reference.source is the VGP main-haplotype assembly
+**error** — reference.source is an accession a VGP list gives for the species
 
-The config names an assembly that is not the VGP reference.
+The config names an accession neither VGP list accepts.
 
-Not a GCA/GCF namespace variant of the right one — see `F021` for that — but a different assembly altogether, so any run against it used the wrong genome.
-
-### F021
-
-**error** — reference.source uses the canonical accession form
-
-The GCA/GCF counterpart of the right assembly is still wrong.
-
-An error rather than a warning because the VGP list is an authority and the fix is mechanical: normalize to the listed accession. Before the list existed this could only be a warning.
+Exact matches only: a different version of a listed accession, or the GCA/GCF counterpart of one the lists do not name, is still a mismatch. Accepting those would mean guessing which assembly the lists meant.
 
 ### F022
 
@@ -247,6 +237,14 @@ An error rather than a warning, even though it fires on nothing today: all 79 sp
 **warn** — the assembly's NCBI taxid matches the VGP list
 
 The VGP list's `QID` column holds NCBI taxonomy IDs, not Wikidata QIDs.
+
+### F025
+
+**info** — reference.source is on the VGP ordinal list, not only the older congen list
+
+Accepted, but only because the older congen list names it.
+
+Usually an assembly the ordinal list has since replaced with a newer one. The run is not wrong for having used it, so this is a note rather than a warning; it is recorded so the gap is visible.
 
 ## Config against recorded provenance
 
@@ -274,18 +272,20 @@ Absence of evidence is not evidence: a header this code does not recognize produ
 
 ### E002
 
-**warn** — every run's bioproject is listed in README.txt
+**error** — every run's bioproject is listed in README.txt
 
 Runs are drawn from a bioproject the README does not cite.
 
-Usually means a README lists the assembly's BioProject rather than the one holding the reads, or that samples were added from a project nobody recorded. Affects citation, not data correctness.
+Usually means a README lists the assembly's BioProject rather than the one holding the reads, or that samples were added from a project nobody recorded. An error: `README.txt` should be exactly the sheet's bioprojects, and it is the only record of whom to cite. A README that lists none at all leaves every run undocumented, so it fires too.
 
 ### E003
 
-**warn** — every README.txt bioproject contributes runs
+**error** — every README.txt bioproject contributes runs
 
 The README cites a bioproject that contributes no reads.
 
 Often the RefSeq genome-assembly BioProject, which by definition holds no runs; the reads live under a separate raw-reads project. Frequently appears alongside `E002`, as two views of one mistake.
+
+A run SRA cannot resolve — suppressed, or not yet released — still counts for the project its biosample links to. Without that, a README correctly citing the project those runs came from reads as idle: `fishes/haplochromis-burtoni` and `mammals/balaenoptera-ricei` both did. `E001` still reports the unresolved runs themselves. The links only excuse; they never add a project `E002` would then demand, since a biosample can also link to umbrella projects that hold no reads.
 
 <!-- generated by congen-metadata-tools; do not edit by hand -->

@@ -1,29 +1,18 @@
 # Validation — Oenanthe melanoleuca
 
-**FAIL** · 2026-11-02 · GCA_029582105.1
+**PASS** · 2026-12-03 · GCA_029582105.1
 
-Problems were found. See below before relying on this metadata.
+Metadata agrees with the data published on GenomeArk.
 
 139 samples in the sheet · 139 BAMs · 139 samples in the VCF
 
-## Errors
-
-- **[F021](../../../CHECKS.md#f021)** config declares GCF_029582105.1; the VGP accession is GCA_029582105.1
-  - same assembly, non-canonical accession namespace; confirmed by NCBI paired_assembly
-  - at `species/birds/oenanthe-melanoleuca/config.yaml`
-
-## Warnings
-
-- **[R020](../../../CHECKS.md#r020)** README.txt says GCA_029582105.1, config says GCF_029582105.1
-  - at `species/birds/oenanthe-melanoleuca/README.txt`
-
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_029582105.1`
 - `README.txt` `sha256:207f63905b786b6915b3dff0789bef95f812105e2025efb068b90b56cebdf1e3`
 - `config.yaml` `sha256:a0fa5fada6ff04bde1b9bd88d2f765a3e21c428cc91c8912c55fa11bee1a26e9`

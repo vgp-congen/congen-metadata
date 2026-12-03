@@ -1,12 +1,12 @@
 <!-- congen:begin body -->
 # *Anser fabalis*
 
-Population-genomic variant calls for 10 *Anser fabalis* samples, produced by snpArcher against `GCA_965250395.1` and published on GenomeArk.
+Population-genomic variant calls for 10 *Anser fabalis* samples ([NCBI taxon 132587](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=132587)), produced by snpArcher against `GCA_965250395.1` and published on GenomeArk.
 
-> [!TIP]
-> **PASS** · validated 2026-10-28 · `GCA_965250395.1`
+> [!NOTE]
+> **PASS WITH NOTES** · validated 2026-12-03 · `GCA_965250395.1`
 >
-> Metadata agrees with the data published on GenomeArk.
+> Metadata agrees with the data published on GenomeArk, with 1 note to note.
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -15,16 +15,19 @@ Population-genomic variant calls for 10 *Anser fabalis* samples, produced by snp
 |  |  |
 |---|---|
 | Clade | birds |
-| Reference assembly | [`GCA_965250395.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965250395.1/) |
+| Reference assembly | [`GCA_965250395.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965250395.1/) — bAnsFab1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 10 across 14 sheet rows, all from SRA runs |
 | Variant sites | 27,098,403 |
+| ⚠︎ Not on the VGP ordinal list | the ordinal list gives `GCA_990024436.1` for this species |
 
 <details>
 <summary>Assembly and pipeline detail</summary>
 
 |  |  |
 |---|---|
+| Assembly organism | Anser fabalis |
+| NCBI taxon | 132587 |
 | Contigs in the VCF | 879 |
 | Ploidy / heterozygosity prior | 2 / 0.005 |
 | Other tools recorded in the VCF header | bcftools 1.23.1 |

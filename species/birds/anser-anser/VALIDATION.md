@@ -1,6 +1,6 @@
 # Validation — Anser anser
 
-**PASS WITH NOTES** · 2026-09-10 · GCA_964211835.1
+**PASS WITH NOTES** · 2026-12-03 · GCA_964211835.1
 
 Metadata agrees with the data published on GenomeArk. There is some tidying to do, but nothing that affects whether it can be relied on.
 
@@ -20,11 +20,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_964211835.1`
 - `README.txt` `sha256:b335c3a64f34dbbb22989d3bdcf2e2b671cd6edc7a3a23d74430b0fb775982a0`
 - `config.yaml` `sha256:c51f85be40afa3a8e7d5f4637163c73e59baa15eccd318c5bfb7355b27ee4668`

@@ -1,6 +1,6 @@
 # Validation — Scatophagus argus
 
-**PASS** · 2026-09-10 · GCA_020382885.1
+**PASS** · 2026-12-03 · GCA_020382885.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_020382885.1`
 - `README.txt` `sha256:1b3b589e53be24165d315d11807b5ab85eee393c36b2b8d741427bd238a2345d`
 - `config.yaml` `sha256:15e4b614177d7e25aa1ab2b4a2863d06c9cbc12dcce9b5700dc6f0dd133261d5`

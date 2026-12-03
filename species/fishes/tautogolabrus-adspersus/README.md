@@ -4,7 +4,7 @@
 Population-genomic variant calls for 150 *Tautogolabrus adspersus* samples ([NCBI taxon 34787](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34787)), produced by snpArcher against `GCA_020745685.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_020745685.1`
+> **PASS** · validated 2026-12-03 · `GCA_020745685.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

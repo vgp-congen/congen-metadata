@@ -1,6 +1,6 @@
 # Validation — Phocoena sinus
 
-**PASS** · 2026-09-11 · GCA_008692025.1
+**PASS** · 2026-12-03 · GCA_008692025.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_008692025.1`
 - `README.txt` `sha256:8abfba614ba2b1c3fe1f09770385ccb956967e6115e747150bdb62a159ab6d27`
 - `config.yaml` `sha256:05f5291c04cf35199243d7b292ae940efa9f3e1662896b51cfd3703dd24aa195`

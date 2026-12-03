@@ -4,7 +4,7 @@
 Population-genomic variant calls for 17 *Capra hircus* samples ([NCBI taxon 9925](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9925)), produced by snpArcher against `GCA_041735815.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_041735815.1`
+> **PASS** · validated 2026-12-03 · `GCA_041735815.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

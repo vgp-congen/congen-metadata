@@ -4,7 +4,7 @@
 Population-genomic variant calls for 94 *Cervus elaphus* samples ([NCBI taxon 9860](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9860)), produced by snpArcher against `GCA_910594005.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-11-02 · `GCA_910594005.2`
+> **PASS** · validated 2026-12-03 · `GCA_910594005.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

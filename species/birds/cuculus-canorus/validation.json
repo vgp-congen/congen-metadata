@@ -1,9 +1,9 @@
 {
   "subject": "birds/cuculus-canorus",
-  "state": "PASS WITH WARNINGS",
-  "validated_at": "2026-11-02T18:03:37Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,11 +49,11 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:af56b49376c3d05a59760ed45e769719fd9ec2584878ab4382aa71b3a473ec77",
     "sample_sheet.csv": "sha256:f675380515ad72fa3d3e77c7b699451bf351e920bb39f42342e8399ede83bf93",
-    "README.txt": "sha256:b8d83f6241d891bb9a21bcc874e78de7c8f9c6c95be085bc309cc84fbbc8b895"
+    "README.txt": "sha256:751f31d3b3cbb9b8a79af7e321ff8c6e074de3f7510da55550a23e7de5016731"
   },
   "data": {
     "published": true,
@@ -70,17 +69,7 @@
       "digest": "sha256:17feb0f9a0d2fdb4fb56841520d0bb14203973ff0ab1293fa528db07e9472223"
     }
   },
-  "findings": [
-    {
-      "id": "E002",
-      "severity": "warn",
-      "subject": "birds/cuculus-canorus",
-      "message": "1 bioproject(s) contribute runs but are not in README.txt",
-      "detail": "PRJNA212870; README lists PRJNA1170948, PRJNA614488, PRJNA973617",
-      "path": "species/birds/cuculus-canorus/README.txt",
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "birds/cuculus-canorus",
     "state": "complete",
@@ -94,8 +83,8 @@
       "published_readme",
       "qc",
       "raw_vcf",
-      "raw_vcf_index",
-      "repo_readme"
+      "repo_readme",
+      "vcf_index"
     ],
     "missing": [],
     "missing_optional": [],

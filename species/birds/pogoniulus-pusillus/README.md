@@ -4,7 +4,7 @@
 Population-genomic variant calls for 21 *Pogoniulus pusillus* samples ([NCBI taxon 488313](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=488313)), produced by snpArcher against `GCA_015220805.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_015220805.1`
+> **PASS** · validated 2026-12-03 · `GCA_015220805.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

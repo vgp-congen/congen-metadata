@@ -4,7 +4,7 @@
 *Gallus gallus* — 76 samples. **This dataset cannot be used as it stands.** See below.
 
 > [!CAUTION]
-> **FAIL** · validated 2026-11-12 · `GCA_016700215.2`
+> **FAIL** · validated 2026-12-03 · `GCA_016700215.2`
 >
 > Validation found errors (`G014`). **Do not use this dataset** until they are resolved.
 >

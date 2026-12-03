@@ -1,6 +1,6 @@
 # Validation — Amblyraja radiata
 
-**PASS** · 2026-11-02 · GCA_010909765.2
+**PASS** · 2026-12-03 · GCA_010909765.2
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_010909765.2`
 - `README.txt` `sha256:a00cd96faaba127c82d57318b9af9ea365534630abb6bc31333c360376762e6e`
 - `config.yaml` `sha256:b76205a878802394a12966466f8b9e18104d107c9ac2e28ac75e5cab9aadd1df`

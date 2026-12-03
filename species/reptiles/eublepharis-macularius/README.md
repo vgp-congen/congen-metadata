@@ -4,7 +4,7 @@
 Population-genomic variant calls for 26 *Eublepharis macularius* samples ([NCBI taxon 481883](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=481883)), produced by snpArcher against `GCA_028583425.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-11 · `GCA_028583425.1`
+> **PASS** · validated 2026-12-03 · `GCA_028583425.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

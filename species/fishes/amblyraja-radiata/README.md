@@ -4,7 +4,7 @@
 Population-genomic variant calls for 50 *Amblyraja radiata* samples ([NCBI taxon 386614](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=386614)), produced by snpArcher against `GCA_010909765.2` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-11-02 · `GCA_010909765.2`
+> **PASS** · validated 2026-12-03 · `GCA_010909765.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

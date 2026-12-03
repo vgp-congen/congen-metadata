@@ -4,7 +4,7 @@
 Population-genomic variant calls for 54 *Phoxinus phoxinus* samples ([NCBI taxon 58324](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=58324)), produced by snpArcher against `GCA_949152265.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_949152265.1`
+> **PASS** · validated 2026-12-03 · `GCA_949152265.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

@@ -1,6 +1,6 @@
 # Validation — Astyanax mexicanus
 
-**PASS** · 2026-11-02 · GCA_023375975.1
+**PASS** · 2026-12-03 · GCA_023375975.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-11-02T18:03:37Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_023375975.1`
 - `README.txt` `sha256:0cc2f7c933498b85612e985b5de41ccbfb177bb2fb9f1905a71c4d43935408ca`
 - `config.yaml` `sha256:bdf952742a87a06e436332bd477d60d2de9a8fce21d0b72e0dfba6029ee0ddeb`

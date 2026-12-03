@@ -1,9 +1,9 @@
 {
   "subject": "mammals/sminthopsis-crassicaudata",
-  "state": "FAIL",
-  "validated_at": "2026-11-02T18:03:37Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "state": "PASS",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,10 +49,11 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:42c57cb611d5b098d053a523de2140f2525b249fb047093dbe6502fc549c2e3e",
-    "sample_sheet.csv": "sha256:6a2624e35c6a97cbcee85fd4c0cc059ae09bb2d42b0ff03466a4630584736176"
+    "sample_sheet.csv": "sha256:6a2624e35c6a97cbcee85fd4c0cc059ae09bb2d42b0ff03466a4630584736176",
+    "README.txt": "sha256:a248c1553dd683805fe0a623632d234a98530af03f7fd22831acc017b05d8228"
   },
   "data": {
     "published": true,
@@ -68,56 +68,10 @@
       "digest": "sha256:3ec7d344d3468e7074b6381ee7260056f23d15c3f5cd86b5de42a190e6f616d9"
     }
   },
-  "findings": [
-    {
-      "id": "G011",
-      "severity": "error",
-      "subject": "mammals/sminthopsis-crassicaudata",
-      "message": "no vcfs/raw.vcf.gz.tbi",
-      "detail": null,
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "G017",
-      "severity": "warn",
-      "subject": "mammals/sminthopsis-crassicaudata",
-      "message": "GenomeArk publishes a README.txt that is not in the repo",
-      "detail": "copy it into the species directory",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "E002",
-      "severity": "skipped",
-      "subject": "mammals/sminthopsis-crassicaudata",
-      "message": "skipped: every run's bioproject is listed in README.txt",
-      "detail": "needs readme",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "E003",
-      "severity": "skipped",
-      "subject": "mammals/sminthopsis-crassicaudata",
-      "message": "skipped: every README.txt bioproject contributes runs",
-      "detail": "needs readme",
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "R020",
-      "severity": "skipped",
-      "subject": "mammals/sminthopsis-crassicaudata",
-      "message": "skipped: README.txt accession matches the config",
-      "detail": "needs readme",
-      "path": null,
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "mammals/sminthopsis-crassicaudata",
-    "state": "partial",
+    "state": "complete",
     "accession": "GCA_048593235.1",
     "declared_accession": "GCA_048593235.1",
     "accession_differs": false,
@@ -127,11 +81,11 @@
       "filtered_vcf",
       "published_readme",
       "qc",
-      "raw_vcf"
+      "raw_vcf",
+      "repo_readme",
+      "vcf_index"
     ],
-    "missing": [
-      "raw_vcf_index"
-    ],
+    "missing": [],
     "missing_optional": [],
     "counts": {
       "sheet_samples": 13,

@@ -1,6 +1,6 @@
 # Validation — Hirundo rustica
 
-**PASS** · 2026-09-11 · GCA_015227805.3
+**PASS** · 2026-12-03 · GCA_015227805.3
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T16:34:01Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_015227805.3`
 - `README.txt` `sha256:89b46cb4a73a674453f0dea53489f6bd04cb8dbcbe01fadf081f3654b717e4af`
 - `config.yaml` `sha256:f5f6226e6f0675066f34c4a3f0a5f8d11e9f63130841b15fc6f713cd275db26b`

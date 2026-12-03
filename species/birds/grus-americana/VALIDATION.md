@@ -1,6 +1,6 @@
 # Validation — Grus americana
 
-**PASS** · 2026-09-11 · GCA_028858705.1
+**PASS** · 2026-12-03 · GCA_028858705.1
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -8,11 +8,11 @@ Metadata agrees with the data published on GenomeArk.
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-11T17:18:39Z` by congen-metadata-tools 0.4.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_028858705.1`
 - `README.txt` `sha256:3c2e0062b7353d969a4bff7e37314135546d6c1a58340bfd42039975d04b886e`
 - `config.yaml` `sha256:9b8b7f6dd0c6792b8867fe6079965e18b45ff0ed430bae3c09e610a7a4c8176e`

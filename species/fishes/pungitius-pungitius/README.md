@@ -4,7 +4,7 @@
 Population-genomic variant calls for 150 *Pungitius pungitius* samples ([NCBI taxon 134920](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=134920)), produced by snpArcher against `GCA_949316345.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-10 · `GCA_949316345.1`
+> **PASS** · validated 2026-12-03 · `GCA_949316345.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >

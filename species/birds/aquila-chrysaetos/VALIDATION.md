@@ -1,6 +1,6 @@
 # Validation — Aquila chrysaetos
 
-**PASS** · 2026-09-10 · GCA_900496995.4
+**PASS** · 2026-12-03 · GCA_900496995.4
 
 Metadata agrees with the data published on GenomeArk.
 
@@ -14,11 +14,11 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## What was checked
 
-- 44 of 44 checks
+- 43 of 43 checks
 
 ## Provenance
 
-- validated `2026-09-10T19:51:47Z` by congen-metadata-tools 0.1.0
+- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
 - data: `GCA_900496995.4`
 - `README.txt` `sha256:71ab0df5908eaf0669382b8ce6839c09ee8ac5b5a2d352b71df74914473fa352`
 - `config.yaml` `sha256:87e81fd650773f04c16be1f5722324490147dcff2e7c82ef5874fef798aa5fd3`

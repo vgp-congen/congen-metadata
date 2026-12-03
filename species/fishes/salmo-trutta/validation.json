@@ -1,9 +1,9 @@
 {
   "subject": "fishes/salmo-trutta",
   "state": "PENDING",
-  "validated_at": "2026-11-12T23:31:43Z",
-  "tool_version": "0.4.0",
-  "catalog": "sha256:44f7010fb4de2e48c91122dfd97086699b1036f7038eda45349f6a6db2e58514",
+  "validated_at": "2026-12-03T01:25:40Z",
+  "tool_version": "0.5.1",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
     "E002",
@@ -18,18 +18,16 @@
     "F009",
     "F011",
     "F020",
-    "F021",
     "F022",
     "F023",
     "F024",
+    "F025",
     "G001",
     "G010",
     "G011",
     "G012",
     "G013",
     "G014",
-    "G017",
-    "G018",
     "P001",
     "P002",
     "P003",
@@ -42,6 +40,7 @@
     "R016",
     "R017",
     "R020",
+    "R022",
     "S001",
     "S002",
     "S003",
@@ -50,7 +49,7 @@
     "S006",
     "S007"
   ],
-  "checks_available": 44,
+  "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:1bcda53e4a52e2e690817b36ecd6fc5c3f06b5620a6b0d8d8e623b0e14c5be7b",
     "sample_sheet.csv": "sha256:faf4986f5d869f47247b090858be35d01893d5f7f995c64b0fa18fda7e237ea5",
@@ -216,7 +215,7 @@
     ],
     "missing": [
       "raw_vcf",
-      "raw_vcf_index",
+      "vcf_index",
       "qc"
     ],
     "missing_optional": [

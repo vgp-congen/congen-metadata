@@ -4,7 +4,7 @@
 Population-genomic variant calls for 43 *Sardina pilchardus* samples ([NCBI taxon 27697](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27697)), produced by snpArcher against `GCA_963854185.1` and published on GenomeArk.
 
 > [!TIP]
-> **PASS** · validated 2026-09-28 · `GCA_963854185.1`
+> **PASS** · validated 2026-12-03 · `GCA_963854185.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
