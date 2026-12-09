@@ -1,14 +1,14 @@
 # Validation status
 
-Most recent validation `2026-12-03T02:32:38Z` · congen-metadata-tools 0.5.1.
+Most recent validation `2026-12-09T19:16:27Z` · congen-metadata-tools 0.5.1.
 
 | State | Species |
 |---|---|
-| **FAIL** | 5 |
+| **FAIL** | 4 |
 | **PASS WITH WARNINGS** | 1 |
 | **PASS WITH NOTES** | 3 |
 | **PENDING** | 1 |
-| **PASS** | 99 |
+| **PASS** | 100 |
 
 ## Species
 
@@ -16,7 +16,7 @@ Most recent validation `2026-12-03T02:32:38Z` · congen-metadata-tools 0.5.1.
 |---|---|---|---|
 | [amphibians/pseudophryne-corroboree](species/amphibians/pseudophryne-corroboree/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/acridotheres-tristis](species/birds/acridotheres-tristis/VALIDATION.md) | PASS | 2026-12-03 | — |
-| [birds/anser-albifrons](species/birds/anser-albifrons/VALIDATION.md) | FAIL | 2026-12-03 | 2 errors |
+| [birds/anser-albifrons](species/birds/anser-albifrons/VALIDATION.md) | PASS | 2026-12-09 | — |
 | [birds/anser-anser](species/birds/anser-anser/VALIDATION.md) | PASS WITH NOTES | 2026-12-03 | 1 note |
 | [birds/anser-cygnoides](species/birds/anser-cygnoides/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/anser-erythropus](species/birds/anser-erythropus/VALIDATION.md) | PASS | 2026-12-03 | — |

@@ -15,12 +15,16 @@
     "n_sites": 61909450
   },
   "declared_accession": "GCA_016700215.2",
-  "harvested_at": "2026-11-12T23:31:49Z",
+  "harvested_at": "2026-12-09T19:16:33Z",
   "notes": [],
   "objects": {
     "README.txt": {
       "etag": "f5a737f89db80162e92b136fcdf89e25",
       "size": 295
+    },
+    "bams": {
+      "etag": "e79512a676bea51c537fb231562413f1",
+      "size": 1226089
     },
     "bams/SAMEA4412774.bam": {
       "etag": "a2c10ac72f2460d8dc8502b28f0e4fce-1812",
@@ -2562,7 +2566,7 @@
     ]
   },
   "subject": "birds/gallus-gallus",
-  "tool_version": "0.4.0",
+  "tool_version": "0.5.1",
   "vcf": {
     "callers": [
       "gatk"

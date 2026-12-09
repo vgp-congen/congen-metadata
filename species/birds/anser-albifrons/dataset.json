@@ -15,7 +15,7 @@
     "n_sites": 32832926
   },
   "declared_accession": "GCA_976913865.1",
-  "harvested_at": "2026-09-10T20:33:51Z",
+  "harvested_at": "2026-12-09T19:16:29Z",
   "notes": [],
   "objects": {
     "README.txt": {
@@ -243,8 +243,8 @@
       "size": 5810739
     },
     "sample_sheet.csv": {
-      "etag": "064f3ee18a084e839b8824ff64369259",
-      "size": 397
+      "etag": "74fa1d4f7882fbf52949687fb77bf1b8",
+      "size": 428
     },
     "vcfs/raw.vcf.gz": {
       "etag": "584b41c91d9bb74e96b1b8ebcaad62ee-452",
@@ -480,6 +480,13 @@
         "run": "ERR11530866"
       }
     ],
+    "ERR11530867": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262514",
+        "run": "ERR11530867"
+      }
+    ],
     "ERR11530868": [
       {
         "bioproject": "PRJEB35788",
@@ -531,7 +538,7 @@
     ]
   },
   "subject": "birds/anser-albifrons",
-  "tool_version": "0.1.0",
+  "tool_version": "0.5.1",
   "vcf": {
     "callers": [
       "gatk"

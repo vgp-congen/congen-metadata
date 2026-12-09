@@ -1,7 +1,7 @@
 {
   "subject": "birds/anser-albifrons",
-  "state": "FAIL",
-  "validated_at": "2026-12-03T01:25:40Z",
+  "state": "PASS",
+  "validated_at": "2026-12-09T19:16:27Z",
   "tool_version": "0.5.1",
   "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
@@ -52,7 +52,7 @@
   "checks_available": 43,
   "inputs": {
     "config.yaml": "sha256:d8421e436e76a0b4d885dcd09aedc31a9fcc5fceecbb360e3c467e5aca974b83",
-    "sample_sheet.csv": "sha256:dcaf995d019b5abb320cb7bfb3ecb27731a03de56602d23cb86f29a597c1fb43",
+    "sample_sheet.csv": "sha256:706c8cd7b35bc2345f16c5b54164d0844a64dc85d15ee9b673db079f722f8523",
     "README.txt": "sha256:1e8ceefcd744776e8b82564e39ca87bfdac1f0fb9a622684396d48b3ab567eb6"
   },
   "data": {
@@ -61,7 +61,7 @@
     "objects": {
       "raw.vcf.gz": "etag:584b41c91d9bb74e96b1b8ebcaad62ee-452",
       "raw.vcf.gz.tbi": "etag:787f48afab2251d5ca8dee0b65895f60",
-      "sample_sheet.csv": "etag:064f3ee18a084e839b8824ff64369259"
+      "sample_sheet.csv": "etag:74fa1d4f7882fbf52949687fb77bf1b8"
     },
     "bams": {
       "count": 11,
@@ -69,24 +69,6 @@
     }
   },
   "findings": [
-    {
-      "id": "S001",
-      "severity": "error",
-      "subject": "birds/anser-albifrons",
-      "message": "sample_sheet.csv (10) and raw.vcf.gz (11) describe different samples",
-      "detail": "only in raw.vcf.gz: SAMEA112262514 \u2014 needs human review; either side may be the stale one",
-      "path": "species/birds/anser-albifrons/sample_sheet.csv",
-      "line": null
-    },
-    {
-      "id": "S002",
-      "severity": "error",
-      "subject": "birds/anser-albifrons",
-      "message": "sample_sheet.csv (10) and bams/ (11) describe different samples",
-      "detail": "only in bams/: SAMEA112262514 \u2014 needs human review; either side may be the stale one",
-      "path": "species/birds/anser-albifrons/sample_sheet.csv",
-      "line": null
-    },
     {
       "id": "F008",
       "severity": "skipped",
@@ -117,7 +99,7 @@
       "filtered_vcf"
     ],
     "counts": {
-      "sheet_samples": 10,
+      "sheet_samples": 11,
       "bams": 11,
       "vcf_samples": 11
     }
