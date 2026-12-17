@@ -12,7 +12,7 @@ Per-sample results: [`sample_qc.tsv`](sample_qc.tsv). Underlying data: [`sample_
 | Fail: non-WGS data | 1 |
 | Fail: QC problem | 1 |
 | QC pass, *wild* | 57 |
-| Coordinates / place recorded | 6 / 57 |
+| Coordinates / place recorded | 6 / 58 |
 
 Some samples fail for more than one reason.
 
@@ -69,7 +69,7 @@ Coordinates come from sample records only. A place comes from the record when it
 |---|---|---|---|---|
 | PRJNA812038 | 50 | none (50) | geo_loc_name (50) | Ireland: Burrishoole (12); Spain: Valencia (10); Morocco: Oved Sebou (7); Iceland: Stokkseyri (6); +3 more |
 | PRJNA668259 | 3 | lat_lon (3) | geo_loc_name (3) | United Kingdom: Severn river (2); Sweden: Ringhals (1) |
-| PRJNA554219 | 2 | lat_lon (2) | geo_loc_name (1); none (1) | Sweden: Ringhals (1) |
+| PRJNA554219 | 2 | lat_lon (1); decision log (corrected) (1) | geo_loc_name (1); decision log (corrected) (1) | Sweden: Ringhals (1); Sargasso Sea (1) |
 | PRJNA73577 | 1 | none (1) | country (1) | Netherlands: Lake Veere (1) |
 | PRJNA1007610 | 1 | lat_lon (1) | geo_loc_name (1) | Czech Republic: Elbe River (1) |
 | PRJNA693699 | 1 | none (1) | geo_loc_name (1) | France: Grand-Lieu lake (1) |
@@ -87,12 +87,13 @@ Coordinates come from sample records only. A place comes from the record when it
 - **GenomeArk QC files** (9), copied 2026-12-17 into `sample_qc/genomeark/`: 9 of 9 are byte-identical to GenomeArk (md5 equals the ETag congen-metadata recorded, harvested 2026-11-02). Checksums in [`sources.json`](sample_qc/sources.json).
 - **Reviews** (2 finished): reviewer 1 finished 2026-12-10 (review tool 0.2.0a1); reviewer 2 finished 2026-12-14 (review tool 0.2.0a1). Reviewers are relabelled within this species; calls, reasons and settings are unchanged ([`reviews.json`](sample_qc/reviews.json)).
 - **SRA runinfo** fetched 2026-12-10 ([`runs.tsv`](sample_qc/runs.tsv)); **BioSample records** fetched 2026-12-15, 2026-12-16 ([`biosamples.tsv`](sample_qc/biosamples.tsv)); **BioProject records** ([`bioprojects.tsv`](sample_qc/bioprojects.tsv)).
-- **Commits:** congen-metadata `bdd3f7b`; congen-qc-review `3123244`.
+- **Commits:** congen-metadata `8f07533`; congen-qc-review `3123244`.
 
 ## Decision log
 
 Judgment calls for this species, and who made them: *Claude* (Claude Opus 5.5), *human*, or *Claude-proposed, human-confirmed*. See [Judgment calls](../../../SAMPLE_QC.md#judgment-calls) in `SAMPLE_QC.md`.
 
+- **2026-12-17 · location** · *decided by: human* · SAMN12257744 (EU_2) records coordinates 24.67 N 62.50 E and no place. That point lies in the Arabian Sea, outside the species' range. European eels spawn in the Sargasso Sea, and 24.67 N 62.50 W lies within it, so the longitude's hemisphere is taken to be a recording error and corrected to 62.50 W, with the place Sargasso Sea. The project's paper is not open access, so no published coordinate confirms the correction. *Evidence:* `sample_qc/biosamples.tsv` (lat_lon); Nikolic et al. 2020, Molecular Ecology, [doi:10.1111/mec.15342](https://doi.org/10.1111/mec.15342).
 - **2026-12-17 · sample type** · *decided by: Claude-proposed, human-confirmed* · 50 samples (PRJNA812038): typed *wild*. 39 glass eels and 11 adults from seven localities across Europe and North Africa (Burrishoole, Ellidaar, Stokkseyri, Gironde, Ringhals, Sebou, Valencia), collected 2001–2016, for a study of genetic and methylation variation across the range. European eels cannot be bred in captivity, so every eel is wild-born. *Evidence:* [doi:10.1111/mec.16586](https://doi.org/10.1111/mec.16586); `sample_qc/biosamples.tsv`.
 - **2026-12-17 · sample type** · *decided by: Claude-proposed, human-confirmed* · SAMN16492506, SAMN16492519, SAMN16492742 (PRJNA668259): typed *wild*. Young eels from the River Severn (2002) and Ringhals on the Swedish west coast (2019), from an existing range-wide eel collection plus new west-coast samples, collected by the Swedish University of Agricultural Sciences; most samples in the study are glass eels. *Evidence:* [doi:10.1073/pnas.2022620118](https://doi.org/10.1073/pnas.2022620118); `sample_qc/biosamples.tsv`.
 - **2026-12-17 · sample type** · *decided by: Claude-proposed, human-confirmed* · SAMN12257743, SAMN12257744 (PRJNA554219): typed *wild*. Two European eels for a speciation study of the Atlantic eels: EU_1 from Ringhals, Sweden (2001), and EU_2 (2014), whose record gives coordinates but no place. *Evidence:* [doi:10.1111/mec.15342](https://doi.org/10.1111/mec.15342); `sample_qc/biosamples.tsv`.
