@@ -8,8 +8,6 @@ Population-genomic variant calls for 473 *Gadus morhua* samples ([NCBI taxon 804
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 473 *Gadus morhua* samples ([NCBI taxon 804
 | Reference assembly | [`GCA_902167405.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902167405.1/) — gadMor3.0, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 473, all from SRA runs |
+| Pass sample QC | **473** of 473 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 369 wild · 43 cross/hybrid · 61 hatchery/farmed stock (possible) |
+| Location, passing | 9 with coordinates · 360 with a place name only · 104 with none |
 | Variant sites | 89,931,898 |
 
 <details>
@@ -38,7 +39,7 @@ Population-genomic variant calls for 473 *Gadus morhua* samples ([NCBI taxon 804
 
 ## Sample QC
 
-All 473 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 473 of 473 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 10.9×** (IQR 9.7–15.4), over mapped reads.
 
@@ -58,6 +59,18 @@ All 473 samples: sample QC has not been done for this species. Per-sample values
 | Properly paired | 92.5% | 60.4% `SAMEA117628968` – 95.5% `SAMEA4984596` |
 | Missingness F_MISS | 0.139 | 0.082 `SAMN16170938` – 0.227 `SAMEA117628968` |
 | Inbreeding coefficient F | 0.107 | -0.658 `SAMN16170909` – 0.265 `SAMEA4984598` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 111,628 pairs, 107,478 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 2102 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1947 | ████████████████████████████ | second degree from here |
+| 0.133–0.177 | 25 | █ |  |
+| 0.177–0.221 | 18 | █ | first degree from here |
+| 0.221–0.265 | 43 | █ |  |
+| 0.265–0.309 | 14 | █ |  |
+| 0.309–0.354 | 1 | █ |  |
 
 ## References
 
@@ -85,6 +98,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (473 of 473):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/gadus-morhua/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 261.6 GiB file
+bcftools view -S pass.txt -Oz -o gadus-morhua.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/vcfs/filtered.vcf.gz
+
+# their alignments, 2306.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 149 *Hirundo rustica* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 149 *Hirundo rustica* samples ([NCBI taxon 
 | Reference assembly | [`GCA_015227805.3`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_015227805.3/) — bHirRus1.pri.v3, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 149 across 152 sheet rows, all from SRA runs |
+| Pass sample QC | **145** of 149 · 4 fail: QC problem 4 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 145 wild |
+| Location, passing | 1 with coordinates · 1 with a place name only · 143 with none |
 | Variant sites | 117,188,679 |
 
 <details>
@@ -38,25 +39,33 @@ Population-genomic variant calls for 149 *Hirundo rustica* samples ([NCBI taxon 
 
 ## Sample QC
 
-All 149 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 145 of 149 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 10.9×** (IQR 9.6–13.3), over mapped reads.
+**Mean depth 11.2×** (IQR 9.7–13.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 3 | █ |
-| 5–10× | 47 | ███████████████████ |
+| 5–10× | 46 | ██████████████████ |
 | 10–15× | 76 | ██████████████████████████████ |
 | 15–20× | 15 | ██████ |
 | 20–30× | 8 | ███ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 10.9× | 1.1× `SAMN43946467` – 29.8× `SAMN43946423` |
+| Mean depth | 11.2× | 5.8× `SAMN43946517` – 29.8× `SAMN43946423` |
 | Reads mapped | 98.8% | 96.8% `SAMN12253817` – 99.3% `SAMN43946459` |
 | Properly paired | 97.1% | 89.0% `SAMN14675488` – 98.2% `SAMN43946452` |
-| Missingness F_MISS | 0.099 | 0.033 `SAMN12253817` – 0.636 `SAMN43946467` |
-| Inbreeding coefficient F | 0.163 | -0.104 `SAMN14675488` – 0.837 `SAMN43946467` |
+| Missingness F_MISS | 0.098 | 0.033 `SAMN12253817` – 0.212 `SAMN43946408` |
+| Inbreeding coefficient F | 0.162 | -0.104 `SAMN14675488` – 0.280 `SAMN43946408` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 10,440 pairs, 10,436 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 1 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 1 | ██████████████████████████████ |  |
+| 0.177–0.221 | 1 | ██████████████████████████████ | first degree from here |
 
 ## References
 
@@ -80,6 +89,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (145 of 149):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/hirundo-rustica/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 69.1 GiB file
+bcftools view -S pass.txt -Oz -o hirundo-rustica.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/vcfs/raw.vcf.gz
+
+# their alignments, 960.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

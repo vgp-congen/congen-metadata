@@ -8,8 +8,6 @@ Population-genomic variant calls for 35 *Panthera onca* samples ([NCBI taxon 969
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 35 *Panthera onca* samples ([NCBI taxon 969
 | Reference assembly | [`GCA_046562875.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_046562875.2/) — mPanOnc1 haplotype 2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 35 across 36 sheet rows, all from SRA runs |
+| Pass sample QC | **32** of 35 · 3 fail: QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 23 wild · 9 captive breeding |
+| Location, passing | 19 with coordinates · 12 with a place name only · 1 with none |
 | Variant sites | 28,088,735 |
 
 <details>
@@ -38,13 +39,12 @@ Population-genomic variant calls for 35 *Panthera onca* samples ([NCBI taxon 969
 
 ## Sample QC
 
-All 35 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 32 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 19.1×** (IQR 16.6–22.9), over mapped reads.
+**Mean depth 19.8×** (IQR 16.9–23.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 3 | ███████ |
 | 10–15× | 4 | █████████ |
 | 15–20× | 13 | ██████████████████████████████ |
 | 20–30× | 13 | ██████████████████████████████ |
@@ -54,11 +54,21 @@ All 35 samples: sample QC has not been done for this species. Per-sample values 
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 19.1× | 6.9× `SAMN41100040` – 66.1× `SAMN14122073` |
-| Reads mapped | 99.7% | 57.4% `SAMN45989857` – 99.9% `SAMN29795437` |
-| Properly paired | 98.0% | 54.5% `SAMN41100040` – 99.4% `SAMN29795437` |
+| Mean depth | 19.8× | 10.4× `SAMN05907657` – 66.1× `SAMN14122073` |
+| Reads mapped | 99.8% | 57.4% `SAMN45989857` – 99.9% `SAMN29795437` |
+| Properly paired | 98.2% | 55.0% `SAMN45989857` – 99.4% `SAMN29795437` |
 | Missingness F_MISS | 0.032 | 0.020 `SAMN14122073` – 0.240 `SAMN05907657` |
-| Inbreeding coefficient F | 0.121 | -0.308 `SAMN41100036` – 0.542 `SAMN07678103` |
+| Inbreeding coefficient F | 0.129 | -0.071 `SAMN05907657` – 0.542 `SAMN07678103` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 496 pairs, 479 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 2 | ████████████ |  |
+| 0.088–0.133 | 4 | ████████████████████████ | second degree from here |
+| 0.133–0.177 | 2 | ████████████ |  |
+| 0.177–0.221 | 5 | ██████████████████████████████ | first degree from here |
+| 0.221–0.265 | 4 | ████████████████████████ |  |
 
 ## References
 
@@ -82,6 +92,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (32 of 35):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/panthera-onca/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 7.1 GiB file
+bcftools view -S pass.txt -Oz -o panthera-onca.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/vcfs/raw.vcf.gz
+
+# their alignments, 747.3 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 96 *Haliaeetus albicilla* samples ([NCBI ta
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 96 *Haliaeetus albicilla* samples ([NCBI ta
 | Reference assembly | [`GCA_947461875.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947461875.1/) — bHalAlb1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 96 across 97 sheet rows, all from SRA runs |
+| Pass sample QC | **82** of 96 · 14 fail: QC problem 14 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 80 wild · 1 wild (possible) · 1 captive, origin unknown (possible) |
+| Location, passing | 79 with coordinates · 2 with a place name only · 1 with none |
 | Variant sites | 12,931,023 |
 
 <details>
@@ -38,26 +39,39 @@ Population-genomic variant calls for 96 *Haliaeetus albicilla* samples ([NCBI ta
 
 ## Sample QC
 
-All 96 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 82 of 96 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 19.4×** (IQR 13.2–24.4), over mapped reads.
+**Mean depth 20.8×** (IQR 16.0–25.0), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 6 | █████ |
-| 5–10× | 8 | ██████ |
-| 10–15× | 15 | ████████████ |
-| 15–20× | 23 | ██████████████████ |
+| 5–10× | 4 | ███ |
+| 10–15× | 13 | ██████████ |
+| 15–20× | 21 | ████████████████ |
 | 20–30× | 39 | ██████████████████████████████ |
 | 30–40× | 5 | ████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 19.4× | 0.1× `SAMEA117070514` – 37.7× `SAMEA117070573` |
-| Reads mapped | 99.5% | 2.3% `SAMEA117070514` – 99.7% `SAMEA117070554` |
-| Properly paired | 98.1% | 1.0% `SAMEA117070514` – 99.2% `SAMEA117070542` |
-| Missingness F_MISS | 0.152 | 0.097 `SAMD00156790` – 0.963 `SAMEA117070514` |
-| Inbreeding coefficient F | 0.069 | -0.777 `SAMEA117070501` – 0.974 `SAMEA117070514` |
+| Mean depth | 20.8× | 7.9× `SAMEA117070519` – 37.7× `SAMEA117070573` |
+| Reads mapped | 99.5% | 76.8% `SAMEA117070560` – 99.7% `SAMEA117070554` |
+| Properly paired | 98.4% | 75.9% `SAMEA117070560` – 99.2% `SAMEA117070542` |
+| Missingness F_MISS | 0.149 | 0.097 `SAMD00156790` – 0.239 `SAMN02333670` |
+| Inbreeding coefficient F | 0.067 | -0.777 `SAMEA117070501` – 0.629 `SAMN02333670` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 3,321 pairs, 2,828 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 176 | ██████████████████████████████ |  |
+| 0.088–0.133 | 114 | ███████████████████ | second degree from here |
+| 0.133–0.177 | 93 | ████████████████ |  |
+| 0.177–0.221 | 43 | ███████ | first degree from here |
+| 0.221–0.265 | 23 | ████ |  |
+| 0.265–0.309 | 30 | █████ |  |
+| 0.309–0.354 | 8 | █ |  |
+| 0.354–0.398 | 3 | █ | duplicate from here |
+| 0.398–0.442 | 3 | █ |  |
 
 ## References
 
@@ -79,6 +93,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_947461875.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (82 of 96):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/haliaeetus-albicilla/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 6.6 GiB file
+bcftools view -S pass.txt -Oz -o haliaeetus-albicilla.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_947461875.1/vcfs/raw.vcf.gz
+
+# their alignments, 825.8 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_947461875.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_947461875.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

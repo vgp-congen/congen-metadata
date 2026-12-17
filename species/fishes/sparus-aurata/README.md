@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 8175](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8175)), produced by snpArcher against `GCA_900880675.2` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_900880675.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 7 of 75 samples pass (pool-seq 53, duplicate 15). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 817
 | Reference assembly | [`GCA_900880675.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900880675.2/) — fSpaAur1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 75 across 78 sheet rows, all from SRA runs |
+| Pass sample QC | **7** of 75 · 68 fail: pool-seq 53, duplicate 15 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 4 wild (possible) · 2 hatchery/farmed stock · 1 unknown |
+| Location, passing | 6 with a place name only · 1 with none |
 | Variant sites | 32,752,924 |
 
 <details>
@@ -38,26 +41,36 @@ Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 817
 
 ## Sample QC
 
-All 75 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 7 of 75 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 60.0×** (IQR 30.0–64.6), over mapped reads.
+**Mean depth 27.8×** (IQR 15.8–32.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 10–15× | 8 | ██████ |
-| 15–20× | 10 | ████████ |
-| 20–30× | 1 | █ |
-| 30–40× | 3 | ██ |
-| 40–60× | 15 | ████████████ |
-| 60–100× | 38 | ██████████████████████████████ |
+| 10–15× | 1 | ██████████ |
+| 15–20× | 2 | ████████████████████ |
+| 20–30× | 1 | ██████████ |
+| 30–40× | 3 | ██████████████████████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 60.0× | 10.8× `SAMN12172394` – 86.1× `SAMEA7325183` |
-| Reads mapped | 99.1% | 90.0% `SAMEA104384835` – 99.5% `SAMN07965931` |
-| Properly paired | 95.6% | 80.4% `SAMEA104384835` – 97.0% `SAMN38739610` |
-| Missingness F_MISS | 0.035 | 0.033 `SAMEA7325183` – 0.190 `SAMEA104384835` |
-| Inbreeding coefficient F | -0.626 | -1.424 `SAMEA7325190` – 0.897 `SAMN07965931` |
+| Mean depth | 27.8× | 12.6× `SAMN07965931` – 38.0× `SAMN38739614` |
+| Reads mapped | 99.3% | 90.0% `SAMEA104384835` – 99.5% `SAMN07965931` |
+| Properly paired | 96.5% | 80.4% `SAMEA104384835` – 97.0% `SAMN38739610` |
+| Missingness F_MISS | 0.055 | 0.045 `SAMN38739614` – 0.190 `SAMEA104384835` |
+| Inbreeding coefficient F | 0.006 | -0.370 `SAMN38739616` – 0.897 `SAMN07965931` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 21 pairs, 14 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 1 | ██████████ |  |
+| 0.088–0.133 | 0 |  | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 3 | ██████████████████████████████ | first degree from here |
+| 0.221–0.265 | 0 |  |  |
+| 0.265–0.309 | 2 | ████████████████████ |  |
+| 0.309–0.354 | 1 | ██████████ |  |
 
 ## References
 
@@ -83,6 +96,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (7 of 75):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/sparus-aurata/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 22.0 GiB file
+bcftools view -S pass.txt -Oz -o sparus-aurata.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/vcfs/filtered.vcf.gz
+
+# their alignments, 66.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 84 *Acridotheres tristis* samples ([NCBI ta
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 84 *Acridotheres tristis* samples ([NCBI ta
 | Reference assembly | [`GCA_027559615.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027559615.1/) — bAcrTri1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 84, all from SRA runs |
+| Pass sample QC | **82** of 84 · 2 fail: QC problem 1, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 82 wild |
+| Location, passing | 81 with coordinates · 1 with a place name only |
 | Variant sites | 49,958,130 |
 
 <details>
@@ -37,26 +38,30 @@ Population-genomic variant calls for 84 *Acridotheres tristis* samples ([NCBI ta
 
 ## Sample QC
 
-All 84 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 82 of 84 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 21.5×** (IQR 20.4–22.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 10–15× | 1 | █ |
-| 15–20× | 15 | ███████ |
+| 15–20× | 14 | ██████ |
 | 20–30× | 67 | ██████████████████████████████ |
-| 30–40× | 0 |  |
-| 40–60× | 0 |  |
-| 60–100× | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 21.5× | 11.4× `SAMN27737813` – 68.1× `SAMN32935147` |
+| Mean depth | 21.5× | 11.4× `SAMN27737813` – 24.6× `SAMN43980042` |
 | Reads mapped | 99.7% | 97.5% `SAMN43980035` – 99.8% `SAMN38881519` |
-| Properly paired | 95.8% | 87.1% `SAMN32935147` – 97.0% `SAMN43980013` |
-| Missingness F_MISS | 0.090 | 0.081 `SAMN38881506` – 0.233 `SAMN32935147` |
-| Inbreeding coefficient F | 0.095 | -0.137 `SAMN43980060` – 0.332 `SAMN43980047` |
+| Properly paired | 95.8% | 89.8% `SAMN43980040` – 97.0% `SAMN43980013` |
+| Missingness F_MISS | 0.090 | 0.081 `SAMN38881506` – 0.125 `SAMN27737813` |
+| Inbreeding coefficient F | 0.090 | -0.137 `SAMN43980060` – 0.332 `SAMN43980047` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 3,321 pairs, 3,315 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 5 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ██████ | second degree from here |
 
 ## References
 
@@ -76,6 +81,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027559615.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (82 of 84):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/acridotheres-tristis/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 31.4 GiB file
+bcftools view -S pass.txt -Oz -o acridotheres-tristis.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027559615.1/vcfs/filtered.vcf.gz
+
+# their alignments, 815.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027559615.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027559615.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

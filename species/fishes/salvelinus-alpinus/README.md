@@ -8,8 +8,6 @@ Population-genomic variant calls for 148 *Salvelinus alpinus* samples ([NCBI tax
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 148 *Salvelinus alpinus* samples ([NCBI tax
 | Reference assembly | [`GCA_054100595.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054100595.1/) — fSalAlp3.hap1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 148 across 169 sheet rows, all from SRA runs |
+| Pass sample QC | **127** of 148 · 21 fail: non-WGS 21, QC problem 21 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 91 wild · 33 domesticated · 3 cross/hybrid |
+| Location, passing | 22 with coordinates · 69 with a place name only · 36 with none |
 | Variant sites | 323,575,561 |
 
 <details>
@@ -37,24 +38,35 @@ Population-genomic variant calls for 148 *Salvelinus alpinus* samples ([NCBI tax
 
 ## Sample QC
 
-All 148 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 127 of 148 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 12.0×** (IQR 10.4–14.0), over mapped reads.
+**Mean depth 12.0×** (IQR 10.3–14.2), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 31 | ██████████ |
-| 10–15× | 90 | ██████████████████████████████ |
-| 15–20× | 14 | █████ |
-| 20–30× | 13 | ████ |
+| 5–10× | 28 | ████████████ |
+| 10–15× | 73 | ██████████████████████████████ |
+| 15–20× | 13 | █████ |
+| 20–30× | 13 | █████ |
 
 |  | median | range |
 |---|---|---|
 | Mean depth | 12.0× | 7.2× `SAMN47767024` – 29.1× `SAMN29827591` |
-| Reads mapped | 99.1% | 75.3% `SAMN25660383` – 99.4% `SAMN26135496` |
-| Properly paired | 92.5% | 62.1% `SAMN25660363` – 95.5% `SAMN47767084` |
-| Missingness F_MISS | 0.099 | 0.055 `SAMN33866679` – 0.595 `SAMN25660383` |
-| Inbreeding coefficient F | 0.764 | -0.157 `SAMN25660337` – 0.861 `SAMEA113579315` |
+| Reads mapped | 99.2% | 96.3% `SAMEA113579305` – 99.4% `SAMN26135496` |
+| Properly paired | 92.8% | 86.4% `SAMN29827608` – 95.5% `SAMN47767084` |
+| Missingness F_MISS | 0.095 | 0.055 `SAMN33866679` – 0.130 `SAMN47767028` |
+| Inbreeding coefficient F | 0.796 | 0.573 `SAMN10792177` – 0.861 `SAMEA113579315` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 8,001 pairs, 6,333 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 833 | ██████████████████████████████ |  |
+| 0.088–0.133 | 303 | ███████████ | second degree from here |
+| 0.133–0.177 | 164 | ██████ |  |
+| 0.177–0.221 | 231 | ████████ | first degree from here |
+| 0.221–0.265 | 111 | ████ |  |
+| 0.265–0.309 | 26 | █ |  |
 
 ## References
 
@@ -82,6 +94,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (127 of 148):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/salvelinus-alpinus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 143.4 GiB file
+bcftools view -S pass.txt -Oz -o salvelinus-alpinus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/vcfs/raw.vcf.gz
+
+# their alignments, 1907.6 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

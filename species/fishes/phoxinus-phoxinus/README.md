@@ -8,8 +8,6 @@ Population-genomic variant calls for 54 *Phoxinus phoxinus* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 54 *Phoxinus phoxinus* samples ([NCBI taxon
 | Reference assembly | [`GCA_949152265.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949152265.1/) — fPhoPho1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 54, all from SRA runs |
+| Pass sample QC | **42** of 54 · 12 fail: duplicate 12 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 42 wild |
+| Location, passing | 26 with coordinates · 16 with a place name only |
 | Variant sites | 78,582,517 |
 
 <details>
@@ -38,24 +39,26 @@ Population-genomic variant calls for 54 *Phoxinus phoxinus* samples ([NCBI taxon
 
 ## Sample QC
 
-All 54 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 42 of 54 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 13.8×** (IQR 11.6–16.3), over mapped reads.
+**Mean depth 13.2×** (IQR 11.5–16.9), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 4 | ████ |
-| 10–15× | 29 | ██████████████████████████████ |
-| 15–20× | 15 | ████████████████ |
-| 20–30× | 6 | ██████ |
+| 5–10× | 4 | █████ |
+| 10–15× | 22 | ██████████████████████████████ |
+| 15–20× | 10 | ██████████████ |
+| 20–30× | 6 | ████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 13.8× | 8.5× `SAMN49844457` – 25.7× `SAMN49844477` |
-| Reads mapped | 99.3% | 98.7% `SAMN43956814` – 99.5% `SAMN49844464` |
-| Properly paired | 89.7% | 85.0% `SAMN43956794` – 92.2% `SAMN49844458` |
-| Missingness F_MISS | 0.108 | 0.080 `SAMN49844477` – 0.150 `SAMN43956794` |
-| Inbreeding coefficient F | 0.185 | 0.079 `SAMN43956813` – 0.289 `SAMN49844457` |
+| Mean depth | 13.2× | 8.5× `SAMN49844457` – 25.7× `SAMN49844477` |
+| Reads mapped | 99.3% | 98.8% `SAMN43956816` – 99.5% `SAMN49844464` |
+| Properly paired | 89.7% | 88.0% `SAMN43956800` – 92.2% `SAMN49844458` |
+| Missingness F_MISS | 0.107 | 0.080 `SAMN49844477` – 0.120 `SAMN49844457` |
+| Inbreeding coefficient F | 0.205 | 0.079 `SAMN43956813` – 0.289 `SAMN49844457` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 861 pairs, 861 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -73,6 +76,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (42 of 54):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/phoxinus-phoxinus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 25.3 GiB file
+bcftools view -S pass.txt -Oz -o phoxinus-phoxinus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/vcfs/raw.vcf.gz
+
+# their alignments, 287.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

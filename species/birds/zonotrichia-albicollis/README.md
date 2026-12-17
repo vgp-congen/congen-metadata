@@ -8,8 +8,6 @@ Population-genomic variant calls for 146 *Zonotrichia albicollis* samples ([NCBI
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 146 *Zonotrichia albicollis* samples ([NCBI
 | Reference assembly | [`GCA_047830755.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047830755.1/) — bZonAlb1.hap1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 146 across 147 sheet rows, all from SRA runs |
+| Pass sample QC | **71** of 146 · 75 fail: pool-seq 1, QC problem 66, duplicate 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 68 wild · 3 wild (possible) |
+| Location, passing | 66 with a place name only · 5 with none |
 | Variant sites | 118,038,698 |
 | ⚠︎ Accession | the config declares `GCF_047830755.1`; the data is published under `GCA_047830755.1` |
 
@@ -39,28 +40,35 @@ Population-genomic variant calls for 146 *Zonotrichia albicollis* samples ([NCBI
 
 ## Sample QC
 
-All 146 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 71 of 146 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 14.5×** (IQR 3.5–29.6), over mapped reads.
+**Mean depth 29.6×** (IQR 22.7–42.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 60 | ██████████████████████████████ |
-| 5–10× | 7 | ████ |
-| 10–15× | 6 | ███ |
-| 15–20× | 11 | ██████ |
-| 20–30× | 28 | ██████████████ |
-| 30–40× | 15 | ████████ |
-| 40–60× | 18 | █████████ |
+| 5–10× | 2 | ███ |
+| 10–15× | 5 | ███████ |
+| 15–20× | 9 | ████████████ |
+| 20–30× | 22 | ██████████████████████████████ |
+| 30–40× | 14 | ███████████████████ |
+| 40–60× | 18 | █████████████████████████ |
 | 60–100× | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 14.5× | 1.3× `SAMN42204089` – 66.2× `SAMN26857749` |
-| Reads mapped | 99.7% | 98.2% `SAMN42204281` – 99.9% `SAMN42231346` |
-| Properly paired | 97.7% | 92.5% `SAMN42204089` – 99.1% `SAMN42204277` |
-| Missingness F_MISS | 0.084 | 0.063 `SAMN26857749` – 0.644 `SAMN42204089` |
-| Inbreeding coefficient F | 0.147 | -0.701 `SAMN03604158` – 0.771 `SAMN42231343` |
+| Mean depth | 29.6× | 8.4× `SAMN03609999` – 66.2× `SAMN26857749` |
+| Reads mapped | 99.8% | 99.3% `SAMN26814212` – 99.9% `SAMN26814200` |
+| Properly paired | 98.0% | 96.5% `SAMN26814222` – 98.5% `SAMN26814200` |
+| Missingness F_MISS | 0.071 | 0.063 `SAMN26857749` – 0.103 `SAMN03609999` |
+| Inbreeding coefficient F | -0.080 | -0.183 `SAMN26814179` – 0.171 `SAMN15417030` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 2,485 pairs, 1,016 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 954 | ██████████████████████████████ |  |
+| 0.088–0.133 | 491 | ███████████████ | second degree from here |
+| 0.133–0.177 | 24 | █ |  |
 
 ## References
 
@@ -84,6 +92,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_047830755.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (71 of 146):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/zonotrichia-albicollis/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 104.4 GiB file
+bcftools view -S pass.txt -Oz -o zonotrichia-albicollis.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_047830755.1/vcfs/filtered.vcf.gz
+
+# their alignments, 1278.7 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_047830755.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_047830755.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

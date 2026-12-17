@@ -8,8 +8,6 @@ Population-genomic variant calls for 142 *Acanthopagrus latus* samples ([NCBI ta
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 142 *Acanthopagrus latus* samples ([NCBI ta
 | Reference assembly | [`GCA_904848185.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_904848185.1/) — fAcaLat1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 142, all from SRA runs |
+| Pass sample QC | **122** of 142 · 20 fail: QC problem 18, duplicate 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 121 wild · 1 unknown |
+| Location, passing | 60 with coordinates · 61 with a place name only · 1 with none |
 | Variant sites | 83,057,266 |
 
 <details>
@@ -38,13 +39,13 @@ Population-genomic variant calls for 142 *Acanthopagrus latus* samples ([NCBI ta
 
 ## Sample QC
 
-All 142 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 122 of 142 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 8.1×** (IQR 7.6–8.3), over mapped reads.
+**Mean depth 8.1×** (IQR 7.8–8.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 140 | ██████████████████████████████ |
+| 5–10× | 120 | ██████████████████████████████ |
 | 10–15× | 1 | █ |
 | 15–20× | 0 |  |
 | 20–30× | 0 |  |
@@ -54,10 +55,18 @@ All 142 samples: sample QC has not been done for this species. Per-sample values
 |  | median | range |
 |---|---|---|
 | Mean depth | 8.1× | 5.2× `SAMN42898516` – 45.5× `SAMN15589920` |
-| Reads mapped | 99.1% | 90.6% `SAMN53911200` – 99.6% `SAMN53911162` |
-| Properly paired | 96.9% | 76.2% `SAMN53911200` – 98.0% `SAMN53911186` |
-| Missingness F_MISS | 0.029 | 0.007 `SAMN15589920` – 0.250 `SAMN53911193` |
-| Inbreeding coefficient F | 0.780 | 0.652 `SAMN42898521` – 0.876 `SAMN53911209` |
+| Reads mapped | 99.2% | 93.5% `SAMN43268677` – 99.6% `SAMN53911162` |
+| Properly paired | 97.0% | 91.3% `SAMN43268677` – 98.0% `SAMN53911186` |
+| Missingness F_MISS | 0.029 | 0.007 `SAMN15589920` – 0.054 `SAMN42898521` |
+| Inbreeding coefficient F | 0.777 | 0.652 `SAMN42898521` – 0.818 `SAMN42898516` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 7,381 pairs, 7,380 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 0 |  |  |
+| 0.088–0.133 | 0 |  | second degree from here |
+| 0.133–0.177 | 1 | ██████████████████████████████ |  |
 
 ## References
 
@@ -81,6 +90,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (122 of 142):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/acanthopagrus-latus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 42.1 GiB file
+bcftools view -S pass.txt -Oz -o acanthopagrus-latus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz
+
+# their alignments, 333.2 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|
