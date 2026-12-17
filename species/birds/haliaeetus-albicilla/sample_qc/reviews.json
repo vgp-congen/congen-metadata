@@ -1,0 +1,838 @@
+[
+ {
+  "calls": {
+   "SAMEA117070487": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070483:0.181, SAMEA117070484:0.204, SAMEA117070491:0.196, SAMEA117070501:0.350, SAMEA117070507:0.242, SAMEA117070522:0.271, SAMEA117070556:0.241, SAMEA117070573:0.299, SAMEA117070575:0.204",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070494": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070483:0.289, SAMEA117070484:0.182, SAMEA117070487:0.278, SAMEA117070498:0.260, SAMEA117070501:0.276, SAMEA117070502:0.198, SAMEA117070507:0.287, SAMEA117070522:0.254, SAMEA117070556:0.219, SAMEA117070573:0.278, SAMEA117070574:0.275, SAMEA117070575:0.183",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070495": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070498": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.185, SAMEA117070487:0.292, SAMEA117070491:0.197, SAMEA117070501:0.329, SAMEA117070507:0.249, SAMEA117070517:0.188, SAMEA117070522:0.287, SAMEA117070556:0.233, SAMEA117070573:0.293, SAMEA117070575:0.202",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070499": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070491:0.201, SAMEA117070492:0.221",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070501": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.178, SAMEA117070491:0.197, SAMEA117070507:0.254, SAMEA117070573:0.331, SAMEA117070575:0.198",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070506": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "qc:read_depth<5: read_depth=1.54 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070507": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.187, SAMEA117070502:0.324",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070512": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070513": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "qc:read_depth<5: read_depth=0.34 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070514": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "qc:read_depth<5: read_depth=0.07 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070519": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "qc:f_miss>0.2: f_miss=0.204 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA117070522": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.185, SAMEA117070491:0.185, SAMEA117070501:0.307, SAMEA117070507:0.268, SAMEA117070525:0.259, SAMEA117070556:0.220, SAMEA117070573:0.318, SAMEA117070575:0.186",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070523": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "qc:f_miss>0.2: f_miss=0.205 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA117070529": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "qc:read_depth<5: read_depth=1.88 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070534": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "qc:read_depth<5: read_depth=4.58 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070537": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070546": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 4, keeps SAMEA117070573 (higher read_depth); kinship ≥0.354 with SAMEA117070549:0.410, SAMEA117070565:0.398, SAMEA117070573:0.412",
+    "via": "king:duplicate"
+   },
+   "SAMEA117070549": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 4, keeps SAMEA117070573 (higher read_depth); kinship ≥0.354 with SAMEA117070546:0.410, SAMEA117070565:0.367, SAMEA117070573:0.380",
+    "via": "king:duplicate"
+   },
+   "SAMEA117070552": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070556": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070491:0.181, SAMEA117070501:0.234, SAMEA117070507:0.206, SAMEA117070560:0.184, SAMEA117070573:0.223, SAMEA117070575:0.309",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070557": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070558": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070559": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070551:0.216",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070560": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "qc:mapped<80: percent_mapped=76.8 < 80",
+    "via": "qc:mapped<80"
+   },
+   "SAMEA117070561": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070560:0.181",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070565": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 4, keeps SAMEA117070573 (higher read_depth); kinship ≥0.354 with SAMEA117070546:0.398, SAMEA117070549:0.367, SAMEA117070573:0.422",
+    "via": "king:duplicate"
+   },
+   "SAMEA117070568": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "qc:f_miss>0.2: f_miss=0.204 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA117070570": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070573": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.190, SAMEA117070491:0.178, SAMEA117070507:0.274, SAMEA117070575:0.188",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070574": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.191, SAMEA117070487:0.287, SAMEA117070491:0.179, SAMEA117070498:0.269, SAMEA117070501:0.283, SAMEA117070507:0.246, SAMEA117070522:0.262, SAMEA117070556:0.242, SAMEA117070566:0.191, SAMEA117070573:0.296, SAMEA117070575:0.222",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070575": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070491:0.179",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070576": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low mapping rate",
+    "via": "manual"
+   },
+   "SAMEA117070577": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "qc:read_depth<5: read_depth=1.06 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN02333670": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "qc:f_miss>0.2: f_miss=0.239 > 0.2",
+    "via": "qc:f_miss>0.2"
+   }
+  },
+  "code": "halAlb",
+  "finished_at": "2026-12-02",
+  "key": "birds/haliaeetus-albicilla",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA117070495",
+    "SAMEA117070506",
+    "SAMEA117070512",
+    "SAMEA117070529",
+    "SAMEA117070534",
+    "SAMEA117070537",
+    "SAMEA117070546",
+    "SAMEA117070549",
+    "SAMEA117070552",
+    "SAMEA117070557",
+    "SAMEA117070558",
+    "SAMEA117070565",
+    "SAMEA117070570",
+    "SAMEA117070576"
+   ],
+   "kind": "recomputed",
+   "n_snps": 99239,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMEA117070546|duplicate": "accepted",
+   "king:duplicate|SAMEA117070549|duplicate": "accepted",
+   "king:duplicate|SAMEA117070565|duplicate": "accepted",
+   "king:relative-first|SAMEA117070487|relative": "accepted",
+   "king:relative-first|SAMEA117070494|relative": "accepted",
+   "king:relative-first|SAMEA117070498|relative": "accepted",
+   "king:relative-first|SAMEA117070499|relative": "accepted",
+   "king:relative-first|SAMEA117070501|relative": "accepted",
+   "king:relative-first|SAMEA117070507|relative": "accepted",
+   "king:relative-first|SAMEA117070522|relative": "accepted",
+   "king:relative-first|SAMEA117070556|relative": "accepted",
+   "king:relative-first|SAMEA117070559|relative": "accepted",
+   "king:relative-first|SAMEA117070561|relative": "accepted",
+   "king:relative-first|SAMEA117070573|relative": "accepted",
+   "king:relative-first|SAMEA117070574|relative": "accepted",
+   "king:relative-first|SAMEA117070575|relative": "accepted",
+   "qc:called_depth<5|SAMEA117070506|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070513|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070514|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070529|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070534|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070577|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070495|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070499|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070506|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070512|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070513|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070514|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070519|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070523|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070529|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070534|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070557|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070568|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070577|flag": "accepted",
+   "qc:f_miss>0.2|SAMN02333670|flag": "accepted",
+   "qc:f_miss>0.5|SAMEA117070513|fail": "accepted",
+   "qc:f_miss>0.5|SAMEA117070514|fail": "accepted",
+   "qc:f_miss>0.5|SAMEA117070577|fail": "accepted",
+   "qc:het_f<-0.1|SAMEA117070483|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070484|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070487|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070490|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070491|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070494|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070495|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070498|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070499|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070501|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070507|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070522|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070546|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070549|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070556|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070557|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070560|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070565|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070570|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070573|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070574|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA117070575|flag": "rejected",
+   "qc:mapped<50|SAMEA117070495|fail": "accepted",
+   "qc:mapped<50|SAMEA117070506|fail": "accepted",
+   "qc:mapped<50|SAMEA117070512|fail": "accepted",
+   "qc:mapped<50|SAMEA117070513|fail": "accepted",
+   "qc:mapped<50|SAMEA117070514|fail": "accepted",
+   "qc:mapped<50|SAMEA117070529|fail": "accepted",
+   "qc:mapped<50|SAMEA117070534|fail": "accepted",
+   "qc:mapped<50|SAMEA117070537|fail": "accepted",
+   "qc:mapped<50|SAMEA117070557|fail": "accepted",
+   "qc:mapped<50|SAMEA117070558|fail": "accepted",
+   "qc:mapped<50|SAMEA117070577|fail": "accepted",
+   "qc:mapped<80|SAMEA117070495|flag": "accepted",
+   "qc:mapped<80|SAMEA117070506|flag": "accepted",
+   "qc:mapped<80|SAMEA117070512|flag": "accepted",
+   "qc:mapped<80|SAMEA117070513|flag": "accepted",
+   "qc:mapped<80|SAMEA117070514|flag": "accepted",
+   "qc:mapped<80|SAMEA117070529|flag": "accepted",
+   "qc:mapped<80|SAMEA117070534|flag": "accepted",
+   "qc:mapped<80|SAMEA117070537|flag": "accepted",
+   "qc:mapped<80|SAMEA117070552|flag": "accepted",
+   "qc:mapped<80|SAMEA117070557|flag": "accepted",
+   "qc:mapped<80|SAMEA117070558|flag": "accepted",
+   "qc:mapped<80|SAMEA117070560|flag": "accepted",
+   "qc:mapped<80|SAMEA117070570|flag": "accepted",
+   "qc:mapped<80|SAMEA117070576|flag": "accepted",
+   "qc:mapped<80|SAMEA117070577|flag": "accepted",
+   "qc:read_depth<5|SAMEA117070506|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070513|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070514|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070529|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070534|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070577|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_947461875.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Haliaeetus albicilla",
+  "started_at": "2026-12-02",
+  "status": "done",
+  "updated_at": "2026-12-02",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA117070483": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.149 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMEA117070484": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.19 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMEA117070487": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070483:0.181, SAMEA117070484:0.204, SAMEA117070491:0.196, SAMEA117070501:0.350, SAMEA117070507:0.242, SAMEA117070522:0.271, SAMEA117070556:0.241, SAMEA117070573:0.299, SAMEA117070575:0.204",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070490": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.106 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMEA117070491": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.197 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMEA117070494": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070483:0.289, SAMEA117070484:0.182, SAMEA117070487:0.278, SAMEA117070498:0.260, SAMEA117070501:0.276, SAMEA117070502:0.198, SAMEA117070507:0.287, SAMEA117070522:0.254, SAMEA117070556:0.219, SAMEA117070573:0.278, SAMEA117070574:0.275, SAMEA117070575:0.183",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070495": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<50: percent_mapped=34.31 < 50",
+    "via": "qc:mapped<50"
+   },
+   "SAMEA117070498": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.185, SAMEA117070487:0.292, SAMEA117070491:0.197, SAMEA117070501:0.329, SAMEA117070507:0.249, SAMEA117070517:0.188, SAMEA117070522:0.287, SAMEA117070556:0.233, SAMEA117070573:0.293, SAMEA117070575:0.202",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070499": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070491:0.201, SAMEA117070492:0.221",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070501": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.178, SAMEA117070491:0.197, SAMEA117070507:0.254, SAMEA117070573:0.331, SAMEA117070575:0.198",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070506": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:read_depth<5: read_depth=1.54 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070507": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.187, SAMEA117070502:0.324",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070512": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<50: percent_mapped=36.2 < 50",
+    "via": "qc:mapped<50"
+   },
+   "SAMEA117070513": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:read_depth<5: read_depth=0.34 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070514": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:read_depth<5: read_depth=0.07 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070519": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.204 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA117070522": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.185, SAMEA117070491:0.185, SAMEA117070501:0.307, SAMEA117070507:0.268, SAMEA117070525:0.259, SAMEA117070556:0.220, SAMEA117070573:0.318, SAMEA117070575:0.186",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070523": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.205 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA117070529": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:read_depth<5: read_depth=1.88 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070534": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:read_depth<5: read_depth=4.58 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMEA117070537": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<50: percent_mapped=43.33 < 50",
+    "via": "qc:mapped<50"
+   },
+   "SAMEA117070546": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA117070573 (higher read_depth); kinship ≥0.354 with SAMEA117070549:0.410, SAMEA117070565:0.398, SAMEA117070573:0.412",
+    "via": "king:duplicate"
+   },
+   "SAMEA117070549": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA117070573 (higher read_depth); kinship ≥0.354 with SAMEA117070546:0.410, SAMEA117070565:0.367, SAMEA117070573:0.380",
+    "via": "king:duplicate"
+   },
+   "SAMEA117070552": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<80: percent_mapped=59.27 < 80",
+    "via": "qc:mapped<80"
+   },
+   "SAMEA117070556": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070491:0.181, SAMEA117070501:0.234, SAMEA117070507:0.206, SAMEA117070560:0.184, SAMEA117070573:0.223, SAMEA117070575:0.309",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070557": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<50: percent_mapped=47.26 < 50",
+    "via": "qc:mapped<50"
+   },
+   "SAMEA117070558": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<50: percent_mapped=32.1 < 50",
+    "via": "qc:mapped<50"
+   },
+   "SAMEA117070559": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070551:0.216",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070560": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<80: percent_mapped=76.8 < 80",
+    "via": "qc:mapped<80"
+   },
+   "SAMEA117070561": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070560:0.181",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070565": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA117070573 (higher read_depth); kinship ≥0.354 with SAMEA117070546:0.398, SAMEA117070549:0.367, SAMEA117070570:0.384, SAMEA117070573:0.422",
+    "via": "king:duplicate"
+   },
+   "SAMEA117070568": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.204 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA117070570": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA117070573 (higher read_depth); kinship ≥0.354 with SAMEA117070565:0.384, SAMEA117070573:0.387",
+    "via": "king:duplicate"
+   },
+   "SAMEA117070573": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.190, SAMEA117070491:0.178, SAMEA117070507:0.274, SAMEA117070575:0.188",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070574": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070484:0.191, SAMEA117070487:0.287, SAMEA117070491:0.179, SAMEA117070498:0.269, SAMEA117070501:0.283, SAMEA117070507:0.246, SAMEA117070522:0.262, SAMEA117070556:0.242, SAMEA117070566:0.191, SAMEA117070573:0.296, SAMEA117070575:0.222",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070575": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117070491:0.179",
+    "via": "king:relative-first"
+   },
+   "SAMEA117070576": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:mapped<80: percent_mapped=54.89 < 80",
+    "via": "qc:mapped<80"
+   },
+   "SAMEA117070577": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:read_depth<5: read_depth=1.06 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN02333670": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.239 > 0.2",
+    "via": "qc:f_miss>0.2"
+   }
+  },
+  "code": "halAlb",
+  "finished_at": "2026-12-14",
+  "key": "birds/haliaeetus-albicilla",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100312,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMEA117070546|duplicate": "accepted",
+   "king:duplicate|SAMEA117070549|duplicate": "accepted",
+   "king:duplicate|SAMEA117070565|duplicate": "accepted",
+   "king:duplicate|SAMEA117070570|duplicate": "accepted",
+   "king:relative-first|SAMEA117070487|relative": "accepted",
+   "king:relative-first|SAMEA117070494|relative": "accepted",
+   "king:relative-first|SAMEA117070498|relative": "accepted",
+   "king:relative-first|SAMEA117070499|relative": "accepted",
+   "king:relative-first|SAMEA117070501|relative": "accepted",
+   "king:relative-first|SAMEA117070507|relative": "accepted",
+   "king:relative-first|SAMEA117070522|relative": "accepted",
+   "king:relative-first|SAMEA117070556|relative": "accepted",
+   "king:relative-first|SAMEA117070559|relative": "accepted",
+   "king:relative-first|SAMEA117070561|relative": "accepted",
+   "king:relative-first|SAMEA117070573|relative": "accepted",
+   "king:relative-first|SAMEA117070574|relative": "accepted",
+   "king:relative-first|SAMEA117070575|relative": "accepted",
+   "qc:called_depth<5|SAMEA117070506|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070513|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070514|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070529|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070534|flag": "accepted",
+   "qc:called_depth<5|SAMEA117070577|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070495|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070499|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070506|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070512|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070513|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070514|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070519|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070523|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070529|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070534|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070557|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070568|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117070577|flag": "accepted",
+   "qc:f_miss>0.2|SAMN02333670|flag": "accepted",
+   "qc:f_miss>0.5|SAMEA117070513|fail": "accepted",
+   "qc:f_miss>0.5|SAMEA117070514|fail": "accepted",
+   "qc:f_miss>0.5|SAMEA117070577|fail": "accepted",
+   "qc:het_f<-0.1|SAMEA117070483|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070484|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070487|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070490|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070491|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070494|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070495|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070498|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070499|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070501|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070507|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070522|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070546|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070549|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070556|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070557|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070560|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070565|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070570|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070573|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070574|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA117070575|flag": "accepted",
+   "qc:mapped<50|SAMEA117070495|fail": "accepted",
+   "qc:mapped<50|SAMEA117070506|fail": "accepted",
+   "qc:mapped<50|SAMEA117070512|fail": "accepted",
+   "qc:mapped<50|SAMEA117070513|fail": "accepted",
+   "qc:mapped<50|SAMEA117070514|fail": "accepted",
+   "qc:mapped<50|SAMEA117070529|fail": "accepted",
+   "qc:mapped<50|SAMEA117070534|fail": "accepted",
+   "qc:mapped<50|SAMEA117070537|fail": "accepted",
+   "qc:mapped<50|SAMEA117070557|fail": "accepted",
+   "qc:mapped<50|SAMEA117070558|fail": "accepted",
+   "qc:mapped<50|SAMEA117070577|fail": "accepted",
+   "qc:mapped<80|SAMEA117070495|flag": "accepted",
+   "qc:mapped<80|SAMEA117070506|flag": "accepted",
+   "qc:mapped<80|SAMEA117070512|flag": "accepted",
+   "qc:mapped<80|SAMEA117070513|flag": "accepted",
+   "qc:mapped<80|SAMEA117070514|flag": "accepted",
+   "qc:mapped<80|SAMEA117070529|flag": "accepted",
+   "qc:mapped<80|SAMEA117070534|flag": "accepted",
+   "qc:mapped<80|SAMEA117070537|flag": "accepted",
+   "qc:mapped<80|SAMEA117070552|flag": "accepted",
+   "qc:mapped<80|SAMEA117070557|flag": "accepted",
+   "qc:mapped<80|SAMEA117070558|flag": "accepted",
+   "qc:mapped<80|SAMEA117070560|flag": "accepted",
+   "qc:mapped<80|SAMEA117070570|flag": "accepted",
+   "qc:mapped<80|SAMEA117070576|flag": "accepted",
+   "qc:mapped<80|SAMEA117070577|flag": "accepted",
+   "qc:read_depth<5|SAMEA117070506|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070513|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070514|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070529|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070534|fail": "accepted",
+   "qc:read_depth<5|SAMEA117070577|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_947461875.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Haliaeetus albicilla",
+  "started_at": "2026-12-14",
+  "status": "done",
+  "updated_at": "2026-12-14",
+  "value_maps": {}
+ }
+]
