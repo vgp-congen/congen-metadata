@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 8845](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8845)), produced by snpArcher against `GCA_040182565.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_040182565.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 250 of 259 passing samples are not wild animals (domesticated 249, captive, origin unknown 1). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 
 | Reference assembly | [`GCA_040182565.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040182565.1/) — Taihu_goose_T2T_genome, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 302 across 331 sheet rows, all from SRA runs |
+| Pass sample QC | **259** of 302 · 43 fail: pool-seq 11, non-WGS 26, QC problem 15, duplicate 6 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 9 wild (possible) · 249 domesticated · 1 captive, origin unknown |
+| Location, passing | 1 with coordinates · 86 with a place name only · 172 with none |
 | Variant sites | 154,075,645 |
 
 <details>
@@ -38,27 +41,37 @@ Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 
 
 ## Sample QC
 
-All 302 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 259 of 302 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 10.7×** (IQR 8.3–14.6), over mapped reads.
+**Mean depth 10.2×** (IQR 8.0–22.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 128 | ██████████████████████████████ |
-| 10–15× | 100 | ███████████████████████ |
-| 15–20× | 4 | █ |
-| 20–30× | 52 | ████████████ |
-| 30–40× | 16 | ████ |
+| 5–10× | 123 | ██████████████████████████████ |
+| 10–15× | 65 | ████████████████ |
+| 15–20× | 2 | █ |
+| 20–30× | 52 | █████████████ |
+| 30–40× | 15 | ████ |
 | 40–60× | 1 | █ |
 | 60–100× | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 10.7× | 6.7× `SAMN36175415` – 82.1× `SAMN19666339` |
-| Reads mapped | 99.7% | 76.0% `SAMN28097517` – 99.8% `SAMN36175393` |
-| Properly paired | 98.3% | 66.3% `SAMN28097510` – 99.1% `SAMN43452797` |
-| Missingness F_MISS | 0.033 | 0.013 `SAMN19666339` – 0.524 `SAMN28097517` |
-| Inbreeding coefficient F | 0.483 | -3.656 `SAMN28097507` – 0.742 `SAMN16814070` |
+| Mean depth | 10.2× | 6.7× `SAMN36175415` – 82.1× `SAMN19666339` |
+| Reads mapped | 99.7% | 97.8% `SAMN36175367` – 99.8% `SAMN36175393` |
+| Properly paired | 98.3% | 96.5% `SAMN36175367` – 98.9% `SAMN18744282` |
+| Missingness F_MISS | 0.032 | 0.013 `SAMN19666339` – 0.059 `SAMN12896854` |
+| Inbreeding coefficient F | 0.485 | 0.265 `SAMN26533440` – 0.742 `SAMN16814070` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 33,411 pairs, 33,381 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 8 | ██████████████████████ |  |
+| 0.088–0.133 | 11 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 5 | ██████████████ |  |
+| 0.177–0.221 | 3 | ████████ | first degree from here |
+| 0.221–0.265 | 3 | ████████ |  |
 
 ## References
 
@@ -114,6 +127,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (259 of 302):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-cygnoides/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 249.4 GiB file
+bcftools view -S pass.txt -Oz -o anser-cygnoides.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/filtered.vcf.gz
+
+# their alignments, 2085.3 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

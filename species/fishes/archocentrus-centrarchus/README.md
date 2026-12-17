@@ -8,8 +8,6 @@ Population-genomic variant calls for 24 *Archocentrus centrarchus* samples ([NCB
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 24 *Archocentrus centrarchus* samples ([NCB
 | Reference assembly | [`GCA_007364275.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_007364275.2/) — fArcCen1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 24, all from SRA runs |
+| Pass sample QC | **21** of 24 · 3 fail: non-WGS 3, QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 21 wild |
+| Location, passing | 20 with a place name only · 1 with none |
 | Variant sites | 10,490,150 |
 
 <details>
@@ -38,14 +39,12 @@ Population-genomic variant calls for 24 *Archocentrus centrarchus* samples ([NCB
 
 ## Sample QC
 
-All 24 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 21 of 24 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 21.3×** (IQR 15.9–27.7), over mapped reads.
+**Mean depth 24.2×** (IQR 17.9–27.7), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 3 | █████████ |
-| 5–10× | 0 |  |
 | 10–15× | 2 | ██████ |
 | 15–20× | 5 | ███████████████ |
 | 20–30× | 10 | ██████████████████████████████ |
@@ -54,11 +53,13 @@ All 24 samples: sample QC has not been done for this species. Per-sample values 
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 21.3× | 0.4× `SAMN06379700` – 40.6× `SAMN16993269` |
-| Reads mapped | 99.6% | 99.3% `SAMN06379701` – 99.6% `SAMN16993276` |
+| Mean depth | 24.2× | 12.7× `SAMN16988351` – 40.6× `SAMN16993269` |
+| Reads mapped | 99.6% | 99.5% `SAMN16993269` – 99.6% `SAMN16993276` |
 | Properly paired | 97.0% | 88.5% `SAMN16988351` – 97.5% `SAMN16993262` |
-| Missingness F_MISS | 0.061 | 0.048 `SAMN16993269` – 0.929 `SAMN06379701` |
-| Inbreeding coefficient F | 0.093 | -0.248 `SAMN16988351` – 0.789 `SAMN06379698` |
+| Missingness F_MISS | 0.058 | 0.048 `SAMN16993269` – 0.283 `SAMN16988351` |
+| Inbreeding coefficient F | 0.033 | -0.248 `SAMN16988351` – 0.127 `SAMN16993269` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 210 pairs, 210 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -78,6 +79,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (21 of 24):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/archocentrus-centrarchus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 2.0 GiB file
+bcftools view -S pass.txt -Oz -o archocentrus-centrarchus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/vcfs/raw.vcf.gz
+
+# their alignments, 235.1 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 10 *Anser fabalis* samples ([NCBI taxon 132
 >
 > Metadata agrees with the data published on GenomeArk, with 1 note to note.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 10 *Anser fabalis* samples ([NCBI taxon 132
 | Reference assembly | [`GCA_965250395.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965250395.1/) — bAnsFab1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 10 across 14 sheet rows, all from SRA runs |
+| Pass sample QC | **10** of 10 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 10 wild |
+| Location, passing | 9 with a place name only · 1 with none |
 | Variant sites | 27,098,403 |
 | ⚠︎ Not on the VGP ordinal list | the ordinal list gives `GCA_990024436.1` for this species |
 
@@ -38,7 +39,7 @@ Population-genomic variant calls for 10 *Anser fabalis* samples ([NCBI taxon 132
 
 ## Sample QC
 
-All 10 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 10 of 10 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 24.4×** (IQR 21.5–25.4), over mapped reads.
 
@@ -54,6 +55,8 @@ All 10 samples: sample QC has not been done for this species. Per-sample values 
 | Properly paired | 96.1% | 85.0% `SAMEA6505026` – 98.3% `SAMEA104378308` |
 | Missingness F_MISS | 0.037 | 0.019 `SAMEA6505024` – 0.165 `SAMEA6505025` |
 | Inbreeding coefficient F | 0.062 | 0.010 `SAMEA6505024` – 0.359 `SAMEA104378308` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 45 pairs, 45 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -71,6 +74,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965250395.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (10 of 10):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-fabalis/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 2.7 GiB file
+bcftools view -S pass.txt -Oz -o anser-fabalis.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965250395.1/vcfs/raw.vcf.gz
+
+# their alignments, 201.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965250395.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965250395.1/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

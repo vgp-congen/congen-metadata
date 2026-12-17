@@ -8,8 +8,6 @@ Population-genomic variant calls for 11 *Anser albifrons* samples ([NCBI taxon 5
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 11 *Anser albifrons* samples ([NCBI taxon 5
 | Reference assembly | [`GCA_976913865.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_976913865.1/) — bAnsAlb1.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 11 across 13 sheet rows, all from SRA runs |
+| Pass sample QC | **11** of 11 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 11 wild |
+| Location, passing | 10 with a place name only · 1 with none |
 | Variant sites | 32,832,926 |
 
 <details>
@@ -37,7 +38,7 @@ Population-genomic variant calls for 11 *Anser albifrons* samples ([NCBI taxon 5
 
 ## Sample QC
 
-All 11 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 11 of 11 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 23.4×** (IQR 22.4–25.5), over mapped reads.
 
@@ -53,6 +54,15 @@ All 11 samples: sample QC has not been done for this species. Per-sample values 
 | Properly paired | 97.3% | 93.6% `SAMEA112262512` – 98.3% `SAMEA112262516` |
 | Missingness F_MISS | 0.028 | 0.022 `SAMEA112262516` – 0.063 `SAMEA104378305` |
 | Inbreeding coefficient F | 0.024 | 0.011 `SAMEA112262513` – 0.064 `SAMEA104378305` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 55 pairs, 54 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 0 |  |  |
+| 0.088–0.133 | 0 |  | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 1 | ██████████████████████████████ | first degree from here |
 
 ## References
 
@@ -70,6 +80,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_976913865.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (11 of 11):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-albifrons/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 3.5 GiB file
+bcftools view -S pass.txt -Oz -o anser-albifrons.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_976913865.1/vcfs/raw.vcf.gz
+
+# their alignments, 201.2 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_976913865.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_976913865.1/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

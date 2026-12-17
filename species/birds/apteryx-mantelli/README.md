@@ -8,8 +8,6 @@ Population-genomic variant calls for 19 *Apteryx mantelli* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 19 *Apteryx mantelli* samples ([NCBI taxon 
 | Reference assembly | [`GCA_036417845.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036417845.1/) — bAptMan1.hap1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 19, all from SRA runs |
+| Pass sample QC | **16** of 19 · 3 fail: QC problem 2, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 16 wild |
+| Location, passing | 15 with coordinates · 1 with a place name only |
 | Variant sites | 31,253,369 |
 
 <details>
@@ -38,23 +39,30 @@ Population-genomic variant calls for 19 *Apteryx mantelli* samples ([NCBI taxon 
 
 ## Sample QC
 
-All 19 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 16 of 19 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 10.5×** (IQR 9.5–12.2), over mapped reads.
+**Mean depth 11.4×** (IQR 10.3–12.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 6 | ███████████████ |
+| 5–10× | 3 | ████████ |
 | 10–15× | 12 | ██████████████████████████████ |
 | 15–20× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 10.5× | 8.4× `SAMN20169426` – 18.4× `SAMEA2554516` |
-| Reads mapped | 99.6% | 87.8% `SAMN20169430` – 99.8% `SAMN20169433` |
-| Properly paired | 97.5% | 84.3% `SAMN20169430` – 98.4% `SAMN20169432` |
-| Missingness F_MISS | 0.061 | 0.050 `SAMN20169434` – 0.130 `SAMEA2554517` |
-| Inbreeding coefficient F | 0.117 | -0.796 `SAMN20169430` – 0.405 `SAMN20169426` |
+| Mean depth | 11.4× | 8.4× `SAMN20169426` – 18.4× `SAMEA2554516` |
+| Reads mapped | 99.7% | 94.3% `SAMN20169443` – 99.8% `SAMN20169433` |
+| Properly paired | 97.7% | 92.3% `SAMN20169443` – 98.4% `SAMN20169432` |
+| Missingness F_MISS | 0.060 | 0.050 `SAMN20169434` – 0.102 `SAMEA2554516` |
+| Inbreeding coefficient F | 0.157 | -0.065 `SAMN20169439` – 0.405 `SAMN20169426` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 120 pairs, 113 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 6 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | █████ | second degree from here |
 
 ## References
 
@@ -72,6 +80,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (16 of 19):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/apteryx-mantelli/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 4.0 GiB file
+bcftools view -S pass.txt -Oz -o apteryx-mantelli.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/vcfs/raw.vcf.gz
+
+# their alignments, 157.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

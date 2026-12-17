@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 40 *Anser anser* samples ([NCBI taxon 8843](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8843)), produced by snpArcher against `GCA_964211835.1` and published on GenomeArk.
 
-> [!NOTE]
+> [!WARNING]
 > **PASS WITH NOTES** · validated 2026-12-03 · `GCA_964211835.1`
 >
 > Metadata agrees with the data published on GenomeArk, with 1 note to note.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 26 of 39 passing samples are not wild animals (domesticated 26). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 40 *Anser anser* samples ([NCBI taxon 8843]
 | Reference assembly | [`GCA_964211835.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964211835.1/) — bAnsAns1.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 40 across 42 sheet rows, all from SRA runs |
+| Pass sample QC | **39** of 40 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 12 wild · 26 domesticated · 1 unknown |
+| Location, passing | 12 with a place name only · 27 with none |
 | Variant sites | 26,039,499 |
 
 <details>
@@ -38,25 +41,35 @@ Population-genomic variant calls for 40 *Anser anser* samples ([NCBI taxon 8843]
 
 ## Sample QC
 
-All 40 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 39 of 40 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 14.1×** (IQR 10.1–24.9), over mapped reads.
+**Mean depth 14.0×** (IQR 10.1–25.1), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 9 | ███████████████████ |
-| 10–15× | 13 | ████████████████████████████ |
-| 15–20× | 3 | ██████ |
-| 20–30× | 14 | ██████████████████████████████ |
+| 5–10× | 9 | █████████████████████ |
+| 10–15× | 13 | ██████████████████████████████ |
+| 15–20× | 3 | ███████ |
+| 20–30× | 13 | ██████████████████████████████ |
 | 30–40× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 14.1× | 8.2× `SAMN21928429` – 30.9× `SAMEA112262527` |
+| Mean depth | 14.0× | 8.2× `SAMN21928429` – 30.9× `SAMEA112262527` |
 | Reads mapped | 99.7% | 97.4% `SAMEA112262531` – 99.8% `SAMN18744292` |
-| Properly paired | 98.4% | 86.4% `SAMEA112262521` – 98.9% `SAMN18744291` |
-| Missingness F_MISS | 0.070 | 0.044 `SAMEA112262531` – 0.212 `SAMEA112262522` |
-| Inbreeding coefficient F | 0.193 | -0.484 `SAMN21928429` – 0.433 `SAMN16814062` |
+| Properly paired | 98.5% | 86.4% `SAMEA112262521` – 98.9% `SAMN18744291` |
+| Missingness F_MISS | 0.069 | 0.044 `SAMEA112262531` – 0.113 `SAMEA112262526` |
+| Inbreeding coefficient F | 0.186 | -0.484 `SAMN21928429` – 0.433 `SAMN16814062` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 741 pairs, 734 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 3 | ██████████████████████████████ |  |
+| 0.088–0.133 | 3 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 0 |  | first degree from here |
+| 0.221–0.265 | 1 | ██████████ |  |
 
 ## References
 
@@ -82,6 +95,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (39 of 40):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-anser/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 6.4 GiB file
+bcftools view -S pass.txt -Oz -o anser-anser.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/vcfs/raw.vcf.gz
+
+# their alignments, 442.7 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|
