@@ -1,0 +1,92 @@
+{
+ "species": "fishes/sparus-aurata",
+ "code": "spaAur",
+ "accession": "GCA_900880675.2",
+ "built": "2026-12-16",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 7067,
+    "md5": "4aedfc9e6678a8e7256e2ee1140490c5",
+    "sha256": "8f4b36d03e15f6b8c262f2f4619ccb87f62ac1a8484759c6999de618b3427742",
+    "genomeark_etag": "4aedfc9e6678a8e7256e2ee1140490c5",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 3837,
+    "md5": "7aba24dbc9c9ffebab4fbe8c4db17eb6",
+    "sha256": "6d891108ea8e2d5bc33840a2be0a5489373f605bb80f2795ad71800785c0c8d0",
+    "genomeark_etag": "7aba24dbc9c9ffebab4fbe8c4db17eb6",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 3175,
+    "md5": "636deaed8520da8695059f3ba1e88c09",
+    "sha256": "7a960dcc028b985eb4effa5cdf0f680ebf8834bd008abc93abd143dde85f1ccc",
+    "genomeark_etag": "636deaed8520da8695059f3ba1e88c09",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 2263,
+    "md5": "bd9c10289a3e019eea2b42c814e9d9ab",
+    "sha256": "49d1c3e361ec0367707f7481cd8e718ced2dd364996ebd74ca569e655ebae019",
+    "genomeark_etag": "bd9c10289a3e019eea2b42c814e9d9ab",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 52782,
+    "md5": "8750eff7ded4b719b0dcfcdf63854190",
+    "sha256": "151df99ac78c24f9913da24b1ec69707bf2663d6973c4b82e7978776eda8eaeb",
+    "genomeark_etag": "8750eff7ded4b719b0dcfcdf63854190",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 982,
+    "md5": "42e40c71cef3e633a2f6faf269781fbd",
+    "sha256": "5197e98799f3f81b1e374cda561de5b9765a75ecf76656ec6a3aa1a123590322",
+    "genomeark_etag": "42e40c71cef3e633a2f6faf269781fbd",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 1802,
+    "md5": "971eaf22fc79ae891cc5fec5222008a9",
+    "sha256": "2b1145b97fb02737d629bbff727ce7f410e4a8ff1b3a6facf3fd5299c79a32ca",
+    "genomeark_etag": "971eaf22fc79ae891cc5fec5222008a9",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "af270df444821e5cbc42990dbb535a28177541b1",
+  "dataset_json_harvested_at": "2026-09-28T23:33:18Z"
+ },
+ "congen_qc_review": {
+  "commit": "31232442daa7b83ad3ff27e9c7314a7fa2573980",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-11-16",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "b394df425f3850e395608e49465456075582abe7"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-11",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}
