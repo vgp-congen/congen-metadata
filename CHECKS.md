@@ -2,7 +2,7 @@
 
 Every finding in a `VALIDATION.md` carries an ID. This is what they mean.
 
-Generated from congen-metadata-tools 0.5.1; 43 checks.
+Generated from congen-metadata-tools 0.6.0; 43 checks.
 
 Severities:
 

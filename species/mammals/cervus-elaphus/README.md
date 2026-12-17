@@ -8,6 +8,8 @@ Population-genomic variant calls for 94 *Cervus elaphus* samples ([NCBI taxon 98
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -35,9 +37,9 @@ Population-genomic variant calls for 94 *Cervus elaphus* samples ([NCBI taxon 98
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 94 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 9.4×** (IQR 8.8–17.5, range 4.6× `SAMN44812728` to 57.1× `SAMN05196248`), over mapped reads.
+**Mean depth 9.4×** (IQR 8.8–17.5), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -49,18 +51,13 @@ Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample value
 | 30–40× | 0 |  |
 | 40–60× | 1 | █ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 12.5× |
-| Reads mapped | median 99.7% (range 49.7–100.0%) |
-| Duplicates | median 15.5% (range 3.4–28.1%) |
-| Properly paired | median 97.5% (range 46.3–98.7%) |
-| Missingness F_MISS | median 0.103 (range 0.058–0.258) |
-| Inbreeding coefficient F | median 0.411 (range 0.308–0.740) |
-
-The callable-sites mask was built over depths 6–26× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 9.4× | 4.6× `SAMN44812728` – 57.1× `SAMN05196248` |
+| Reads mapped | 99.7% | 49.7% `SAMN44812728` – 100.0% `SAMN44812734` |
+| Properly paired | 97.5% | 46.3% `SAMN44812728` – 98.7% `SAMN44812735` |
+| Missingness F_MISS | 0.103 | 0.058 `SAMN44812624` – 0.258 `SAMN44812729` |
+| Inbreeding coefficient F | 0.411 | 0.308 `SAMEA7523615` – 0.740 `SAMN44812731` |
 
 ## References
 

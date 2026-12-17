@@ -8,6 +8,8 @@ Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447]
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -36,9 +38,9 @@ Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447]
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 12 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 25.0×** (IQR 23.5–31.1, range 21.3× `SAMEA5533103` to 48.1× `SAMEA112483149`), over mapped reads.
+**Mean depth 25.0×** (IQR 23.5–31.1), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -46,18 +48,13 @@ Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample value
 | 30–40× | 3 | ███████████ |
 | 40–60× | 1 | ████ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 27.2× |
-| Reads mapped | median 99.2% (range 98.5–99.2%) |
-| Duplicates | median 18.5% (range 11.2–31.0%) |
-| Properly paired | median 97.6% (range 86.9–97.7%) |
-| Missingness F_MISS | median 0.033 (range 0.023–0.165) |
-| Inbreeding coefficient F | median -0.184 (range -0.430–-0.130) |
-
-The callable-sites mask was built over depths 13–55× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 25.0× | 21.3× `SAMEA5533103` – 48.1× `SAMEA112483149` |
+| Reads mapped | 99.2% | 98.5% `SAMEA5533103` – 99.2% `SAMEA5533123` |
+| Properly paired | 97.6% | 86.9% `SAMN12621102` – 97.7% `SAMEA5533120` |
+| Missingness F_MISS | 0.033 | 0.023 `SAMEA112483149` – 0.165 `SAMN12621102` |
+| Inbreeding coefficient F | -0.184 | -0.430 `SAMN12621102` – -0.130 `SAMEA5533100` |
 
 ## References
 

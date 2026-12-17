@@ -8,6 +8,8 @@ Population-genomic variant calls for 12 *Zosterops lateralis* samples ([NCBI tax
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -36,27 +38,22 @@ Population-genomic variant calls for 12 *Zosterops lateralis* samples ([NCBI tax
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 12 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 11.6×** (IQR 10.9–12.3, range 9.9× `SAMN48554614` to 12.7× `SAMN48554560`), over mapped reads.
+**Mean depth 11.6×** (IQR 10.9–12.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 1 | ███ |
 | 10–15× | 11 | ██████████████████████████████ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 11.1× |
-| Reads mapped | median 99.8% (range 99.6–99.8%) |
-| Duplicates | median 6.0% (range 5.0–7.9%) |
-| Properly paired | median 98.5% (range 97.1–98.6%) |
-| Missingness F_MISS | median 0.047 (range 0.042–0.076) |
-| Inbreeding coefficient F | median 0.036 (range -0.050–0.406) |
-
-The callable-sites mask was built over depths 5–23× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 11.6× | 9.9× `SAMN48554614` – 12.7× `SAMN48554560` |
+| Reads mapped | 99.8% | 99.6% `SAMN48554614` – 99.8% `SAMN48554546` |
+| Properly paired | 98.5% | 97.1% `SAMN48554614` – 98.6% `SAMN48554544` |
+| Missingness F_MISS | 0.047 | 0.042 `SAMN48554613` – 0.076 `SAMN48554614` |
+| Inbreeding coefficient F | 0.036 | -0.050 `SAMN48554544` – 0.406 `SAMN48554614` |
 
 ## References
 

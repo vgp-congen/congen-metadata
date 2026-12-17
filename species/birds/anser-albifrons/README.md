@@ -8,6 +8,8 @@ Population-genomic variant calls for 11 *Anser albifrons* samples ([NCBI taxon 5
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -35,27 +37,22 @@ Population-genomic variant calls for 11 *Anser albifrons* samples ([NCBI taxon 5
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 11 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 23.4×** (IQR 22.4–25.5, range 16.4× `SAMEA104378305` to 27.3× `SAMEA112262516`), over mapped reads.
+**Mean depth 23.4×** (IQR 22.4–25.5), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 15–20× | 2 | ███████ |
 | 20–30× | 9 | ██████████████████████████████ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 22.7× |
-| Reads mapped | median 99.6% (range 99.3–99.7%) |
-| Duplicates | median 30.0% (range 6.3–33.9%) |
-| Properly paired | median 97.3% (range 93.6–98.3%) |
-| Missingness F_MISS | median 0.028 (range 0.022–0.063) |
-| Inbreeding coefficient F | median 0.024 (range 0.011–0.064) |
-
-The callable-sites mask was built over depths 11–46× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 23.4× | 16.4× `SAMEA104378305` – 27.3× `SAMEA112262516` |
+| Reads mapped | 99.6% | 99.3% `SAMEA112262510` – 99.7% `SAMEA112262516` |
+| Properly paired | 97.3% | 93.6% `SAMEA112262512` – 98.3% `SAMEA112262516` |
+| Missingness F_MISS | 0.028 | 0.022 `SAMEA112262516` – 0.063 `SAMEA104378305` |
+| Inbreeding coefficient F | 0.024 | 0.011 `SAMEA112262513` – 0.064 `SAMEA104378305` |
 
 ## References
 

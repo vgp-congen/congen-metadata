@@ -8,6 +8,8 @@ Population-genomic variant calls for 10 *Pan troglodytes* samples ([NCBI taxon 9
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -36,9 +38,9 @@ Population-genomic variant calls for 10 *Pan troglodytes* samples ([NCBI taxon 9
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 10 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 28.2×** (IQR 27.0–36.9, range 15.7× `SAMN53084324` to 43.4× `SAMN53084319`), over mapped reads.
+**Mean depth 28.2×** (IQR 27.0–36.9), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -47,18 +49,13 @@ Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample value
 | 30–40× | 1 | ██████ |
 | 40–60× | 2 | ████████████ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 29.3× |
-| Reads mapped | median 100.0% (range 100.0–100.0%) |
-| Duplicates | median 14.9% (range 7.5–27.1%) |
-| Properly paired | median 98.6% (range 97.4–98.9%) |
-| Missingness F_MISS | median 0.063 (range 0.054–0.076) |
-| Inbreeding coefficient F | median -0.023 (range -0.422–0.380) |
-
-The callable-sites mask was built over depths 14–59× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 28.2× | 15.7× `SAMN53084324` – 43.4× `SAMN53084319` |
+| Reads mapped | 100.0% | 100.0% `SAMN53084325` – 100.0% `SAMN53084319` |
+| Properly paired | 98.6% | 97.4% `SAMN53084325` – 98.9% `SAMN53084322` |
+| Missingness F_MISS | 0.063 | 0.054 `SAMN53084319` – 0.076 `SAMN53084324` |
+| Inbreeding coefficient F | -0.023 | -0.422 `SAMN53084326` – 0.380 `SAMN53084322` |
 
 ## References
 

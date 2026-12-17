@@ -8,6 +8,8 @@ Population-genomic variant calls for 29 *Arvicola amphibius* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -36,27 +38,22 @@ Population-genomic variant calls for 29 *Arvicola amphibius* samples ([NCBI taxo
 
 ## Sample QC
 
-Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 29 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het].
 
-**Mean depth 23.8×** (IQR 22.9–26.6, range 17.9× `SAMEA118840307` to 27.8× `SAMEA117818188`), over mapped reads.
+**Mean depth 23.8×** (IQR 22.9–26.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 15–20× | 6 | ████████ |
 | 20–30× | 23 | ██████████████████████████████ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 19.5× |
-| Reads mapped | median 99.7% (range 97.2–99.8%) |
-| Duplicates | median 12.1% (range 9.2–13.7%) |
-| Properly paired | median 96.2% (range 88.6–97.0%) |
-| Missingness F_MISS | median 0.043 (range 0.028–0.160) |
-| Inbreeding coefficient F | median 0.387 (range -0.235–0.469) |
-
-The callable-sites mask was built over depths 9–40× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 23.8× | 17.9× `SAMEA118840307` – 27.8× `SAMEA117818188` |
+| Reads mapped | 99.7% | 97.2% `SAMEA994740` – 99.8% `SAMEA118840311` |
+| Properly paired | 96.2% | 88.6% `SAMEA994740` – 97.0% `SAMEA118840320` |
+| Missingness F_MISS | 0.043 | 0.028 `SAMEA117818188` – 0.160 `SAMEA994740` |
+| Inbreeding coefficient F | 0.387 | -0.235 `SAMEA994740` – 0.469 `SAMEA117818191` |
 
 ## References
 

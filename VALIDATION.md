@@ -1,14 +1,14 @@
 # Validation status
 
-Most recent validation `2026-12-09T19:16:27Z` · congen-metadata-tools 0.5.1.
+Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.0.
 
 | State | Species |
 |---|---|
-| **FAIL** | 4 |
+| **FAIL** | 3 |
 | **PASS WITH WARNINGS** | 1 |
 | **PASS WITH NOTES** | 3 |
 | **PENDING** | 1 |
-| **PASS** | 100 |
+| **PASS** | 101 |
 
 ## Species
 
@@ -32,7 +32,7 @@ Most recent validation `2026-12-09T19:16:27Z` · congen-metadata-tools 0.5.1.
 | [birds/erithacus-rubecula](species/birds/erithacus-rubecula/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/falco-peregrinus](species/birds/falco-peregrinus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/fringilla-coelebs](species/birds/fringilla-coelebs/VALIDATION.md) | PASS | 2026-12-03 | — |
-| [birds/gallus-gallus](species/birds/gallus-gallus/VALIDATION.md) | FAIL | 2026-12-03 | 1 error |
+| [birds/gallus-gallus](species/birds/gallus-gallus/VALIDATION.md) | PASS | 2026-12-17 | — |
 | [birds/geothlypis-trichas](species/birds/geothlypis-trichas/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/grus-americana](species/birds/grus-americana/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/haemorhous-mexicanus](species/birds/haemorhous-mexicanus/VALIDATION.md) | PASS | 2026-12-03 | — |

@@ -1,8 +1,8 @@
 {
   "subject": "birds/gallus-gallus",
-  "state": "FAIL",
-  "validated_at": "2026-12-03T01:25:40Z",
-  "tool_version": "0.5.1",
+  "state": "PASS",
+  "validated_at": "2026-12-17T00:18:10Z",
+  "tool_version": "0.6.0",
   "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
   "checks_run": [
     "E001",
@@ -68,17 +68,7 @@
       "digest": "sha256:8a770f81043d3018081f7b9ed6f35d571270e1d2868e4a4a34840aca468a5b40"
     }
   },
-  "findings": [
-    {
-      "id": "G014",
-      "severity": "error",
-      "subject": "birds/gallus-gallus",
-      "message": "1 zero-byte object(s) in the data directories",
-      "detail": "bams/SAMN30802797.bam.csi",
-      "path": null,
-      "line": null
-    }
-  ],
+  "findings": [],
   "status": {
     "subject": "birds/gallus-gallus",
     "state": "complete",

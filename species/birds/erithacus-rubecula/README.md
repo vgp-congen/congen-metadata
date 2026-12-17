@@ -8,6 +8,8 @@ Population-genomic variant calls for 65 *Erithacus rubecula* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -36,9 +38,9 @@ Population-genomic variant calls for 65 *Erithacus rubecula* samples ([NCBI taxo
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 65 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 31.2×** (IQR 27.3–36.0, range 7.3× `SAMEA115094667` to 77.4× `SAMEA4760689`), over mapped reads.
+**Mean depth 31.2×** (IQR 27.3–36.0), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -50,18 +52,13 @@ Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample value
 | 40–60× | 12 | █████████████ |
 | 60–100× | 1 | █ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 31.7× |
-| Reads mapped | median 98.9% (range 98.4–99.1%) |
-| Duplicates | median 16.5% (range 9.8–55.3%) |
-| Properly paired | median 96.9% (range 87.1–97.4%) |
-| Missingness F_MISS | median 0.051 (range 0.038–0.203) |
-| Inbreeding coefficient F | median 0.001 (range -0.177–0.182) |
-
-The callable-sites mask was built over depths 15–64× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 31.2× | 7.3× `SAMEA115094667` – 77.4× `SAMEA4760689` |
+| Reads mapped | 98.9% | 98.4% `SAMN12253986` – 99.1% `SAMEA115094640` |
+| Properly paired | 96.9% | 87.1% `SAMEA4760689` – 97.4% `SAMEA115094616` |
+| Missingness F_MISS | 0.051 | 0.038 `SAMEA115094663` – 0.203 `SAMEA4760689` |
+| Inbreeding coefficient F | 0.001 | -0.177 `SAMEA4760689` – 0.182 `SAMEA115094667` |
 
 ## References
 

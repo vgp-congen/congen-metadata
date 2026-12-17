@@ -1,15 +1,10 @@
 # Validation — Gallus gallus
 
-**FAIL** · 2026-12-03 · GCA_016700215.2
+**PASS** · 2026-12-17 · GCA_016700215.2
 
-Problems were found. See below before relying on this metadata.
+Metadata agrees with the data published on GenomeArk.
 
 76 samples in the sheet · 76 BAMs · 76 samples in the VCF
-
-## Errors
-
-- **[G014](../../../CHECKS.md#g014)** 1 zero-byte object(s) in the data directories
-  - bams/SAMN30802797.bam.csi
 
 ## Optional files not present
 
@@ -23,7 +18,7 @@ Recorded for information. Supplying these needs a pipeline run rather than a met
 
 ## Provenance
 
-- validated `2026-12-03T01:25:40Z` by congen-metadata-tools 0.5.1
+- validated `2026-12-17T00:18:10Z` by congen-metadata-tools 0.6.0
 - data: `GCA_016700215.2`
 - `README.txt` `sha256:f3ceeab08cda834907465589c4e02ea47bfbe052a9e01d0f29cdb7253ee05cf2`
 - `config.yaml` `sha256:4e750a352d2c4a20ac8a15fd4626d3cbc4c69f01505a04224ab5298338901780`

@@ -8,6 +8,8 @@ Population-genomic variant calls for 15 *Tetrao urogallus* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -36,27 +38,22 @@ Population-genomic variant calls for 15 *Tetrao urogallus* samples ([NCBI taxon 
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 15 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 47.0×** (IQR 44.9–47.8, range 34.2× `SAMEA111437143` to 50.1× `SAMEA111437137`), over mapped reads.
+**Mean depth 47.0×** (IQR 44.9–47.8), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 30–40× | 2 | █████ |
 | 40–60× | 13 | ██████████████████████████████ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 45.0× |
-| Reads mapped | median 98.9% (range 97.9–99.2%) |
-| Duplicates | median 11.1% (range 10.1–12.6%) |
-| Properly paired | median 97.5% (range 96.5–98.2%) |
-| Missingness F_MISS | median 0.033 (range 0.029–0.037) |
-| Inbreeding coefficient F | median 0.082 (range -0.026–0.266) |
-
-The callable-sites mask was built over depths 22–90× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 47.0× | 34.2× `SAMEA111437143` – 50.1× `SAMEA111437137` |
+| Reads mapped | 98.9% | 97.9% `SAMEA111437128` – 99.2% `SAMEA111437136` |
+| Properly paired | 97.5% | 96.5% `SAMEA111437128` – 98.2% `SAMEA111437136` |
+| Missingness F_MISS | 0.033 | 0.029 `SAMEA111437137` – 0.037 `SAMEA111437129` |
+| Inbreeding coefficient F | 0.082 | -0.026 `SAMEA111437141` – 0.266 `SAMEA111437129` |
 
 ## References
 

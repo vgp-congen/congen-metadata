@@ -8,6 +8,8 @@ Population-genomic variant calls for 139 *Oenanthe melanoleuca* samples ([NCBI t
 >
 > Metadata agrees with the data published on GenomeArk.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -37,9 +39,9 @@ Population-genomic variant calls for 139 *Oenanthe melanoleuca* samples ([NCBI t
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 139 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 16.9×** (IQR 14.5–20.6, range 0.3× `SAMN42026478` to 64.8× `SAMN42026534`), over mapped reads.
+**Mean depth 16.9×** (IQR 14.5–20.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -52,18 +54,13 @@ Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample value
 | 40–60× | 18 | █████████ |
 | 60–100× | 6 | ███ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 22.3× |
-| Reads mapped | median 98.6% (range 93.6–99.5%) |
-| Duplicates | median 10.7% (range 7.6–41.5%) |
-| Properly paired | median 88.0% (range 80.0–92.1%) |
-| Missingness F_MISS | median 0.221 (range 0.184–0.852) |
-| Inbreeding coefficient F | median 0.021 (range -0.145–0.944) |
-
-The callable-sites mask was built over depths 11–45× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 16.9× | 0.3× `SAMN42026478` – 64.8× `SAMN42026534` |
+| Reads mapped | 98.6% | 93.6% `SAMN42026489` – 99.5% `SAMN42026511` |
+| Properly paired | 88.0% | 80.0% `SAMN42026527` – 92.1% `SAMN42026511` |
+| Missingness F_MISS | 0.221 | 0.184 `SAMN42026592` – 0.852 `SAMN42026478` |
+| Inbreeding coefficient F | 0.021 | -0.145 `SAMN42026521` – 0.944 `SAMN42026478` |
 
 ## References
 

@@ -8,6 +8,8 @@ Population-genomic variant calls for 11 *Shinisaurus crocodilurus* samples ([NCB
 >
 > Metadata agrees with the data published on GenomeArk, with 2 warnings to note.
 >
+> **Sample QC** · not yet done for this species: no sample has been checked.
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -35,9 +37,9 @@ Population-genomic variant calls for 11 *Shinisaurus crocodilurus* samples ([NCB
 
 ## Sample QC
 
-Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample values are not reproduced here; they are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.het`][qc/individuals.het] and [`individuals.imiss`][qc/individuals.imiss].
+All 11 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 10.7×** (IQR 10.0–11.0, range 9.7× `SAMN19090611` to 30.5× `SAMN19072228`), over mapped reads.
+**Mean depth 10.7×** (IQR 10.0–11.0), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -47,18 +49,13 @@ Full plots: [the snpArcher QC dashboard][qc/qc_dashboard.html]. Per-sample value
 | 20–30× | 1 | █████ |
 | 30–40× | 1 | █████ |
 
-Across the cohort:
-
-|  |  |
-|---|---|
-| Cohort mean coverage | 12.9× |
-| Reads mapped | median 100.0% (range 98.3–100.0%) |
-| Duplicates | median 0.4% (range 0.3–10.4%) |
-| Properly paired | median 97.2% (range 88.5–97.4%) |
-| Missingness F_MISS | median 0.075 (range 0.067–0.154) |
-| Inbreeding coefficient F | median 0.413 (range -0.217–0.617) |
-
-The callable-sites mask was built over depths 6–26× ([`coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv]). That is a site-level threshold for the mask, not a per-sample cutoff: samples outside it are neither excluded nor flagged here.
+|  | median | range |
+|---|---|---|
+| Mean depth | 10.7× | 9.7× `SAMN19090611` – 30.5× `SAMN19072228` |
+| Reads mapped | 100.0% | 98.3% `SAMN19072228` – 100.0% `SAMN19090624` |
+| Properly paired | 97.2% | 88.5% `SAMN19072228` – 97.4% `SAMN19090611` |
+| Missingness F_MISS | 0.075 | 0.067 `SAMN19090616` – 0.154 `SAMN19072228` |
+| Inbreeding coefficient F | 0.413 | -0.217 `SAMN19072228` – 0.617 `SAMN06014616` |
 
 ## References
 
