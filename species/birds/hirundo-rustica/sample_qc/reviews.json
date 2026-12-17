@@ -1,0 +1,279 @@
+[
+ {
+  "calls": {
+   "SAMN43946408": {
+    "action": "flag",
+    "at": "2026-11-15",
+    "reason": "low depth, high missingness, since we have 148 or so samples, we can remove these",
+    "via": "manual"
+   },
+   "SAMN43946469": {
+    "action": "fail",
+    "at": "2026-11-15",
+    "reason": "qc:read_depth<5: read_depth=2.94 < 5",
+    "via": "qc:read_depth<5"
+   }
+  },
+  "code": "hirRus",
+  "finished_at": "2026-11-16",
+  "key": "birds/hirundo-rustica",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100368,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "qc:read_depth<5|SAMN43946469|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_015227805.3",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Hirundo rustica",
+  "started_at": "2026-11-16",
+  "status": "done",
+  "updated_at": "2026-11-16",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN14675488": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "10x linked reads",
+    "via": "manual"
+   },
+   "SAMN43946408": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "qc:f_miss>0.2: f_miss=0.212 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN43946412": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN43946413:0.173",
+    "via": "king:relative-second"
+   },
+   "SAMN43946467": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low quality - depth and missingness",
+    "via": "manual"
+   },
+   "SAMN43946469": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low quality - depth and missingness",
+    "via": "manual"
+   },
+   "SAMN43946472": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low quality - depth and missingness",
+    "via": "manual"
+   },
+   "SAMN43946478": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN43946480:0.111",
+    "via": "king:relative-second"
+   },
+   "SAMN43946490": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "low quality - depth and missingness",
+    "via": "manual"
+   },
+   "SAMN43946520": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN43946521:0.197",
+    "via": "king:relative-second"
+   }
+  },
+  "code": "hirRus",
+  "finished_at": "2026-12-02",
+  "key": "birds/hirundo-rustica",
+  "pca_basis": {
+   "excluded": [
+    "SAMN43946469",
+    "SAMN43946472",
+    "SAMN43946490"
+   ],
+   "kind": "recomputed",
+   "n_snps": 100321,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:relative-second|SAMN43946412|relative": "accepted",
+   "king:relative-second|SAMN43946478|relative": "accepted",
+   "king:relative-second|SAMN43946520|relative": "accepted",
+   "qc:called_depth<5|SAMN43946467|flag": "accepted",
+   "qc:called_depth<5|SAMN43946469|flag": "accepted",
+   "qc:f_miss>0.2|SAMN14675488|flag": "accepted",
+   "qc:f_miss>0.2|SAMN43946408|flag": "accepted",
+   "qc:f_miss>0.2|SAMN43946467|flag": "accepted",
+   "qc:f_miss>0.2|SAMN43946469|flag": "accepted",
+   "qc:f_miss>0.2|SAMN43946472|flag": "accepted",
+   "qc:f_miss>0.5|SAMN43946467|fail": "accepted",
+   "qc:het_f<-0.1|SAMN14675488|flag": "rejected",
+   "qc:het_f<-0.1|SAMN43946393|flag": "rejected",
+   "qc:read_depth<5|SAMN43946467|fail": "accepted",
+   "qc:read_depth<5|SAMN43946469|fail": "accepted",
+   "qc:read_depth<5|SAMN43946490|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "second"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_015227805.3",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Hirundo rustica",
+  "started_at": "2026-12-02",
+  "status": "done",
+  "updated_at": "2026-12-02",
+  "value_maps": {}
+ }
+]

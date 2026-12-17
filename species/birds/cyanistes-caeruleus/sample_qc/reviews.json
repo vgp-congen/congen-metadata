@@ -1,0 +1,652 @@
+[
+ {
+  "calls": {
+   "SAMN03734925": {
+    "action": "flag",
+    "at": "2026-11-14",
+    "reason": "Even at low sequencing depth, the completeness is too good. That's not a bad thing, but this sample requires further inspection.",
+    "via": "manual"
+   },
+   "SAMN21168625": {
+    "action": "flag",
+    "at": "2026-11-14",
+    "reason": "even at high sequencing depth, the missingness is comparable to other samples.",
+    "via": "manual"
+   }
+  },
+  "code": "cyaCae",
+  "finished_at": "2026-11-15",
+  "key": "birds/cyanistes-caeruleus",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100341,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_971803275.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Cyanistes caeruleus",
+  "started_at": "2026-11-15",
+  "status": "done",
+  "updated_at": "2026-11-15",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN21168617": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168618": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168619": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168620": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168621": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168622": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168623": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168624": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168625": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168626": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168627": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168628": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168629": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168630": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168631": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168632": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168633": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168634": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168635": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168636": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168637": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168638": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168639": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168640": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168641": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168642": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168643": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168644": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168645": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168646": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168647": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168648": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168649": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168650": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168651": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168652": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168653": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168654": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168655": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168656": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168657": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168658": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168659": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168660": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168661": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168662": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168663": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168664": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168665": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168666": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168667": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168668": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168669": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168670": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168671": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168672": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168673": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168674": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168675": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168676": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168677": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168678": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168679": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168680": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168681": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168682": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168683": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168684": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168685": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168686": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168687": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168688": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168689": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168690": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   },
+   "SAMN21168691": {
+    "action": "flag",
+    "at": "2026-12-02",
+    "reason": "10x linked read resequencing project, needs consideration",
+    "via": "manual"
+   }
+  },
+  "code": "cyaCae",
+  "finished_at": "2026-12-02",
+  "key": "birds/cyanistes-caeruleus",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100341,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_971803275.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Cyanistes caeruleus",
+  "started_at": "2026-12-02",
+  "status": "done",
+  "updated_at": "2026-12-02",
+  "value_maps": {}
+ }
+]

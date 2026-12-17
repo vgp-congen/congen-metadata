@@ -1,0 +1,91 @@
+{
+ "species": "fishes/phoxinus-phoxinus",
+ "code": "phoPho",
+ "accession": "GCA_949152265.1",
+ "built": "2026-12-16",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 5151,
+    "md5": "d7673287e879543c06973166f56d69b0",
+    "sha256": "d685bc8d2246eef30d7e1d17d799c551015fcb8ad8399d680b4fcd0be8837c0d",
+    "genomeark_etag": "d7673287e879543c06973166f56d69b0",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 2729,
+    "md5": "7ca0f4fb1c92c309aebd9cce644493d9",
+    "sha256": "359b59ff14d4036076c41669593d72e1f554e97850f71bd325a849f711ddd771",
+    "genomeark_etag": "7ca0f4fb1c92c309aebd9cce644493d9",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 2264,
+    "md5": "6d6f3e800665809cc8736e293a8975f5",
+    "sha256": "5d43bd4578acc6ede23c935d17d72c67dc79fe57a7993444ab78a5734dba854c",
+    "genomeark_etag": "6d6f3e800665809cc8736e293a8975f5",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 1637,
+    "md5": "efbd0cfd88cebc1991a2663d17180c87",
+    "sha256": "ce55c120cc1790b8cd937176f96f6c9bf13dabb760305a3d58f72bde44090df9",
+    "genomeark_etag": "efbd0cfd88cebc1991a2663d17180c87",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 29318,
+    "md5": "741b6335f9af94cf97ec2697d8a9f6d1",
+    "sha256": "8fe56c43edc50f5b78a308c77162eea97a3609079b3f0dd3165861c2a6bd5063",
+    "genomeark_etag": "741b6335f9af94cf97ec2697d8a9f6d1",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 707,
+    "md5": "fdcff146b75dc2a0ef58ba738e404e75",
+    "sha256": "e987890a97c12ca33619f3601546a16bd5f15c263077ec3dafe290fdd08d4afb",
+    "genomeark_etag": "fdcff146b75dc2a0ef58ba738e404e75",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 1296,
+    "md5": "ac7795d70b0dd22752df992e8665768f",
+    "sha256": "fa6ccce78304c5a131f4d19c87f44cca1d0b38170793c621eed43c9a04b8bdc0",
+    "genomeark_etag": "ac7795d70b0dd22752df992e8665768f",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "f6e09d5b42bffdc81cbf662db5229f9455832f21",
+  "dataset_json_harvested_at": "2026-09-10T20:34:02Z"
+ },
+ "congen_qc_review": {
+  "commit": "31232442daa7b83ad3ff27e9c7314a7fa2573980",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-02",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "b394df425f3850e395608e49465456075582abe7"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-10",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-02"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}
