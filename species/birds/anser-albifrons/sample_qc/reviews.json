@@ -1,0 +1,220 @@
+[
+ {
+  "calls": {
+   "SAMEA104378305": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "single individual per bioproject;",
+    "via": "manual"
+   },
+   "SAMEA112262514": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA112262509:0.212",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "ansAlb",
+  "finished_at": "2026-12-14",
+  "key": "birds/anser-albifrons",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA112262514"
+   ],
+   "kind": "recomputed",
+   "n_snps": 98603,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:relative-first|SAMEA112262514|relative": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_976913865.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Anser albifrons",
+  "started_at": "2026-12-14",
+  "status": "done",
+  "updated_at": "2026-12-14",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA104378305": {
+    "action": "flag",
+    "at": "2026-12-15",
+    "reason": "bioproject with a single sample. Otherwise it looks to be of similar quality to others",
+    "via": "manual"
+   },
+   "SAMEA112262514": {
+    "action": "relative",
+    "at": "2026-12-15",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMEA112262509:0.212",
+    "via": "king:relative-second"
+   }
+  },
+  "code": "ansAlb",
+  "finished_at": "2026-12-15",
+  "key": "birds/anser-albifrons",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100851,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:relative-second|SAMEA112262514|relative": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "second"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_976913865.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Anser albifrons",
+  "started_at": "2026-12-15",
+  "status": "done",
+  "updated_at": "2026-12-15",
+  "value_maps": {}
+ }
+]
