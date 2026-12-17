@@ -1,0 +1,1162 @@
+[
+ {
+  "calls": {
+   "SAMN42898516": {
+    "action": "flag",
+    "at": "2026-12-11",
+    "reason": "qc:called_depth<5: called_depth=4.835 < 5",
+    "via": "qc:called_depth<5"
+   },
+   "SAMN42898521": {
+    "action": "flag",
+    "at": "2026-12-11",
+    "reason": "pca outlier",
+    "via": "manual"
+   },
+   "SAMN43268702": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN42898525 (higher read_depth); kinship ≥0.354 with SAMN42898525:0.427",
+    "via": "king:duplicate"
+   },
+   "SAMN53911172": {
+    "action": "flag",
+    "at": "2026-12-11",
+    "reason": "pca outlier",
+    "via": "manual"
+   },
+   "SAMN53911174": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN53911190 (higher read_depth); kinship ≥0.354 with SAMN53911190:0.423",
+    "via": "king:duplicate"
+   },
+   "SAMN53911193": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911194": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911195": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911196": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911197": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911198": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911199": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911200": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911201": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911202": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911203": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911204": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911205": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911206": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911207": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911208": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911209": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   },
+   "SAMN53911210": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "low depth, drives pca and admixture separation",
+    "via": "manual"
+   }
+  },
+  "code": "acaLat",
+  "finished_at": "2026-12-11",
+  "key": "fishes/acanthopagrus-latus",
+  "pca_basis": {
+   "excluded": [
+    "SAMN42898516",
+    "SAMN43268702",
+    "SAMN53911174",
+    "SAMN53911193",
+    "SAMN53911194",
+    "SAMN53911195",
+    "SAMN53911196",
+    "SAMN53911197",
+    "SAMN53911198",
+    "SAMN53911199",
+    "SAMN53911200",
+    "SAMN53911201",
+    "SAMN53911202",
+    "SAMN53911203",
+    "SAMN53911204",
+    "SAMN53911205",
+    "SAMN53911206",
+    "SAMN53911207",
+    "SAMN53911208",
+    "SAMN53911209",
+    "SAMN53911210"
+   ],
+   "kind": "recomputed",
+   "n_snps": 44445,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN43268702|duplicate": "accepted",
+   "king:duplicate|SAMN53911174|duplicate": "accepted",
+   "qc:called_depth<5|SAMN42898516|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911193|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911194|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911195|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911196|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911197|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911198|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911199|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911200|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911201|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911202|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911203|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911204|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911205|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911206|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911207|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911208|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911209|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911210|flag": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_904848185.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Acanthopagrus latus",
+  "started_at": "2026-12-11",
+  "status": "done",
+  "updated_at": "2026-12-11",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN42898516": {
+    "action": "flag",
+    "at": "2026-12-11",
+    "reason": "qc:called_depth<5: called_depth=4.835 < 5",
+    "via": "qc:called_depth<5"
+   },
+   "SAMN43268702": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN42898525 (higher read_depth); kinship ≥0.354 with SAMN42898525:0.427",
+    "via": "king:duplicate"
+   },
+   "SAMN53911174": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN53911190 (higher read_depth); kinship ≥0.354 with SAMN53911190:0.423",
+    "via": "king:duplicate"
+   },
+   "SAMN53911193": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911194": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911195": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911196": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911197": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911198": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911199": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911200": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911201": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911202": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911203": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911204": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911205": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911206": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911207": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911208": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911209": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   },
+   "SAMN53911210": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "high missingness and clustering on PCA",
+    "via": "manual"
+   }
+  },
+  "code": "acaLat",
+  "finished_at": "2026-12-12",
+  "key": "fishes/acanthopagrus-latus",
+  "pca_basis": {
+   "excluded": [
+    "SAMN43268702",
+    "SAMN53911174",
+    "SAMN53911193",
+    "SAMN53911194",
+    "SAMN53911195",
+    "SAMN53911196",
+    "SAMN53911197",
+    "SAMN53911198",
+    "SAMN53911199",
+    "SAMN53911200",
+    "SAMN53911201",
+    "SAMN53911202",
+    "SAMN53911203",
+    "SAMN53911204",
+    "SAMN53911205",
+    "SAMN53911206",
+    "SAMN53911207",
+    "SAMN53911208",
+    "SAMN53911209",
+    "SAMN53911210"
+   ],
+   "kind": "recomputed",
+   "n_snps": 44479,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN15589920": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN17188822": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898516": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898517": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898518": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898519": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898520": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898521": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN42898522": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898523": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898524": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN42898525": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268670": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268671": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268672": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268673": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268674": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268675": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268676": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268677": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268678": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268679": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268680": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268681": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268682": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268683": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268684": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268685": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268686": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268687": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268688": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268689": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268690": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268691": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268692": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268693": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268694": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268695": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268696": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268697": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268698": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268699": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268700": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268701": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268702": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268703": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268704": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268705": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268706": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268707": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268708": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268709": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268710": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268711": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268712": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268713": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268714": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268715": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268716": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268717": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268718": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43268719": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911131": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911132": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911133": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911134": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911135": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911136": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911137": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911138": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911139": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911140": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911141": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911142": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911143": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911144": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911145": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911146": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911147": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911148": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911149": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911150": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911151": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911152": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911153": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911154": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911155": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911156": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911157": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911158": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911159": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911160": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911161": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911162": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911163": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911164": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911165": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911166": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911167": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911168": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911169": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911170": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911171": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911172": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN53911173": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911174": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911175": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911176": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911177": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911178": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911179": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911180": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911181": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911182": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911183": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911184": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911185": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911186": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911187": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911188": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911189": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911190": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911191": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN53911192": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   }
+  },
+  "proposals": {
+   "king:duplicate|SAMN43268702|duplicate": "accepted",
+   "king:duplicate|SAMN53911174|duplicate": "accepted",
+   "qc:called_depth<5|SAMN42898516|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911193|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911194|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911195|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911196|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911197|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911198|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911199|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911200|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911201|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911202|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911203|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911204|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911205|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911206|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911207|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911208|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911209|flag": "accepted",
+   "qc:f_miss>0.2|SAMN53911210|flag": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_904848185.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Acanthopagrus latus",
+  "started_at": "2026-12-11",
+  "status": "done",
+  "updated_at": "2026-12-12",
+  "value_maps": {}
+ }
+]
