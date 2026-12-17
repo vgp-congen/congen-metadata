@@ -1,0 +1,91 @@
+{
+ "species": "fishes/astatotilapia-calliptera",
+ "code": "astCal",
+ "accession": "GCA_964374335.1",
+ "built": "2026-12-17",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_964374335.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 13643,
+    "md5": "2960b30c39b9809e5b7cffaa4eaed52f",
+    "sha256": "38c062069cfaf669c689725b1c478f96f1d65423b872abc299ac33b9497cc1f6",
+    "genomeark_etag": "2960b30c39b9809e5b7cffaa4eaed52f",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 7548,
+    "md5": "6f20d583fcbade05f10a16bd5e2169e5",
+    "sha256": "6f4190e26cae192321b064e2272191d679b375bdf9de9629c3cc45e26509e369",
+    "genomeark_etag": "6f20d583fcbade05f10a16bd5e2169e5",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 6193,
+    "md5": "0596c34c600449b5d43c4aade46c9cec",
+    "sha256": "d0f5dda0885df68a5b5ea07e588a6563fad55adc6eb3813f1d34f227697439a9",
+    "genomeark_etag": "0596c34c600449b5d43c4aade46c9cec",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 4529,
+    "md5": "ad97f7228724b353ffd458f426adf06f",
+    "sha256": "6ad44f96e910116fc3a92d80125df4bc8adda87578cf92aca0cb8171e851eb77",
+    "genomeark_etag": "ad97f7228724b353ffd458f426adf06f",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 230524,
+    "md5": "0177c36ba23a0f6392fe0dceef6f8231",
+    "sha256": "a60a983b748309a5f8cc43441ba0b772f39c3c9dfb8ac558ddddf6085be555b6",
+    "genomeark_etag": "0177c36ba23a0f6392fe0dceef6f8231",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 1998,
+    "md5": "6daf37e65c46fdf864b1cc274feeca4d",
+    "sha256": "f2f2a1298a1751b70e68f48ecde1818cb3af048c0583b4f5fd3aecc07429d2cf",
+    "genomeark_etag": "6daf37e65c46fdf864b1cc274feeca4d",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 3632,
+    "md5": "82c406e851d5e6573bba42c96e3621d1",
+    "sha256": "6fc99f03cb588c9d53ad25b3454794456a99ef35e36a619ff6d2289f60656224",
+    "genomeark_etag": "82c406e851d5e6573bba42c96e3621d1",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "ec822f48ec7afa49defba47d33e67f2bbfa1e810",
+  "dataset_json_harvested_at": "2026-09-10T20:33:59Z"
+ },
+ "congen_qc_review": {
+  "commit": "31232442daa7b83ad3ff27e9c7314a7fa2573980",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-14",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-14",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}
