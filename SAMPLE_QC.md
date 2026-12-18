@@ -155,6 +155,10 @@ samples within one. The evidence file gives the evidence and its source for ever
 
 `(possible)` after a value means the evidence points that way but does not state it.
 
+In a species README, **wild** counts `wild` and `wild (possible)` among the samples that pass: the samples the
+evidence says are wild, or probably wild. A `(possible)` non-wild type, such as `hatchery/farmed stock (possible)`,
+does not count as wild.
+
 ## Location
 
 **`latitude` and `longitude`** are decimal degrees taken only from the sample's own BioSample record. They come from
