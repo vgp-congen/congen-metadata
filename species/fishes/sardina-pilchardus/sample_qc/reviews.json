@@ -1,0 +1,778 @@
+[
+ {
+  "calls": {
+   "SAMEA4809152": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "single de novo genome assembly, not population level data",
+    "via": "manual"
+   },
+   "SAMN09664902": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "single individual per bioproject for genome assembly",
+    "via": "manual"
+   },
+   "SAMN29996646": {
+    "action": "fail",
+    "at": "2026-12-13",
+    "reason": "high missingness (> 50%)",
+    "via": "manual"
+   },
+   "SAMN46401022": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401024:0.364, SAMN46401025:0.363, SAMN46401026:0.364, SAMN46401027:0.364, SAMN46401028:0.364, SAMN46401029:0.361, SAMN46401030:0.363, SAMN46401031:0.357, SAMN46401032:0.359, SAMN46401033:0.357, SAMN46401034:0.357, SAMN46401035:0.359, SAMN46401036:0.358, SAMN46401037:0.354, SAMN46401038:0.359, SAMN46401039:0.357, SAMN46401040:0.357, SAMN46401043:0.358, SAMN46401044:0.357, SAMN46401045:0.357, SAMN46401048:0.355",
+    "via": "king:duplicate"
+   },
+   "SAMN46401023": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 24, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.365, SAMN46401024:0.364, SAMN46401025:0.362, SAMN46401026:0.366, SAMN46401027:0.364, SAMN46401028:0.364, SAMN46401029:0.362, SAMN46401030:0.365, SAMN46401031:0.358, SAMN46401032:0.360, SAMN46401033:0.359, SAMN46401034:0.357, SAMN46401035:0.359, SAMN46401036:0.359, SAMN46401037:0.357, SAMN46401038:0.360, SAMN46401039:0.356, SAMN46401040:0.359, SAMN46401043:0.359, SAMN46401044:0.359, SAMN46401045:0.358, SAMN46401048:0.357",
+    "via": "king:duplicate"
+   },
+   "SAMN46401024": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.364, SAMN46401025:0.363, SAMN46401026:0.365, SAMN46401027:0.362, SAMN46401028:0.363, SAMN46401029:0.362, SAMN46401030:0.363, SAMN46401031:0.357, SAMN46401032:0.361, SAMN46401033:0.359, SAMN46401034:0.359, SAMN46401035:0.360, SAMN46401036:0.361, SAMN46401037:0.357, SAMN46401038:0.361, SAMN46401039:0.356, SAMN46401040:0.359, SAMN46401043:0.360, SAMN46401044:0.360, SAMN46401045:0.359, SAMN46401048:0.359",
+    "via": "king:duplicate"
+   },
+   "SAMN46401025": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.363, SAMN46401024:0.363, SAMN46401026:0.364, SAMN46401027:0.361, SAMN46401028:0.365, SAMN46401029:0.360, SAMN46401030:0.362, SAMN46401031:0.355, SAMN46401032:0.361, SAMN46401033:0.358, SAMN46401034:0.358, SAMN46401035:0.360, SAMN46401036:0.361, SAMN46401037:0.358, SAMN46401038:0.362, SAMN46401039:0.357, SAMN46401040:0.359, SAMN46401043:0.359, SAMN46401044:0.360, SAMN46401045:0.357, SAMN46401046:0.354, SAMN46401048:0.357",
+    "via": "king:duplicate"
+   },
+   "SAMN46401026": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.364, SAMN46401024:0.365, SAMN46401025:0.364, SAMN46401027:0.363, SAMN46401028:0.366, SAMN46401029:0.363, SAMN46401030:0.364, SAMN46401031:0.358, SAMN46401032:0.362, SAMN46401033:0.361, SAMN46401034:0.360, SAMN46401035:0.361, SAMN46401036:0.361, SAMN46401037:0.359, SAMN46401038:0.363, SAMN46401039:0.359, SAMN46401040:0.361, SAMN46401043:0.361, SAMN46401044:0.360, SAMN46401045:0.359, SAMN46401046:0.355, SAMN46401048:0.359",
+    "via": "king:duplicate"
+   },
+   "SAMN46401027": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.364, SAMN46401024:0.362, SAMN46401025:0.361, SAMN46401026:0.363, SAMN46401028:0.363, SAMN46401029:0.361, SAMN46401030:0.360, SAMN46401031:0.354, SAMN46401032:0.360, SAMN46401033:0.357, SAMN46401034:0.357, SAMN46401035:0.357, SAMN46401036:0.358, SAMN46401037:0.355, SAMN46401038:0.359, SAMN46401039:0.355, SAMN46401040:0.358, SAMN46401043:0.357, SAMN46401044:0.359, SAMN46401045:0.358, SAMN46401048:0.355",
+    "via": "king:duplicate"
+   },
+   "SAMN46401028": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.364, SAMN46401024:0.363, SAMN46401025:0.365, SAMN46401026:0.366, SAMN46401027:0.363, SAMN46401029:0.364, SAMN46401030:0.363, SAMN46401031:0.357, SAMN46401032:0.362, SAMN46401033:0.361, SAMN46401034:0.359, SAMN46401035:0.361, SAMN46401036:0.361, SAMN46401037:0.360, SAMN46401038:0.361, SAMN46401039:0.359, SAMN46401040:0.360, SAMN46401043:0.361, SAMN46401044:0.361, SAMN46401045:0.361, SAMN46401046:0.356, SAMN46401048:0.360",
+    "via": "king:duplicate"
+   },
+   "SAMN46401029": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.361, SAMN46401024:0.362, SAMN46401025:0.360, SAMN46401026:0.363, SAMN46401027:0.361, SAMN46401028:0.364, SAMN46401030:0.360, SAMN46401031:0.355, SAMN46401032:0.363, SAMN46401033:0.363, SAMN46401034:0.359, SAMN46401035:0.360, SAMN46401036:0.361, SAMN46401037:0.358, SAMN46401038:0.363, SAMN46401039:0.359, SAMN46401040:0.361, SAMN46401043:0.360, SAMN46401044:0.362, SAMN46401045:0.361, SAMN46401046:0.358, SAMN46401048:0.359",
+    "via": "king:duplicate"
+   },
+   "SAMN46401030": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.363, SAMN46401024:0.363, SAMN46401025:0.362, SAMN46401026:0.364, SAMN46401027:0.360, SAMN46401028:0.363, SAMN46401029:0.360, SAMN46401031:0.356, SAMN46401032:0.360, SAMN46401033:0.359, SAMN46401034:0.360, SAMN46401035:0.358, SAMN46401036:0.360, SAMN46401037:0.358, SAMN46401038:0.361, SAMN46401039:0.356, SAMN46401040:0.360, SAMN46401043:0.362, SAMN46401044:0.361, SAMN46401045:0.358, SAMN46401048:0.358",
+    "via": "king:duplicate"
+   },
+   "SAMN46401031": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.357, SAMN46401024:0.357, SAMN46401025:0.355, SAMN46401026:0.358, SAMN46401027:0.354, SAMN46401028:0.357, SAMN46401029:0.355, SAMN46401030:0.356, SAMN46401038:0.354",
+    "via": "king:duplicate"
+   },
+   "SAMN46401032": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.359, SAMN46401024:0.361, SAMN46401025:0.361, SAMN46401026:0.362, SAMN46401027:0.360, SAMN46401028:0.362, SAMN46401029:0.363, SAMN46401030:0.360, SAMN46401033:0.363, SAMN46401034:0.361, SAMN46401035:0.362, SAMN46401036:0.363, SAMN46401037:0.360, SAMN46401038:0.362, SAMN46401039:0.360, SAMN46401040:0.361, SAMN46401043:0.362, SAMN46401044:0.364, SAMN46401045:0.361, SAMN46401046:0.359, SAMN46401048:0.359",
+    "via": "king:duplicate"
+   },
+   "SAMN46401033": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.357, SAMN46401024:0.359, SAMN46401025:0.358, SAMN46401026:0.361, SAMN46401027:0.357, SAMN46401028:0.361, SAMN46401029:0.363, SAMN46401030:0.359, SAMN46401032:0.363, SAMN46401034:0.358, SAMN46401035:0.361, SAMN46401036:0.360, SAMN46401037:0.360, SAMN46401038:0.361, SAMN46401039:0.357, SAMN46401040:0.361, SAMN46401043:0.361, SAMN46401044:0.361, SAMN46401045:0.360, SAMN46401046:0.358, SAMN46401048:0.358",
+    "via": "king:duplicate"
+   },
+   "SAMN46401035": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.359, SAMN46401024:0.360, SAMN46401025:0.360, SAMN46401026:0.361, SAMN46401027:0.357, SAMN46401028:0.361, SAMN46401029:0.360, SAMN46401030:0.358, SAMN46401032:0.362, SAMN46401033:0.361, SAMN46401034:0.360, SAMN46401036:0.363, SAMN46401037:0.360, SAMN46401038:0.364, SAMN46401039:0.362, SAMN46401040:0.364, SAMN46401043:0.361, SAMN46401044:0.361, SAMN46401045:0.361, SAMN46401046:0.358, SAMN46401048:0.358",
+    "via": "king:duplicate"
+   },
+   "SAMN46401036": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.358, SAMN46401024:0.361, SAMN46401025:0.361, SAMN46401026:0.361, SAMN46401027:0.358, SAMN46401028:0.361, SAMN46401029:0.361, SAMN46401030:0.360, SAMN46401032:0.363, SAMN46401033:0.360, SAMN46401034:0.360, SAMN46401035:0.363, SAMN46401037:0.359, SAMN46401038:0.366, SAMN46401039:0.361, SAMN46401040:0.363, SAMN46401043:0.363, SAMN46401044:0.363, SAMN46401045:0.362, SAMN46401046:0.356, SAMN46401048:0.361",
+    "via": "king:duplicate"
+   },
+   "SAMN46401037": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.354, SAMN46401024:0.357, SAMN46401025:0.358, SAMN46401026:0.359, SAMN46401027:0.355, SAMN46401028:0.360, SAMN46401029:0.358, SAMN46401030:0.358, SAMN46401032:0.360, SAMN46401033:0.360, SAMN46401034:0.358, SAMN46401035:0.360, SAMN46401036:0.359, SAMN46401038:0.362, SAMN46401039:0.359, SAMN46401040:0.363, SAMN46401043:0.359, SAMN46401044:0.362, SAMN46401045:0.361, SAMN46401046:0.356, SAMN46401048:0.359",
+    "via": "king:duplicate"
+   },
+   "SAMN46401038": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.359, SAMN46401024:0.361, SAMN46401025:0.362, SAMN46401026:0.363, SAMN46401027:0.359, SAMN46401028:0.361, SAMN46401029:0.363, SAMN46401030:0.361, SAMN46401031:0.354, SAMN46401032:0.362, SAMN46401033:0.361, SAMN46401034:0.362, SAMN46401035:0.364, SAMN46401036:0.366, SAMN46401037:0.362, SAMN46401039:0.361, SAMN46401040:0.366, SAMN46401043:0.366, SAMN46401044:0.364, SAMN46401045:0.364, SAMN46401046:0.358, SAMN46401048:0.364",
+    "via": "king:duplicate"
+   },
+   "SAMN46401039": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.357, SAMN46401024:0.356, SAMN46401025:0.357, SAMN46401026:0.359, SAMN46401027:0.355, SAMN46401028:0.359, SAMN46401029:0.359, SAMN46401030:0.356, SAMN46401032:0.360, SAMN46401033:0.357, SAMN46401034:0.360, SAMN46401035:0.362, SAMN46401036:0.361, SAMN46401037:0.359, SAMN46401038:0.361, SAMN46401040:0.363, SAMN46401043:0.361, SAMN46401044:0.361, SAMN46401045:0.358, SAMN46401046:0.354, SAMN46401048:0.361",
+    "via": "king:duplicate"
+   },
+   "SAMN46401040": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.357, SAMN46401024:0.359, SAMN46401025:0.359, SAMN46401026:0.361, SAMN46401027:0.358, SAMN46401028:0.360, SAMN46401029:0.361, SAMN46401030:0.360, SAMN46401032:0.361, SAMN46401033:0.361, SAMN46401034:0.360, SAMN46401035:0.364, SAMN46401036:0.363, SAMN46401037:0.363, SAMN46401038:0.366, SAMN46401039:0.363, SAMN46401043:0.362, SAMN46401044:0.364, SAMN46401045:0.362, SAMN46401046:0.356, SAMN46401048:0.362",
+    "via": "king:duplicate"
+   },
+   "SAMN46401041": {
+    "action": "relative",
+    "at": "2026-12-13",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN46401034:0.319, SAMN46401042:0.353, SAMN46401047:0.294, SAMN46401051:0.337",
+    "via": "king:relative-second"
+   },
+   "SAMN46401042": {
+    "action": "relative",
+    "at": "2026-12-13",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN46401034:0.328, SAMN46401047:0.304, SAMN46401051:0.340",
+    "via": "king:relative-second"
+   },
+   "SAMN46401043": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.358, SAMN46401024:0.360, SAMN46401025:0.359, SAMN46401026:0.361, SAMN46401027:0.357, SAMN46401028:0.361, SAMN46401029:0.360, SAMN46401030:0.362, SAMN46401032:0.362, SAMN46401033:0.361, SAMN46401034:0.361, SAMN46401035:0.361, SAMN46401036:0.363, SAMN46401037:0.359, SAMN46401038:0.366, SAMN46401039:0.361, SAMN46401040:0.362, SAMN46401044:0.363, SAMN46401045:0.360, SAMN46401046:0.356, SAMN46401048:0.362",
+    "via": "king:duplicate"
+   },
+   "SAMN46401044": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.357, SAMN46401024:0.360, SAMN46401025:0.360, SAMN46401026:0.360, SAMN46401027:0.359, SAMN46401028:0.361, SAMN46401029:0.362, SAMN46401030:0.361, SAMN46401032:0.364, SAMN46401033:0.361, SAMN46401034:0.359, SAMN46401035:0.361, SAMN46401036:0.363, SAMN46401037:0.362, SAMN46401038:0.364, SAMN46401039:0.361, SAMN46401040:0.364, SAMN46401043:0.363, SAMN46401045:0.362, SAMN46401046:0.359, SAMN46401048:0.363",
+    "via": "king:duplicate"
+   },
+   "SAMN46401045": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.357, SAMN46401024:0.359, SAMN46401025:0.357, SAMN46401026:0.359, SAMN46401027:0.358, SAMN46401028:0.361, SAMN46401029:0.361, SAMN46401030:0.358, SAMN46401032:0.361, SAMN46401033:0.360, SAMN46401034:0.360, SAMN46401035:0.361, SAMN46401036:0.362, SAMN46401037:0.361, SAMN46401038:0.364, SAMN46401039:0.358, SAMN46401040:0.362, SAMN46401043:0.360, SAMN46401044:0.362, SAMN46401046:0.359, SAMN46401048:0.360",
+    "via": "king:duplicate"
+   },
+   "SAMN46401046": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401025:0.354, SAMN46401026:0.355, SAMN46401028:0.356, SAMN46401029:0.358, SAMN46401032:0.359, SAMN46401033:0.358, SAMN46401035:0.358, SAMN46401036:0.356, SAMN46401037:0.356, SAMN46401038:0.358, SAMN46401039:0.354, SAMN46401040:0.356, SAMN46401043:0.356, SAMN46401044:0.359, SAMN46401045:0.359, SAMN46401048:0.357",
+    "via": "king:duplicate"
+   },
+   "SAMN46401047": {
+    "action": "relative",
+    "at": "2026-12-13",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN46401034:0.343, SAMN46401051:0.317",
+    "via": "king:relative-second"
+   },
+   "SAMN46401048": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 23, keeps SAMN46401034 (higher read_depth); kinship ≥0.354 with SAMN46401022:0.355, SAMN46401024:0.359, SAMN46401025:0.357, SAMN46401026:0.359, SAMN46401027:0.355, SAMN46401028:0.360, SAMN46401029:0.359, SAMN46401030:0.358, SAMN46401032:0.359, SAMN46401033:0.358, SAMN46401034:0.358, SAMN46401035:0.358, SAMN46401036:0.361, SAMN46401037:0.359, SAMN46401038:0.364, SAMN46401039:0.361, SAMN46401040:0.362, SAMN46401043:0.362, SAMN46401044:0.363, SAMN46401045:0.360, SAMN46401046:0.357",
+    "via": "king:duplicate"
+   },
+   "SAMN46401049": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 6, keeps SAMN46401051 (higher read_depth); kinship ≥0.354 with SAMN46401050:0.357, SAMN46401051:0.356, SAMN46401052:0.357",
+    "via": "king:duplicate"
+   },
+   "SAMN46401050": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 6, keeps SAMN46401051 (higher read_depth); kinship ≥0.354 with SAMN46401049:0.357, SAMN46401051:0.357",
+    "via": "king:duplicate"
+   },
+   "SAMN46401051": {
+    "action": "relative",
+    "at": "2026-12-13",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN46401034:0.342",
+    "via": "king:relative-second"
+   },
+   "SAMN46401052": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 6, keeps SAMN46401051 (higher read_depth); kinship ≥0.354 with SAMN46401049:0.357, SAMN46401053:0.354",
+    "via": "king:duplicate"
+   },
+   "SAMN46401053": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 6, keeps SAMN46401051 (higher read_depth); kinship ≥0.354 with SAMN46401052:0.354, SAMN46401054:0.360",
+    "via": "king:duplicate"
+   },
+   "SAMN46401054": {
+    "action": "duplicate",
+    "at": "2026-12-13",
+    "reason": "king:duplicate: cluster of 6, keeps SAMN46401051 (higher read_depth); kinship ≥0.354 with SAMN46401053:0.360",
+    "via": "king:duplicate"
+   },
+   "SAMN46401055": {
+    "action": "relative",
+    "at": "2026-12-13",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN46401034:0.318, SAMN46401041:0.324, SAMN46401042:0.322, SAMN46401047:0.292, SAMN46401051:0.338",
+    "via": "king:relative-second"
+   }
+  },
+  "code": "sarPil",
+  "finished_at": "2026-12-14",
+  "key": "fishes/sardina-pilchardus",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100375,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN46401022|duplicate": "accepted",
+   "king:duplicate|SAMN46401023|duplicate": "accepted",
+   "king:duplicate|SAMN46401024|duplicate": "accepted",
+   "king:duplicate|SAMN46401025|duplicate": "accepted",
+   "king:duplicate|SAMN46401026|duplicate": "accepted",
+   "king:duplicate|SAMN46401027|duplicate": "accepted",
+   "king:duplicate|SAMN46401028|duplicate": "accepted",
+   "king:duplicate|SAMN46401029|duplicate": "accepted",
+   "king:duplicate|SAMN46401030|duplicate": "accepted",
+   "king:duplicate|SAMN46401031|duplicate": "accepted",
+   "king:duplicate|SAMN46401032|duplicate": "accepted",
+   "king:duplicate|SAMN46401033|duplicate": "accepted",
+   "king:duplicate|SAMN46401035|duplicate": "accepted",
+   "king:duplicate|SAMN46401036|duplicate": "accepted",
+   "king:duplicate|SAMN46401037|duplicate": "accepted",
+   "king:duplicate|SAMN46401038|duplicate": "accepted",
+   "king:duplicate|SAMN46401039|duplicate": "accepted",
+   "king:duplicate|SAMN46401040|duplicate": "accepted",
+   "king:duplicate|SAMN46401043|duplicate": "accepted",
+   "king:duplicate|SAMN46401044|duplicate": "accepted",
+   "king:duplicate|SAMN46401045|duplicate": "accepted",
+   "king:duplicate|SAMN46401046|duplicate": "accepted",
+   "king:duplicate|SAMN46401048|duplicate": "accepted",
+   "king:duplicate|SAMN46401049|duplicate": "accepted",
+   "king:duplicate|SAMN46401050|duplicate": "accepted",
+   "king:duplicate|SAMN46401052|duplicate": "accepted",
+   "king:duplicate|SAMN46401053|duplicate": "accepted",
+   "king:duplicate|SAMN46401054|duplicate": "accepted",
+   "king:relative-second|SAMN46401041|relative": "accepted",
+   "king:relative-second|SAMN46401042|relative": "accepted",
+   "king:relative-second|SAMN46401047|relative": "accepted",
+   "king:relative-second|SAMN46401051|relative": "accepted",
+   "king:relative-second|SAMN46401055|relative": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "second"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_963854185.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Sardina pilchardus",
+  "started_at": "2026-12-03",
+  "status": "done",
+  "updated_at": "2026-12-14",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA4809152": {
+    "action": "flag",
+    "at": "2026-12-09",
+    "reason": "qc:f_miss>0.2: f_miss=0.216 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN29996646": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN46401022": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401023": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401024": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401025": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401026": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401027": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401028": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401029": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401030": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401031": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401032": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401033": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401034": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401035": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401036": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401037": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401038": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401039": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401040": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401041": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401042": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401043": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401044": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401045": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401046": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401047": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401048": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401049": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401050": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401051": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401052": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401053": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "Pooled seq",
+    "via": "manual"
+   },
+   "SAMN46401055": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN46401054:0.349",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "sarPil",
+  "finished_at": "2026-12-09",
+  "key": "fishes/sardina-pilchardus",
+  "pca_basis": {
+   "excluded": [
+    "SAMN46401022",
+    "SAMN46401023",
+    "SAMN46401024",
+    "SAMN46401025",
+    "SAMN46401026",
+    "SAMN46401027",
+    "SAMN46401028",
+    "SAMN46401029",
+    "SAMN46401030",
+    "SAMN46401031",
+    "SAMN46401032",
+    "SAMN46401033",
+    "SAMN46401034",
+    "SAMN46401035",
+    "SAMN46401036",
+    "SAMN46401037",
+    "SAMN46401038",
+    "SAMN46401039",
+    "SAMN46401040",
+    "SAMN46401041",
+    "SAMN46401042",
+    "SAMN46401043",
+    "SAMN46401044",
+    "SAMN46401045",
+    "SAMN46401046",
+    "SAMN46401047",
+    "SAMN46401048",
+    "SAMN46401049",
+    "SAMN46401050",
+    "SAMN46401051",
+    "SAMN46401052",
+    "SAMN46401053"
+   ],
+   "kind": "recomputed",
+   "n_snps": 66651,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMEA4809152": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "S. Portugal"
+   },
+   "SAMN09664902": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "N. Portugal"
+   },
+   "SAMN17179014": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   },
+   "SAMN17179031": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   },
+   "SAMN17179034": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   },
+   "SAMN17179037": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   },
+   "SAMN17179057": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   },
+   "SAMN17179062": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   },
+   "SAMN46401054": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   },
+   "SAMN46401055": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Greece"
+   }
+  },
+  "proposals": {
+   "king:duplicate|SAMN46401022|duplicate": "accepted",
+   "king:relative-first|SAMN46401055|relative": "accepted",
+   "qc:called_depth<5|SAMN29996646|flag": "rejected",
+   "qc:f_miss>0.2|SAMEA4809152|flag": "accepted",
+   "qc:f_miss>0.2|SAMN29996646|flag": "rejected",
+   "qc:f_miss>0.5|SAMN29996646|fail": "accepted",
+   "qc:het_f<-0.1|SAMN46401022|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401023|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401024|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401025|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401026|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401027|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401028|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401029|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401030|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401031|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401032|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401033|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401034|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401035|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401036|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401037|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401038|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401039|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401040|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401041|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401042|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401043|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401044|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401045|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401046|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401047|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401048|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401049|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401050|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401051|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401052|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401053|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401054|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46401055|flag": "rejected",
+   "qc:mapped<50|SAMN29996646|fail": "accepted",
+   "qc:mapped<80|SAMN29996646|flag": "rejected",
+   "qc:read_depth<5|SAMN29996646|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_963854185.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Sardina pilchardus",
+  "started_at": "2026-12-09",
+  "status": "done",
+  "updated_at": "2026-12-09",
+  "value_maps": {}
+ }
+]
