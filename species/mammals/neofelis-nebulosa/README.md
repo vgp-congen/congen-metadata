@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 31 *Neofelis nebulosa* samples ([NCBI taxon 61452](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=61452)), produced by snpArcher against `GCA_028018385.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_028018385.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Wild** · only 2 of 23 passing samples are wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 31 *Neofelis nebulosa* samples ([NCBI taxon
 | Reference assembly | [`GCA_028018385.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028018385.1/) — mNeoNeb1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 31, all from SRA runs |
+| Pass sample QC | **23** of 31 · 8 fail: non-WGS 1, QC problem 2, duplicate 5 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 2 wild · 5 captive breeding · 2 captive, origin unknown · 14 unknown |
+| Location, passing | 3 with coordinates · 5 with a place name only · 15 with none |
 | Variant sites | 15,594,164 |
 
 <details>
@@ -38,28 +41,34 @@ Population-genomic variant calls for 31 *Neofelis nebulosa* samples ([NCBI taxon
 
 ## Sample QC
 
-All 31 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 23 of 31 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 22.3×** (IQR 19.6–25.5), over mapped reads.
+**Mean depth 22.3×** (IQR 20.5–26.5), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 1 | ██ |
-| 5–10× | 0 |  |
-| 10–15× | 1 | ██ |
-| 15–20× | 7 | █████████████ |
-| 20–30× | 16 | ██████████████████████████████ |
-| 30–40× | 4 | ████████ |
+| 15–20× | 5 | ████████████ |
+| 20–30× | 13 | ██████████████████████████████ |
+| 30–40× | 4 | █████████ |
 | 40–60× | 1 | ██ |
-| 60–100× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 22.3× | 4.0× `SAMN14352199` – 69.3× `SAMN32324429` |
-| Reads mapped | 99.9% | 99.3% `SAMN12307471` – 100.0% `SAMN38116531` |
-| Properly paired | 98.8% | 51.1% `SAMN32324429` – 99.7% `SAMN14352199` |
-| Missingness F_MISS | 0.049 | 0.034 `SAMN32324411` – 0.204 `SAMN12307471` |
-| Inbreeding coefficient F | 0.105 | -0.902 `SAMN32324429` – 0.524 `SAMN14352199` |
+| Mean depth | 22.3× | 17.2× `SAMN46900642` – 51.9× `SAMN32324426` |
+| Reads mapped | 99.9% | 99.5% `SAMN32324422` – 100.0% `SAMN38116531` |
+| Properly paired | 98.8% | 97.7% `SAMN32324420` – 99.3% `SAMN32324426` |
+| Missingness F_MISS | 0.047 | 0.034 `SAMN32324411` – 0.059 `SAMN38116526` |
+| Inbreeding coefficient F | 0.125 | -0.096 `SAMN40727540` – 0.261 `SAMN32324414` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 253 pairs, 239 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 6 | ██████████████████████████████ |  |
+| 0.088–0.133 | 2 | ██████████ | second degree from here |
+| 0.133–0.177 | 3 | ███████████████ |  |
+| 0.177–0.221 | 2 | ██████████ | first degree from here |
+| 0.221–0.265 | 1 | █████ |  |
 
 ## References
 
@@ -83,6 +92,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (23 of 31):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/neofelis-nebulosa/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 5.2 GiB file
+bcftools view -S pass.txt -Oz -o neofelis-nebulosa.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/vcfs/filtered.vcf.gz
+
+# their alignments, 578.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

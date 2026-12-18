@@ -8,8 +8,6 @@ Population-genomic variant calls for 13 *Mustela erminea* samples ([NCBI taxon 3
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 13 *Mustela erminea* samples ([NCBI taxon 3
 | Reference assembly | [`GCA_009829155.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009829155.1/) — mMusErm1.Pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 13 across 14 sheet rows, all from SRA runs |
+| Pass sample QC | **12** of 13 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 12 wild |
+| Location, passing | 9 with coordinates · 3 with a place name only |
 | Variant sites | 58,586,370 |
 
 <details>
@@ -38,27 +39,29 @@ Population-genomic variant calls for 13 *Mustela erminea* samples ([NCBI taxon 3
 
 ## Sample QC
 
-All 13 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 12 of 13 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 16.6×** (IQR 15.0–27.4), over mapped reads.
+**Mean depth 16.5×** (IQR 14.5–27.8), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 1 | ████████ |
 | 10–15× | 3 | ██████████████████████ |
 | 15–20× | 4 | ██████████████████████████████ |
-| 20–30× | 3 | ██████████████████████ |
+| 20–30× | 2 | ███████████████ |
 | 30–40× | 1 | ████████ |
 | 40–60× | 0 |  |
 | 60–100× | 1 | ████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 16.6× | 8.9× `SAMN08874295` – 62.4× `SAMN08874294` |
-| Reads mapped | 99.6% | 99.3% `SAMN12611999` – 99.7% `SAMN43185091` |
-| Properly paired | 96.5% | 91.3% `SAMN12611999` – 97.4% `SAMN43185092` |
-| Missingness F_MISS | 0.027 | 0.007 `SAMN43185091` – 0.230 `SAMN12611999` |
-| Inbreeding coefficient F | 0.345 | 0.111 `SAMN08874298` – 0.646 `SAMN08874295` |
+| Mean depth | 16.5× | 8.9× `SAMN08874295` – 62.4× `SAMN08874294` |
+| Reads mapped | 99.6% | 99.5% `SAMN08874294` – 99.7% `SAMN43185091` |
+| Properly paired | 96.5% | 95.0% `SAMN08874301` – 97.4% `SAMN43185092` |
+| Missingness F_MISS | 0.026 | 0.007 `SAMN43185091` – 0.060 `SAMN08874300` |
+| Inbreeding coefficient F | 0.317 | 0.111 `SAMN08874298` – 0.646 `SAMN08874295` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 66 pairs, 66 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -78,6 +81,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (12 of 13):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/mustela-erminea/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 7.1 GiB file
+bcftools view -S pass.txt -Oz -o mustela-erminea.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/vcfs/raw.vcf.gz
+
+# their alignments, 483.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 65 *Muntiacus reevesi* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 65 *Muntiacus reevesi* samples ([NCBI taxon
 | Reference assembly | [`GCA_963930625.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963930625.2/) — mMunRee1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 65 across 71 sheet rows, all from SRA runs |
+| Pass sample QC | **63** of 65 · 2 fail: non-WGS 1, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 62 wild · 1 captive, origin unknown |
+| Location, passing | 62 with coordinates · 1 with none |
 | Variant sites | 103,751,405 |
 
 <details>
@@ -37,23 +38,28 @@ Population-genomic variant calls for 65 *Muntiacus reevesi* samples ([NCBI taxon
 
 ## Sample QC
 
-All 65 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 63 of 65 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 13.8×** (IQR 13.1–14.8), over mapped reads.
+**Mean depth 13.8×** (IQR 13.1–14.7), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 10–15× | 53 | ██████████████████████████████ |
 | 15–20× | 10 | ██████ |
-| 20–30× | 2 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 13.8× | 10.5× `SAMN08714475` – 29.4× `SAMN11611988` |
+| Mean depth | 13.8× | 10.5× `SAMN08714475` – 17.5× `SAMN38047311` |
 | Reads mapped | 99.7% | 91.0% `SAMN38047266` – 99.9% `SAMN38047260` |
-| Properly paired | 97.8% | 45.0% `SAMN15339013` – 98.6% `SAMN38047251` |
-| Missingness F_MISS | 0.038 | 0.034 `SAMN38047296` – 0.205 `SAMN11611988` |
-| Inbreeding coefficient F | 0.107 | 0.030 `SAMN38047262` – 0.649 `SAMN08714475` |
+| Properly paired | 97.8% | 83.3% `SAMN38047306` – 98.6% `SAMN38047251` |
+| Missingness F_MISS | 0.038 | 0.034 `SAMN38047296` – 0.118 `SAMN08714475` |
+| Inbreeding coefficient F | 0.105 | 0.030 `SAMN38047262` – 0.649 `SAMN08714475` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,953 pairs, 1,952 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 1 | ██████████████████████████████ |  |
 
 ## References
 
@@ -75,6 +81,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963930625.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (63 of 65):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/muntiacus-reevesi/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 52.5 GiB file
+bcftools view -S pass.txt -Oz -o muntiacus-reevesi.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963930625.2/vcfs/filtered.vcf.gz
+
+# their alignments, 1012.2 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963930625.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963930625.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

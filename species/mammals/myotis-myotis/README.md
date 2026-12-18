@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 51298](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=51298)), produced by snpArcher against `GCA_014108235.2` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_014108235.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 9 of 11 samples pass (non-WGS 1, QC problem 1). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 512
 | Reference assembly | [`GCA_014108235.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014108235.2/) — mMyoMyo1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 11, all from SRA runs |
+| Pass sample QC | **9** of 11 · 2 fail: non-WGS 1, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 9 wild |
+| Location, passing | 1 with coordinates · 8 with a place name only |
 | Variant sites | 47,765,561 |
 
 <details>
@@ -37,27 +40,27 @@ Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 512
 
 ## Sample QC
 
-All 11 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 9 of 11 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 13.3×** (IQR 12.7–16.5), over mapped reads.
+**Mean depth 14.3×** (IQR 12.8–16.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 1 | █████ |
-| 5–10× | 0 |  |
-| 10–15× | 6 | ██████████████████████████████ |
-| 15–20× | 2 | ██████████ |
+| 10–15× | 5 | ██████████████████████████████ |
+| 15–20× | 2 | ████████████ |
 | 20–30× | 0 |  |
 | 30–40× | 0 |  |
-| 40–60× | 2 | ██████████ |
+| 40–60× | 2 | ████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 13.3× | 3.7× `SAMN37977960` – 41.6× `SAMN38777300` |
-| Reads mapped | 99.3% | 74.7% `SAMN37977960` – 99.7% `SAMN07678038` |
-| Properly paired | 95.8% | 70.8% `SAMN37977960` – 98.1% `SAMN07678038` |
-| Missingness F_MISS | 0.028 | 0.009 `SAMN07678038` – 0.522 `SAMN37977960` |
-| Inbreeding coefficient F | 0.297 | -0.028 `SAMN37977959` – 0.336 `SAMN14734277` |
+| Mean depth | 14.3× | 12.4× `SAMN38777305` – 41.6× `SAMN38777300` |
+| Reads mapped | 99.4% | 99.0% `SAMN38777304` – 99.7% `SAMN07678038` |
+| Properly paired | 95.9% | 86.7% `SAMN37977959` – 98.1% `SAMN07678038` |
+| Missingness F_MISS | 0.027 | 0.009 `SAMN07678038` – 0.078 `SAMN37977959` |
+| Inbreeding coefficient F | 0.297 | -0.028 `SAMN37977959` – 0.325 `SAMN07678038` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 36 pairs, 36 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -79,6 +82,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (9 of 11):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/myotis-myotis/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 4.5 GiB file
+bcftools view -S pass.txt -Oz -o myotis-myotis.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz
+
+# their alignments, 178.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

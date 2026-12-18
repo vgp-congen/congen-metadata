@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 17 *Ovis canadensis* samples ([NCBI taxon 37174](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37174)), produced by snpArcher against `GCA_042477335.2` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_042477335.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Wild** · only 6 of 11 passing samples are wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 17 *Ovis canadensis* samples ([NCBI taxon 3
 | Reference assembly | [`GCA_042477335.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_042477335.2/) — ARS-UI_OviCan_v2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 17 across 24 sheet rows, all from SRA runs |
+| Pass sample QC | **11** of 17 · 6 fail: pool-seq 6 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 6 wild · 1 lab strain/research colony · 4 unknown |
+| Location, passing | 6 with coordinates · 5 with none |
 | Variant sites | 15,114,857 |
 
 <details>
@@ -38,24 +41,31 @@ Population-genomic variant calls for 17 *Ovis canadensis* samples ([NCBI taxon 3
 
 ## Sample QC
 
-All 17 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 11 of 17 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 17.1×** (IQR 10.7–19.1), over mapped reads.
+**Mean depth 17.7×** (IQR 13.9–19.1), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 2 | █████████ |
-| 10–15× | 6 | ██████████████████████████ |
+| 10–15× | 3 | █████████████ |
 | 15–20× | 7 | ██████████████████████████████ |
-| 20–30× | 2 | █████████ |
+| 20–30× | 1 | ████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 17.1× | 6.9× `SAMN03387928` – 25.6× `SAMN37320017` |
-| Reads mapped | 99.8% | 88.6% `SAMN03387929` – 100.0% `SAMN21500164` |
-| Properly paired | 98.9% | 87.7% `SAMN03387929` – 99.2% `SAMN21500164` |
-| Missingness F_MISS | 0.099 | 0.041 `SAMN37320017` – 0.166 `SAMN03387928` |
-| Inbreeding coefficient F | 0.199 | -0.535 `SAMN03387933` – 0.476 `SAMN37320017` |
+| Mean depth | 17.7× | 10.3× `SAMN01000748` – 25.6× `SAMN37320017` |
+| Reads mapped | 99.8% | 99.1% `SAMN01000748` – 100.0% `SAMN21500164` |
+| Properly paired | 99.0% | 98.2% `SAMN01000748` – 99.2% `SAMN21500164` |
+| Missingness F_MISS | 0.063 | 0.041 `SAMN37320017` – 0.122 `SAMN01000747` |
+| Inbreeding coefficient F | 0.259 | 0.168 `SAMN21500166` – 0.476 `SAMN37320017` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 55 pairs, 53 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 0 |  |  |
+| 0.088–0.133 | 1 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 1 | ██████████████████████████████ |  |
 
 ## References
 
@@ -79,6 +89,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (11 of 17):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/ovis-canadensis/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 2.1 GiB file
+bcftools view -S pass.txt -Oz -o ovis-canadensis.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/vcfs/raw.vcf.gz
+
+# their alignments, 293.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

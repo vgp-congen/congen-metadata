@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 150 *Micropterus salmoides* samples ([NCBI taxon 27706](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27706)), produced by snpArcher against `GCA_019677235.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_019677235.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Wild** · none of the 125 passing samples is wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 150 *Micropterus salmoides* samples ([NCBI 
 | Reference assembly | [`GCA_019677235.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_019677235.1/) — HNU_Msal_1.0, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 150, all from SRA runs |
+| Pass sample QC | **125** of 150 · 25 fail: pool-seq 1, duplicate 24 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 106 hatchery/farmed stock · 16 lab strain/research colony · 3 hatchery/farmed stock (possible) |
+| Location, passing | 119 with a place name only · 6 with none |
 | Variant sites | 13,284,715 |
 
 <details>
@@ -37,25 +40,31 @@ Population-genomic variant calls for 150 *Micropterus salmoides* samples ([NCBI 
 
 ## Sample QC
 
-All 150 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 125 of 150 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 9.4×** (IQR 9.1–9.6), over mapped reads.
+**Mean depth 9.4×** (IQR 9.1–9.7), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 130 | ██████████████████████████████ |
-| 10–15× | 19 | ████ |
-| 15–20× | 0 |  |
-| 20–30× | 0 |  |
-| 30–40× | 1 | █ |
+| 5–10× | 106 | ██████████████████████████████ |
+| 10–15× | 19 | █████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 9.4× | 8.5× `SAMN29573042` – 34.1× `SAMN23555494` |
+| Mean depth | 9.4× | 8.5× `SAMN37286773` – 11.9× `SAMN39584303` |
 | Reads mapped | 99.4% | 98.7% `SAMN37286821` – 99.8% `SAMN29573070` |
 | Properly paired | 97.5% | 93.2% `SAMN29761947` – 98.2% `SAMN39584307` |
-| Missingness F_MISS | 0.118 | 0.047 `SAMN23555494` – 0.150 `SAMN29573068` |
-| Inbreeding coefficient F | 0.151 | -0.871 `SAMN23555494` – 0.416 `SAMN39584293` |
+| Missingness F_MISS | 0.118 | 0.101 `SAMN20310227` – 0.150 `SAMN29573068` |
+| Inbreeding coefficient F | 0.165 | -0.256 `SAMN40411484` – 0.416 `SAMN39584293` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 7,750 pairs, 7,668 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 72 | ██████████████████████████████ |  |
+| 0.088–0.133 | 2 | █ | second degree from here |
+| 0.133–0.177 | 5 | ██ |  |
+| 0.177–0.221 | 3 | █ | first degree from here |
 
 ## References
 
@@ -81,6 +90,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (125 of 150):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/micropterus-salmoides/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 7.9 GiB file
+bcftools view -S pass.txt -Oz -o micropterus-salmoides.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/vcfs/raw.vcf.gz
+
+# their alignments, 437.6 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|
