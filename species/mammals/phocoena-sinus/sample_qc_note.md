@@ -1,0 +1,1 @@
+This species should be rerun before use. The run used only part of the public sequencing data for 9 of its 20 animals (see the `missing accessions` flags), and two samples fail to show known first-degree relatives. Per-sample heterozygosity and kinship from these files may be unreliable.
