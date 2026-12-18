@@ -8,8 +8,6 @@ Population-genomic variant calls for 29 *Arvicola amphibius* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 29 *Arvicola amphibius* samples ([NCBI taxo
 | Reference assembly | [`GCA_903992535.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_903992535.2/) — mArvAmp1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 29 across 31 sheet rows, all from SRA runs |
+| Pass sample QC | **14** of 29 · 15 fail: QC problem 1, duplicate 14 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 10 wild · 2 wild (possible) · 2 captive breeding |
+| Location, passing | 14 with a place name only |
 | Variant sites | 33,740,898 |
 
 <details>
@@ -38,22 +39,31 @@ Population-genomic variant calls for 29 *Arvicola amphibius* samples ([NCBI taxo
 
 ## Sample QC
 
-All 29 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het].
+The 14 of 29 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het].
 
-**Mean depth 23.8×** (IQR 22.9–26.6), over mapped reads.
+**Mean depth 24.0×** (IQR 23.1–26.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 15–20× | 6 | ████████ |
-| 20–30× | 23 | ██████████████████████████████ |
+| 15–20× | 3 | ████████ |
+| 20–30× | 11 | ██████████████████████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 23.8× | 17.9× `SAMEA118840307` – 27.8× `SAMEA117818188` |
-| Reads mapped | 99.7% | 97.2% `SAMEA994740` – 99.8% `SAMEA118840311` |
-| Properly paired | 96.2% | 88.6% `SAMEA994740` – 97.0% `SAMEA118840320` |
-| Missingness F_MISS | 0.043 | 0.028 `SAMEA117818188` – 0.160 `SAMEA994740` |
-| Inbreeding coefficient F | 0.387 | -0.235 `SAMEA994740` – 0.469 `SAMEA117818191` |
+| Mean depth | 24.0× | 18.0× `SAMEA117818189` – 27.8× `SAMEA117818188` |
+| Reads mapped | 99.5% | 99.5% `SAMEA117818201` – 99.7% `SAMEA117818191` |
+| Properly paired | 96.1% | 95.5% `SAMEA117818198` – 96.6% `SAMEA117818191` |
+| Missingness F_MISS | 0.041 | 0.028 `SAMEA117818188` – 0.050 `SAMEA117818191` |
+| Inbreeding coefficient F | 0.394 | -0.029 `SAMEA117818197` – 0.469 `SAMEA117818191` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 91 pairs, 74 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 7 | ██████████████████████████████ |  |
+| 0.088–0.133 | 5 | █████████████████████ | second degree from here |
+| 0.133–0.177 | 3 | █████████████ |  |
+| 0.177–0.221 | 2 | █████████ | first degree from here |
 
 ## References
 
@@ -73,6 +83,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903992535.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (14 of 29):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/arvicola-amphibius/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 7.2 GiB file
+bcftools view -S pass.txt -Oz -o arvicola-amphibius.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903992535.2/vcfs/raw.vcf.gz
+
+# their alignments, 310.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903992535.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903992535.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

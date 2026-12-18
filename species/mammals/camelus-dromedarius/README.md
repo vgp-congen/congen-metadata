@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 109 *Camelus dromedarius* samples ([NCBI taxon 9838](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9838)), produced by snpArcher against `GCA_036321535.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_036321535.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 102 of 102 passing samples are not wild animals (domesticated 100, cross/hybrid 2). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 109 *Camelus dromedarius* samples ([NCBI ta
 | Reference assembly | [`GCA_036321535.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036321535.1/) — mCamDro1.pat, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 109 across 136 sheet rows, all from SRA runs |
+| Pass sample QC | **102** of 109 · 7 fail: QC problem 1, duplicate 6 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 100 domesticated · 2 cross/hybrid |
+| Location, passing | 2 with coordinates · 100 with a place name only |
 | Variant sites | 37,570,670 |
 
 <details>
@@ -38,26 +41,36 @@ Population-genomic variant calls for 109 *Camelus dromedarius* samples ([NCBI ta
 
 ## Sample QC
 
-All 109 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 102 of 109 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 17.4×** (IQR 11.8–22.1), over mapped reads.
+**Mean depth 18.8×** (IQR 11.9–22.5), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 1 | █ |
 | 5–10× | 11 | ████████ |
-| 10–15× | 29 | ████████████████████ |
-| 15–20× | 18 | ████████████ |
-| 20–30× | 44 | ██████████████████████████████ |
+| 10–15× | 26 | ███████████████████ |
+| 15–20× | 17 | ████████████ |
+| 20–30× | 42 | ██████████████████████████████ |
 | 30–40× | 6 | ████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 17.4× | 3.2× `SAMN04455907` – 36.6× `SAMN07962184` |
+| Mean depth | 18.8× | 8.1× `SAMEA114604919` – 36.6× `SAMN07962184` |
 | Reads mapped | 99.4% | 97.8% `SAMN26082892` – 99.6% `SAMEA114604919` |
-| Properly paired | 97.1% | 91.0% `SAMEA117485878` – 98.6% `SAMEA114626135` |
-| Missingness F_MISS | 0.177 | 0.080 `SAMN39296381` – 0.570 `SAMN04455907` |
+| Properly paired | 97.2% | 94.2% `SAMEA114604946` – 98.6% `SAMEA114626135` |
+| Missingness F_MISS | 0.177 | 0.080 `SAMN39296381` – 0.335 `SAMN26082893` |
 | Inbreeding coefficient F | 0.109 | -2.439 `SAMN26082892` – 0.330 `SAMN03365961` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 5,151 pairs, 4,889 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 229 | ██████████████████████████████ |  |
+| 0.088–0.133 | 25 | ███ | second degree from here |
+| 0.133–0.177 | 6 | █ |  |
+| 0.177–0.221 | 1 | █ | first degree from here |
+| 0.221–0.265 | 0 |  |  |
+| 0.265–0.309 | 1 | █ |  |
 
 ## References
 
@@ -105,6 +118,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (102 of 109):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/camelus-dromedarius/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 27.0 GiB file
+bcftools view -S pass.txt -Oz -o camelus-dromedarius.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/vcfs/filtered.vcf.gz
+
+# their alignments, 2073.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

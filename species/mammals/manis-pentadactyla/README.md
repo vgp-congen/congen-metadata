@@ -8,8 +8,6 @@ Population-genomic variant calls for 60 *Manis pentadactyla* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 60 *Manis pentadactyla* samples ([NCBI taxo
 | Reference assembly | [`GCA_030020395.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030020395.1/) — mManPen7.hap1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 60 across 89 sheet rows, all from SRA runs |
+| Pass sample QC | **57** of 60 · 3 fail: duplicate 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 56 wild · 1 unknown |
+| Location, passing | 27 with coordinates · 8 with a place name only · 22 with none |
 | Variant sites | 117,435,951 |
 
 <details>
@@ -38,27 +39,33 @@ Population-genomic variant calls for 60 *Manis pentadactyla* samples ([NCBI taxo
 
 ## Sample QC
 
-All 60 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 57 of 60 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 13.1×** (IQR 10.0–31.1), over mapped reads.
+**Mean depth 12.9×** (IQR 10.0–31.0), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 14 | █████████████████████ |
+| 5–10× | 13 | ████████████████████ |
 | 10–15× | 20 | ██████████████████████████████ |
 | 15–20× | 1 | ██ |
-| 20–30× | 8 | ████████████ |
-| 30–40× | 16 | ████████████████████████ |
+| 20–30× | 7 | ██████████ |
+| 30–40× | 15 | ██████████████████████ |
 | 40–60× | 0 |  |
 | 60–100× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 13.1× | 8.1× `SAMN43044527` – 76.8× `SAMN41491307` |
+| Mean depth | 12.9× | 8.1× `SAMN43044527` – 76.8× `SAMN41491307` |
 | Reads mapped | 99.8% | 98.6% `SAMN11464737` – 99.9% `SAMN43044532` |
-| Properly paired | 97.2% | 77.3% `SAMN11464812` – 99.4% `SAMN41491307` |
+| Properly paired | 97.3% | 77.3% `SAMN11464812` – 99.4% `SAMN41491307` |
 | Missingness F_MISS | 0.035 | 0.017 `SAMN41491307` – 0.223 `SAMN43044509` |
-| Inbreeding coefficient F | 0.743 | -0.150 `SAMN11464812` – 0.843 `SAMN43044511` |
+| Inbreeding coefficient F | 0.744 | -0.150 `SAMN11464812` – 0.843 `SAMN43044511` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,596 pairs, 1,595 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 1 | ██████████████████████████████ |  |
 
 ## References
 
@@ -84,6 +91,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030020395.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (57 of 60):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/manis-pentadactyla/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 47.8 GiB file
+bcftools view -S pass.txt -Oz -o manis-pentadactyla.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_030020395.1/vcfs/filtered.vcf.gz
+
+# their alignments, 1532.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030020395.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030020395.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 10 *Balaenoptera acutorostrata* samples ([NCBI taxon 9767](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9767)), produced by snpArcher against `GCA_949987535.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_949987535.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 8 of 10 samples pass (pool-seq 2). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 10 *Balaenoptera acutorostrata* samples ([N
 | Reference assembly | [`GCA_949987535.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949987535.1/) — mBalAcu1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 10 across 13 sheet rows, all from SRA runs |
+| Pass sample QC | **8** of 10 · 2 fail: pool-seq 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 8 wild |
+| Location, passing | 7 with a place name only · 1 with none |
 | Variant sites | 12,657,686 |
 
 <details>
@@ -38,25 +41,27 @@ Population-genomic variant calls for 10 *Balaenoptera acutorostrata* samples ([N
 
 ## Sample QC
 
-All 10 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 8 of 10 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 26.3×** (IQR 12.9–29.6), over mapped reads.
+**Mean depth 21.0×** (IQR 12.1–30.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 10–15× | 4 | ██████████████████████████████ |
 | 15–20× | 0 |  |
-| 20–30× | 3 | ██████████████████████ |
+| 20–30× | 1 | ████████ |
 | 30–40× | 2 | ███████████████ |
 | 40–60× | 1 | ████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 26.3× | 10.6× `SAMN03339800` – 41.9× `SAMN37420689` |
-| Reads mapped | 99.8% | 99.7% `SAMN03339797` – 99.9% `SAMN05447714` |
-| Properly paired | 95.4% | 73.2% `SAMN03339800` – 98.9% `SAMN05447714` |
-| Missingness F_MISS | 0.087 | 0.037 `SAMN37420689` – 0.136 `SAMN03339799` |
-| Inbreeding coefficient F | 0.285 | -0.730 `SAMN05447716` – 0.337 `SAMN03339800` |
+| Mean depth | 21.0× | 10.6× `SAMN03339800` – 41.9× `SAMN37420689` |
+| Reads mapped | 99.8% | 99.7% `SAMN03339797` – 99.8% `SAMN03339800` |
+| Properly paired | 93.3% | 73.2% `SAMN03339800` – 97.6% `SAMN02192670` |
+| Missingness F_MISS | 0.093 | 0.037 `SAMN37420689` – 0.136 `SAMN03339799` |
+| Inbreeding coefficient F | 0.300 | 0.081 `SAMN37420689` – 0.337 `SAMN03339800` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 28 pairs, 28 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -78,6 +83,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949987535.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (8 of 10):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/balaenoptera-acutorostrata/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 1.3 GiB file
+bcftools view -S pass.txt -Oz -o balaenoptera-acutorostrata.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949987535.1/vcfs/raw.vcf.gz
+
+# their alignments, 357.2 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949987535.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949987535.1/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

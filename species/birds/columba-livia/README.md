@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 8932](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8932)), produced by snpArcher against `GCA_036013475.2` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_036013475.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 222 of 222 passing samples are not wild animals (domesticated 218, introduced/feral 2, cross/hybrid 1, other species 1). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 89
 | Reference assembly | [`GCA_036013475.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036013475.2/) — bColLiv1.pat.W.v2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 227 across 229 sheet rows, all from SRA runs |
+| Pass sample QC | **222** of 227 · 5 fail: duplicate 5 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 218 domesticated · 2 introduced/feral · 1 cross/hybrid · 1 other species |
+| Location, passing | 2 with coordinates · 17 with a place name only · 203 with none |
 | Variant sites | 53,747,450 |
 
 <details>
@@ -38,14 +41,14 @@ Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 89
 
 ## Sample QC
 
-All 227 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 222 of 227 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 12.0×** (IQR 10.3–14.5), over mapped reads.
+**Mean depth 12.1×** (IQR 10.5–14.7), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 44 | ██████████ |
-| 10–15× | 136 | ██████████████████████████████ |
+| 5–10× | 40 | █████████ |
+| 10–15× | 135 | ██████████████████████████████ |
 | 15–20× | 39 | █████████ |
 | 20–30× | 4 | █ |
 | 30–40× | 2 | █ |
@@ -53,11 +56,21 @@ All 227 samples: sample QC has not been done for this species. Per-sample values
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 12.0× | 7.4× `SAMN00993254` – 49.8× `SAMN11518949` |
+| Mean depth | 12.1× | 8.3× `SAMN17005677` – 49.8× `SAMN11518949` |
 | Reads mapped | 99.6% | 95.2% `SAMN17005675` – 99.9% `SAMN01057539` |
-| Properly paired | 97.2% | 89.8% `SAMN16912507` – 98.8% `SAMN17005632` |
-| Missingness F_MISS | 0.187 | 0.052 `SAMN43039853` – 0.282 `SAMN17005676` |
-| Inbreeding coefficient F | 0.231 | -0.407 `SAMN17005618` – 0.761 `SAMN10715662` |
+| Properly paired | 97.3% | 89.8% `SAMN16912507` – 98.8% `SAMN17005632` |
+| Missingness F_MISS | 0.183 | 0.052 `SAMN43039853` – 0.282 `SAMN17005676` |
+| Inbreeding coefficient F | 0.228 | -0.407 `SAMN17005618` – 0.761 `SAMN10715662` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 24,531 pairs, 24,518 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 10 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ███ | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 1 | ███ | first degree from here |
+| 0.221–0.265 | 1 | ███ |  |
 
 ## References
 
@@ -95,6 +108,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (222 of 227):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/columba-livia/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 74.6 GiB file
+bcftools view -S pass.txt -Oz -o columba-livia.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/vcfs/filtered.vcf.gz
+
+# their alignments, 2020.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

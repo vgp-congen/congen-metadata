@@ -8,8 +8,6 @@ Population-genomic variant calls for 94 *Cervus elaphus* samples ([NCBI taxon 98
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 94 *Cervus elaphus* samples ([NCBI taxon 98
 | Reference assembly | [`GCA_910594005.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910594005.2/) — mCerEla1.hap1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 94 across 96 sheet rows, all from SRA runs |
+| Pass sample QC | **91** of 94 · 3 fail: QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 86 wild · 2 captive, origin unknown · 2 other species · 1 hatchery/farmed stock |
+| Location, passing | 88 with coordinates · 3 with a place name only |
 | Variant sites | 259,631,575 |
 
 <details>
@@ -37,27 +38,36 @@ Population-genomic variant calls for 94 *Cervus elaphus* samples ([NCBI taxon 98
 
 ## Sample QC
 
-All 94 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 91 of 94 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 9.4×** (IQR 8.8–17.5), over mapped reads.
+**Mean depth 9.5×** (IQR 8.8–17.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 1 | █ |
-| 5–10× | 53 | ██████████████████████████████ |
+| 5–10× | 52 | ██████████████████████████████ |
 | 10–15× | 11 | ██████ |
-| 15–20× | 15 | ████████ |
-| 20–30× | 13 | ███████ |
+| 15–20× | 14 | ████████ |
+| 20–30× | 13 | ████████ |
 | 30–40× | 0 |  |
 | 40–60× | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 9.4× | 4.6× `SAMN44812728` – 57.1× `SAMN05196248` |
-| Reads mapped | 99.7% | 49.7% `SAMN44812728` – 100.0% `SAMN44812734` |
-| Properly paired | 97.5% | 46.3% `SAMN44812728` – 98.7% `SAMN44812735` |
-| Missingness F_MISS | 0.103 | 0.058 `SAMN44812624` – 0.258 `SAMN44812729` |
-| Inbreeding coefficient F | 0.411 | 0.308 `SAMEA7523615` – 0.740 `SAMN44812731` |
+| Mean depth | 9.5× | 7.8× `SAMN44812761` – 57.1× `SAMN05196248` |
+| Reads mapped | 99.7% | 71.8% `SAMN44812755` – 100.0% `SAMN44812734` |
+| Properly paired | 97.6% | 70.8% `SAMN44812755` – 98.7% `SAMN44812735` |
+| Missingness F_MISS | 0.102 | 0.058 `SAMN44812624` – 0.164 `SAMN44812763` |
+| Inbreeding coefficient F | 0.411 | 0.327 `SAMN44812694` – 0.740 `SAMN44812731` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 4,095 pairs, 4,094 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 0 |  |  |
+| 0.088–0.133 | 0 |  | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 0 |  | first degree from here |
+| 0.221–0.265 | 1 | ██████████████████████████████ |  |
 
 ## References
 
@@ -77,6 +87,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_910594005.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (91 of 94):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/cervus-elaphus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 143.6 GiB file
+bcftools view -S pass.txt -Oz -o cervus-elaphus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_910594005.2/vcfs/filtered.vcf.gz
+
+# their alignments, 1632.2 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_910594005.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_910594005.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

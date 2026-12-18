@@ -8,8 +8,6 @@ Population-genomic variant calls for 99 *Balaenoptera physalus* samples ([NCBI t
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 99 *Balaenoptera physalus* samples ([NCBI t
 | Reference assembly | [`GCA_965194825.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965194825.1/) — mBalPhy2.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 99, all from SRA runs |
+| Pass sample QC | **97** of 99 · 2 fail: duplicate 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 96 wild · 1 lab strain/research colony |
+| Location, passing | 36 with coordinates · 59 with a place name only · 2 with none |
 | Variant sites | 73,592,955 |
 
 <details>
@@ -38,15 +39,15 @@ Population-genomic variant calls for 99 *Balaenoptera physalus* samples ([NCBI t
 
 ## Sample QC
 
-All 99 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 97 of 99 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 16.3×** (IQR 11.0–18.4), over mapped reads.
+**Mean depth 16.4×** (IQR 11.1–18.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 13 | ████████ |
+| 5–10× | 12 | ████████ |
 | 10–15× | 27 | █████████████████ |
-| 15–20× | 48 | ██████████████████████████████ |
+| 15–20× | 47 | ██████████████████████████████ |
 | 20–30× | 9 | ██████ |
 | 30–40× | 1 | █ |
 | 40–60× | 0 |  |
@@ -54,11 +55,21 @@ All 99 samples: sample QC has not been done for this species. Per-sample values 
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 16.3× | 7.6× `SAMN20133646` – 81.9× `SAMN23245407` |
+| Mean depth | 16.4× | 8.5× `SAMN48763565` – 81.9× `SAMN23245407` |
 | Reads mapped | 99.9% | 97.3% `SAMN19945453` – 99.9% `SAMN33439360` |
 | Properly paired | 98.5% | 80.3% `SAMN02192672` – 99.2% `SAMN20322297` |
-| Missingness F_MISS | 0.158 | 0.099 `SAMN23245407` – 0.242 `SAMN20133633` |
+| Missingness F_MISS | 0.157 | 0.099 `SAMN23245407` – 0.228 `SAMN20325795` |
 | Inbreeding coefficient F | 0.223 | -0.301 `SAMN20193124` – 0.440 `SAMN33439382` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 4,656 pairs, 4,633 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 19 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ██ | second degree from here |
+| 0.133–0.177 | 2 | ███ |  |
+| 0.177–0.221 | 0 |  | first degree from here |
+| 0.221–0.265 | 1 | ██ |  |
 
 ## References
 
@@ -84,6 +95,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965194825.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (97 of 99):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/balaenoptera-physalus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 47.5 GiB file
+bcftools view -S pass.txt -Oz -o balaenoptera-physalus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965194825.1/vcfs/filtered.vcf.gz
+
+# their alignments, 2221.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965194825.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965194825.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 57 *Grus americana* samples ([NCBI taxon 91
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 57 *Grus americana* samples ([NCBI taxon 91
 | Reference assembly | [`GCA_028858705.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028858705.1/) — bGruAme1.mat, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 57 across 102 sheet rows, all from SRA runs |
+| Pass sample QC | **55** of 57 · 2 fail: duplicate 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 40 wild · 1 wild (possible) · 13 captive breeding · 1 captive breeding (possible) |
+| Location, passing | 20 with coordinates · 35 with a place name only |
 | Variant sites | 61,390,344 |
 
 <details>
@@ -38,15 +39,15 @@ Population-genomic variant calls for 57 *Grus americana* samples ([NCBI taxon 91
 
 ## Sample QC
 
-All 57 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 55 of 57 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 15.2×** (IQR 13.1–17.6), over mapped reads.
+**Mean depth 15.2×** (IQR 12.9–17.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 4 | █████ |
-| 10–15× | 23 | █████████████████████████████ |
-| 15–20× | 24 | ██████████████████████████████ |
+| 10–15× | 22 | █████████████████████████████ |
+| 15–20× | 23 | ██████████████████████████████ |
 | 20–30× | 3 | ████ |
 | 30–40× | 0 |  |
 | 40–60× | 0 |  |
@@ -56,9 +57,19 @@ All 57 samples: sample QC has not been done for this species. Per-sample values 
 |---|---|---|
 | Mean depth | 15.2× | 6.9× `SAMEA116096742` – 66.2× `SAMN32775697` |
 | Reads mapped | 99.8% | 92.2% `SAMEA116096730` – 99.9% `SAMEA116096723` |
-| Properly paired | 96.8% | 90.1% `SAMN12253918` – 98.4% `SAMN32775745` |
+| Properly paired | 96.7% | 90.1% `SAMN12253918` – 98.4% `SAMN32775745` |
 | Missingness F_MISS | 0.034 | 0.009 `SAMN32775745` – 0.318 `SAMN32775697` |
-| Inbreeding coefficient F | 0.397 | -3.103 `SAMEA116096745` – 0.676 `SAMN12253918` |
+| Inbreeding coefficient F | 0.396 | -3.103 `SAMEA116096745` – 0.676 `SAMN12253918` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,485 pairs, 1,278 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 68 | ███████████████████ |  |
+| 0.088–0.133 | 110 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 22 | ██████ |  |
+| 0.177–0.221 | 3 | █ | first degree from here |
+| 0.221–0.265 | 4 | █ |  |
 
 ## References
 
@@ -82,6 +93,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (55 of 57):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/grus-americana/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 24.3 GiB file
+bcftools view -S pass.txt -Oz -o grus-americana.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/filtered.vcf.gz
+
+# their alignments, 625.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

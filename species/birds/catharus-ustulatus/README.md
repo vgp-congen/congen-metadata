@@ -8,8 +8,6 @@ Population-genomic variant calls for 50 *Catharus ustulatus* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 50 *Catharus ustulatus* samples ([NCBI taxo
 | Reference assembly | [`GCA_009819885.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009819885.2/) — bCatUst1.pri.v2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 50 across 55 sheet rows, all from SRA runs |
+| Pass sample QC | **38** of 50 · 12 fail: pool-seq 4, non-WGS 2, QC problem 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 38 wild |
+| Location, passing | 17 with coordinates · 1 with a place name only · 20 with none |
 | Variant sites | 89,797,357 |
 
 <details>
@@ -38,26 +39,37 @@ Population-genomic variant calls for 50 *Catharus ustulatus* samples ([NCBI taxo
 
 ## Sample QC
 
-All 50 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 38 of 50 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 8.4×** (IQR 5.4–13.7), over mapped reads.
+**Mean depth 9.6×** (IQR 6.9–18.1), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 8 | ██████████ |
-| 5–10× | 23 | ██████████████████████████████ |
-| 10–15× | 7 | █████████ |
+| 5–10× | 20 | ██████████████████████████████ |
+| 10–15× | 6 | █████████ |
 | 15–20× | 3 | ████ |
-| 20–30× | 8 | ██████████ |
-| 30–40× | 1 | █ |
+| 20–30× | 8 | ████████████ |
+| 30–40× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 8.4× | 1.1× `SAMN04998770` – 35.5× `SAMN12618602` |
-| Reads mapped | 99.7% | 87.0% `SAMN04998769` – 99.8% `SAMN35616350` |
+| Mean depth | 9.6× | 5.0× `SAMN35616143` – 35.5× `SAMN12618602` |
+| Reads mapped | 99.7% | 99.0% `SAMN12618602` – 99.8% `SAMN35616350` |
 | Properly paired | 98.1% | 81.8% `SAMN35616346` – 99.1% `SAMN35616229` |
-| Missingness F_MISS | 0.348 | 0.034 `SAMN35616349` – 0.966 `SAMN04998770` |
-| Inbreeding coefficient F | 0.247 | -0.468 `SAMN03353678` – 0.469 `SAMN37694689` |
+| Missingness F_MISS | 0.339 | 0.034 `SAMN35616349` – 0.428 `SAMN35616344` |
+| Inbreeding coefficient F | 0.247 | 0.052 `SAMN12618602` – 0.436 `SAMN35616345` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 703 pairs, 702 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 0 |  |  |
+| 0.088–0.133 | 0 |  | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 0 |  | first degree from here |
+| 0.221–0.265 | 0 |  |  |
+| 0.265–0.309 | 0 |  |  |
+| 0.309–0.354 | 1 | ██████████████████████████████ |  |
 
 ## References
 
@@ -85,6 +97,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (38 of 50):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/catharus-ustulatus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 21.0 GiB file
+bcftools view -S pass.txt -Oz -o catharus-ustulatus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/vcfs/raw.vcf.gz
+
+# their alignments, 337.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

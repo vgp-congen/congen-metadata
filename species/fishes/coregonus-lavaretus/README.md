@@ -8,8 +8,6 @@ Population-genomic variant calls for 61 *Coregonus lavaretus* samples ([NCBI tax
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 61 *Coregonus lavaretus* samples ([NCBI tax
 | Reference assembly | [`GCA_964263955.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964263955.1/) — fCorLav1.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 61, all from SRA runs |
+| Pass sample QC | **32** of 61 · 29 fail: non-WGS 29, QC problem 29 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 32 wild |
+| Location, passing | 32 with a place name only |
 | Variant sites | 282,029,782 |
 
 <details>
@@ -38,25 +39,30 @@ Population-genomic variant calls for 61 *Coregonus lavaretus* samples ([NCBI tax
 
 ## Sample QC
 
-All 61 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 32 of 61 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 18.2×** (IQR 4.4–18.8), over mapped reads.
+**Mean depth 18.8×** (IQR 18.7–18.9), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 25 | ████████████████████████ |
-| 5–10× | 4 | ████ |
-| 10–15× | 0 |  |
 | 15–20× | 31 | ██████████████████████████████ |
 | 20–30× | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 18.2× | 2.9× `SAMN12560632` – 22.7× `SAMEA13927290` |
-| Reads mapped | 99.2% | 93.8% `SAMN12560632` – 99.5% `SAMN38331679` |
-| Properly paired | 91.8% | 87.5% `SAMN12560626` – 95.8% `SAMN38331679` |
-| Missingness F_MISS | 0.068 | 0.051 `SAMEA13927290` – 0.665 `SAMN12560632` |
-| Inbreeding coefficient F | 0.846 | 0.671 `SAMN12560626` – 0.892 `SAMN38331635` |
+| Mean depth | 18.8× | 18.1× `SAMN38331722` – 22.7× `SAMEA13927290` |
+| Reads mapped | 99.4% | 99.0% `SAMN38331744` – 99.5% `SAMN38331679` |
+| Properly paired | 94.1% | 91.6% `SAMEA13927291` – 95.8% `SAMN38331679` |
+| Missingness F_MISS | 0.064 | 0.051 `SAMEA13927290` – 0.070 `SAMN38331637` |
+| Inbreeding coefficient F | 0.869 | 0.828 `SAMN38331681` – 0.892 `SAMN38331635` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 496 pairs, 463 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 29 | ██████████████████████████████ |  |
+| 0.088–0.133 | 3 | ███ | second degree from here |
+| 0.133–0.177 | 1 | █ |  |
 
 ## References
 
@@ -76,6 +82,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (32 of 61):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/coregonus-lavaretus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 89.2 GiB file
+bcftools view -S pass.txt -Oz -o coregonus-lavaretus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/filtered.vcf.gz
+
+# their alignments, 1355.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

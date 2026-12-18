@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 17 *Capra hircus* samples ([NCBI taxon 9925](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9925)), produced by snpArcher against `GCA_041735815.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_041735815.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 17 of 17 passing samples are not wild animals (domesticated 15, cross/hybrid 2). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 17 *Capra hircus* samples ([NCBI taxon 9925
 | Reference assembly | [`GCA_041735815.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041735815.1/) — T2T-goat2.0, Complete Genome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 17, all from SRA runs |
+| Pass sample QC | **17** of 17 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 15 domesticated · 2 cross/hybrid |
+| Location, passing | 2 with coordinates · 11 with a place name only · 4 with none |
 | Variant sites | 37,066,910 |
 
 <details>
@@ -37,7 +40,7 @@ Population-genomic variant calls for 17 *Capra hircus* samples ([NCBI taxon 9925
 
 ## Sample QC
 
-All 17 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 17 of 17 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 14.5×** (IQR 9.4–16.5), over mapped reads.
 
@@ -55,6 +58,8 @@ All 17 samples: sample QC has not been done for this species. Per-sample values 
 | Properly paired | 98.0% | 63.2% `SAMEA6619284` – 99.2% `SAMEA5555809` |
 | Missingness F_MISS | 0.040 | 0.028 `SAMN10743927` – 0.207 `SAMEA6619284` |
 | Inbreeding coefficient F | 0.205 | -0.382 `SAMEA117791219` – 0.753 `SAMEA12598460` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 136 pairs, 136 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -98,6 +103,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (17 of 17):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/capra-hircus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 5.1 GiB file
+bcftools view -S pass.txt -Oz -o capra-hircus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz
+
+# their alignments, 374.7 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

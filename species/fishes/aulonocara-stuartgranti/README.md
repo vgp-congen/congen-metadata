@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 35 *Aulonocara stuartgranti* samples ([NCBI taxon 286572](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=286572)), produced by snpArcher against `GCA_965226115.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_965226115.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 24 of 35 passing samples are not wild animals (cross/hybrid 24). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 35 *Aulonocara stuartgranti* samples ([NCBI
 | Reference assembly | [`GCA_965226115.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965226115.1/) — fAulStu2.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 35 across 54 sheet rows, all from SRA runs |
+| Pass sample QC | **35** of 35 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 4 wild · 2 wild (possible) · 24 cross/hybrid · 4 lab strain/research colony (possible) · 1 unknown |
+| Location, passing | 28 with coordinates · 6 with a place name only · 1 with none |
 | Variant sites | 14,453,012 |
 
 <details>
@@ -38,7 +41,7 @@ Population-genomic variant calls for 35 *Aulonocara stuartgranti* samples ([NCBI
 
 ## Sample QC
 
-All 35 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 35 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 16.7×** (IQR 15.7–18.5), over mapped reads.
 
@@ -56,6 +59,17 @@ All 35 samples: sample QC has not been done for this species. Per-sample values 
 | Properly paired | 95.6% | 94.8% `SAMEA115844151` – 98.2% `SAMEA2661292` |
 | Missingness F_MISS | 0.097 | 0.070 `SAMEA117806133` – 0.130 `SAMEA1877489` |
 | Inbreeding coefficient F | 0.060 | -0.469 `SAMEA115844138` – 0.396 `SAMEA117806133` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 595 pairs, 439 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 23 | ██████████ |  |
+| 0.088–0.133 | 12 | █████ | second degree from here |
+| 0.133–0.177 | 21 | █████████ |  |
+| 0.177–0.221 | 69 | ██████████████████████████████ | first degree from here |
+| 0.221–0.265 | 28 | ████████████ |  |
+| 0.265–0.309 | 3 | █ |  |
 
 ## References
 
@@ -75,6 +89,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (35 of 35):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/aulonocara-stuartgranti/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 3.4 GiB file
+bcftools view -S pass.txt -Oz -o aulonocara-stuartgranti.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/vcfs/raw.vcf.gz
+
+# their alignments, 305.7 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

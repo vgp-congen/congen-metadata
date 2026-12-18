@@ -10,6 +10,10 @@ Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.0.
 | **PENDING** | 1 |
 | **PASS** | 101 |
 
+## Corpus
+
+- **G020** GCA_017639515.1 (Carcharodon carcharias) is published and in the VGP list, but has no species directory
+
 ## Species
 
 | Species | State | Validated | Findings |

@@ -8,8 +8,6 @@ Population-genomic variant calls for 91 *Falco peregrinus* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 91 *Falco peregrinus* samples ([NCBI taxon 
 | Reference assembly | [`GCA_023634155.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023634155.1/) — bFalPer1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 91 across 109 sheet rows, all from SRA runs |
+| Pass sample QC | **83** of 91 · 8 fail: QC problem 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 83 wild |
+| Location, passing | 5 with coordinates · 76 with a place name only · 2 with none |
 | Variant sites | 26,025,040 |
 
 <details>
@@ -38,13 +39,12 @@ Population-genomic variant calls for 91 *Falco peregrinus* samples ([NCBI taxon 
 
 ## Sample QC
 
-All 91 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 83 of 91 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 14.6×** (IQR 11.6–36.1), over mapped reads.
+**Mean depth 18.5×** (IQR 12.1–36.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 8 | ███████ |
 | 5–10× | 3 | ███ |
 | 10–15× | 35 | ██████████████████████████████ |
 | 15–20× | 5 | ████ |
@@ -55,11 +55,22 @@ All 91 samples: sample QC has not been done for this species. Per-sample values 
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 14.6× | 2.4× `SAMN35674410` – 74.3× `SAMN24625194` |
-| Reads mapped | 99.6% | 84.9% `SAMN35616037` – 99.9% `SAMN36403200` |
+| Mean depth | 18.5× | 8.9× `SAMN17118869` – 74.3× `SAMN24625194` |
+| Reads mapped | 99.6% | 84.9% `SAMN35616037` – 99.9% `SAMN17150848` |
 | Properly paired | 98.6% | 83.8% `SAMN35616037` – 99.2% `SAMN35674444` |
-| Missingness F_MISS | 0.142 | 0.079 `SAMD00156794` – 0.418 `SAMN35674410` |
-| Inbreeding coefficient F | 0.183 | -0.463 `SAMN17117209` – 0.700 `SAMN35674410` |
+| Missingness F_MISS | 0.139 | 0.079 `SAMD00156794` – 0.253 `SAMN24625194` |
+| Inbreeding coefficient F | 0.181 | -0.463 `SAMN17117209` – 0.700 `SAMN35674416` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 3,403 pairs, 3,394 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 4 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ████████ | second degree from here |
+| 0.133–0.177 | 1 | ████████ |  |
+| 0.177–0.221 | 0 |  | first degree from here |
+| 0.221–0.265 | 1 | ████████ |  |
+| 0.265–0.309 | 2 | ███████████████ |  |
 
 ## References
 
@@ -81,6 +92,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_023634155.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (83 of 91):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/falco-peregrinus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 16.5 GiB file
+bcftools view -S pass.txt -Oz -o falco-peregrinus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_023634155.1/vcfs/filtered.vcf.gz
+
+# their alignments, 1149.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_023634155.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_023634155.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

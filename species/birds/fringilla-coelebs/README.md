@@ -8,8 +8,6 @@ Population-genomic variant calls for 25 *Fringilla coelebs* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 25 *Fringilla coelebs* samples ([NCBI taxon
 | Reference assembly | [`GCA_963513975.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963513975.1/) — bFriCoe1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 25, all from SRA runs |
+| Pass sample QC | **23** of 25 · 2 fail: non-WGS 1, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 23 wild |
+| Location, passing | 23 with coordinates |
 | Variant sites | 65,302,948 |
 
 <details>
@@ -38,25 +39,33 @@ Population-genomic variant calls for 25 *Fringilla coelebs* samples ([NCBI taxon
 
 ## Sample QC
 
-All 25 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 23 of 25 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 16.5×** (IQR 14.4–18.3), over mapped reads.
+**Mean depth 16.5×** (IQR 14.4–18.1), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 10–15× | 9 | ██████████████████████ |
-| 15–20× | 12 | ██████████████████████████████ |
+| 10–15× | 9 | █████████████████████████ |
+| 15–20× | 11 | ██████████████████████████████ |
 | 20–30× | 3 | ████████ |
-| 30–40× | 0 |  |
-| 40–60× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 16.5× | 13.9× `SAMN16094446` – 40.6× `SAMN16636146` |
-| Reads mapped | 99.7% | 98.2% `SAMN16636146` – 99.8% `SAMN16094447` |
-| Properly paired | 97.9% | 55.5% `SAMN16636146` – 98.2% `SAMN16094447` |
-| Missingness F_MISS | 0.041 | 0.033 `SAMN16094451` – 0.065 `SAMN16636146` |
-| Inbreeding coefficient F | 0.709 | -0.278 `SAMN16094453` – 0.734 `SAMN16094449` |
+| Mean depth | 16.5× | 13.9× `SAMN16094446` – 23.3× `SAMN16094443` |
+| Reads mapped | 99.7% | 99.6% `SAMN16094459` – 99.8% `SAMN16094447` |
+| Properly paired | 97.9% | 97.5% `SAMN16094443` – 98.2% `SAMN16094447` |
+| Missingness F_MISS | 0.041 | 0.033 `SAMN16094451` – 0.048 `SAMN16094447` |
+| Inbreeding coefficient F | 0.711 | -0.278 `SAMN16094453` – 0.734 `SAMN16094449` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 253 pairs, 208 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 35 | ██████████████████████████████ |  |
+| 0.088–0.133 | 6 | █████ | second degree from here |
+| 0.133–0.177 | 2 | ██ |  |
+| 0.177–0.221 | 1 | █ | first degree from here |
+| 0.221–0.265 | 1 | █ |  |
 
 ## References
 
@@ -74,6 +83,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (23 of 25):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/fringilla-coelebs/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 11.3 GiB file
+bcftools view -S pass.txt -Oz -o fringilla-coelebs.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/vcfs/raw.vcf.gz
+
+# their alignments, 195.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -3,12 +3,14 @@
 
 Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9447)), produced by snpArcher against `GCA_020740605.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_020740605.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 4 of 12 samples pass (duplicate 8). See [Dataset](#dataset).
+>
+> **Sample QC** · 4 of 4 passing samples are not wild animals (captive breeding 2, captive, origin unknown 2). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +22,9 @@ Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447]
 | Reference assembly | [`GCA_020740605.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020740605.1/) — mLemCat1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 12 across 35 sheet rows, all from SRA runs |
+| Pass sample QC | **4** of 12 · 8 fail: duplicate 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 2 captive breeding · 2 captive, origin unknown |
+| Location, passing | 1 with coordinates · 1 with a place name only · 2 with none |
 | Variant sites | 21,229,036 |
 
 <details>
@@ -38,23 +43,24 @@ Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447]
 
 ## Sample QC
 
-All 12 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 4 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 25.0×** (IQR 23.5–31.1), over mapped reads.
+**Mean depth 36.1×** (IQR 32.4–41.5), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 20–30× | 8 | ██████████████████████████████ |
-| 30–40× | 3 | ███████████ |
-| 40–60× | 1 | ████ |
+| 30–40× | 3 | ██████████████████████████████ |
+| 40–60× | 1 | ██████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 25.0× | 21.3× `SAMEA5533103` – 48.1× `SAMEA112483149` |
-| Reads mapped | 99.2% | 98.5% `SAMEA5533103` – 99.2% `SAMEA5533123` |
-| Properly paired | 97.6% | 86.9% `SAMN12621102` – 97.7% `SAMEA5533120` |
-| Missingness F_MISS | 0.033 | 0.023 `SAMEA112483149` – 0.165 `SAMN12621102` |
-| Inbreeding coefficient F | -0.184 | -0.430 `SAMN12621102` – -0.130 `SAMEA5533100` |
+| Mean depth | 36.1× | 30.5× `SAMEA5533122` – 48.1× `SAMEA112483149` |
+| Reads mapped | 99.2% | 98.7% `SAMN12621102` – 99.2% `SAMEA112483149` |
+| Properly paired | 97.5% | 86.9% `SAMN12621102` – 97.7% `SAMEA5533100` |
+| Missingness F_MISS | 0.029 | 0.023 `SAMEA112483149` – 0.165 `SAMN12621102` |
+| Inbreeding coefficient F | -0.189 | -0.430 `SAMN12621102` – -0.130 `SAMEA5533100` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 6 pairs, 6 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -74,6 +80,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (4 of 12):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/lemur-catta/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 3.4 GiB file
+bcftools view -S pass.txt -Oz -o lemur-catta.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/vcfs/filtered.vcf.gz
+
+# their alignments, 162.1 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

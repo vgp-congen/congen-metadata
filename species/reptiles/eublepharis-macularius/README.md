@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 26 *Eublepharis macularius* samples ([NCBI taxon 481883](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=481883)), produced by snpArcher against `GCA_028583425.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_028583425.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 11 of 11 passing samples are not wild animals (ornamental/pet trade 10, lab strain/research colony 1). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 26 *Eublepharis macularius* samples ([NCBI 
 | Reference assembly | [`GCA_028583425.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028583425.1/) — MPM_Emac_v1.0, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 26 across 29 sheet rows, all from SRA runs |
+| Pass sample QC | **11** of 26 · 15 fail: pool-seq 12, non-WGS 3, QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 10 ornamental/pet trade · 1 lab strain/research colony |
+| Location, passing | 9 with a place name only · 2 with none |
 | Variant sites | 33,627,754 |
 
 <details>
@@ -38,27 +41,38 @@ Population-genomic variant calls for 26 *Eublepharis macularius* samples ([NCBI 
 
 ## Sample QC
 
-All 26 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 11 of 26 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 22.1×** (IQR 18.5–24.0), over mapped reads.
+**Mean depth 22.5×** (IQR 20.3–24.0), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 1 | ██ |
-| 5–10× | 0 |  |
-| 10–15× | 2 | ████ |
-| 15–20× | 5 | ███████████ |
-| 20–30× | 14 | ██████████████████████████████ |
-| 30–40× | 2 | ████ |
-| 40–60× | 2 | ████ |
+| 15–20× | 3 | █████████████ |
+| 20–30× | 7 | ██████████████████████████████ |
+| 30–40× | 0 |  |
+| 40–60× | 1 | ████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 22.1× | 0.7× `SAMN19217408` – 43.6× `SAMN19217406` |
-| Reads mapped | 99.7% | 99.2% `SAMN46889286` – 99.8% `SAMN46889295` |
-| Properly paired | 97.2% | 89.1% `SAMN19217410` – 98.3% `SAMN19217404` |
-| Missingness F_MISS | 0.038 | 0.027 `SAMN19217406` – 0.937 `SAMN19217408` |
-| Inbreeding coefficient F | -0.369 | -0.937 `SAMN19217405` – 0.616 `SAMN19217408` |
+| Mean depth | 22.5× | 15.7× `SAMN46889295` – 42.3× `SAMN19217404` |
+| Reads mapped | 99.8% | 99.2% `SAMN46889286` – 99.8% `SAMN46889295` |
+| Properly paired | 97.3% | 96.8% `SAMN46889298` – 98.3% `SAMN19217404` |
+| Missingness F_MISS | 0.037 | 0.028 `SAMN19217404` – 0.046 `SAMN46889298` |
+| Inbreeding coefficient F | 0.090 | -0.522 `SAMN46889294` – 0.181 `SAMN05601430` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 55 pairs, 20 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 13 | ██████████████████████████████ |  |
+| 0.088–0.133 | 7 | ████████████████ | second degree from here |
+| 0.133–0.177 | 2 | █████ |  |
+| 0.177–0.221 | 1 | ██ | first degree from here |
+| 0.221–0.265 | 0 |  |  |
+| 0.265–0.309 | 5 | ████████████ |  |
+| 0.309–0.354 | 5 | ████████████ |  |
+| 0.354–0.398 | 0 |  | duplicate from here |
+| 0.398–0.442 | 2 | █████ |  |
 
 ## References
 
@@ -80,6 +94,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (11 of 26):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/reptiles/eublepharis-macularius/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 9.4 GiB file
+bcftools view -S pass.txt -Oz -o eublepharis-macularius.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/filtered.vcf.gz
+
+# their alignments, 281.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 105 *Lateolabrax maculatus* samples ([NCBI 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 105 *Lateolabrax maculatus* samples ([NCBI 
 | Reference assembly | [`GCA_031216445.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_031216445.1/) — YSFRI_Lmacu_1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 105 across 106 sheet rows, all from SRA runs |
+| Pass sample QC | **101** of 105 · 4 fail: pool-seq 2, non-WGS 1, QC problem 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 95 wild · 5 wild (possible) · 1 unknown |
+| Location, passing | 100 with coordinates · 1 with none |
 | Variant sites | 27,711,856 |
 
 <details>
@@ -37,17 +38,17 @@ Population-genomic variant calls for 105 *Lateolabrax maculatus* samples ([NCBI 
 
 ## Sample QC
 
-All 105 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 101 of 105 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 15.7×** (IQR 14.8–16.9), over mapped reads.
+**Mean depth 15.7×** (IQR 14.8–16.7), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 1 | █ |
-| 10–15× | 32 | ██████████████ |
+| 10–15× | 31 | ██████████████ |
 | 15–20× | 67 | ██████████████████████████████ |
-| 20–30× | 2 | █ |
-| 30–40× | 2 | █ |
+| 20–30× | 1 | █ |
+| 30–40× | 0 |  |
 | 40–60× | 0 |  |
 | 60–100× | 0 |  |
 | 100×+ | 1 | █ |
@@ -56,9 +57,11 @@ All 105 samples: sample QC has not been done for this species. Per-sample values
 |---|---|---|
 | Mean depth | 15.7× | 8.2× `SAMN17882392` – 105.1× `SAMN04959071` |
 | Reads mapped | 99.6% | 96.1% `SAMN17882367` – 99.8% `SAMN17882439` |
-| Properly paired | 98.6% | 45.4% `SAMN10473954` – 99.2% `SAMN04959071` |
-| Missingness F_MISS | 0.034 | 0.022 `SAMN04959071` – 0.330 `SAMN10473954` |
-| Inbreeding coefficient F | 0.024 | -0.683 `SAMN14603948` – 0.402 `SAMN10473954` |
+| Properly paired | 98.6% | 95.0% `SAMN17882367` – 99.2% `SAMN04959071` |
+| Missingness F_MISS | 0.034 | 0.022 `SAMN04959071` – 0.064 `SAMN17882392` |
+| Inbreeding coefficient F | 0.024 | -0.109 `SAMN17882445` – 0.166 `SAMN17882392` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 5,050 pairs, 5,050 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -82,6 +85,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (101 of 105):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/lateolabrax-maculatus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 23.3 GiB file
+bcftools view -S pass.txt -Oz -o lateolabrax-maculatus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/vcfs/filtered.vcf.gz
+
+# their alignments, 498.9 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 150 *Betta splendens* samples ([NCBI taxon 158456](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=158456)), produced by snpArcher against `GCA_900634795.4` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_900634795.4`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · 116 of 147 passing samples are not wild animals (ornamental/pet trade 116). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 150 *Betta splendens* samples ([NCBI taxon 
 | Reference assembly | [`GCA_900634795.4`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900634795.4/) — fBetSpl5.4, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 150 across 151 sheet rows, all from SRA runs |
+| Pass sample QC | **147** of 150 · 3 fail: non-WGS 1, QC problem 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 22 wild · 7 wild (possible) · 116 ornamental/pet trade · 2 ornamental/pet trade (possible) |
+| Location, passing | 34 with a place name only · 113 with none |
 | Variant sites | 56,907,702 |
 
 <details>
@@ -38,28 +41,40 @@ Population-genomic variant calls for 150 *Betta splendens* samples ([NCBI taxon 
 
 ## Sample QC
 
-All 150 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 147 of 150 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 18.0×** (IQR 10.5–24.0), over mapped reads.
+**Mean depth 17.9×** (IQR 10.4–23.9), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 31 | ███████████████████████████ |
 | 10–15× | 35 | ██████████████████████████████ |
-| 15–20× | 27 | ███████████████████████ |
+| 15–20× | 26 | ██████████████████████ |
 | 20–30× | 35 | ██████████████████████████████ |
-| 30–40× | 5 | ████ |
+| 30–40× | 4 | ███ |
 | 40–60× | 8 | ███████ |
-| 60–100× | 5 | ████ |
+| 60–100× | 4 | ███ |
 | 100×+ | 4 | ███ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 18.0× | 6.8× `SAMN17222843` – 161.0× `SAMN23002971` |
+| Mean depth | 17.9× | 6.8× `SAMN17222843` – 161.0× `SAMN23002971` |
 | Reads mapped | 99.0% | 80.0% `SAMD00407024` – 99.4% `SAMN23002964` |
-| Properly paired | 94.6% | 34.8% `SAMN14986802` – 96.4% `SAMD00177035` |
-| Missingness F_MISS | 0.048 | 0.010 `SAMEA4843593` – 0.303 `SAMD00177062` |
-| Inbreeding coefficient F | 0.499 | -1.345 `SAMD00177066` – 0.788 `SAMN08972859` |
+| Properly paired | 94.7% | 71.1% `SAMD00177070` – 96.4% `SAMD00177035` |
+| Missingness F_MISS | 0.047 | 0.010 `SAMEA4843593` – 0.148 `SAMD00407024` |
+| Inbreeding coefficient F | 0.504 | -1.345 `SAMD00177066` – 0.788 `SAMN08972859` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 10,731 pairs, 10,633 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 52 | ██████████████████████████████ |  |
+| 0.088–0.133 | 14 | ████████ | second degree from here |
+| 0.133–0.177 | 10 | ██████ |  |
+| 0.177–0.221 | 5 | ███ | first degree from here |
+| 0.221–0.265 | 10 | ██████ |  |
+| 0.265–0.309 | 5 | ███ |  |
+| 0.309–0.354 | 2 | █ |  |
 
 ## References
 
@@ -89,6 +104,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900634795.4/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (147 of 150):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/betta-splendens/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 36.9 GiB file
+bcftools view -S pass.txt -Oz -o betta-splendens.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_900634795.4/vcfs/raw.vcf.gz
+
+# their alignments, 698.1 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900634795.4/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900634795.4/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 65 *Erithacus rubecula* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 65 *Erithacus rubecula* samples ([NCBI taxo
 | Reference assembly | [`GCA_903797595.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_903797595.2/) — bEriRub2.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 65 across 259 sheet rows, all from SRA runs |
+| Pass sample QC | **64** of 65 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 64 wild |
+| Location, passing | 1 with coordinates · 63 with a place name only |
 | Variant sites | 44,238,724 |
 
 <details>
@@ -38,9 +39,9 @@ Population-genomic variant calls for 65 *Erithacus rubecula* samples ([NCBI taxo
 
 ## Sample QC
 
-All 65 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 64 of 65 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 31.2×** (IQR 27.3–36.0), over mapped reads.
+**Mean depth 30.8×** (IQR 27.1–36.0), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -50,15 +51,24 @@ All 65 samples: sample QC has not been done for this species. Per-sample values 
 | 20–30× | 28 | ██████████████████████████████ |
 | 30–40× | 22 | ████████████████████████ |
 | 40–60× | 12 | █████████████ |
-| 60–100× | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 31.2× | 7.3× `SAMEA115094667` – 77.4× `SAMEA4760689` |
+| Mean depth | 30.8× | 7.3× `SAMEA115094667` – 55.9× `SAMN12253986` |
 | Reads mapped | 98.9% | 98.4% `SAMN12253986` – 99.1% `SAMEA115094640` |
-| Properly paired | 96.9% | 87.1% `SAMEA4760689` – 97.4% `SAMEA115094616` |
-| Missingness F_MISS | 0.051 | 0.038 `SAMEA115094663` – 0.203 `SAMEA4760689` |
-| Inbreeding coefficient F | 0.001 | -0.177 `SAMEA4760689` – 0.182 `SAMEA115094667` |
+| Properly paired | 96.9% | 94.9% `SAMN12253986` – 97.4% `SAMEA115094616` |
+| Missingness F_MISS | 0.051 | 0.038 `SAMEA115094663` – 0.094 `SAMEA115094667` |
+| Inbreeding coefficient F | 0.001 | -0.056 `SAMEA115094622` – 0.182 `SAMEA115094667` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 2,016 pairs, 2,010 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 2 | ██████████████████████████████ |  |
+| 0.088–0.133 | 2 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 1 | ███████████████ | first degree from here |
+| 0.221–0.265 | 1 | ███████████████ |  |
 
 ## References
 
@@ -78,6 +88,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (64 of 65):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/erithacus-rubecula/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 26.2 GiB file
+bcftools view -S pass.txt -Oz -o erithacus-rubecula.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/filtered.vcf.gz
+
+# their alignments, 1024.2 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -8,8 +8,6 @@ Population-genomic variant calls for 25 *Geothlypis trichas* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 25 *Geothlypis trichas* samples ([NCBI taxo
 | Reference assembly | [`GCA_009764595.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009764595.1/) — bGeoTri1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 25 across 42 sheet rows, all from SRA runs |
+| Pass sample QC | **11** of 25 · 14 fail: pool-seq 13, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 11 wild |
+| Location, passing | 11 with coordinates |
 | Variant sites | 69,220,318 |
 
 <details>
@@ -37,25 +38,26 @@ Population-genomic variant calls for 25 *Geothlypis trichas* samples ([NCBI taxo
 
 ## Sample QC
 
-All 25 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 11 of 25 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 13.6×** (IQR 11.8–33.4), over mapped reads.
+**Mean depth 11.8×** (IQR 8.7–12.8), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 4 | █████████████ |
-| 10–15× | 9 | ██████████████████████████████ |
-| 15–20× | 1 | ███ |
-| 20–30× | 2 | ███████ |
-| 30–40× | 9 | ██████████████████████████████ |
+| 5–10× | 4 | ████████████████████ |
+| 10–15× | 6 | ██████████████████████████████ |
+| 15–20× | 0 |  |
+| 20–30× | 1 | █████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 13.6× | 8.0× `SAMN55383046` – 39.0× `SAMN19678194` |
-| Reads mapped | 98.6% | 95.0% `SAMN12631222` – 100.0% `SAMN43438096` |
-| Properly paired | 95.9% | 85.2% `SAMN12631222` – 99.5% `SAMN43438095` |
-| Missingness F_MISS | 0.044 | 0.026 `SAMN43438096` – 0.173 `SAMN12631222` |
-| Inbreeding coefficient F | -0.165 | -0.715 `SAMN19678197` – 0.536 `SAMN55383039` |
+| Mean depth | 11.8× | 8.0× `SAMN55383046` – 20.0× `SAMN55383032` |
+| Reads mapped | 98.7% | 98.4% `SAMN55383117` – 98.9% `SAMN55383032` |
+| Properly paired | 96.0% | 95.1% `SAMN55383117` – 96.6% `SAMN55383031` |
+| Missingness F_MISS | 0.046 | 0.039 `SAMN55383032` – 0.061 `SAMN55383031` |
+| Inbreeding coefficient F | 0.453 | 0.130 `SAMN55383117` – 0.536 `SAMN55383039` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 55 pairs, 55 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -75,6 +77,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009764595.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (11 of 25):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/geothlypis-trichas/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 13.8 GiB file
+bcftools view -S pass.txt -Oz -o geothlypis-trichas.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009764595.1/vcfs/raw.vcf.gz
+
+# their alignments, 72.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009764595.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009764595.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

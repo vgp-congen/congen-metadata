@@ -8,8 +8,6 @@ Population-genomic variant calls for 22 *Balaenoptera musculus* samples ([NCBI t
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 22 *Balaenoptera musculus* samples ([NCBI t
 | Reference assembly | [`GCA_009873245.3`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009873245.3/) — mBalMus1.pri.v3, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 22, all from SRA runs |
+| Pass sample QC | **21** of 22 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 20 wild · 1 lab strain/research colony |
+| Location, passing | 19 with coordinates · 1 with a place name only · 1 with none |
 | Variant sites | 30,299,513 |
 
 <details>
@@ -38,25 +39,31 @@ Population-genomic variant calls for 22 *Balaenoptera musculus* samples ([NCBI t
 
 ## Sample QC
 
-All 22 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 21 of 22 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 17.8×** (IQR 17.2–18.9), over mapped reads.
+**Mean depth 17.8×** (IQR 17.2–18.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 1 | ██ |
 | 10–15× | 1 | ██ |
 | 15–20× | 17 | ██████████████████████████████ |
-| 20–30× | 2 | ████ |
+| 20–30× | 1 | ██ |
 | 30–40× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
 | Mean depth | 17.8× | 9.8× `SAMN34171324` – 38.4× `SAMN07201754` |
 | Reads mapped | 98.3% | 97.9% `SAMN07201754` – 99.3% `SAMN34171308` |
-| Properly paired | 94.9% | 91.6% `SAMN12287136` – 95.7% `SAMN34171325` |
-| Missingness F_MISS | 0.022 | 0.020 `SAMN34171314` – 0.177 `SAMN12287136` |
-| Inbreeding coefficient F | 0.040 | -0.204 `SAMN12287136` – 0.211 `SAMN34171324` |
+| Properly paired | 95.0% | 92.3% `SAMN34171327` – 95.7% `SAMN34171325` |
+| Missingness F_MISS | 0.022 | 0.020 `SAMN34171314` – 0.047 `SAMN34171308` |
+| Inbreeding coefficient F | 0.040 | 0.017 `SAMN34171312` – 0.211 `SAMN34171324` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 210 pairs, 208 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 2 | ██████████████████████████████ |  |
 
 ## References
 
@@ -76,6 +83,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009873245.3/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (21 of 22):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/balaenoptera-musculus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 7.1 GiB file
+bcftools view -S pass.txt -Oz -o balaenoptera-musculus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009873245.3/vcfs/filtered.vcf.gz
+
+# their alignments, 414.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009873245.3/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009873245.3/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

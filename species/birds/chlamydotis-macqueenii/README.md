@@ -8,8 +8,6 @@ Population-genomic variant calls for 33 *Chlamydotis macqueenii* samples ([NCBI 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 33 *Chlamydotis macqueenii* samples ([NCBI 
 | Reference assembly | [`GCA_036417535.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036417535.1/) — bChlMac1.mat, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 33 across 34 sheet rows, all from SRA runs |
+| Pass sample QC | **33** of 33 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 31 wild · 2 captive breeding |
+| Location, passing | 32 with coordinates · 1 with none |
 | Variant sites | 25,692,823 |
 
 <details>
@@ -38,7 +39,7 @@ Population-genomic variant calls for 33 *Chlamydotis macqueenii* samples ([NCBI 
 
 ## Sample QC
 
-All 33 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 33 of 33 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 18.8×** (IQR 15.5–31.1), over mapped reads.
 
@@ -57,6 +58,13 @@ All 33 samples: sample QC has not been done for this species. Per-sample values 
 | Properly paired | 98.4% | 96.9% `SAMN02324157` – 98.7% `SAMN39296384` |
 | Missingness F_MISS | 0.046 | 0.010 `SAMN39296384` – 0.073 `SAMN02324157` |
 | Inbreeding coefficient F | 0.059 | -0.002 `SAMN52655204` – 0.227 `SAMN52655201` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 528 pairs, 526 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 1 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ██████████████████████████████ | second degree from here |
 
 ## References
 
@@ -78,6 +86,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (33 of 33):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/chlamydotis-macqueenii/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 6.0 GiB file
+bcftools view -S pass.txt -Oz -o chlamydotis-macqueenii.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/vcfs/raw.vcf.gz
+
+# their alignments, 446.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

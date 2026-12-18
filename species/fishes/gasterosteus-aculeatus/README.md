@@ -8,8 +8,6 @@ Population-genomic variant calls for 31 *Gasterosteus aculeatus* samples ([NCBI 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 31 *Gasterosteus aculeatus* samples ([NCBI 
 | Reference assembly | [`GCA_964276395.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964276395.1/) — fGasAcu3.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 31, all from SRA runs |
+| Pass sample QC | **28** of 31 · 3 fail: pool-seq 2, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 22 wild · 6 cross/hybrid |
+| Location, passing | 2 with coordinates · 24 with a place name only · 2 with none |
 | Variant sites | 17,227,202 |
 
 <details>
@@ -38,26 +39,34 @@ Population-genomic variant calls for 31 *Gasterosteus aculeatus* samples ([NCBI 
 
 ## Sample QC
 
-All 31 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 28 of 31 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 13.0×** (IQR 10.6–16.7), over mapped reads.
+**Mean depth 12.9×** (IQR 10.6–15.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 5 | █████████ |
-| 10–15× | 16 | ██████████████████████████████ |
-| 15–20× | 5 | █████████ |
+| 5–10× | 5 | ██████████ |
+| 10–15× | 15 | ██████████████████████████████ |
+| 15–20× | 5 | ██████████ |
 | 20–30× | 2 | ████ |
 | 30–40× | 1 | ██ |
-| 40–60× | 2 | ████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 13.0× | 7.5× `SAMN51294185` – 56.1× `SAMN16552250` |
+| Mean depth | 12.9× | 7.5× `SAMN51294185` – 35.1× `SAMN39622932` |
 | Reads mapped | 99.4% | 86.1% `SAMN08636013` – 99.7% `SAMN51294340` |
-| Properly paired | 97.0% | 71.5% `SAMN02169068` – 98.2% `SAMN51294340` |
-| Missingness F_MISS | 0.074 | 0.037 `SAMN16552250` – 0.216 `SAMN11077409` |
-| Inbreeding coefficient F | 0.352 | -0.945 `SAMN16552250` – 0.545 `SAMN39611410` |
+| Properly paired | 97.1% | 83.7% `SAMN08636013` – 98.2% `SAMN51294340` |
+| Missingness F_MISS | 0.074 | 0.047 `SAMN39622932` – 0.105 `SAMN51294185` |
+| Inbreeding coefficient F | 0.358 | -0.061 `SAMD00813974` – 0.545 `SAMN39611410` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 378 pairs, 364 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 4 | ██████████████████████████████ |  |
+| 0.088–0.133 | 4 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 2 | ███████████████ |  |
+| 0.177–0.221 | 4 | ██████████████████████████████ | first degree from here |
 
 ## References
 
@@ -95,6 +104,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964276395.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (28 of 31):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/gasterosteus-aculeatus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 3.7 GiB file
+bcftools view -S pass.txt -Oz -o gasterosteus-aculeatus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964276395.1/vcfs/raw.vcf.gz
+
+# their alignments, 98.9 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964276395.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964276395.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

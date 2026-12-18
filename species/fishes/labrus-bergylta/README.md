@@ -8,8 +8,6 @@ Population-genomic variant calls for 131 *Labrus bergylta* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 131 *Labrus bergylta* samples ([NCBI taxon 
 | Reference assembly | [`GCA_963930695.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963930695.1/) — fLabBer1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 131, all from SRA runs |
+| Pass sample QC | **128** of 131 · 3 fail: non-WGS 1, QC problem 1, duplicate 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 128 wild |
+| Location, passing | 1 with coordinates · 127 with a place name only |
 | Variant sites | 28,222,670 |
 
 <details>
@@ -38,24 +39,31 @@ Population-genomic variant calls for 131 *Labrus bergylta* samples ([NCBI taxon 
 
 ## Sample QC
 
-All 131 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 128 of 131 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 12.2×** (IQR 10.6–14.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 21 | ████████ |
-| 10–15× | 83 | ██████████████████████████████ |
+| 10–15× | 80 | ██████████████████████████████ |
 | 15–20× | 24 | █████████ |
 | 20–30× | 3 | █ |
 
 |  | median | range |
 |---|---|---|
 | Mean depth | 12.2× | 8.4× `SAMN45926604` – 21.7× `SAMN45926647` |
-| Reads mapped | 99.5% | 98.7% `SAMEA2707596` – 99.6% `SAMN45926587` |
-| Properly paired | 97.7% | 96.2% `SAMEA2707596` – 97.9% `SAMN45926640` |
-| Missingness F_MISS | 0.109 | 0.083 `SAMN45926565` – 0.610 `SAMEA2707596` |
-| Inbreeding coefficient F | 0.036 | -0.219 `SAMN45926582` – 0.476 `SAMEA2707596` |
+| Reads mapped | 99.5% | 98.9% `SAMN45926620` – 99.6% `SAMN45926587` |
+| Properly paired | 97.7% | 97.1% `SAMN45926602` – 97.9% `SAMN45926640` |
+| Missingness F_MISS | 0.109 | 0.083 `SAMN45926565` – 0.146 `SAMN45926649` |
+| Inbreeding coefficient F | 0.035 | -0.219 `SAMN45926582` – 0.284 `SAMN14333373` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 8,128 pairs, 8,120 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 7 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ████ | second degree from here |
 
 ## References
 
@@ -75,6 +83,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963930695.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (128 of 131):
+
+```bash
+# their IDs; add  && $4 == "wild"  to keep wild animals only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/labrus-bergylta/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 27.6 GiB file
+bcftools view -S pass.txt -Oz -o labrus-bergylta.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963930695.1/vcfs/filtered.vcf.gz
+
+# their alignments, 529.9 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963930695.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963930695.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|
