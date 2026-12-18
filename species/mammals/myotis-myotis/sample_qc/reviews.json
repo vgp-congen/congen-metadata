@@ -1,0 +1,278 @@
+[
+ {
+  "calls": {
+   "SAMN14734277": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN07678038 (higher read_depth); kinship ≥0.354 with SAMN07678038:0.452",
+    "via": "king:duplicate"
+   },
+   "SAMN37977959": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "seems to be an outlier in missingness given depth, heterozygosity, inbreeding",
+    "via": "manual"
+   },
+   "SAMN37977960": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "qc:f_miss>0.5: f_miss=0.522 > 0.5",
+    "via": "qc:f_miss>0.5"
+   }
+  },
+  "code": "myoMyo",
+  "finished_at": "2026-12-08",
+  "key": "mammals/myotis-myotis",
+  "pca_basis": {
+   "excluded": [
+    "SAMN14734277",
+    "SAMN37977959"
+   ],
+   "kind": "recomputed",
+   "n_snps": 56938,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN07678038": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN38777296": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN38777300": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN38777301": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN38777302": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN38777303": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN38777304": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN38777305": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   }
+  },
+  "proposals": {
+   "king:duplicate|SAMN14734277|duplicate": "accepted",
+   "qc:called_depth<5|SAMN37977960|flag": "accepted",
+   "qc:f_miss>0.2|SAMN37977960|flag": "accepted",
+   "qc:f_miss>0.5|SAMN37977960|fail": "accepted",
+   "qc:mapped<80|SAMN37977960|flag": "accepted",
+   "qc:read_depth<5|SAMN37977960|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_014108235.2",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Myotis myotis",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN14734277": {
+    "action": "duplicate",
+    "at": "2026-12-10",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN07678038 (higher read_depth); kinship ≥0.354 with SAMN07678038:0.452",
+    "via": "king:duplicate"
+   },
+   "SAMN37977960": {
+    "action": "fail",
+    "at": "2026-12-10",
+    "reason": "qc:read_depth<5: read_depth=3.73 < 5",
+    "via": "qc:read_depth<5"
+   }
+  },
+  "code": "myoMyo",
+  "finished_at": "2026-12-10",
+  "key": "mammals/myotis-myotis",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "recomputed",
+   "n_snps": 64452,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN14734277|duplicate": "accepted",
+   "qc:called_depth<5|SAMN37977960|flag": "accepted",
+   "qc:f_miss>0.2|SAMN37977960|flag": "accepted",
+   "qc:f_miss>0.5|SAMN37977960|fail": "accepted",
+   "qc:mapped<80|SAMN37977960|flag": "accepted",
+   "qc:read_depth<5|SAMN37977960|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_014108235.2",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Myotis myotis",
+  "started_at": "2026-12-10",
+  "status": "done",
+  "updated_at": "2026-12-10",
+  "value_maps": {}
+ }
+]
