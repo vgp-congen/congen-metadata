@@ -8,7 +8,7 @@ Population-genomic variant calls for 17 *Capra hircus* samples ([NCBI taxon 9925
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · 17 of 17 passing samples are not wild animals (domesticated 15, cross/hybrid 2). See [Dataset](#dataset).
+> **Wild** · none of the 17 passing samples is wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -107,7 +107,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (17 of 17):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/capra-hircus/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

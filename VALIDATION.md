@@ -1,6 +1,6 @@
 # Validation status
 
-Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.0.
+Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.1.
 
 | State | Species |
 |---|---|

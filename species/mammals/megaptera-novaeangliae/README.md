@@ -3,12 +3,14 @@
 
 Population-genomic variant calls for 16 *Megaptera novaeangliae* samples ([NCBI taxon 9773](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9773)), produced by snpArcher against `GCA_041834305.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_041834305.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 3 of 16 samples pass (non-WGS 1, QC problem 12). See [Dataset](#dataset).
+>
+> **Wild** · only 2 of 3 passing samples are wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +22,9 @@ Population-genomic variant calls for 16 *Megaptera novaeangliae* samples ([NCBI 
 | Reference assembly | [`GCA_041834305.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041834305.1/) — ASM4183430v1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 16 across 57 sheet rows, all from SRA runs |
+| Pass sample QC | **3** of 16 · 13 fail: non-WGS 1, QC problem 12 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 2 wild · 1 lab strain/research colony |
+| Location, passing | 3 with none |
 | Variant sites | 277,458,713 |
 
 <details>
@@ -37,25 +42,24 @@ Population-genomic variant calls for 16 *Megaptera novaeangliae* samples ([NCBI 
 
 ## Sample QC
 
-All 16 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 3 of 16 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 12.8×** (IQR 9.7–15.9), over mapped reads.
+**Mean depth 30.1×** (IQR 25.2–33.2), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 5 | █████████████████████████ |
-| 10–15× | 6 | ██████████████████████████████ |
-| 15–20× | 2 | ██████████ |
-| 20–30× | 1 | █████ |
-| 30–40× | 2 | ██████████ |
+| 20–30× | 1 | ███████████████ |
+| 30–40× | 2 | ██████████████████████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 12.8× | 7.2× `SAMN47936830` – 36.4× `SAMN25565065` |
-| Reads mapped | 97.2% | 80.3% `SAMN47936826` – 99.8% `SAMN37420686` |
-| Properly paired | 94.6% | 78.7% `SAMN47936826` – 98.5% `SAMN37420686` |
-| Missingness F_MISS | 0.053 | 0.011 `SAMN37420686` – 0.107 `SAMN47936830` |
-| Inbreeding coefficient F | -0.165 | -0.996 `SAMN47936823` – 0.898 `SAMN37420686` |
+| Mean depth | 30.1× | 20.3× `SAMN07201759` – 36.4× `SAMN25565065` |
+| Reads mapped | 99.8% | 98.8% `SAMN07201759` – 99.8% `SAMN37420686` |
+| Properly paired | 98.5% | 93.8% `SAMN07201759` – 98.5% `SAMN37420686` |
+| Missingness F_MISS | 0.011 | 0.011 `SAMN37420686` – 0.023 `SAMN07201759` |
+| Inbreeding coefficient F | 0.897 | 0.894 `SAMN07201759` – 0.898 `SAMN37420686` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 3 pairs, 3 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -79,6 +83,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (3 of 16):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/megaptera-novaeangliae/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 38.8 GiB file
+bcftools view -S pass.txt -Oz -o megaptera-novaeangliae.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/filtered.vcf.gz
+
+# their alignments, 132.9 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

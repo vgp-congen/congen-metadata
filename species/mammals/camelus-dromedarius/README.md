@@ -8,7 +8,7 @@ Population-genomic variant calls for 109 *Camelus dromedarius* samples ([NCBI ta
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · 102 of 102 passing samples are not wild animals (domesticated 100, cross/hybrid 2). See [Dataset](#dataset).
+> **Wild** · none of the 102 passing samples is wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -122,7 +122,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (102 of 109):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/camelus-dromedarius/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

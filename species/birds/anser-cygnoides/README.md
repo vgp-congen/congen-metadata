@@ -8,7 +8,7 @@ Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · 250 of 259 passing samples are not wild animals (domesticated 249, captive, origin unknown 1). See [Dataset](#dataset).
+> **Wild** · only 9 of 259 passing samples are wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -131,7 +131,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (259 of 302):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-cygnoides/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

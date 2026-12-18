@@ -8,7 +8,7 @@ Population-genomic variant calls for 26 *Eublepharis macularius* samples ([NCBI 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · 11 of 11 passing samples are not wild animals (ornamental/pet trade 10, lab strain/research colony 1). See [Dataset](#dataset).
+> **Wild** · none of the 11 passing samples is wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -98,7 +98,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (11 of 26):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/reptiles/eublepharis-macularius/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

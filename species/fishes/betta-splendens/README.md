@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 150 *Betta splendens* samples ([NCBI taxon 158456](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=158456)), produced by snpArcher against `GCA_900634795.4` and published on GenomeArk.
 
-> [!WARNING]
+> [!NOTE]
 > **PASS** · validated 2026-12-03 · `GCA_900634795.4`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · 116 of 147 passing samples are not wild animals (ornamental/pet trade 116). See [Dataset](#dataset).
+> **Wild** · fewer than half of the passing samples are wild (29 of 147). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -108,7 +108,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (147 of 150):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/betta-splendens/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

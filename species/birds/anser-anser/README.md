@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 40 *Anser anser* samples ([NCBI taxon 8843](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8843)), produced by snpArcher against `GCA_964211835.1` and published on GenomeArk.
 
-> [!WARNING]
+> [!NOTE]
 > **PASS WITH NOTES** · validated 2026-12-03 · `GCA_964211835.1`
 >
 > Metadata agrees with the data published on GenomeArk, with 1 note to note.
 >
-> **Sample QC** · 26 of 39 passing samples are not wild animals (domesticated 26). See [Dataset](#dataset).
+> **Wild** · fewer than half of the passing samples are wild (12 of 39). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -99,7 +99,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (39 of 40):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-anser/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

@@ -8,7 +8,7 @@ Population-genomic variant calls for 35 *Aulonocara stuartgranti* samples ([NCBI
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · 24 of 35 passing samples are not wild animals (cross/hybrid 24). See [Dataset](#dataset).
+> **Wild** · only 6 of 35 passing samples are wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -93,7 +93,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (35 of 35):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/aulonocara-stuartgranti/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

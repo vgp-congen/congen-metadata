@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 28 *Mastacembelus armatus* samples ([NCBI taxon 205130](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=205130)), produced by snpArcher against `GCA_900324485.3` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_900324485.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Wild** · none of the 24 passing samples is wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 28 *Mastacembelus armatus* samples ([NCBI t
 | Reference assembly | [`GCA_900324485.3`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900324485.3/) — fMasArm1.3, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 28, all from SRA runs |
+| Pass sample QC | **24** of 28 · 4 fail: non-WGS 1, QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 24 hatchery/farmed stock (possible) |
+| Location, passing | 24 with none |
 | Variant sites | 20,809,341 |
 
 <details>
@@ -38,26 +41,33 @@ Population-genomic variant calls for 28 *Mastacembelus armatus* samples ([NCBI t
 
 ## Sample QC
 
-All 28 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 24 of 28 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 12.5×** (IQR 12.2–13.6), over mapped reads.
+**Mean depth 12.5×** (IQR 12.2–13.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 2 | ███ |
-| 10–15× | 21 | ██████████████████████████████ |
-| 15–20× | 1 | █ |
-| 20–30× | 2 | ███ |
-| 30–40× | 1 | █ |
-| 40–60× | 1 | █ |
+| 5–10× | 1 | ██ |
+| 10–15× | 20 | ██████████████████████████████ |
+| 15–20× | 1 | ██ |
+| 20–30× | 1 | ██ |
+| 30–40× | 1 | ██ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 12.5× | 7.0× `SAMN31779410` – 57.5× `SAMN14858006` |
-| Reads mapped | 97.7% | 96.8% `SAMN14857995` – 98.2% `SAMN31779410` |
-| Properly paired | 87.4% | 33.9% `SAMN14858006` – 92.0% `SAMN31779412` |
-| Missingness F_MISS | 0.103 | 0.075 `SAMN31779411` – 0.274 `SAMN31779409` |
-| Inbreeding coefficient F | 0.483 | 0.314 `SAMN31779408` – 0.824 `SAMEA104026378` |
+| Mean depth | 12.5× | 8.8× `SAMN31779412` – 36.0× `SAMN31779411` |
+| Reads mapped | 97.7% | 96.8% `SAMN14857995` – 98.2% `SAMN31779412` |
+| Properly paired | 87.4% | 85.8% `SAMN14857986` – 92.0% `SAMN31779412` |
+| Missingness F_MISS | 0.103 | 0.075 `SAMN31779411` – 0.121 `SAMN31779412` |
+| Inbreeding coefficient F | 0.484 | 0.314 `SAMN31779408` – 0.510 `SAMN14857998` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 276 pairs, 85 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 98 | ██████████████████████████████ |  |
+| 0.088–0.133 | 84 | ██████████████████████████ | second degree from here |
+| 0.133–0.177 | 9 | ███ |  |
 
 ## References
 
@@ -77,6 +87,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900324485.3/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (24 of 28):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/mastacembelus-armatus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 3.7 GiB file
+bcftools view -S pass.txt -Oz -o mastacembelus-armatus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_900324485.3/vcfs/raw.vcf.gz
+
+# their alignments, 107.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900324485.3/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900324485.3/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -10,6 +10,8 @@ Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 817
 >
 > **Sample QC** · only 7 of 75 samples pass (pool-seq 53, duplicate 15). See [Dataset](#dataset).
 >
+> **Wild** · only 4 of 7 passing samples are wild. See [Dataset](#dataset).
+>
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -100,7 +102,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (7 of 75):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/sparus-aurata/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 

@@ -8,7 +8,7 @@ Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 89
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · 222 of 222 passing samples are not wild animals (domesticated 218, introduced/feral 2, cross/hybrid 1, other species 1). See [Dataset](#dataset).
+> **Wild** · none of the 222 passing samples is wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -112,7 +112,7 @@ Everything below is under `s3://genomeark/downstream_analyses/conservation_genom
 **Only the samples that pass sample QC** (222 of 227):
 
 ```bash
-# their IDs; add  && $4 == "wild"  to keep wild animals only
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
 curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/columba-livia/sample_qc.tsv \
   | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
 
