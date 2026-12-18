@@ -1,0 +1,319 @@
+[
+ {
+  "calls": {
+   "SAMN12629497": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "aberrant depth vs. missingness  relationship",
+    "via": "manual"
+   }
+  },
+  "code": "dryPub",
+  "finished_at": "2026-12-08",
+  "key": "birds/dryobates-pubescens",
+  "pca_basis": {
+   "excluded": [
+    "SAMN12629497"
+   ],
+   "kind": "recomputed",
+   "n_snps": 97904,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN02314405": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN09081280": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543607": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543608": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543619": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543622": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543625": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543631": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543654": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN32543658": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575279": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575280": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575281": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575282": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575283": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575284": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575285": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575286": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575287": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN48575288": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   }
+  },
+  "proposals": {
+   "qc:het_f<-0.1|SAMN12629497|flag": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_014839835.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Dryobates pubescens",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN02314405": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "Single sample from a project",
+    "via": "manual"
+   },
+   "SAMN09081280": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "Single sample from a project",
+    "via": "manual"
+   },
+   "SAMN12629497": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "Single sample from a project",
+    "via": "manual"
+   }
+  },
+  "code": "dryPub",
+  "finished_at": "2026-12-08",
+  "key": "birds/dryobates-pubescens",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100383,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_014839835.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Dryobates pubescens",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ }
+]

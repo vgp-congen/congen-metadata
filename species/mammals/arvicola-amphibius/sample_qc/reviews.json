@@ -1,0 +1,504 @@
+[
+ {
+  "calls": {
+   "SAMEA117818195": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117818191:0.179, SAMEA117818199:0.210",
+    "via": "king:relative-first"
+   },
+   "SAMEA118840307": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818189 (higher read_depth); kinship ≥0.354 with SAMEA117818189:0.487",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840308": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818196 (higher read_depth); kinship ≥0.354 with SAMEA117818196:0.485",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840309": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818200 (higher read_depth); kinship ≥0.354 with SAMEA117818200:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840310": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818201 (higher read_depth); kinship ≥0.354 with SAMEA117818201:0.489",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840311": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818197 (higher read_depth); kinship ≥0.354 with SAMEA117818197:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840312": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818190 (higher read_depth); kinship ≥0.354 with SAMEA117818190:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840313": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818188 (higher read_depth); kinship ≥0.354 with SAMEA117818188:0.492",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840314": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818193 (higher read_depth); kinship ≥0.354 with SAMEA117818193:0.485",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840315": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818195 (higher read_depth); kinship ≥0.354 with SAMEA117818195:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840316": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818194 (higher read_depth); kinship ≥0.354 with SAMEA117818194:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840317": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818192 (higher read_depth); kinship ≥0.354 with SAMEA117818192:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840318": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818198 (higher read_depth); kinship ≥0.354 with SAMEA117818198:0.492",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840319": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818199 (higher read_depth); kinship ≥0.354 with SAMEA117818199:0.485",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840320": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818191 (higher read_depth); kinship ≥0.354 with SAMEA117818191:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA994740": {
+    "action": "flag",
+    "at": "2026-12-09",
+    "reason": "qc:het_f<-0.1: het_f=-0.235 < -0.1",
+    "via": "qc:het_f<-0.1"
+   }
+  },
+  "code": "arvAmp",
+  "finished_at": "2026-12-09",
+  "key": "mammals/arvicola-amphibius",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100274,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMEA118840307|duplicate": "accepted",
+   "king:duplicate|SAMEA118840308|duplicate": "accepted",
+   "king:duplicate|SAMEA118840309|duplicate": "accepted",
+   "king:duplicate|SAMEA118840310|duplicate": "accepted",
+   "king:duplicate|SAMEA118840311|duplicate": "accepted",
+   "king:duplicate|SAMEA118840312|duplicate": "accepted",
+   "king:duplicate|SAMEA118840313|duplicate": "accepted",
+   "king:duplicate|SAMEA118840314|duplicate": "accepted",
+   "king:duplicate|SAMEA118840315|duplicate": "accepted",
+   "king:duplicate|SAMEA118840316|duplicate": "accepted",
+   "king:duplicate|SAMEA118840317|duplicate": "accepted",
+   "king:duplicate|SAMEA118840318|duplicate": "accepted",
+   "king:duplicate|SAMEA118840319|duplicate": "accepted",
+   "king:duplicate|SAMEA118840320|duplicate": "accepted",
+   "king:relative-first|SAMEA117818195|relative": "accepted",
+   "qc:het_f<-0.1|SAMEA994740|flag": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_903992535.2",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Arvicola amphibius",
+  "started_at": "2026-12-05",
+  "status": "done",
+  "updated_at": "2026-12-09",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA117818195": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA117818191:0.179, SAMEA117818199:0.210",
+    "via": "king:relative-first"
+   },
+   "SAMEA118840307": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818189 (higher read_depth); kinship ≥0.354 with SAMEA117818189:0.487",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840308": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818196 (higher read_depth); kinship ≥0.354 with SAMEA117818196:0.485",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840309": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818200 (higher read_depth); kinship ≥0.354 with SAMEA117818200:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840310": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818201 (higher read_depth); kinship ≥0.354 with SAMEA117818201:0.489",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840311": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818197 (higher read_depth); kinship ≥0.354 with SAMEA117818197:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840312": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818190 (higher read_depth); kinship ≥0.354 with SAMEA117818190:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840313": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818188 (higher read_depth); kinship ≥0.354 with SAMEA117818188:0.492",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840314": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818193 (higher read_depth); kinship ≥0.354 with SAMEA117818193:0.485",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840315": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818195 (higher read_depth); kinship ≥0.354 with SAMEA117818195:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840316": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818194 (higher read_depth); kinship ≥0.354 with SAMEA117818194:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840317": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818192 (higher read_depth); kinship ≥0.354 with SAMEA117818192:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840318": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818198 (higher read_depth); kinship ≥0.354 with SAMEA117818198:0.492",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840319": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818199 (higher read_depth); kinship ≥0.354 with SAMEA117818199:0.485",
+    "via": "king:duplicate"
+   },
+   "SAMEA118840320": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117818191 (higher read_depth); kinship ≥0.354 with SAMEA117818191:0.486",
+    "via": "king:duplicate"
+   },
+   "SAMEA994740": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "high missingness with respect to depth",
+    "via": "manual"
+   }
+  },
+  "code": "arvAmp",
+  "finished_at": "2026-12-08",
+  "key": "mammals/arvicola-amphibius",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA117818195",
+    "SAMEA118840307",
+    "SAMEA118840308",
+    "SAMEA118840309",
+    "SAMEA118840310",
+    "SAMEA118840311",
+    "SAMEA118840312",
+    "SAMEA118840313",
+    "SAMEA118840314",
+    "SAMEA118840315",
+    "SAMEA118840316",
+    "SAMEA118840317",
+    "SAMEA118840318",
+    "SAMEA118840319",
+    "SAMEA118840320",
+    "SAMEA994740"
+   ],
+   "kind": "recomputed",
+   "n_snps": 95866,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMEA117818188": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA117818189": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818190": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818191": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818192": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818193": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818194": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818195": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818196": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818197": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA117818198": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA117818199": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818200": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA117818201": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 3"
+   }
+  },
+  "proposals": {
+   "king:duplicate|SAMEA118840307|duplicate": "accepted",
+   "king:duplicate|SAMEA118840308|duplicate": "accepted",
+   "king:duplicate|SAMEA118840309|duplicate": "accepted",
+   "king:duplicate|SAMEA118840310|duplicate": "accepted",
+   "king:duplicate|SAMEA118840311|duplicate": "accepted",
+   "king:duplicate|SAMEA118840312|duplicate": "accepted",
+   "king:duplicate|SAMEA118840313|duplicate": "accepted",
+   "king:duplicate|SAMEA118840314|duplicate": "accepted",
+   "king:duplicate|SAMEA118840315|duplicate": "accepted",
+   "king:duplicate|SAMEA118840316|duplicate": "accepted",
+   "king:duplicate|SAMEA118840317|duplicate": "accepted",
+   "king:duplicate|SAMEA118840318|duplicate": "accepted",
+   "king:duplicate|SAMEA118840319|duplicate": "accepted",
+   "king:duplicate|SAMEA118840320|duplicate": "accepted",
+   "king:relative-first|SAMEA117818195|relative": "accepted",
+   "qc:het_f<-0.1|SAMEA994740|flag": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_903992535.2",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Arvicola amphibius",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ }
+]

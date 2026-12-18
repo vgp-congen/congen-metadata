@@ -1,0 +1,560 @@
+[
+ {
+  "calls": {
+   "SAMN19217405": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "pool seq",
+    "via": "manual"
+   },
+   "SAMN19217406": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "pool seq",
+    "via": "manual"
+   },
+   "SAMN19217407": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "pool seq",
+    "via": "manual"
+   },
+   "SAMN19217408": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.72 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN19217409": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:f_miss>0.5: f_miss=0.802 > 0.5",
+    "via": "qc:f_miss>0.5"
+   },
+   "SAMN19217410": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:f_miss>0.5: f_miss=0.823 > 0.5",
+    "via": "qc:f_miss>0.5"
+   },
+   "SAMN35723122": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 3, keeps SAMN35723123 (higher read_depth); kinship ≥0.354 with SAMN35723123:0.393, SAMN35723124:0.394",
+    "via": "king:duplicate"
+   },
+   "SAMN35723123": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "pool seq",
+    "via": "manual"
+   },
+   "SAMN35723124": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 3, keeps SAMN35723123 (higher read_depth); kinship ≥0.354 with SAMN35723122:0.394, SAMN35723123:0.450",
+    "via": "king:duplicate"
+   },
+   "SAMN46889285": {
+    "action": "flag",
+    "at": "2026-12-07",
+    "reason": "project on color morphs and lab crosses; might not be appropriate for standard popgen",
+    "via": "manual"
+   },
+   "SAMN46889286": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN46889287 (higher read_depth); kinship ≥0.354 with SAMN46889287:0.417",
+    "via": "king:duplicate"
+   },
+   "SAMN46889287": {
+    "action": "relative",
+    "at": "2026-12-07",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN46889285:0.298, SAMN46889290:0.310",
+    "via": "king:relative-first"
+   },
+   "SAMN46889288": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 3, keeps SAMN46889287 (higher read_depth); kinship ≥0.354 with SAMN46889286:0.415, SAMN46889287:0.442",
+    "via": "king:duplicate"
+   },
+   "SAMN46889289": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 4, keeps SAMN46889287 (higher read_depth); kinship ≥0.354 with SAMN46889286:0.415, SAMN46889287:0.441, SAMN46889288:0.440",
+    "via": "king:duplicate"
+   },
+   "SAMN46889290": {
+    "action": "flag",
+    "at": "2026-12-07",
+    "reason": "project on color morphs and lab crosses; might not be appropriate for standard popgen",
+    "via": "manual"
+   },
+   "SAMN46889291": {
+    "action": "flag",
+    "at": "2026-12-07",
+    "reason": "project on color morphs and lab crosses; might not be appropriate for standard popgen",
+    "via": "manual"
+   },
+   "SAMN46889292": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 3, keeps SAMN46889290 (higher read_depth); kinship ≥0.354 with SAMN46889290:0.397, SAMN46889293:0.439",
+    "via": "king:duplicate"
+   },
+   "SAMN46889293": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN46889290 (higher read_depth); kinship ≥0.354 with SAMN46889290:0.389",
+    "via": "king:duplicate"
+   },
+   "SAMN46889294": {
+    "action": "relative",
+    "at": "2026-12-07",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN46889287:0.329, SAMN46889290:0.310, SAMN46889295:0.179",
+    "via": "king:relative-first"
+   },
+   "SAMN46889295": {
+    "action": "flag",
+    "at": "2026-12-07",
+    "reason": "project on color morphs and lab crosses; might not be appropriate for standard popgen",
+    "via": "manual"
+   },
+   "SAMN46889296": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 4, keeps SAMN46889294 (higher read_depth); kinship ≥0.354 with SAMN46889294:0.404, SAMN46889297:0.434, SAMN46889298:0.440",
+    "via": "king:duplicate"
+   },
+   "SAMN46889297": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN46889294 (higher read_depth); kinship ≥0.354 with SAMN46889294:0.394",
+    "via": "king:duplicate"
+   },
+   "SAMN46889298": {
+    "action": "duplicate",
+    "at": "2026-12-07",
+    "reason": "king:duplicate: cluster of 3, keeps SAMN46889294 (higher read_depth); kinship ≥0.354 with SAMN46889294:0.412, SAMN46889297:0.432",
+    "via": "king:duplicate"
+   }
+  },
+  "code": "eubMac",
+  "finished_at": "2026-12-07",
+  "key": "reptiles/eublepharis-macularius",
+  "pca_basis": {
+   "excluded": [
+    "SAMN19217405",
+    "SAMN19217406",
+    "SAMN19217407",
+    "SAMN35723122",
+    "SAMN35723123",
+    "SAMN35723124",
+    "SAMN46889286",
+    "SAMN46889288",
+    "SAMN46889289",
+    "SAMN46889292",
+    "SAMN46889293",
+    "SAMN46889296",
+    "SAMN46889297",
+    "SAMN46889298"
+   ],
+   "kind": "recomputed",
+   "n_snps": 84771,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN35723122|duplicate": "accepted",
+   "king:duplicate|SAMN35723124|duplicate": "accepted",
+   "king:duplicate|SAMN46889286|duplicate": "accepted",
+   "king:duplicate|SAMN46889288|duplicate": "accepted",
+   "king:duplicate|SAMN46889289|duplicate": "accepted",
+   "king:duplicate|SAMN46889292|duplicate": "accepted",
+   "king:duplicate|SAMN46889293|duplicate": "accepted",
+   "king:duplicate|SAMN46889296|duplicate": "accepted",
+   "king:duplicate|SAMN46889297|duplicate": "accepted",
+   "king:duplicate|SAMN46889298|duplicate": "accepted",
+   "king:relative-first|SAMN35723123|relative": "accepted",
+   "king:relative-first|SAMN46889287|relative": "accepted",
+   "king:relative-first|SAMN46889294|relative": "accepted",
+   "qc:f_miss>0.2|SAMN19217408|flag": "accepted",
+   "qc:f_miss>0.2|SAMN19217409|flag": "accepted",
+   "qc:f_miss>0.2|SAMN19217410|flag": "accepted",
+   "qc:f_miss>0.5|SAMN19217408|fail": "accepted",
+   "qc:f_miss>0.5|SAMN19217409|fail": "accepted",
+   "qc:f_miss>0.5|SAMN19217410|fail": "accepted",
+   "qc:het_f<-0.1|SAMN19217405|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19217406|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19217407|flag": "rejected",
+   "qc:het_f<-0.1|SAMN35723122|flag": "rejected",
+   "qc:het_f<-0.1|SAMN35723123|flag": "rejected",
+   "qc:het_f<-0.1|SAMN35723124|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889286|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889287|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889288|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889289|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889290|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889292|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889293|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889294|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889296|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889297|flag": "rejected",
+   "qc:het_f<-0.1|SAMN46889298|flag": "rejected",
+   "qc:read_depth<5|SAMN19217408|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_028583425.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Eublepharis macularius",
+  "started_at": "2026-12-07",
+  "status": "done",
+  "updated_at": "2026-12-07",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN19217405": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217406:0.404, SAMN19217407:0.432, SAMN35723123:0.356, SAMN35723124:0.356",
+    "via": "king:duplicate"
+   },
+   "SAMN19217406": {
+    "action": "flag",
+    "at": "2026-12-11",
+    "reason": "qc:het_f<-0.1: het_f=-0.757 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMN19217407": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217405:0.432, SAMN19217406:0.391, SAMN35723123:0.373, SAMN35723124:0.373, SAMN46889286:0.356, SAMN46889287:0.362, SAMN46889288:0.355, SAMN46889289:0.362, SAMN46889294:0.375",
+    "via": "king:duplicate"
+   },
+   "SAMN19217408": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.72 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN19217409": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:f_miss>0.5: f_miss=0.802 > 0.5",
+    "via": "qc:f_miss>0.5"
+   },
+   "SAMN19217410": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:f_miss>0.5: f_miss=0.823 > 0.5",
+    "via": "qc:f_miss>0.5"
+   },
+   "SAMN35723122": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN35723123:0.393, SAMN35723124:0.394",
+    "via": "king:duplicate"
+   },
+   "SAMN35723123": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217405:0.356, SAMN19217407:0.373, SAMN35723122:0.393, SAMN35723124:0.450",
+    "via": "king:duplicate"
+   },
+   "SAMN35723124": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217405:0.356, SAMN19217407:0.373, SAMN35723122:0.394, SAMN35723123:0.450",
+    "via": "king:duplicate"
+   },
+   "SAMN46889286": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217407:0.356, SAMN46889287:0.417, SAMN46889288:0.415, SAMN46889289:0.415",
+    "via": "king:duplicate"
+   },
+   "SAMN46889287": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217407:0.362, SAMN46889286:0.417, SAMN46889288:0.442, SAMN46889289:0.441",
+    "via": "king:duplicate"
+   },
+   "SAMN46889288": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217407:0.355, SAMN46889286:0.415, SAMN46889287:0.442, SAMN46889289:0.440",
+    "via": "king:duplicate"
+   },
+   "SAMN46889289": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217407:0.362, SAMN46889286:0.415, SAMN46889287:0.441, SAMN46889288:0.440",
+    "via": "king:duplicate"
+   },
+   "SAMN46889290": {
+    "action": "relative",
+    "at": "2026-12-11",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19217406:0.285",
+    "via": "king:relative-first"
+   },
+   "SAMN46889292": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 3, keeps SAMN46889290 (higher read_depth); kinship ≥0.354 with SAMN46889290:0.397, SAMN46889293:0.439",
+    "via": "king:duplicate"
+   },
+   "SAMN46889293": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 3, keeps SAMN46889290 (higher read_depth); kinship ≥0.354 with SAMN46889290:0.389, SAMN46889292:0.439",
+    "via": "king:duplicate"
+   },
+   "SAMN46889294": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN19217407:0.375, SAMN46889296:0.404, SAMN46889297:0.394, SAMN46889298:0.412",
+    "via": "king:duplicate"
+   },
+   "SAMN46889296": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN46889294:0.404, SAMN46889297:0.434, SAMN46889298:0.440",
+    "via": "king:duplicate"
+   },
+   "SAMN46889297": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN46889294:0.394, SAMN46889296:0.434, SAMN46889298:0.432",
+    "via": "king:duplicate"
+   },
+   "SAMN46889298": {
+    "action": "duplicate",
+    "at": "2026-12-11",
+    "reason": "king:duplicate: cluster of 14, keeps SAMN19217406 (higher read_depth); kinship ≥0.354 with SAMN46889294:0.412, SAMN46889296:0.440, SAMN46889297:0.432",
+    "via": "king:duplicate"
+   }
+  },
+  "code": "eubMac",
+  "finished_at": "2026-12-11",
+  "key": "reptiles/eublepharis-macularius",
+  "pca_basis": {
+   "excluded": [
+    "SAMN19217405",
+    "SAMN19217406",
+    "SAMN19217407",
+    "SAMN35723122",
+    "SAMN35723123",
+    "SAMN35723124",
+    "SAMN46889286",
+    "SAMN46889287",
+    "SAMN46889288",
+    "SAMN46889289",
+    "SAMN46889290",
+    "SAMN46889292",
+    "SAMN46889293",
+    "SAMN46889294",
+    "SAMN46889296",
+    "SAMN46889297",
+    "SAMN46889298"
+   ],
+   "kind": "recomputed",
+   "n_snps": 78210,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN19217405|duplicate": "accepted",
+   "king:duplicate|SAMN19217407|duplicate": "accepted",
+   "king:duplicate|SAMN35723122|duplicate": "accepted",
+   "king:duplicate|SAMN35723123|duplicate": "accepted",
+   "king:duplicate|SAMN35723124|duplicate": "accepted",
+   "king:duplicate|SAMN46889286|duplicate": "accepted",
+   "king:duplicate|SAMN46889287|duplicate": "accepted",
+   "king:duplicate|SAMN46889288|duplicate": "accepted",
+   "king:duplicate|SAMN46889289|duplicate": "accepted",
+   "king:duplicate|SAMN46889292|duplicate": "accepted",
+   "king:duplicate|SAMN46889293|duplicate": "accepted",
+   "king:duplicate|SAMN46889294|duplicate": "accepted",
+   "king:duplicate|SAMN46889296|duplicate": "accepted",
+   "king:duplicate|SAMN46889297|duplicate": "accepted",
+   "king:duplicate|SAMN46889298|duplicate": "accepted",
+   "king:relative-first|SAMN46889290|relative": "accepted",
+   "qc:f_miss>0.2|SAMN19217408|flag": "accepted",
+   "qc:f_miss>0.2|SAMN19217409|flag": "accepted",
+   "qc:f_miss>0.2|SAMN19217410|flag": "accepted",
+   "qc:f_miss>0.5|SAMN19217408|fail": "accepted",
+   "qc:f_miss>0.5|SAMN19217409|fail": "accepted",
+   "qc:f_miss>0.5|SAMN19217410|fail": "accepted",
+   "qc:het_f<-0.1|SAMN19217405|flag": "accepted",
+   "qc:het_f<-0.1|SAMN19217406|flag": "accepted",
+   "qc:het_f<-0.1|SAMN19217407|flag": "accepted",
+   "qc:het_f<-0.1|SAMN35723122|flag": "accepted",
+   "qc:het_f<-0.1|SAMN35723123|flag": "accepted",
+   "qc:het_f<-0.1|SAMN35723124|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889286|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889287|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889288|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889289|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889290|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889292|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889293|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889294|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889296|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889297|flag": "accepted",
+   "qc:het_f<-0.1|SAMN46889298|flag": "accepted",
+   "qc:read_depth<5|SAMN19217408|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_028583425.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Eublepharis macularius",
+  "started_at": "2026-12-11",
+  "status": "done",
+  "updated_at": "2026-12-11",
+  "value_maps": {}
+ }
+]

@@ -27,7 +27,6 @@ KING ≥ 0.49, or KING > 0.354 with name-match evidence. The deepest sample of e
 | SAMN43956799 (AN18_fin) | SAMN43956800 (AN18_skin) | 0.421 | shared ID "an18" (AN18_skin / AN18_fin) |
 | SAMN43956803 (AN23_skin) | SAMN43956801 (AN23_fin) | 0.435 | shared ID "an23" (AN23_skin / AN23_fin) |
 | SAMN43956802 (AN23_gill) | SAMN43956801 (AN23_fin) | 0.434 | shared ID "an23" (AN23_gill / AN23_fin) |
-| SAMN43956802 (AN23_gill) | SAMN43956803 (AN23_skin) | 0.431 | shared ID "an23" (AN23_skin / AN23_gill) |
 | SAMN43956804 (AN24_fin) | SAMN43956805 (AN24_gill) | 0.429 | shared ID "an24" (AN24_gill / AN24_fin) |
 | SAMN43956808 (AN25_skin) | SAMN43956807 (AN25_gill) | 0.440 | shared ID "an25" (AN25_skin / AN25_gill) |
 | SAMN43956814 (AN32_skin) | SAMN43956813 (AN32_fin) | 0.436 | shared ID "an32" (AN32_skin / AN32_fin) |
@@ -62,10 +61,10 @@ Coordinates come from sample records only. A place comes from the record when it
 
 ## Sources
 
-- **GenomeArk QC files** (7), copied 2026-12-16 into `sample_qc/genomeark/`: 7 of 7 are byte-identical to GenomeArk (md5 equals the ETag congen-metadata recorded, harvested 2026-09-10). Checksums in [`sources.json`](sample_qc/sources.json).
+- **GenomeArk QC files** (7), copied 2026-12-17 into `sample_qc/genomeark/`: 7 of 7 are byte-identical to GenomeArk (md5 equals the ETag congen-metadata recorded, harvested 2026-09-10). Checksums in [`sources.json`](sample_qc/sources.json).
 - **Reviews** (2 finished): reviewer 1 finished 2026-12-02 (review tool 0.2.0a1); reviewer 2 finished 2026-12-10 (review tool 0.2.0a1). Reviewers are relabelled within this species; calls, reasons and settings are unchanged ([`reviews.json`](sample_qc/reviews.json)).
 - **SRA runinfo** fetched 2026-12-02 ([`runs.tsv`](sample_qc/runs.tsv)); **BioSample records** fetched 2026-12-15 ([`biosamples.tsv`](sample_qc/biosamples.tsv)); **BioProject records** ([`bioprojects.tsv`](sample_qc/bioprojects.tsv)).
-- **Commits:** congen-metadata `f6e09d5`; congen-qc-review `3123244`.
+- **Commits:** congen-metadata `584db1b`; congen-qc-review `3123244`.
 
 ## Decision log
 

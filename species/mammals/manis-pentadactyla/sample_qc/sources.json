@@ -1,0 +1,91 @@
+{
+ "species": "mammals/manis-pentadactyla",
+ "code": "manPen",
+ "accession": "GCA_030020395.1",
+ "built": "2026-12-17",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_030020395.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 5812,
+    "md5": "aae50bbc3acb15461eb5ffbf870e1f67",
+    "sha256": "c5ed6e90d42c065f7338fbca9f914d4ac9c9053757aa855ad2e5f47b68d71be3",
+    "genomeark_etag": "aae50bbc3acb15461eb5ffbf870e1f67",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 3189,
+    "md5": "903d79b7744b024ba9bd494f6ea79340",
+    "sha256": "91081aaf1602b09604dfc33596f82f54b76b0f5f883e0fc60464af07355ee260",
+    "genomeark_etag": "903d79b7744b024ba9bd494f6ea79340",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 2625,
+    "md5": "c8e6023b49087ceb31409eadfbf4f115",
+    "sha256": "1c6e4591367bc31ad0237c99bea98ae6b6f9c7d4d536e0cf7f0850095fe05dd7",
+    "genomeark_etag": "c8e6023b49087ceb31409eadfbf4f115",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 1871,
+    "md5": "7095bc989c8a1524056fce9291d0de97",
+    "sha256": "97795af6986fddb4b8bb2e771579846f7c6f8fba5fa614d5343db16b86c7ff01",
+    "genomeark_etag": "7095bc989c8a1524056fce9291d0de97",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 33212,
+    "md5": "6d1e1d2a96033b2faac05f24880dee65",
+    "sha256": "e5fae857e1165ba53682907f0a402f84deef60d6dd992c522c93bea77e74fa12",
+    "genomeark_etag": "6d1e1d2a96033b2faac05f24880dee65",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 785,
+    "md5": "e9e8f0653d3f968cfbbca7f4783f893b",
+    "sha256": "9d41a9a319e91a8488556d0739050f16667cce66133420dd0c064ee09bf9a2ec",
+    "genomeark_etag": "e9e8f0653d3f968cfbbca7f4783f893b",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 1440,
+    "md5": "1dc081775bad037f0a41c5e721d1e517",
+    "sha256": "773952aa6dc8235679199921a287fb4efdd54f27a8f67d73a30ff778867855d3",
+    "genomeark_etag": "1dc081775bad037f0a41c5e721d1e517",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "7bc6740b54c19a3ff7042d0bdaace065aa9b8864",
+  "dataset_json_harvested_at": "2026-12-03T02:21:20Z"
+ },
+ "congen_qc_review": {
+  "commit": "31232442daa7b83ad3ff27e9c7314a7fa2573980",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-08",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-09",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "species": "birds/fringilla-coelebs",
+ "code": "friCoe",
+ "accession": "GCA_963513975.1",
+ "built": "2026-12-17",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 2528,
+    "md5": "f100efbd30665ef86ce3c38c07a1fa07",
+    "sha256": "d1148ae5cee1090a7d210f7fe84a0f910a9836894c88a343ee2c436cc88c447f",
+    "genomeark_etag": "f100efbd30665ef86ce3c38c07a1fa07",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 1289,
+    "md5": "db698ac861ad84eade0c2d7991c1acb7",
+    "sha256": "6b97b95e38494d98927f64e69e4fa6dcf2ba092a6eb4bfc50b2894eca71c25a3",
+    "genomeark_etag": "db698ac861ad84eade0c2d7991c1acb7",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 1097,
+    "md5": "729cfae9c84afc0f595fec7916cba4a5",
+    "sha256": "ceb0b448b0c3157b1ff0ebe17bb016ac47009ea62fb62521ba9e727f23972536",
+    "genomeark_etag": "729cfae9c84afc0f595fec7916cba4a5",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 772,
+    "md5": "e082376beb45dd768865508773506990",
+    "sha256": "7daa6772d4a27addc568772ddf1edeea1a6803f6b28217e304e570c70ddeedd7",
+    "genomeark_etag": "e082376beb45dd768865508773506990",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 5890,
+    "md5": "113214bbcfb30950ef22ae732150ed67",
+    "sha256": "9c565851dbf10e77ce8713043a589a173d8bf188f28968be4f7da6df1fd0a1f4",
+    "genomeark_etag": "113214bbcfb30950ef22ae732150ed67",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 330,
+    "md5": "871057583d2ba03e47cd8428e6c433b2",
+    "sha256": "6083f69ae17a6b806fc45e168b1bce780743fdffc4909036b42f43bffb60a406",
+    "genomeark_etag": "871057583d2ba03e47cd8428e6c433b2",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 600,
+    "md5": "b591b6172c098a93629ca1c6dc3161db",
+    "sha256": "b99754a990b9c33e14b8774bf168ed753d21f88632d135637f7b850d804162e5",
+    "genomeark_etag": "b591b6172c098a93629ca1c6dc3161db",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "6106fbd934da48a266c4e1e3e0489f91740bc424",
+  "dataset_json_harvested_at": "2026-09-10T20:33:54Z"
+ },
+ "congen_qc_review": {
+  "commit": "31232442daa7b83ad3ff27e9c7314a7fa2573980",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-11-16",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "b394df425f3850e395608e49465456075582abe7"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-02",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "b394df425f3850e395608e49465456075582abe7"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-02"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

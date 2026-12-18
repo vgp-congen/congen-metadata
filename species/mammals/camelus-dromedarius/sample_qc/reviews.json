@@ -1,0 +1,324 @@
+[
+ {
+  "calls": {
+   "SAMEA114604919": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.21 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604921": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.202 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604922": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.201 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604924": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.202 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604926": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.206 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604928": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.213 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604930": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.204 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604932": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.214 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604933": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.217 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604934": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.211 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMEA114604943": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.141 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMEA117485871": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 3, keeps SAMEA117485876 (higher read_depth); kinship ≥0.354 with SAMEA117485876:0.455, SAMEA117485877:0.455",
+    "via": "king:duplicate"
+   },
+   "SAMEA117485877": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 3, keeps SAMEA117485876 (higher read_depth); kinship ≥0.354 with SAMEA117485871:0.455, SAMEA117485876:0.470",
+    "via": "king:duplicate"
+   },
+   "SAMEA117485878": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 2, keeps SAMEA117485872 (higher read_depth); kinship ≥0.354 with SAMEA117485872:0.470",
+    "via": "king:duplicate"
+   },
+   "SAMN03365955": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.203 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN03365957": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.201 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN03365959": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN03252735 (higher read_depth); kinship ≥0.354 with SAMN03252735:0.479",
+    "via": "king:duplicate"
+   },
+   "SAMN03365961": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.203 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN03365963": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.204 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN04455907": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.5: f_miss=0.57 > 0.5",
+    "via": "qc:f_miss>0.5"
+   },
+   "SAMN06759211": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.219 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN06759212": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.126 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMN06759213": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.233 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN06759214": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN06759212 (higher read_depth); kinship ≥0.354 with SAMN06759212:0.437",
+    "via": "king:duplicate"
+   },
+   "SAMN25390691": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN06759213 (higher read_depth); kinship ≥0.354 with SAMN06759213:0.413",
+    "via": "king:duplicate"
+   },
+   "SAMN26082892": {
+    "action": "relative",
+    "at": "2026-12-14",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN06759211:0.209, SAMN26082893:0.294",
+    "via": "king:relative-first"
+   },
+   "SAMN26082893": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:f_miss>0.2: f_miss=0.335 > 0.2",
+    "via": "qc:f_miss>0.2"
+   }
+  },
+  "code": "camDro",
+  "finished_at": "2026-12-14",
+  "key": "mammals/camelus-dromedarius",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA114604919",
+    "SAMEA114604921",
+    "SAMEA114604922",
+    "SAMEA114604924",
+    "SAMEA114604926",
+    "SAMEA114604928",
+    "SAMEA114604930",
+    "SAMEA114604932",
+    "SAMEA114604933",
+    "SAMEA114604934",
+    "SAMEA114604943",
+    "SAMEA117485871",
+    "SAMEA117485877",
+    "SAMEA117485878",
+    "SAMN03365955",
+    "SAMN03365957",
+    "SAMN03365959",
+    "SAMN03365961",
+    "SAMN03365963",
+    "SAMN04455907",
+    "SAMN06759211",
+    "SAMN06759212",
+    "SAMN06759213",
+    "SAMN06759214",
+    "SAMN25390691",
+    "SAMN26082892",
+    "SAMN26082893"
+   ],
+   "kind": "recomputed",
+   "n_snps": 71481,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMEA117485871|duplicate": "accepted",
+   "king:duplicate|SAMEA117485877|duplicate": "accepted",
+   "king:duplicate|SAMEA117485878|duplicate": "accepted",
+   "king:duplicate|SAMN03365959|duplicate": "accepted",
+   "king:duplicate|SAMN06759214|duplicate": "accepted",
+   "king:duplicate|SAMN25390691|duplicate": "accepted",
+   "king:relative-first|SAMN26082892|relative": "accepted",
+   "qc:called_depth<5|SAMN04455907|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604919|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604921|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604922|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604924|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604926|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604928|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604930|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604932|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604933|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA114604934|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA117485871|flag": "accepted",
+   "qc:f_miss>0.2|SAMN03365955|flag": "accepted",
+   "qc:f_miss>0.2|SAMN03365957|flag": "accepted",
+   "qc:f_miss>0.2|SAMN03365961|flag": "accepted",
+   "qc:f_miss>0.2|SAMN03365963|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04455907|flag": "accepted",
+   "qc:f_miss>0.2|SAMN06759211|flag": "accepted",
+   "qc:f_miss>0.2|SAMN06759213|flag": "accepted",
+   "qc:f_miss>0.2|SAMN06759214|flag": "accepted",
+   "qc:f_miss>0.2|SAMN25390691|flag": "accepted",
+   "qc:f_miss>0.2|SAMN26082892|flag": "accepted",
+   "qc:f_miss>0.2|SAMN26082893|flag": "accepted",
+   "qc:f_miss>0.5|SAMN04455907|fail": "accepted",
+   "qc:het_f<-0.1|SAMEA114604943|flag": "accepted",
+   "qc:het_f<-0.1|SAMN06759211|flag": "accepted",
+   "qc:het_f<-0.1|SAMN06759212|flag": "accepted",
+   "qc:het_f<-0.1|SAMN26082892|flag": "accepted",
+   "qc:het_f<-0.1|SAMN26082893|flag": "accepted",
+   "qc:read_depth<5|SAMN04455907|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_036321535.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Camelus dromedarius",
+  "started_at": "2026-12-14",
+  "status": "done",
+  "updated_at": "2026-12-14",
+  "value_maps": {}
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "species": "mammals/arvicola-amphibius",
+ "code": "arvAmp",
+ "accession": "GCA_903992535.2",
+ "built": "2026-12-17",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_903992535.2",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 2958,
+    "md5": "00d412d0f8be384bb76597a220212d23",
+    "sha256": "bf36eed43f96738966f7189328533167fda8243cde0527a2421548566b0fd43d",
+    "genomeark_etag": "00d412d0f8be384bb76597a220212d23",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 1537,
+    "md5": "aa601012c233ff3002cfe92f03ee4ef4",
+    "sha256": "abe15ca99ef9ccafa559afce8cefc273ff58dd4fe3994df13cf8abce4ab95cb9",
+    "genomeark_etag": "aa601012c233ff3002cfe92f03ee4ef4",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 1315,
+    "md5": "d6c56d9ee553049fcc1bbffad44ab59e",
+    "sha256": "6ff5a483652f90722cca1d9b57509483acb835b241e9505f92fdaeb52bcc47bd",
+    "genomeark_etag": "d6c56d9ee553049fcc1bbffad44ab59e",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 946,
+    "md5": "99e0d6200756e77d37e9957c7936c8dc",
+    "sha256": "387334bb2234f01f0d920fe92265bb043470bb28e0a9f05b48adea6127ef9719",
+    "genomeark_etag": "99e0d6200756e77d37e9957c7936c8dc",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 7854,
+    "md5": "33441607854f2aa44ddde3c66f202801",
+    "sha256": "90140dd4f0264779e49df203e8f98910fd1c94ba2805a6ac8e22e3de4efb9c9c",
+    "genomeark_etag": "33441607854f2aa44ddde3c66f202801",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 437,
+    "md5": "ea304aca4330588112c6c9ede8cab411",
+    "sha256": "4c9de72d8765656f79ac0c2579c3571c6f2c5faffaedfc3e6f3320fd0da018ef",
+    "genomeark_etag": "ea304aca4330588112c6c9ede8cab411",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 751,
+    "md5": "c4ce486ae0e43bb4af84f36e50d6efa7",
+    "sha256": "03e66cedfaec5c57301637cb0e7fdc5ddb8fda627e787b247b99b36cc33e915d",
+    "genomeark_etag": "c4ce486ae0e43bb4af84f36e50d6efa7",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "774b6da212b3d91330bc76249b230ef6029364aa",
+  "dataset_json_harvested_at": "2026-09-28T23:26:16Z"
+ },
+ "congen_qc_review": {
+  "commit": "31232442daa7b83ad3ff27e9c7314a7fa2573980",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-09",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-08",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

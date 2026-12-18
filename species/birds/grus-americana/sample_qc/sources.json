@@ -1,0 +1,92 @@
+{
+ "species": "birds/grus-americana",
+ "code": "gruAme",
+ "accession": "GCA_028858705.1",
+ "built": "2026-12-17",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 5579,
+    "md5": "1b2bcf413118210fcb35686264e65330",
+    "sha256": "4440ba2d652c417cde63d7dfcf45d483100c26905672671d9f35fed604cfb77e",
+    "genomeark_etag": "1b2bcf413118210fcb35686264e65330",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 3001,
+    "md5": "05498491b8be55acd0dbb8a0b0f0c919",
+    "sha256": "866ae0985ef79435fc90721c9f2b65334e373b9fcda9cd93ffd1668075403da3",
+    "genomeark_etag": "05498491b8be55acd0dbb8a0b0f0c919",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 2528,
+    "md5": "fef6bea3a296774bdec0d07981f04c7c",
+    "sha256": "62be46a3439ccc697c5e2861b17adb9068cda6932cef8095219e9490fdba456e",
+    "genomeark_etag": "fef6bea3a296774bdec0d07981f04c7c",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 1829,
+    "md5": "301caec2524c93bb2ad321c1743e584a",
+    "sha256": "d2aec02ed71daf724d5176559b96a5057db2bb5ade4bd90f39da97cf665befe5",
+    "genomeark_etag": "301caec2524c93bb2ad321c1743e584a",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 31418,
+    "md5": "97d019c9233896ddec5a63928ff4baba",
+    "sha256": "dc6ac89b60dfc1353f66c0edc8c7ee2e73b3ccf6d0b48b136b00cb6cbefc9612",
+    "genomeark_etag": "97d019c9233896ddec5a63928ff4baba",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 852,
+    "md5": "7abec0f003484825de1ed344fe8dbf79",
+    "sha256": "04baa0402ce48bf0da6196d9041da9c7695d13d73c69be0d12adcc2f18875bcd",
+    "genomeark_etag": "7abec0f003484825de1ed344fe8dbf79",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 1474,
+    "md5": "7642944939383b3a2daf7c5812fe8b4a",
+    "sha256": "125a98c8d1509ce4e5071337c30744bb21c7bedd59042c4354872006a369a969",
+    "genomeark_etag": "7642944939383b3a2daf7c5812fe8b4a",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "0f009e0986ece16e921f7875d1bc108fbbb11aab",
+  "dataset_json_harvested_at": "2026-09-11T17:18:44Z"
+ },
+ "congen_qc_review": {
+  "commit": "31232442daa7b83ad3ff27e9c7314a7fa2573980",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-11",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-14",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

@@ -1,0 +1,563 @@
+[
+ {
+  "calls": {
+   "SAMEA115094618": {
+    "action": "relative",
+    "at": "2026-11-23",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA115094620:0.228",
+    "via": "king:relative-first"
+   },
+   "SAMEA115094646": {
+    "action": "relative",
+    "at": "2026-11-23",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA115094644:0.207",
+    "via": "king:relative-first"
+   },
+   "SAMEA4760689": {
+    "action": "fail",
+    "at": "2026-11-23",
+    "reason": "aberrant correlation between missingness and coverage",
+    "via": "manual"
+   }
+  },
+  "code": "eriRub",
+  "finished_at": "2026-11-23",
+  "key": "birds/erithacus-rubecula",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA115094618",
+    "SAMEA115094646",
+    "SAMEA4760689"
+   ],
+   "kind": "recomputed",
+   "n_snps": 100111,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:relative-first|SAMEA115094618|relative": "accepted",
+   "king:relative-first|SAMEA115094646|relative": "accepted",
+   "qc:f_miss>0.2|SAMEA4760689|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA4760689|flag": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "f_miss",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_903797595.2",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Erithacus rubecula",
+  "started_at": "2026-11-23",
+  "status": "done",
+  "updated_at": "2026-11-23",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA115094618": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA115094620:0.228",
+    "via": "king:relative-first"
+   },
+   "SAMEA115094646": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMEA115094644:0.207",
+    "via": "king:relative-first"
+   },
+   "SAMEA4760689": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "aberrant depth vs missingness relationship",
+    "via": "manual"
+   }
+  },
+  "code": "eriRub",
+  "finished_at": "2026-12-08",
+  "key": "birds/erithacus-rubecula",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA4760689"
+   ],
+   "kind": "recomputed",
+   "n_snps": 100151,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMEA115094610": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094611": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094612": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094613": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094614": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094615": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094616": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094617": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094618": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 4"
+   },
+   "SAMEA115094619": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094620": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 4"
+   },
+   "SAMEA115094621": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094622": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094623": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094624": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094625": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094626": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094627": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094628": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094629": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094630": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094631": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094632": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094633": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094634": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094635": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094636": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094637": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094638": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094639": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094640": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094641": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094642": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094643": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094644": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094645": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094646": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094647": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094648": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094649": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094650": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094651": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094652": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094653": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094654": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094655": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094656": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094657": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094658": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094659": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094660": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094661": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094662": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094663": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094664": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094665": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094666": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094667": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 3"
+   },
+   "SAMEA115094668": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMEA115094669": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 3"
+   },
+   "SAMEA115094670": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094671": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA115094672": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMN12253986": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   }
+  },
+  "proposals": {
+   "king:relative-first|SAMEA115094618|relative": "accepted",
+   "king:relative-first|SAMEA115094646|relative": "accepted",
+   "qc:f_miss>0.2|SAMEA4760689|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA4760689|flag": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_903797595.2",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Erithacus rubecula",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ }
+]

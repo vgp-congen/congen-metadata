@@ -1,0 +1,414 @@
+[
+ {
+  "calls": {
+   "SAMN12631222": {
+    "action": "fail",
+    "at": "2026-11-19",
+    "reason": "abnormal missing by depth",
+    "via": "manual"
+   },
+   "SAMN19678190": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678191:0.341, SAMN19678192:0.354, SAMN19678194:0.341",
+    "via": "king:relative-first"
+   },
+   "SAMN19678191": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678192:0.342, SAMN19678194:0.329",
+    "via": "king:relative-first"
+   },
+   "SAMN19678192": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678194:0.342",
+    "via": "king:relative-first"
+   },
+   "SAMN19678193": {
+    "action": "duplicate",
+    "at": "2026-11-19",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN19678192 (higher read_depth); kinship ≥0.354 with SAMN19678192:0.356",
+    "via": "king:duplicate"
+   },
+   "SAMN19678195": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678190:0.344, SAMN19678191:0.331, SAMN19678192:0.346, SAMN19678194:0.346, SAMN19678196:0.348, SAMN19678197:0.332",
+    "via": "king:relative-first"
+   },
+   "SAMN19678196": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678190:0.344, SAMN19678191:0.331, SAMN19678192:0.345, SAMN19678194:0.343",
+    "via": "king:relative-first"
+   },
+   "SAMN19678197": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678190:0.328, SAMN19678191:0.317, SAMN19678192:0.328, SAMN19678194:0.329, SAMN19678196:0.330",
+    "via": "king:relative-first"
+   },
+   "SAMN43438092": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678190:0.313, SAMN19678191:0.302, SAMN19678192:0.317, SAMN19678194:0.306, SAMN19678195:0.312, SAMN19678196:0.308, SAMN19678197:0.292, SAMN43438094:0.308, SAMN43438096:0.252",
+    "via": "king:relative-first"
+   },
+   "SAMN43438094": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678190:0.332, SAMN19678191:0.320, SAMN19678192:0.336, SAMN19678194:0.319, SAMN19678195:0.327, SAMN19678196:0.323, SAMN19678197:0.308, SAMN43438096:0.262",
+    "via": "king:relative-first"
+   },
+   "SAMN43438095": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678190:0.321, SAMN19678191:0.309, SAMN19678192:0.323, SAMN19678194:0.325, SAMN19678195:0.331, SAMN19678196:0.325, SAMN19678197:0.310, SAMN43438092:0.300, SAMN43438094:0.311, SAMN43438096:0.267",
+    "via": "king:relative-first"
+   },
+   "SAMN43438096": {
+    "action": "relative",
+    "at": "2026-11-19",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN19678190:0.273, SAMN19678191:0.263, SAMN19678192:0.276, SAMN19678194:0.273, SAMN19678195:0.280, SAMN19678196:0.277, SAMN19678197:0.262",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "geoTri",
+  "finished_at": "2026-11-19",
+  "key": "birds/geothlypis-trichas",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100262,
+   "norm": null
+  },
+  "populations": {
+   "SAMN12631222": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678190": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678191": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678192": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678193": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678194": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678195": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678196": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN19678197": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN43438091": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43438092": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN43438094": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN43438095": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN55383022": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383031": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383032": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383037": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383039": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383042": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383043": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383044": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383046": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN55383075": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN55383117": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   }
+  },
+  "proposals": {
+   "king:duplicate|SAMN19678193|duplicate": "accepted",
+   "king:relative-first|SAMN19678190|relative": "accepted",
+   "king:relative-first|SAMN19678191|relative": "accepted",
+   "king:relative-first|SAMN19678192|relative": "accepted",
+   "king:relative-first|SAMN19678195|relative": "accepted",
+   "king:relative-first|SAMN19678196|relative": "accepted",
+   "king:relative-first|SAMN19678197|relative": "accepted",
+   "king:relative-first|SAMN43438092|relative": "accepted",
+   "king:relative-first|SAMN43438094|relative": "accepted",
+   "king:relative-first|SAMN43438095|relative": "accepted",
+   "king:relative-first|SAMN43438096|relative": "accepted",
+   "qc:het_f<-0.1|SAMN19678190|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19678191|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19678192|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19678193|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19678194|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19678195|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19678196|flag": "rejected",
+   "qc:het_f<-0.1|SAMN19678197|flag": "rejected",
+   "qc:het_f<-0.1|SAMN43438091|flag": "rejected",
+   "qc:het_f<-0.1|SAMN43438092|flag": "rejected",
+   "qc:het_f<-0.1|SAMN43438094|flag": "rejected",
+   "qc:het_f<-0.1|SAMN43438095|flag": "rejected",
+   "qc:het_f<-0.1|SAMN43438096|flag": "rejected"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_009764595.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Geothlypis trichas",
+  "started_at": "2026-11-19",
+  "status": "done",
+  "updated_at": "2026-11-19",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN12631222": {
+    "action": "flag",
+    "at": "2026-11-22",
+    "reason": "High missingness relative to read depth, geographic proximity to other samples but not proximate in the PCA space",
+    "via": "manual"
+   }
+  },
+  "code": "geoTri",
+  "finished_at": "2026-11-22",
+  "key": "birds/geothlypis-trichas",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100262,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_009764595.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Geothlypis trichas",
+  "started_at": "2026-11-22",
+  "status": "done",
+  "updated_at": "2026-11-22",
+  "value_maps": {}
+ }
+]

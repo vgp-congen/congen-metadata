@@ -94,126 +94,21 @@ KING ≥ 0.49, or KING > 0.354 with name-match evidence. The deepest sample of e
 
 | Fails | Passes | KING | Evidence |
 |---|---|---|---|
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172397 (Dorada-G_3_S2_L004) | 0.464 | shared ID "dorada" (Dorada-G_3_S2_L004 / Dorada-G_3_S2_L003); same name apart from a trailing number (Dorada-G_3_S2_L004 / Dorada-G_3_S2_L003) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172396 (Dorada-G_3_S2_L003) | 0.461 | shared ID "dorada" (Dorada-G_3_S2_L003 / Dorada-G_3_S2_L002); same name apart from a trailing number (Dorada-G_3_S2_L003 / Dorada-G_3_S2_L002) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172397 (Dorada-G_3_S2_L004) | 0.460 | shared ID "dorada" (Dorada-G_3_S2_L004 / Dorada-G_3_S2_L002); same name apart from a trailing number (Dorada-G_3_S2_L004 / Dorada-G_3_S2_L002) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172400 (Dorada-G_S2_L003) | 0.459 | shared ID "dorada" (Dorada-G_S2_L003 / Dorada-G_3_S2_L003); shared ID "l003" (Dorada-G_S2_L003 / Dorada-G_3_S2_L003) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172401 (Dorada-G_S2_L004) | 0.459 | shared ID "dorada" (Dorada-G_S2_L004 / Dorada-G_3_S2_L004); shared ID "l004" (Dorada-G_S2_L004 / Dorada-G_3_S2_L004) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172400 (Dorada-G_S2_L003) | 0.458 | shared ID "dorada" (Dorada-G_S2_L003 / Dorada-G_3_S2_L004) |
 | SAMN12172411 (Dorada_P_S1_L002) | SAMN12172412 (Dorada_P_S1_L003) | 0.458 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada_P_S1_L002); same name apart from a trailing number (Dorada_P_S1_L003 / Dorada_P_S1_L002) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172401 (Dorada-G_S2_L004) | 0.458 | shared ID "dorada" (Dorada-G_S2_L004 / Dorada-G_3_S2_L003) |
 | SAMN12172410 (Dorada_P_S1_L001) | SAMN12172412 (Dorada_P_S1_L003) | 0.458 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada_P_S1_L001); same name apart from a trailing number (Dorada_P_S1_L003 / Dorada_P_S1_L001) |
 | SAMN12172409 (Dorada_P_3_S1_L004) | SAMN12172412 (Dorada_P_S1_L003) | 0.457 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada_P_3_S1_L004) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172399 (Dorada-G_S2_L002) | 0.457 | shared ID "dorada" (Dorada-G_S2_L002 / Dorada-G_3_S2_L004) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172398 (Dorada-G_S2_L001) | 0.457 | shared ID "dorada" (Dorada-G_S2_L001 / Dorada-G_3_S2_L004) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172399 (Dorada-G_S2_L002) | 0.457 | shared ID "dorada" (Dorada-G_S2_L002 / Dorada-G_3_S2_L003) |
 | SAMN12172407 (Dorada_P_3_S1_L002) | SAMN12172412 (Dorada_P_S1_L003) | 0.457 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada_P_3_S1_L002) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172398 (Dorada-G_S2_L001) | 0.457 | shared ID "dorada" (Dorada-G_S2_L001 / Dorada-G_3_S2_L003) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172401 (Dorada-G_S2_L004) | 0.457 | shared ID "dorada" (Dorada-G_S2_L004 / Dorada-G_3_S2_L002) |
-| SAMN12172410 (Dorada_P_S1_L001) | SAMN12172411 (Dorada_P_S1_L002) | 0.457 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada_P_S1_L001); same name apart from a trailing number (Dorada_P_S1_L002 / Dorada_P_S1_L001) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172400 (Dorada-G_S2_L003) | 0.457 | shared ID "dorada" (Dorada-G_S2_L003 / Dorada-G_3_S2_L002) |
 | SAMN12172408 (Dorada_P_3_S1_L003) | SAMN12172412 (Dorada_P_S1_L003) | 0.457 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada_P_3_S1_L003); shared ID "l003" (Dorada_P_S1_L003 / Dorada_P_3_S1_L003) |
-| SAMN12172411 (Dorada_P_S1_L002) | SAMN12172413 (Dorada_P_S1_L004) | 0.457 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada_P_S1_L002); same name apart from a trailing number (Dorada_P_S1_L004 / Dorada_P_S1_L002) |
-| SAMN12172407 (Dorada_P_3_S1_L002) | SAMN12172411 (Dorada_P_S1_L002) | 0.456 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada_P_3_S1_L002); shared ID "l002" (Dorada_P_S1_L002 / Dorada_P_3_S1_L002) |
-| SAMN12172407 (Dorada_P_3_S1_L002) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.456 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada_P_3_S1_L002); same name apart from a trailing number (Dorada_P_3_S1_L004 / Dorada_P_3_S1_L002) |
 | SAMN12172413 (Dorada_P_S1_L004) | SAMN12172412 (Dorada_P_S1_L003) | 0.456 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada_P_S1_L003); same name apart from a trailing number (Dorada_P_S1_L004 / Dorada_P_S1_L003) |
-| SAMN12172410 (Dorada_P_S1_L001) | SAMN12172413 (Dorada_P_S1_L004) | 0.456 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada_P_S1_L001); same name apart from a trailing number (Dorada_P_S1_L004 / Dorada_P_S1_L001) |
-| SAMN12172407 (Dorada_P_3_S1_L002) | SAMN12172410 (Dorada_P_S1_L001) | 0.456 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada_P_3_S1_L002) |
-| SAMN12172408 (Dorada_P_3_S1_L003) | SAMN12172410 (Dorada_P_S1_L001) | 0.456 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada_P_3_S1_L003) |
-| SAMN12172408 (Dorada_P_3_S1_L003) | SAMN12172411 (Dorada_P_S1_L002) | 0.456 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada_P_3_S1_L003) |
-| SAMN12172409 (Dorada_P_3_S1_L004) | SAMN12172411 (Dorada_P_S1_L002) | 0.456 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada_P_3_S1_L004) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172399 (Dorada-G_S2_L002) | 0.456 | shared ID "dorada" (Dorada-G_S2_L002 / Dorada-G_3_S2_L002); shared ID "l002" (Dorada-G_S2_L002 / Dorada-G_3_S2_L002) |
-| SAMN12172407 (Dorada_P_3_S1_L002) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.456 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada_P_3_S1_L002); same name apart from a trailing number (Dorada_P_3_S1_L003 / Dorada_P_3_S1_L002) |
-| SAMN12172408 (Dorada_P_3_S1_L003) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.456 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada_P_3_S1_L003); same name apart from a trailing number (Dorada_P_3_S1_L004 / Dorada_P_3_S1_L003) |
-| SAMN12172409 (Dorada_P_3_S1_L004) | SAMN12172410 (Dorada_P_S1_L001) | 0.456 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada_P_3_S1_L004) |
-| SAMN12172409 (Dorada_P_3_S1_L004) | SAMN12172413 (Dorada_P_S1_L004) | 0.455 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada_P_3_S1_L004); shared ID "l004" (Dorada_P_S1_L004 / Dorada_P_3_S1_L004) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172401 (Dorada-G_S2_L004) | 0.455 | shared ID "dorada" (Dorada-G_S2_L004 / Dorada-G_S2_L003); same name apart from a trailing number (Dorada-G_S2_L004 / Dorada-G_S2_L003) |
-| SAMN12172407 (Dorada_P_3_S1_L002) | SAMN12172413 (Dorada_P_S1_L004) | 0.455 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada_P_3_S1_L002) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172398 (Dorada-G_S2_L001) | 0.455 | shared ID "dorada" (Dorada-G_S2_L001 / Dorada-G_3_S2_L002) |
-| SAMN12172408 (Dorada_P_3_S1_L003) | SAMN12172413 (Dorada_P_S1_L004) | 0.455 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada_P_3_S1_L003) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172401 (Dorada-G_S2_L004) | 0.454 | shared ID "dorada" (Dorada-G_S2_L004 / Dorada-G_S2_L002); same name apart from a trailing number (Dorada-G_S2_L004 / Dorada-G_S2_L002) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172400 (Dorada-G_S2_L003) | 0.454 | shared ID "dorada" (Dorada-G_S2_L003 / Dorada-G_S2_L002); same name apart from a trailing number (Dorada-G_S2_L003 / Dorada-G_S2_L002) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172397 (Dorada-G_3_S2_L004) | 0.454 | shared ID "dorada" (Dorada-G_3_S2_L004 / Dorada-G_3_S2_L001); same name apart from a trailing number (Dorada-G_3_S2_L004 / Dorada-G_3_S2_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172396 (Dorada-G_3_S2_L003) | 0.453 | shared ID "dorada" (Dorada-G_3_S2_L003 / Dorada-G_3_S2_L001); same name apart from a trailing number (Dorada-G_3_S2_L003 / Dorada-G_3_S2_L001) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172400 (Dorada-G_S2_L003) | 0.453 | shared ID "dorada" (Dorada-G_S2_L003 / Dorada-G_S2_L001); same name apart from a trailing number (Dorada-G_S2_L003 / Dorada-G_S2_L001) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172399 (Dorada-G_S2_L002) | 0.453 | shared ID "dorada" (Dorada-G_S2_L002 / Dorada-G_S2_L001); same name apart from a trailing number (Dorada-G_S2_L002 / Dorada-G_S2_L001) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172401 (Dorada-G_S2_L004) | 0.453 | shared ID "dorada" (Dorada-G_S2_L004 / Dorada-G_S2_L001); same name apart from a trailing number (Dorada-G_S2_L004 / Dorada-G_S2_L001) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172411 (Dorada_P_S1_L002) | 0.453 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_3_S2_L003) |
 | SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172412 (Dorada_P_S1_L003) | 0.453 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_3_S2_L003); shared ID "l003" (Dorada_P_S1_L003 / Dorada-G_3_S2_L003) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.453 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_3_S2_L003); shared ID "l003" (Dorada_P_3_S1_L003 / Dorada-G_3_S2_L003) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172410 (Dorada_P_S1_L001) | 0.453 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_3_S2_L003) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172411 (Dorada_P_S1_L002) | 0.453 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_3_S2_L004) |
 | SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172412 (Dorada_P_S1_L003) | 0.452 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_3_S2_L004) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.452 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_3_S2_L003) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172413 (Dorada_P_S1_L004) | 0.452 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_3_S2_L003) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.452 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_3_S2_L004) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.452 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_3_S2_L003) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172395 (Dorada-G_3_S2_L002) | 0.452 | shared ID "dorada" (Dorada-G_3_S2_L002 / Dorada-G_3_S2_L001); same name apart from a trailing number (Dorada-G_3_S2_L002 / Dorada-G_3_S2_L001) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172410 (Dorada_P_S1_L001) | 0.452 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_3_S2_L004) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172411 (Dorada_P_S1_L002) | 0.452 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_3_S2_L002); shared ID "l002" (Dorada_P_S1_L002 / Dorada-G_3_S2_L002) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.451 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_3_S2_L004) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172413 (Dorada_P_S1_L004) | 0.451 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_3_S2_L004); shared ID "l004" (Dorada_P_S1_L004 / Dorada-G_3_S2_L004) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.451 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_3_S2_L002) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.451 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_3_S2_L004); shared ID "l004" (Dorada_P_3_S1_L004 / Dorada-G_3_S2_L004) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172410 (Dorada_P_S1_L001) | 0.451 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_3_S2_L002) |
 | SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172412 (Dorada_P_S1_L003) | 0.451 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_3_S2_L002) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.451 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_3_S2_L002) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172413 (Dorada_P_S1_L004) | 0.450 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_3_S2_L002) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172399 (Dorada-G_S2_L002) | 0.450 | shared ID "dorada" (Dorada-G_S2_L002 / Dorada-G_3_S2_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172401 (Dorada-G_S2_L004) | 0.450 | shared ID "dorada" (Dorada-G_S2_L004 / Dorada-G_3_S2_L001) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.450 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_3_S2_L002); shared ID "l002" (Dorada_P_3_S1_L002 / Dorada-G_3_S2_L002) |
 | SAMN12172400 (Dorada-G_S2_L003) | SAMN12172412 (Dorada_P_S1_L003) | 0.450 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_S2_L003); shared ID "l003" (Dorada_P_S1_L003 / Dorada-G_S2_L003) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172411 (Dorada_P_S1_L002) | 0.449 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_S2_L003) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.449 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_S2_L003); shared ID "l003" (Dorada_P_3_S1_L003 / Dorada-G_S2_L003) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172410 (Dorada_P_S1_L001) | 0.449 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_S2_L003) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172400 (Dorada-G_S2_L003) | 0.449 | shared ID "dorada" (Dorada-G_S2_L003 / Dorada-G_3_S2_L001) |
 | SAMN12172401 (Dorada-G_S2_L004) | SAMN12172412 (Dorada_P_S1_L003) | 0.448 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_S2_L004) |
-| SAMN12172401 (Dorada-G_S2_L004) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.448 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_S2_L004) |
-| SAMN12172401 (Dorada-G_S2_L004) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.448 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_S2_L004); shared ID "l004" (Dorada_P_3_S1_L004 / Dorada-G_S2_L004) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.448 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_S2_L003) |
-| SAMN12172401 (Dorada-G_S2_L004) | SAMN12172410 (Dorada_P_S1_L001) | 0.448 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_S2_L004) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.448 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_S2_L003) |
-| SAMN12172401 (Dorada-G_S2_L004) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.448 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_S2_L004) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172398 (Dorada-G_S2_L001) | 0.448 | shared ID "dorada" (Dorada-G_S2_L001 / Dorada-G_3_S2_L001); shared ID "l001" (Dorada-G_S2_L001 / Dorada-G_3_S2_L001) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172411 (Dorada_P_S1_L002) | 0.448 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_S2_L002); shared ID "l002" (Dorada_P_S1_L002 / Dorada-G_S2_L002) |
-| SAMN12172401 (Dorada-G_S2_L004) | SAMN12172411 (Dorada_P_S1_L002) | 0.448 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_S2_L004) |
 | SAMN12172399 (Dorada-G_S2_L002) | SAMN12172412 (Dorada_P_S1_L003) | 0.448 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_S2_L002) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.447 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_S2_L002) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.447 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_S2_L002) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.447 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_S2_L001) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172413 (Dorada_P_S1_L004) | 0.447 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_S2_L003) |
-| SAMN12172401 (Dorada-G_S2_L004) | SAMN12172413 (Dorada_P_S1_L004) | 0.447 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_S2_L004); shared ID "l004" (Dorada_P_S1_L004 / Dorada-G_S2_L004) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172413 (Dorada_P_S1_L004) | 0.447 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_S2_L002) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172410 (Dorada_P_S1_L001) | 0.446 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_S2_L002) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172411 (Dorada_P_S1_L002) | 0.446 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_S2_L001) |
 | SAMN12172398 (Dorada-G_S2_L001) | SAMN12172412 (Dorada_P_S1_L003) | 0.446 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_S2_L001) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172410 (Dorada_P_S1_L001) | 0.446 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_S2_L001); shared ID "l001" (Dorada_P_S1_L001 / Dorada-G_S2_L001) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.446 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_S2_L002); shared ID "l002" (Dorada_P_3_S1_L002 / Dorada-G_S2_L002) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172413 (Dorada_P_S1_L004) | 0.446 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_S2_L001) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.446 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_S2_L001) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.446 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_S2_L001) |
 | SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172412 (Dorada_P_S1_L003) | 0.445 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada-G_3_S2_L001) |
-| SAMN12172406 (Dorada_P_3_S1_L001) | SAMN12172410 (Dorada_P_S1_L001) | 0.445 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada_P_3_S1_L001); shared ID "l001" (Dorada_P_S1_L001 / Dorada_P_3_S1_L001) |
 | SAMN12172406 (Dorada_P_3_S1_L001) | SAMN12172412 (Dorada_P_S1_L003) | 0.445 | shared ID "dorada" (Dorada_P_S1_L003 / Dorada_P_3_S1_L001) |
-| SAMN12172406 (Dorada_P_3_S1_L001) | SAMN12172411 (Dorada_P_S1_L002) | 0.445 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada_P_3_S1_L001) |
-| SAMN12172406 (Dorada_P_3_S1_L001) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.445 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada_P_3_S1_L001); same name apart from a trailing number (Dorada_P_3_S1_L003 / Dorada_P_3_S1_L001) |
-| SAMN12172406 (Dorada_P_3_S1_L001) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.444 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada_P_3_S1_L001); same name apart from a trailing number (Dorada_P_3_S1_L004 / Dorada_P_3_S1_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172408 (Dorada_P_3_S1_L003) | 0.444 | shared ID "dorada" (Dorada_P_3_S1_L003 / Dorada-G_3_S2_L001) |
-| SAMN12172406 (Dorada_P_3_S1_L001) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.444 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada_P_3_S1_L001); same name apart from a trailing number (Dorada_P_3_S1_L002 / Dorada_P_3_S1_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172409 (Dorada_P_3_S1_L004) | 0.444 | shared ID "dorada" (Dorada_P_3_S1_L004 / Dorada-G_3_S2_L001) |
-| SAMN12172406 (Dorada_P_3_S1_L001) | SAMN12172413 (Dorada_P_S1_L004) | 0.444 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada_P_3_S1_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172413 (Dorada_P_S1_L004) | 0.444 | shared ID "dorada" (Dorada_P_S1_L004 / Dorada-G_3_S2_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172411 (Dorada_P_S1_L002) | 0.444 | shared ID "dorada" (Dorada_P_S1_L002 / Dorada-G_3_S2_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172410 (Dorada_P_S1_L001) | 0.443 | shared ID "dorada" (Dorada_P_S1_L001 / Dorada-G_3_S2_L001); shared ID "l001" (Dorada_P_S1_L001 / Dorada-G_3_S2_L001) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172407 (Dorada_P_3_S1_L002) | 0.443 | shared ID "dorada" (Dorada_P_3_S1_L002 / Dorada-G_3_S2_L001) |
-| SAMN12172396 (Dorada-G_3_S2_L003) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.442 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_3_S2_L003) |
-| SAMN12172397 (Dorada-G_3_S2_L004) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.441 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_3_S2_L004) |
-| SAMN12172395 (Dorada-G_3_S2_L002) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.441 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_3_S2_L002) |
-| SAMN12172400 (Dorada-G_S2_L003) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.438 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_S2_L003) |
-| SAMN12172401 (Dorada-G_S2_L004) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.438 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_S2_L004) |
-| SAMN12172398 (Dorada-G_S2_L001) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.436 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_S2_L001); shared ID "l001" (Dorada_P_3_S1_L001 / Dorada-G_S2_L001) |
-| SAMN12172399 (Dorada-G_S2_L002) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.436 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_S2_L002) |
-| SAMN12172394 (Dorada-G_3_S2_L001) | SAMN12172406 (Dorada_P_3_S1_L001) | 0.434 | shared ID "dorada" (Dorada_P_3_S1_L001 / Dorada-G_3_S2_L001); shared ID "l001" (Dorada_P_3_S1_L001 / Dorada-G_3_S2_L001) |
 
 ## Data types and genome samples
 
@@ -262,10 +157,10 @@ Coordinates come from sample records only. A place comes from the record when it
 
 ## Sources
 
-- **GenomeArk QC files** (7), copied 2026-12-16 into `sample_qc/genomeark/`: 7 of 7 are byte-identical to GenomeArk (md5 equals the ETag congen-metadata recorded, harvested 2026-09-28). Checksums in [`sources.json`](sample_qc/sources.json).
+- **GenomeArk QC files** (7), copied 2026-12-17 into `sample_qc/genomeark/`: 7 of 7 are byte-identical to GenomeArk (md5 equals the ETag congen-metadata recorded, harvested 2026-09-28). Checksums in [`sources.json`](sample_qc/sources.json).
 - **Reviews** (2 finished): reviewer 1 finished 2026-11-16 (review tool 0.2.0a1); reviewer 2 finished 2026-12-11 (review tool 0.2.0a1). Reviewers are relabelled within this species; calls, reasons and settings are unchanged ([`reviews.json`](sample_qc/reviews.json)).
 - **SRA runinfo** fetched 2026-12-15 ([`runs.tsv`](sample_qc/runs.tsv)); **BioSample records** fetched 2026-12-15, 2026-12-16 ([`biosamples.tsv`](sample_qc/biosamples.tsv)); **BioProject records** ([`bioprojects.tsv`](sample_qc/bioprojects.tsv)).
-- **Commits:** congen-metadata `af270df`; congen-qc-review `3123244`.
+- **Commits:** congen-metadata `584db1b`; congen-qc-review `3123244`.
 
 ## Decision log
 
