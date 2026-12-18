@@ -1,0 +1,231 @@
+[
+ {
+  "calls": {},
+  "code": "megNov",
+  "finished_at": "2026-12-02",
+  "key": "mammals/megaptera-novaeangliae",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100947,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "qc:het_f<-0.1|SAMN47936822|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936823|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936825|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936827|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936828|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936829|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936830|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936831|flag": "rejected",
+   "qc:het_f<-0.1|SAMN47936832|flag": "rejected"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_041834305.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Megaptera novaeangliae",
+  "started_at": "2026-12-02",
+  "status": "done",
+  "updated_at": "2026-12-02",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN47936822": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "depth < 10x",
+    "via": "manual"
+   },
+   "SAMN47936825": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "depth < 10x",
+    "via": "manual"
+   },
+   "SAMN47936826": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "< 85% reads mapped",
+    "via": "manual"
+   },
+   "SAMN47936830": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "< 85% reads mapped",
+    "via": "manual"
+   },
+   "SAMN47936831": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "depth < 10x",
+    "via": "manual"
+   }
+  },
+  "code": "megNov",
+  "finished_at": "2026-12-08",
+  "key": "mammals/megaptera-novaeangliae",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "recomputed",
+   "n_snps": 100947,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "qc:het_f<-0.1|SAMN47936823|flag": "rejected"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_041834305.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Megaptera novaeangliae",
+  "started_at": "2026-12-03",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ }
+]
