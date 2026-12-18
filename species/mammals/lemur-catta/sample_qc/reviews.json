@@ -1,0 +1,332 @@
+[
+ {
+  "calls": {
+   "SAMEA5533102": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533100 (higher read_depth); kinship ≥0.354 with SAMEA5533100:0.494, SAMEA5533103:0.493, SAMEA5533105:0.493, SAMEA5533110:0.494",
+    "via": "king:duplicate"
+   },
+   "SAMEA5533103": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533100 (higher read_depth); kinship ≥0.354 with SAMEA5533100:0.493, SAMEA5533102:0.493, SAMEA5533105:0.493, SAMEA5533110:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA5533105": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533100 (higher read_depth); kinship ≥0.354 with SAMEA5533100:0.494, SAMEA5533102:0.493, SAMEA5533103:0.493, SAMEA5533110:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA5533110": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533100 (higher read_depth); kinship ≥0.354 with SAMEA5533100:0.494, SAMEA5533102:0.494, SAMEA5533103:0.493, SAMEA5533105:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA5533120": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533122 (higher read_depth); kinship ≥0.354 with SAMEA5533121:0.494, SAMEA5533122:0.494, SAMEA5533123:0.493, SAMEA5533126:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA5533121": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533122 (higher read_depth); kinship ≥0.354 with SAMEA5533120:0.494, SAMEA5533122:0.494, SAMEA5533123:0.493, SAMEA5533126:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA5533123": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533122 (higher read_depth); kinship ≥0.354 with SAMEA5533120:0.493, SAMEA5533121:0.493, SAMEA5533122:0.493, SAMEA5533126:0.493",
+    "via": "king:duplicate"
+   },
+   "SAMEA5533126": {
+    "action": "duplicate",
+    "at": "2026-12-08",
+    "reason": "king:duplicate: cluster of 5, keeps SAMEA5533122 (higher read_depth); kinship ≥0.354 with SAMEA5533120:0.493, SAMEA5533121:0.493, SAMEA5533122:0.494, SAMEA5533123:0.493",
+    "via": "king:duplicate"
+   }
+  },
+  "code": "lemCat",
+  "finished_at": "2026-12-08",
+  "key": "mammals/lemur-catta",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100701,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMEA5533102|duplicate": "accepted",
+   "king:duplicate|SAMEA5533103|duplicate": "accepted",
+   "king:duplicate|SAMEA5533105|duplicate": "accepted",
+   "king:duplicate|SAMEA5533110|duplicate": "accepted",
+   "king:duplicate|SAMEA5533120|duplicate": "accepted",
+   "king:duplicate|SAMEA5533121|duplicate": "accepted",
+   "king:duplicate|SAMEA5533123|duplicate": "accepted",
+   "king:duplicate|SAMEA5533126|duplicate": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_020740605.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Lemur catta",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA112483149": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533100": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533102": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533103": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533105": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533110": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533120": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533121": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533122": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533123": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMEA5533126": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   },
+   "SAMN12621102": {
+    "action": "fail",
+    "at": "2026-12-14",
+    "reason": "All samples are from captive zoo individuals",
+    "via": "manual"
+   }
+  },
+  "code": "lemCat",
+  "finished_at": "2026-12-14",
+  "key": "mammals/lemur-catta",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100701,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "qc:het_f<-0.1|SAMEA112483149|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533100|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533102|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533103|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533105|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533110|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533120|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533121|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533122|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533123|flag": "rejected",
+   "qc:het_f<-0.1|SAMEA5533126|flag": "rejected",
+   "qc:het_f<-0.1|SAMN12621102|flag": "rejected"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_020740605.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Lemur catta",
+  "started_at": "2026-12-14",
+  "status": "done",
+  "updated_at": "2026-12-14",
+  "value_maps": {}
+ }
+]
