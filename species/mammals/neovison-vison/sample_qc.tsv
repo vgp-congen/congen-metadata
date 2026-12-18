@@ -1,0 +1,20 @@
+sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
+SAMEA4493343	pass		domesticated				
+SAMEA4516831	pass		domesticated				
+SAMN15959011	pass		domesticated				
+SAMN17132130	fail	pool-seq; QC fail: genotype missingness above the pipeline limit (f_miss 0.94), low depth (0.5×)	domesticated				
+SAMN17132131	fail	pool-seq; QC fail: genotype missingness above the pipeline limit (f_miss 0.92), low depth (0.5×)	domesticated				
+SAMN19764019	fail	non-WGS: Hi-C/Chicago; QC fail: missingness high for its depth (f_miss 0.10 at 28.0×), low proper-pair rate (40%)	domesticated				genome sample
+SAMN22819223	pass		domesticated				
+SAMN38466837	pass		domesticated			Russia: Novosibirsk	
+SAMN38466838	pass		domesticated			Russia: Novosibirsk	
+SAMN38466839	pass		domesticated			Russia: Novosibirsk	
+SAMN38466840	pass		domesticated			Russia: Novosibirsk	
+SAMN38466841	pass		domesticated			Russia: Tver	
+SAMN43901130	pass		wild			USA: Big Nash Island, Addison, ME	
+SAMN43901134	pass		wild			USA: Newport, ME	
+SAMN43901136	pass		wild			USA: Newport, ME	
+SAMN43901137	pass		wild			USA: Fish River Lake, ME	flag: highest missingness, lowest depth sample (tissue: unknown gland)
+SAMN43901138	pass		wild			USA: Holden, ME	
+SAMN43901139	pass		wild			USA: Bucksport, ME	
+SAMN43901140	pass		wild			USA: Albion,ME	
