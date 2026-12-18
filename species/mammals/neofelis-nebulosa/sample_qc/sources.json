@@ -1,0 +1,92 @@
+{
+ "species": "mammals/neofelis-nebulosa",
+ "code": "neoNeb",
+ "accession": "GCA_028018385.1",
+ "built": "2026-12-18",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 3091,
+    "md5": "2c4fd63fae3e8d2c79f2a052726c39a5",
+    "sha256": "e0f7f0f0dde09f0ad78257430da29801df826717c087e9eea930d71af97fe01b",
+    "genomeark_etag": "2c4fd63fae3e8d2c79f2a052726c39a5",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 1583,
+    "md5": "63ff26d563b5271569e53b35f0aac56b",
+    "sha256": "6f62b0004f03f5d5328217587c200cf68016b6f819a7d837e1f76b49d343c35f",
+    "genomeark_etag": "63ff26d563b5271569e53b35f0aac56b",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 1317,
+    "md5": "ae777d71b50789fb087d719c253222ce",
+    "sha256": "914774930f18c21fc6eb0a6add17f40661f975d157394cab82ee4252a0b389fd",
+    "genomeark_etag": "ae777d71b50789fb087d719c253222ce",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 953,
+    "md5": "13c7425383b196d9be9bc15fa2a86c4f",
+    "sha256": "c6fbaa6a3908f9a78f1cb260915fb6ca829f45c8f14f12338d5e43259bbad1a9",
+    "genomeark_etag": "13c7425383b196d9be9bc15fa2a86c4f",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 9518,
+    "md5": "567fbf8983c5035a187ed356849d839a",
+    "sha256": "6cc41cae9719d55fe5cd31743218e39b463849ea8075905affe87050443da2ab",
+    "genomeark_etag": "567fbf8983c5035a187ed356849d839a",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 408,
+    "md5": "5770defaa784601a7cb3330cfbcc88d3",
+    "sha256": "224863882d4ffa5a6f2709f597dc6bb8d6fcf31488200370bd1ef11ddd78539c",
+    "genomeark_etag": "5770defaa784601a7cb3330cfbcc88d3",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 744,
+    "md5": "af9c2805eb6cc70a4658ea1614d56ab3",
+    "sha256": "561a3fe02d8d58963903d42a74af9c92cb1eb8a491d69dfcfe984c3404aab776",
+    "genomeark_etag": "af9c2805eb6cc70a4658ea1614d56ab3",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "d58da7b28202ae1757a2551aa96d8a9cc5ee6e7e",
+  "dataset_json_harvested_at": "2026-09-10T20:34:12Z"
+ },
+ "congen_qc_review": {
+  "commit": "edf6d9338e123165cc1d0d79b7fdd24fa70954d9",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-11-26",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "b394df425f3850e395608e49465456075582abe7"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-02",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "b394df425f3850e395608e49465456075582abe7"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-02"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

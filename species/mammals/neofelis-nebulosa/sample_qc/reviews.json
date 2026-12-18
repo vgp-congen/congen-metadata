@@ -1,0 +1,357 @@
+[
+ {
+  "calls": {
+   "SAMN12307471": {
+    "action": "fail",
+    "at": "2026-11-26",
+    "reason": "high missingness; driving PC2",
+    "via": "manual"
+   },
+   "SAMN14352199": {
+    "action": "fail",
+    "at": "2026-11-26",
+    "reason": "qc:read_depth<5: read_depth=3.97 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN32324408": {
+    "action": "duplicate",
+    "at": "2026-11-26",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN32324409 (higher f_miss); kinship ≥0.354 with SAMN32324409:0.475",
+    "via": "king:duplicate"
+   },
+   "SAMN32324417": {
+    "action": "duplicate",
+    "at": "2026-11-26",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN32324421 (higher f_miss); kinship ≥0.354 with SAMN32324421:0.434",
+    "via": "king:duplicate"
+   },
+   "SAMN32324424": {
+    "action": "relative",
+    "at": "2026-11-26",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN32324423:0.222",
+    "via": "king:relative-first"
+   },
+   "SAMN32324429": {
+    "action": "duplicate",
+    "at": "2026-11-26",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN32324426 (higher f_miss); kinship ≥0.354 with SAMN32324426:0.466",
+    "via": "king:duplicate"
+   },
+   "SAMN38116528": {
+    "action": "duplicate",
+    "at": "2026-11-26",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN40727540 (higher f_miss); kinship ≥0.354 with SAMN40727540:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN38116529": {
+    "action": "duplicate",
+    "at": "2026-11-26",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN40727539 (higher f_miss); kinship ≥0.354 with SAMN40727539:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN40727541": {
+    "action": "duplicate",
+    "at": "2026-11-26",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN46900642 (higher f_miss); kinship ≥0.354 with SAMN46900642:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN46900642": {
+    "action": "relative",
+    "at": "2026-11-26",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN40727539:0.195, SAMN40727540:0.217",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "neoNeb",
+  "finished_at": "2026-11-26",
+  "key": "mammals/neofelis-nebulosa",
+  "pca_basis": {
+   "excluded": [
+    "SAMN12307471",
+    "SAMN14352199",
+    "SAMN32324408",
+    "SAMN32324417",
+    "SAMN32324424",
+    "SAMN32324429",
+    "SAMN38116528",
+    "SAMN38116529",
+    "SAMN40727541",
+    "SAMN46900642"
+   ],
+   "kind": "recomputed",
+   "n_snps": 93357,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN32324408|duplicate": "accepted",
+   "king:duplicate|SAMN32324417|duplicate": "accepted",
+   "king:duplicate|SAMN32324429|duplicate": "accepted",
+   "king:duplicate|SAMN38116528|duplicate": "accepted",
+   "king:duplicate|SAMN38116529|duplicate": "accepted",
+   "king:duplicate|SAMN40727541|duplicate": "accepted",
+   "king:relative-first|SAMN32324424|relative": "accepted",
+   "king:relative-first|SAMN46900642|relative": "accepted",
+   "qc:called_depth<5|SAMN14352199|flag": "rejected",
+   "qc:f_miss>0.2|SAMN12307471|flag": "rejected",
+   "qc:het_f<-0.1|SAMN12307471|flag": "rejected",
+   "qc:het_f<-0.1|SAMN32324429|flag": "accepted",
+   "qc:read_depth<5|SAMN14352199|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "f_miss",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_028018385.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Neofelis nebulosa",
+  "started_at": "2026-11-26",
+  "status": "done",
+  "updated_at": "2026-11-26",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN12307471": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN40727540:0.182",
+    "via": "king:relative-first"
+   },
+   "SAMN14352199": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "qc:read_depth<5: read_depth=3.97 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN32324408": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN32324409 (higher read_depth); kinship ≥0.354 with SAMN32324409:0.475",
+    "via": "king:duplicate"
+   },
+   "SAMN32324421": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN32324417 (higher read_depth); kinship ≥0.354 with SAMN32324417:0.434",
+    "via": "king:duplicate"
+   },
+   "SAMN32324423": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN32324424:0.222",
+    "via": "king:relative-first"
+   },
+   "SAMN32324429": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "HiC data",
+    "via": "manual"
+   },
+   "SAMN38116528": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN40727540 (higher read_depth); kinship ≥0.354 with SAMN40727540:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN38116529": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN40727539 (higher read_depth); kinship ≥0.354 with SAMN40727539:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN40727541": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN46900642 (higher read_depth); kinship ≥0.354 with SAMN46900642:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN46900642": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN40727539:0.195, SAMN40727540:0.217",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "neoNeb",
+  "finished_at": "2026-12-02",
+  "key": "mammals/neofelis-nebulosa",
+  "pca_basis": {
+   "excluded": [
+    "SAMN14352199",
+    "SAMN32324408",
+    "SAMN32324421",
+    "SAMN32324429",
+    "SAMN38116528",
+    "SAMN38116529",
+    "SAMN40727541"
+   ],
+   "kind": "recomputed",
+   "n_snps": 98725,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN32324408|duplicate": "accepted",
+   "king:duplicate|SAMN32324421|duplicate": "accepted",
+   "king:duplicate|SAMN38116528|duplicate": "accepted",
+   "king:duplicate|SAMN38116529|duplicate": "accepted",
+   "king:duplicate|SAMN40727541|duplicate": "accepted",
+   "king:relative-first|SAMN12307471|relative": "accepted",
+   "king:relative-first|SAMN32324423|relative": "accepted",
+   "king:relative-first|SAMN46900642|relative": "accepted",
+   "qc:called_depth<5|SAMN14352199|flag": "accepted",
+   "qc:f_miss>0.2|SAMN12307471|flag": "accepted",
+   "qc:het_f<-0.1|SAMN12307471|flag": "accepted",
+   "qc:het_f<-0.1|SAMN32324429|flag": "accepted",
+   "qc:read_depth<5|SAMN14352199|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_028018385.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Neofelis nebulosa",
+  "started_at": "2026-12-02",
+  "status": "done",
+  "updated_at": "2026-12-02",
+  "value_maps": {}
+ }
+]
