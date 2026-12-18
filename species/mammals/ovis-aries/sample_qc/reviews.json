@@ -1,0 +1,493 @@
+[
+ {
+  "calls": {
+   "SAMEA112160742": {
+    "action": "fail",
+    "at": "2026-11-19",
+    "reason": "high imiss",
+    "via": "manual"
+   },
+   "SAMN05285148": {
+    "action": "fail",
+    "at": "2026-11-19",
+    "reason": "qc:read_depth<5: read_depth=4.03 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN06909321": {
+    "action": "fail",
+    "at": "2026-11-19",
+    "reason": "high imiss",
+    "via": "manual"
+   }
+  },
+  "code": "oviAri",
+  "finished_at": "2026-11-19",
+  "key": "mammals/ovis-aries",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA112160742",
+    "SAMN05285148"
+   ],
+   "kind": "recomputed",
+   "n_snps": 41762,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMEA112775188": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMEA5239890": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMEA8492257": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN05285224": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN07344165": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN11022558": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN11022721": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN15575712": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN15575730": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN21500175": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popB"
+   },
+   "SAMN21500176": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popB"
+   },
+   "SAMN21500177": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popB"
+   },
+   "SAMN23487767": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN25524948": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN25524982": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN27647613": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN28099837": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN43821053": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN43821096": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN44414226": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN44414283": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN44773879": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   },
+   "SAMN47932393": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "popA"
+   }
+  },
+  "proposals": {
+   "qc:called_depth<5|SAMN05285148|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA112160742|fail": "accepted",
+   "qc:f_miss>0.2|SAMEA112160742|flag": "accepted",
+   "qc:f_miss>0.2|SAMN06909321|fail": "accepted",
+   "qc:f_miss>0.2|SAMN06909321|flag": "accepted",
+   "qc:het_f<-0.1|SAMEA112160742|flag": "accepted",
+   "qc:mapped<80|SAMEA112160742|flag": "accepted",
+   "qc:read_depth<5|SAMN05285148|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_040805955.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Ovis aries",
+  "started_at": "2026-11-19",
+  "status": "done",
+  "updated_at": "2026-11-19",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA112160742": {
+    "action": "flag",
+    "at": "2026-12-09",
+    "reason": "qc:f_miss>0.2: f_miss=0.239 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN05285148": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "qc:read_depth<5: read_depth=4.03 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN06909321": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "qc:f_miss>0.5: f_miss=0.595 > 0.5",
+    "via": "qc:f_miss>0.5"
+   }
+  },
+  "code": "oviAri",
+  "finished_at": "2026-12-09",
+  "key": "mammals/ovis-aries",
+  "pca_basis": {
+   "excluded": [
+    "SAMEA112160742",
+    "SAMN05285148"
+   ],
+   "kind": "recomputed",
+   "n_snps": 41762,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN21500175": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Mouflon Sheep"
+   },
+   "SAMN21500176": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Mouflon Sheep"
+   },
+   "SAMN21500177": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Mouflon Sheep"
+   }
+  },
+  "proposals": {
+   "qc:called_depth<5|SAMN05285148|flag": "accepted",
+   "qc:f_miss>0.2|SAMEA112160742|flag": "accepted",
+   "qc:f_miss>0.2|SAMN06909321|flag": "rejected",
+   "qc:f_miss>0.5|SAMN06909321|fail": "accepted",
+   "qc:het_f<-0.1|SAMEA112160742|flag": "accepted",
+   "qc:mapped<80|SAMEA112160742|flag": "accepted",
+   "qc:read_depth<5|SAMN05285148|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_040805955.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Ovis aries",
+  "started_at": "2026-12-09",
+  "status": "done",
+  "updated_at": "2026-12-09",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA112160742": {
+    "action": "flag",
+    "at": "2026-12-10",
+    "reason": "% reads mapped < 80",
+    "via": "manual"
+   },
+   "SAMN05285148": {
+    "action": "fail",
+    "at": "2026-12-10",
+    "reason": "read depth < 5",
+    "via": "manual"
+   },
+   "SAMN06909321": {
+    "action": "fail",
+    "at": "2026-12-10",
+    "reason": "gentotype missingness > 0.5",
+    "via": "manual"
+   }
+  },
+  "code": "oviAri",
+  "finished_at": "2026-12-10",
+  "key": "mammals/ovis-aries",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100034,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 3",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "second"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_040805955.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Ovis aries",
+  "started_at": "2026-12-10",
+  "status": "done",
+  "updated_at": "2026-12-10",
+  "value_maps": {}
+ }
+]
