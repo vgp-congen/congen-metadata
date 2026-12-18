@@ -1,0 +1,265 @@
+[
+ {
+  "calls": {
+   "SAMN16636146": {
+    "action": "flag",
+    "at": "2026-11-16",
+    "reason": "only 50 % or so properly paired, high missingness inspite of good sequencing depth",
+    "via": "manual"
+   }
+  },
+  "code": "friCoe",
+  "finished_at": "2026-11-16",
+  "key": "birds/fringilla-coelebs",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100428,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_963513975.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Fringilla coelebs",
+  "started_at": "2026-11-16",
+  "status": "done",
+  "updated_at": "2026-11-16",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN16094438": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN16094441:0.114, SAMN16094443:0.115",
+    "via": "king:relative-second"
+   },
+   "SAMN16094441": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN16094443:0.128",
+    "via": "king:relative-second"
+   },
+   "SAMN16094442": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN16094439:0.110, SAMN16094447:0.119",
+    "via": "king:relative-second"
+   },
+   "SAMN16094444": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN16094438:0.218, SAMN16094441:0.249, SAMN16094443:0.168",
+    "via": "king:relative-second"
+   },
+   "SAMN16094447": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN16094439:0.164",
+    "via": "king:relative-second"
+   },
+   "SAMN16094450": {
+    "action": "relative",
+    "at": "2026-12-02",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN16094448:0.091",
+    "via": "king:relative-second"
+   },
+   "SAMN16094458": {
+    "action": "duplicate",
+    "at": "2026-12-02",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN16094453 (higher read_depth); kinship ≥0.354 with SAMN16094453:0.480",
+    "via": "king:duplicate"
+   },
+   "SAMN16636146": {
+    "action": "fail",
+    "at": "2026-12-02",
+    "reason": "HiC",
+    "via": "manual"
+   }
+  },
+  "code": "friCoe",
+  "finished_at": "2026-12-02",
+  "key": "birds/fringilla-coelebs",
+  "pca_basis": {
+   "excluded": [
+    "SAMN16094458",
+    "SAMN16636146"
+   ],
+   "kind": "recomputed",
+   "n_snps": 96422,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN16094458|duplicate": "accepted",
+   "king:relative-second|SAMN16094438|relative": "accepted",
+   "king:relative-second|SAMN16094441|relative": "accepted",
+   "king:relative-second|SAMN16094442|relative": "accepted",
+   "king:relative-second|SAMN16094444|relative": "accepted",
+   "king:relative-second|SAMN16094447|relative": "accepted",
+   "king:relative-second|SAMN16094450|relative": "accepted",
+   "qc:het_f<-0.1|SAMN16094451|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094452|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094453|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094454|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094455|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094456|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094457|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094458|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16094459|flag": "rejected",
+   "qc:het_f<-0.1|SAMN16636146|flag": "rejected"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "second"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_963513975.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Fringilla coelebs",
+  "started_at": "2026-12-02",
+  "status": "done",
+  "updated_at": "2026-12-02",
+  "value_maps": {}
+ }
+]
