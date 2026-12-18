@@ -1,0 +1,411 @@
+[
+ {
+  "calls": {},
+  "code": "micSal",
+  "finished_at": "2026-11-16",
+  "key": "fishes/micropterus-salmoides",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100262,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_019677235.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Micropterus salmoides",
+  "started_at": "2026-11-16",
+  "status": "done",
+  "updated_at": "2026-11-16",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN23555494": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN29572946:0.105, SAMN29572955:0.134, SAMN29572959:0.121, SAMN29572965:0.099, SAMN29572967:0.122, SAMN29572977:0.139, SAMN29572981:0.164, SAMN29573004:0.136, SAMN29761948:0.120, SAMN37286727:0.090, SAMN37286733:0.115, SAMN37286741:0.102, SAMN37286745:0.178, SAMN37286750:0.135, SAMN37286757:0.103, SAMN37286766:0.089, SAMN37286788:0.141, SAMN37286795:0.108, SAMN37286800:0.092, SAMN37286805:0.111, SAMN37286806:0.115, SAMN37286807:0.114, SAMN37286810:0.160, SAMN37286811:0.107, SAMN37286814:0.113, SAMN37286816:0.144, SAMN37286818:0.139, SAMN37286822:0.161, SAMN40411473:0.094, SAMN40411494:0.092, SAMN40411497:0.113",
+    "via": "king:relative-second"
+   },
+   "SAMN29572937": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286786 (higher read_depth); kinship ≥0.354 with SAMN37286786:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572942": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286740 (higher read_depth); kinship ≥0.354 with SAMN37286740:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572949": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286727 (higher read_depth); kinship ≥0.354 with SAMN37286727:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572954": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286788 (higher read_depth); kinship ≥0.354 with SAMN37286788:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572957": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286733 (higher read_depth); kinship ≥0.354 with SAMN37286733:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572960": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286735 (higher read_depth); kinship ≥0.354 with SAMN37286735:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572968": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286796 (higher read_depth); kinship ≥0.354 with SAMN37286796:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572972": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286756 (higher read_depth); kinship ≥0.354 with SAMN37286756:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572974": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286757 (higher read_depth); kinship ≥0.354 with SAMN37286757:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572975": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286800 (higher read_depth); kinship ≥0.354 with SAMN37286800:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572982": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286803 (higher read_depth); kinship ≥0.354 with SAMN37286803:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572984": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286805 (higher read_depth); kinship ≥0.354 with SAMN37286805:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572986": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286750 (higher read_depth); kinship ≥0.354 with SAMN37286750:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572988": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286806 (higher read_depth); kinship ≥0.354 with SAMN37286806:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572989": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286807 (higher read_depth); kinship ≥0.354 with SAMN37286807:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572994": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286810 (higher read_depth); kinship ≥0.354 with SAMN37286810:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29572995": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286811 (higher read_depth); kinship ≥0.354 with SAMN37286811:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573001": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286763 (higher read_depth); kinship ≥0.354 with SAMN37286763:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573003": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286764 (higher read_depth); kinship ≥0.354 with SAMN37286764:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573005": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286766 (higher read_depth); kinship ≥0.354 with SAMN37286766:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573015": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286822 (higher read_depth); kinship ≥0.354 with SAMN37286822:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573035": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286785 (higher read_depth); kinship ≥0.354 with SAMN37286785:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573036": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286768 (higher read_depth); kinship ≥0.354 with SAMN37286768:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573042": {
+    "action": "duplicate",
+    "at": "2026-12-09",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN37286773 (higher read_depth); kinship ≥0.354 with SAMN37286773:0.500",
+    "via": "king:duplicate"
+   },
+   "SAMN29573061": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN29573060:0.193",
+    "via": "king:relative-first"
+   },
+   "SAMN29573068": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN29573060:0.115, SAMN29573061:0.145, SAMN29573071:0.167",
+    "via": "king:relative-second"
+   },
+   "SAMN29573071": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN29573060:0.169",
+    "via": "king:relative-second"
+   },
+   "SAMN37286745": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN23555494:0.178",
+    "via": "king:relative-first"
+   },
+   "SAMN39584295": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN39584297:0.212",
+    "via": "king:relative-first"
+   },
+   "SAMN40411497": {
+    "action": "relative",
+    "at": "2026-12-09",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN40411494:0.183",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "micSal",
+  "finished_at": "2026-12-09",
+  "key": "fishes/micropterus-salmoides",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100262,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN29572937|duplicate": "accepted",
+   "king:duplicate|SAMN29572942|duplicate": "accepted",
+   "king:duplicate|SAMN29572949|duplicate": "accepted",
+   "king:duplicate|SAMN29572954|duplicate": "accepted",
+   "king:duplicate|SAMN29572957|duplicate": "accepted",
+   "king:duplicate|SAMN29572960|duplicate": "accepted",
+   "king:duplicate|SAMN29572968|duplicate": "accepted",
+   "king:duplicate|SAMN29572972|duplicate": "accepted",
+   "king:duplicate|SAMN29572974|duplicate": "accepted",
+   "king:duplicate|SAMN29572975|duplicate": "accepted",
+   "king:duplicate|SAMN29572982|duplicate": "accepted",
+   "king:duplicate|SAMN29572984|duplicate": "accepted",
+   "king:duplicate|SAMN29572986|duplicate": "accepted",
+   "king:duplicate|SAMN29572988|duplicate": "accepted",
+   "king:duplicate|SAMN29572989|duplicate": "accepted",
+   "king:duplicate|SAMN29572994|duplicate": "accepted",
+   "king:duplicate|SAMN29572995|duplicate": "accepted",
+   "king:duplicate|SAMN29573001|duplicate": "accepted",
+   "king:duplicate|SAMN29573003|duplicate": "accepted",
+   "king:duplicate|SAMN29573005|duplicate": "accepted",
+   "king:duplicate|SAMN29573015|duplicate": "accepted",
+   "king:duplicate|SAMN29573035|duplicate": "accepted",
+   "king:duplicate|SAMN29573036|duplicate": "accepted",
+   "king:duplicate|SAMN29573042|duplicate": "accepted",
+   "king:relative-first|SAMN29573061|relative": "accepted",
+   "king:relative-first|SAMN37286745|relative": "accepted",
+   "king:relative-first|SAMN39584295|relative": "accepted",
+   "king:relative-first|SAMN40411497|relative": "accepted",
+   "king:relative-second|SAMN23555494|relative": "accepted",
+   "king:relative-second|SAMN29573061|relative": "accepted",
+   "king:relative-second|SAMN29573068|relative": "accepted",
+   "king:relative-second|SAMN29573071|relative": "accepted",
+   "king:relative-second|SAMN37286745|relative": "accepted",
+   "king:relative-second|SAMN39584295|relative": "accepted",
+   "king:relative-second|SAMN40411497|relative": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "second"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_019677235.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Micropterus salmoides",
+  "started_at": "2026-12-09",
+  "status": "done",
+  "updated_at": "2026-12-09",
+  "value_maps": {}
+ }
+]

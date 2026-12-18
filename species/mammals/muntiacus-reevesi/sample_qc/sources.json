@@ -1,0 +1,92 @@
+{
+ "species": "mammals/muntiacus-reevesi",
+ "code": "munRee",
+ "accession": "GCA_963930625.2",
+ "built": "2026-12-18",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_963930625.2",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 6291,
+    "md5": "dbf7cb64bd0938f70df132381e815257",
+    "sha256": "098c0e0c538ced809052a058a3bf66e8a76d285ff445e3ae87ff652d551b2a39",
+    "genomeark_etag": "dbf7cb64bd0938f70df132381e815257",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 3279,
+    "md5": "f6f1dda1279f2de3fdbc30d313035081",
+    "sha256": "dae0e52c947c471c709f33a9ece9c5d87adcbc73da8ec7e82c7254047e3356a0",
+    "genomeark_etag": "f6f1dda1279f2de3fdbc30d313035081",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 2837,
+    "md5": "41cd917efd5f41702cd220282e734d8e",
+    "sha256": "3b9fe1a0630d1d87d5d257ff5c898d3c4491391686f90dde02df1b8f874b08ce",
+    "genomeark_etag": "41cd917efd5f41702cd220282e734d8e",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 2016,
+    "md5": "78592c9cf2189389466e41a2118b6407",
+    "sha256": "5d8c8bb92c13dd94162c04de8861c7b35146a207e264752cd9bb218b69e5ceb5",
+    "genomeark_etag": "78592c9cf2189389466e41a2118b6407",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 42190,
+    "md5": "2ec36cfe9c5a7b4fb63b89e03048a32c",
+    "sha256": "dcf5aa4b34b2a6ba15431f33756c35af433a13ee136811130f6f8568156d0f00",
+    "genomeark_etag": "2ec36cfe9c5a7b4fb63b89e03048a32c",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 850,
+    "md5": "6f27c6135ae0f146444b9ce3f080b7d8",
+    "sha256": "450192036ef83618ab4dd467e9dff6ca10caff23c0c37ccd7d75475ba61fe43b",
+    "genomeark_etag": "6f27c6135ae0f146444b9ce3f080b7d8",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 1560,
+    "md5": "44fd4a221987d9a8835bef67c5d51632",
+    "sha256": "7985ccc5b3327798ae46030c0234ebd4a76ab4a3ff4e011d78479991f8876735",
+    "genomeark_etag": "44fd4a221987d9a8835bef67c5d51632",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "852be6146ed862d297acd65ff014107f98796b39",
+  "dataset_json_harvested_at": "2026-09-28T23:33:23Z"
+ },
+ "congen_qc_review": {
+  "commit": "edf6d9338e123165cc1d0d79b7fdd24fa70954d9",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-02",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "b394df425f3850e395608e49465456075582abe7"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-14",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-02"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

@@ -1,0 +1,404 @@
+[
+ {
+  "calls": {
+   "SAMN17132130": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "qc:f_miss>0.5: f_miss=0.942 > 0.5",
+    "via": "qc:f_miss>0.5"
+   },
+   "SAMN17132131": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "qc:f_miss>0.5: f_miss=0.923 > 0.5",
+    "via": "qc:f_miss>0.5"
+   },
+   "SAMN19764019": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "high-ish missingness with respect to depth, low % of properly paired reads, generated for genome assembly",
+    "via": "manual"
+   },
+   "SAMN43901137": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "highest missingness, lowest depth sample",
+    "via": "manual"
+   }
+  },
+  "code": "neoVis",
+  "finished_at": "2026-12-08",
+  "key": "mammals/neovison-vison",
+  "pca_basis": {
+   "excluded": [
+    "SAMN19764019",
+    "SAMN43901137"
+   ],
+   "kind": "recomputed",
+   "n_snps": 91519,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMEA4493343": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMEA4516831": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMN15959011": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMN22819223": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMN38466837": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 3"
+   },
+   "SAMN38466838": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 3"
+   },
+   "SAMN38466839": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 3"
+   },
+   "SAMN38466840": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 3"
+   },
+   "SAMN38466841": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 2"
+   },
+   "SAMN43901130": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN43901134": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN43901136": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN43901138": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN43901139": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN43901140": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   }
+  },
+  "proposals": {
+   "qc:called_depth<5|SAMN17132130|flag": "accepted",
+   "qc:called_depth<5|SAMN17132131|flag": "accepted",
+   "qc:f_miss>0.2|SAMN17132130|flag": "accepted",
+   "qc:f_miss>0.2|SAMN17132131|flag": "accepted",
+   "qc:f_miss>0.5|SAMN17132130|fail": "accepted",
+   "qc:f_miss>0.5|SAMN17132131|fail": "accepted",
+   "qc:read_depth<5|SAMN17132130|fail": "accepted",
+   "qc:read_depth<5|SAMN17132131|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_964106545.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Neovison vison",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN17132130": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "qc:read_depth<5: read_depth=0.45 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN17132131": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "qc:read_depth<5: read_depth=0.53 < 5",
+    "via": "qc:read_depth<5"
+   }
+  },
+  "code": "neoVis",
+  "finished_at": "2026-12-09",
+  "key": "mammals/neovison-vison",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100429,
+   "norm": null
+  },
+  "populations": {
+   "SAMEA4493343": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMEA4516831": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN15959011": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN22819223": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN38466837": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN38466838": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN38466839": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN38466840": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN38466841": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population2"
+   },
+   "SAMN43901130": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population1"
+   },
+   "SAMN43901134": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population1"
+   },
+   "SAMN43901136": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population1"
+   },
+   "SAMN43901137": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population1"
+   },
+   "SAMN43901138": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population1"
+   },
+   "SAMN43901139": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population1"
+   },
+   "SAMN43901140": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "population1"
+   }
+  },
+  "proposals": {
+   "qc:called_depth<5|SAMN17132130|flag": "accepted",
+   "qc:called_depth<5|SAMN17132131|flag": "accepted",
+   "qc:f_miss>0.2|SAMN17132130|flag": "accepted",
+   "qc:f_miss>0.2|SAMN17132131|flag": "accepted",
+   "qc:f_miss>0.5|SAMN17132130|fail": "accepted",
+   "qc:f_miss>0.5|SAMN17132131|fail": "accepted",
+   "qc:read_depth<5|SAMN17132130|fail": "accepted",
+   "qc:read_depth<5|SAMN17132131|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_964106545.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Neovison vison",
+  "started_at": "2026-12-09",
+  "status": "done",
+  "updated_at": "2026-12-09",
+  "value_maps": {}
+ }
+]

@@ -96,6 +96,9 @@ Each problem is given with the sample's value from the QC output, for example `l
 
 ### 4. Duplicates: `duplicate of <sample_id> (KING k)`
 
+This step compares only the samples still passing after steps 1 to 3. A sample that has already failed is not
+paired with anything here, so a passing sample with high kinship to it gets no duplicate call or note.
+
 Two samples are treated as the same animal in either of these cases:
 - **Kinship ≥ 0.49.**
 - **Kinship > 0.354, and the records name one animal.** Any of these counts:
@@ -201,7 +204,7 @@ Coordinates are not checked against place names.
 | `location conflict: <value> vs <value>` | The records give two collection locations that disagree. See [Location](#location) |
 | `data use: pre-publication release` or `data use: publication embargo` | The BioProject or a review says the data carry use conditions |
 | Record details | Details that bear on the sample type, such as `recorded subspecies: …` or `DNA from cultured cells` |
-| `flag: <problem>` | A reviewer flagged the sample as questionable but did not fail it. QC problems are given with the sample's value |
+| `flag: <problem>` | A reviewer flagged the sample as questionable but did not fail it, or the Decision log kept a sample a reviewer failed and recorded the problem as a flag. QC problems are given with the sample's value |
 
 ## Judgment calls
 

@@ -1,0 +1,354 @@
+[
+ {
+  "calls": {
+   "SAMN42026473": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "kinship degree 1",
+    "via": "manual"
+   },
+   "SAMN42026476": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "kinship degree 1",
+    "via": "manual"
+   },
+   "SAMN42026478": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "high genotype missingness (~0.85)",
+    "via": "manual"
+   },
+   "SAMN42026601": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "kinship degree 2",
+    "via": "manual"
+   },
+   "SAMN42026602": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "kinship degree 2",
+    "via": "manual"
+   },
+   "SAMN42026630": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "kinship degree 2",
+    "via": "manual"
+   },
+   "SAMN42026632": {
+    "action": "fail",
+    "at": "2026-12-08",
+    "reason": "kinship degree 2",
+    "via": "manual"
+   }
+  },
+  "code": "oenMel",
+  "finished_at": "2026-12-08",
+  "key": "birds/oenanthe-melanoleuca",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100409,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_029582105.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Oenanthe melanoleuca",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN42026473": {
+    "action": "relative",
+    "at": "2026-12-10",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN42026476:0.218",
+    "via": "king:relative-first"
+   },
+   "SAMN42026478": {
+    "action": "fail",
+    "at": "2026-12-10",
+    "reason": "qc:read_depth<5: read_depth=0.26 < 5",
+    "via": "qc:read_depth<5"
+   }
+  },
+  "code": "oenMel",
+  "finished_at": "2026-12-10",
+  "key": "birds/oenanthe-melanoleuca",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "recomputed",
+   "n_snps": 100408,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "king:relative-first|SAMN42026473|relative": "accepted",
+   "qc:called_depth<5|SAMN42026478|flag": "accepted",
+   "qc:f_miss>0.2|SAMN42026425|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026426|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026427|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026428|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026429|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026430|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026431|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026436|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026438|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026440|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026441|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026442|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026443|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026444|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026445|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026467|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026468|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026469|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026470|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026471|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026472|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026473|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026475|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026476|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026477|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026478|flag": "accepted",
+   "qc:f_miss>0.2|SAMN42026479|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026480|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026481|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026483|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026484|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026485|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026486|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026487|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026488|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026489|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026491|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026492|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026493|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026494|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026495|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026496|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026498|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026499|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026500|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026502|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026503|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026504|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026505|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026506|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026508|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026509|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026511|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026512|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026514|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026516|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026518|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026519|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026525|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026526|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026527|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026528|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026529|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026530|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026532|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026536|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026540|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026545|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026552|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026553|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026557|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026560|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026562|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026563|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026564|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026565|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026568|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026570|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026572|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026575|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026577|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026586|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026590|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026595|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026598|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026600|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026604|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026605|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026606|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026607|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026608|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026609|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026610|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026611|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026620|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026621|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026622|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026623|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026624|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026625|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026630|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026632|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026634|flag": "rejected",
+   "qc:f_miss>0.2|SAMN42026635|flag": "rejected",
+   "qc:f_miss>0.5|SAMN42026478|fail": "accepted",
+   "qc:het_f<-0.1|SAMN42026521|flag": "rejected",
+   "qc:read_depth<5|SAMN42026478|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_029582105.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Oenanthe melanoleuca",
+  "started_at": "2026-12-10",
+  "status": "done",
+  "updated_at": "2026-12-10",
+  "value_maps": {}
+ }
+]
