@@ -96,6 +96,9 @@ Each problem is given with the sample's value from the QC output, for example `l
 
 ### 4. Duplicates: `duplicate of <sample_id> (KING k)`
 
+This step compares only the samples still passing after steps 1 to 3. A sample that has already failed is not
+paired with anything here, so a passing sample with high kinship to it gets no duplicate call or note.
+
 Two samples are treated as the same animal in either of these cases:
 - **Kinship ≥ 0.49.**
 - **Kinship > 0.354, and the records name one animal.** Any of these counts:
