@@ -1,0 +1,269 @@
+[
+ {
+  "calls": {
+   "SAMN12611999": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "aberrant correlation between missingness and coverage",
+    "via": "manual"
+   }
+  },
+  "code": "musErm",
+  "finished_at": "2026-12-07",
+  "key": "mammals/mustela-erminea",
+  "pca_basis": {
+   "excluded": [
+    "SAMN12611999"
+   ],
+   "kind": "recomputed",
+   "n_snps": 95958,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN08874294": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874295": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874296": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874297": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874298": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874299": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874300": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874301": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874302": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN08874303": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Asia"
+   },
+   "SAMN43185091": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Asia"
+   },
+   "SAMN43185092": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Asia"
+   }
+  },
+  "proposals": {
+   "qc:f_miss>0.2|SAMN12611999|flag": "rejected"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_009829155.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Mustela erminea",
+  "started_at": "2026-12-07",
+  "status": "done",
+  "updated_at": "2026-12-07",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN12611999": {
+    "action": "flag",
+    "at": "2026-12-07",
+    "reason": "10x genome sample",
+    "via": "manual"
+   }
+  },
+  "code": "musErm",
+  "finished_at": "2026-12-07",
+  "key": "mammals/mustela-erminea",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100172,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "qc:f_miss>0.2|SAMN12611999|flag": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_009829155.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Mustela erminea",
+  "started_at": "2026-12-07",
+  "status": "done",
+  "updated_at": "2026-12-07",
+  "value_maps": {}
+ }
+]
