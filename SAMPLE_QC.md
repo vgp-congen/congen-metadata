@@ -204,7 +204,7 @@ Coordinates are not checked against place names.
 | `location conflict: <value> vs <value>` | The records give two collection locations that disagree. See [Location](#location) |
 | `data use: pre-publication release` or `data use: publication embargo` | The BioProject or a review says the data carry use conditions |
 | Record details | Details that bear on the sample type, such as `recorded subspecies: …` or `DNA from cultured cells` |
-| `flag: <problem>` | A reviewer flagged the sample as questionable but did not fail it. QC problems are given with the sample's value |
+| `flag: <problem>` | A reviewer flagged the sample as questionable but did not fail it, or the Decision log kept a sample a reviewer failed and recorded the problem as a flag. QC problems are given with the sample's value |
 
 ## Judgment calls
 
