@@ -3,7 +3,7 @@
 20 samples in `sample_sheet.csv`; reference assembly mPhoSin1.pri.
 
 > [!WARNING]
-> **Species note** · This species should be rerun before use. The run used only part of the public sequencing data for 9 of its 20 animals (see the `missing accessions` flags), and two samples fail to show known first-degree relatives. Per-sample heterozygosity and kinship from these files may be unreliable. (also in [`sample_qc_note.md`](sample_qc_note.md), shown in the README banner)
+> **Species note** · This species has extremely low heterozygosity and seems to be unusually sensitive to aberrant regions of the genome, e.g. collapsed duplicates that create false heterozygotes. The paper that reported these samples used a depth filter and removed regions of the genome with excess SNP density (Robinson et al. 2022, Science, [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742)). A similar strategy is recommended when analyzing these results to avoid artifacts. (also in [`sample_qc_note.md`](sample_qc_note.md), shown in the README banner)
 
 Per-sample results: [`sample_qc.tsv`](sample_qc.tsv). Underlying data: [`sample_qc/`](sample_qc/) (reviews, SRA runs, BioSample attributes, BioProjects, GenomeArk QC copies, sources). Rules shared by every species: [`SAMPLE_QC.md`](../../../SAMPLE_QC.md).
 
@@ -11,19 +11,9 @@ Per-sample results: [`sample_qc.tsv`](sample_qc.tsv). Underlying data: [`sample_
 
 | | Samples |
 |---|---|
-| **QC pass** | **18** of 20 |
-| Fail: QC problem | 2 |
-| QC pass, *wild* | 18 |
+| **QC pass** | **20** of 20 |
+| QC pass, *wild* | 20 |
 | Coordinates / place recorded | 17 / 20 |
-
-## QC problems (2)
-
-Genotype missingness above the pipeline limit, a QC fail in a finished review ("Reviews": how many of the finished reviews), or a QC fail in the decision log.
-
-| Sample | Name | Problem | Reviews | Depth | f_miss | Mapped % |
-|---|---|---|---|---|---|---|
-| SAMN20563464 | SWFSC_1663 | KING -0.501 with known 1st-degree relative suggests problem, PCA outlier | decision log | 18.6 | 0.048 | 99.9 |
-| SAMN20563475 | SWFSC_185383 | KING -0.260 with known 1st-degree relative suggests problem, PCA outlier | decision log | 26.0 | 0.047 | 96.9 |
 
 ## Review QC fails overridden (2)
 
@@ -72,28 +62,24 @@ Coordinates come from sample records only. A place comes from the record when it
 
 | Sample | QC | Flags |
 |---|---|---|
-| SAMN12325353 | pass | missing accessions (SRR15435903, SRR15435904, SRR15435905) |
-| SAMN20563461 | pass | missing accessions (SRR15435924) |
-| SAMN20563462 | pass | missing accessions (SRR15435900) |
-| SAMN20563468 | pass | missing accessions (SRR15435923) |
-| SAMN20563469 | pass | missing accessions (SRR15435919) |
-| SAMN20563476 | pass | missing accessions (SRR15435911) |
-| SAMN20563477 | pass | missing accessions (SRR15435908) |
+| SAMN20563464 | pass | excess heterozygosity (het_f -1.61) |
+| SAMN20563475 | pass | excess heterozygosity (het_f -1.52) |
+| SAMN20563476 | pass | low depth (8.3×) |
 
 ## Sources
 
 - **GenomeArk QC files** (7), copied 2026-12-18 into `sample_qc/genomeark/`: 7 of 7 are byte-identical to GenomeArk (md5 equals the ETag congen-metadata recorded, harvested 2026-09-10). Checksums in [`sources.json`](sample_qc/sources.json).
 - **Reviews** (2 finished): reviewer 1 finished 2026-12-02 (review tool 0.2.0a1); reviewer 2 finished 2026-12-09 (review tool 0.2.0a1). Reviewers are relabelled within this species; calls, reasons and settings are unchanged ([`reviews.json`](sample_qc/reviews.json)).
 - **SRA runinfo** fetched 2026-12-02 ([`runs.tsv`](sample_qc/runs.tsv)); **BioSample records** fetched 2026-12-15, 2026-12-16 ([`biosamples.tsv`](sample_qc/biosamples.tsv)); **BioProject records** ([`bioprojects.tsv`](sample_qc/bioprojects.tsv)).
-- **Commits:** congen-metadata `991120d`; congen-qc-review `edf6d93`.
+- **Commits:** congen-metadata `6fc7820`; congen-qc-review `edf6d93`.
 
 ## Decision log
 
 Judgment calls for this species, and who made them: *Claude* (Claude Opus 5.5), *human*, or *Claude-proposed, human-confirmed*. See [Judgment calls](../../../SAMPLE_QC.md#judgment-calls) in `SAMPLE_QC.md`.
 
-- **2026-12-18 · QC** · *decided by: human* · SWFSC_1663 (SAMN20563464) and SWFSC_185383 (SAMN20563475) fail: neither shows its known first-degree relative. SWFSC_1663 is the mother of the fetus SWFSC_1660 (SAMN20563463; KING -0.501), and the 2022 Science paper's kinship analysis found SWFSC_185383 and SWFSC_183496 (SAMN20563472; KING -0.260) to be first-degree relatives. The two other first-degree pairs the paper reports, both among samples without this problem, come out at KING 0.278 and 0.271. Both samples have tens of thousands of heterozygous calls at sites where every other vaquita is homozygous for the reference allele (26,438 and 21,355, against 150 to 530 for the 15 other samples), most with 10 to 30% of reads carrying the alternate allele. A reviewer flagged both for excess heterozygosity (het_f -1.61 and -1.52); those flags are not carried over, as the fails replace them. *Evidence:* `sample_qc/genomeark/plink.king`; `sample_qc/genomeark/individuals.het`; GenomeArk `plink_input.vcf.gz` for the heterozygous calls; Robinson et al. 2022, Science, [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742) (Table S1; fig. S3).
-- **2026-12-18 · QC** · *decided by: human* · SWFSC_1663 (SAMN20563464) and SWFSC_185383 (SAMN20563475) are also failed as PCA outliers: in the PCA of all 20 samples they stand far apart from the others. *Evidence:* GenomeArk `plink.bed` (PCA, as the review tool computes it).
-- **2026-12-18 · species note** · *decided by: human* · A species note is added, shown at the top of this file and in the README banner: the run used only part of the public data for nine animals, and two samples do not show known first-degree relatives (the QC entries in this log give the details). *Evidence:* `sample_qc_note.md`; the QC entries in this log.
-- **2026-12-18 · QC** · *decided by: human* · The run that produced these data used only part of the public sequencing data for nine animals. For eight, Table S1 of the 2022 Science paper lists two HiSeq X runs, one from flowcell HCCLFCCXY and one from HCTTWCCXY; the sample sheet (`sample_sheet.csv`) has one of the two. For the reference-genome animal (mPhoSin1, SAMN12325353) the paper used four 10x runs (SRR15435901, SRR15435903 to SRR15435905); the sample sheet has SRR15435901 and SRR25743144, which has the same read and base counts as SRR15435901. All the missing runs are public under the right BioSamples. Each of these samples that is not failed is flagged with the runs it lacks; the two failed samples carry the same as a note. SWFSC_185384 (SAMN20563476) and SWFSC_185385 (SAMN20563477) pass with this flag instead of a reviewer's fails (low depth, 8.3x; PCA outlier): their depth is low because half their data was not used (the paper reports 24.0x for SWFSC_185384), and SWFSC_185385 is not apart from the others in the PCA. *Evidence:* `sample_sheet.csv`; `sample_qc/runs.tsv`; `sample_qc/reviews.json`; ENA run records; Robinson et al. 2022, Science, [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742) (Table S1).
+- **2026-12-18 · QC** · *decided by: human* · SWFSC_185385 (SAMN20563477) passes, overriding a reviewer's fail as a PCA outlier: it is not apart from the other samples in the PCA. *Evidence:* `sample_qc/reviews.json`; GenomeArk `plink.bed` (PCA, as the review tool computes it).
+- **2026-12-18 · QC** · *decided by: Claude-proposed, human-confirmed* · SWFSC_185384 (SAMN20563476) passes with a reviewer's fail for low depth kept as a flag: mean depth is 8.3x, while the 2022 Science paper reports 24.0x for this animal, and the run used only part of its public sequencing data. *Evidence:* `sample_qc/genomeark/qc_report.tsv`; `sample_qc/reviews.json`; `sample_qc/runs.tsv`; Robinson et al. 2022, Science, [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742) (Table S1).
+- **2026-12-18 · QC** · *decided by: human* · SWFSC_1663 (SAMN20563464) and SWFSC_185383 (SAMN20563475) pass, with a reviewer's flags for excess heterozygosity. Their KING values with known first-degree relatives are negative (-0.501 with SWFSC_1663's fetus SWFSC_1660, SAMN20563463; -0.260 with SWFSC_183496, SAMN20563472, which the 2022 Science paper found to be a first-degree relative). Opposite homozygotes (IBS0) pick out both relationships: 0.44% and 0.23% of sites, against 0.47% to 1.28% for unrelated pairs among 15 of the other samples, and 1.13% or more and 0.73% or more for these two samples with each of 14 other samples. Both have far more heterozygous calls than the other vaquitas (35,251 and 32,505, against 9,210 to 12,657 for 16 of the other 18; SAMN12325353 and SAMN20563476 have 18,285 and 17,003), and KING-robust goes negative when one sample of a pair has many more heterozygous calls than the other. *Evidence:* GenomeArk `plink_input.vcf.gz` (IBS0 and heterozygous calls per sample); `sample_qc/genomeark/plink.king`; `sample_qc/reviews.json`; Robinson et al. 2022, Science, [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742) (Table S1; fig. S3).
+- **2026-12-18 · species note** · *decided by: human* · A species note is added, shown at the top of this file and in the README banner. In the QC SNP set, 2,584 of 102,362 sites (2.5%) have more heterozygotes than Hardy-Weinberg proportions allow (one-sided exact test, p < 0.01). They hold 20% to 27% of the heterozygous calls of each of 16 samples (all but SAMN12325353 and SAMN20563464, -475 and -476, which have more heterozygous calls). Without these sites, the median KING of unrelated pairs among 15 of those samples falls from 0.137 to 0.010, and the three related pairs the 2022 Science paper reports among them (mother and fetus; about 0.25; 0.079) come out at 0.202, 0.190 and 0.059, against 0.278, 0.271 and 0.174 with all sites. *Evidence:* GenomeArk `plink_input.vcf.gz`; `sample_qc/genomeark/plink.king`; Robinson et al. 2022, Science, [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742).
 - **2026-12-18 · sample type** · *decided by: Claude-proposed, human-confirmed* · 19 samples (PRJNA751981): typed *wild*. Archival tissue from vaquitas of the northern Gulf of California collected in 1985–1993, 2004 and 2016–2017 (SWFSC and CONANP), including two mother–fetus pairs. The species has never been kept as a captive population. *Evidence:* [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742); `sample_qc/bioprojects.tsv`; `sample_qc/biosamples.tsv`.
 - **2026-12-18 · sample type** · *decided by: Claude-proposed, human-confirmed* · SAMN12325353 (PRJNA1008625, PRJNA751981): typed *wild*. Adult female V02F, captured in the northern Gulf of California in 2017 during an attempt to start a captive breeding programme; she died, and fibroblasts cultured from necropsy tissue were used for the reference genome. *Evidence:* `sample_qc/biosamples.tsv`.
