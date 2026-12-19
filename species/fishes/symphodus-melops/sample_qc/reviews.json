@@ -1,0 +1,310 @@
+[
+ {
+  "calls": {
+   "SAMN06046554": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "qc:het_f<-0.1: het_f=-0.317 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMN06046589": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "qc:het_f<-0.1: het_f=-0.111 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMN06046596": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "qc:het_f<-0.1: het_f=-0.406 < -0.1",
+    "via": "qc:het_f<-0.1"
+   }
+  },
+  "code": "symMel",
+  "finished_at": "2026-12-08",
+  "key": "fishes/symphodus-melops",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 101087,
+   "norm": null
+  },
+  "populations": {
+   "SAMN06046554": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046563": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046564": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046565": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046566": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046567": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046568": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046569": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046570": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046571": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046572": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046581": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046589": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046591": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   },
+   "SAMN06046596": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Population 1"
+   }
+  },
+  "proposals": {
+   "qc:het_f<-0.1|SAMN06046554|flag": "accepted",
+   "qc:het_f<-0.1|SAMN06046589|flag": "accepted",
+   "qc:het_f<-0.1|SAMN06046596|flag": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_947650265.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Symphodus melops",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN06046554": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.317 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMN06046589": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.111 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMN06046596": {
+    "action": "flag",
+    "at": "2026-12-14",
+    "reason": "qc:het_f<-0.1: het_f=-0.406 < -0.1",
+    "via": "qc:het_f<-0.1"
+   }
+  },
+  "code": "symMel",
+  "finished_at": "2026-12-14",
+  "key": "fishes/symphodus-melops",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 101087,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "qc:het_f<-0.1|SAMN06046554|flag": "accepted",
+   "qc:het_f<-0.1|SAMN06046589|flag": "accepted",
+   "qc:het_f<-0.1|SAMN06046596|flag": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_947650265.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Symphodus melops",
+  "started_at": "2026-12-14",
+  "status": "done",
+  "updated_at": "2026-12-14",
+  "value_maps": {}
+ }
+]
