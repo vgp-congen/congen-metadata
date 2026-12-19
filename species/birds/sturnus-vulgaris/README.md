@@ -8,8 +8,6 @@ Population-genomic variant calls for 78 *Sturnus vulgaris* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 78 *Sturnus vulgaris* samples ([NCBI taxon 
 | Reference assembly | [`GCA_052056855.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_052056855.1/) — bStuVul1.hap1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 78 across 86 sheet rows, all from SRA runs |
+| Pass sample QC | **56** of 78 · 22 fail: QC problem 22 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 56 wild |
+| Location, passing | 55 with coordinates · 1 with none |
 | Variant sites | 41,268,775 |
 
 <details>
@@ -38,28 +39,35 @@ Population-genomic variant calls for 78 *Sturnus vulgaris* samples ([NCBI taxon 
 
 ## Sample QC
 
-All 78 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 56 of 78 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 14.3×** (IQR 0.2–22.1), over mapped reads.
+**Mean depth 17.0×** (IQR 13.8–24.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 21 | █████████████████████████████ |
-| 5–10× | 0 |  |
 | 10–15× | 22 | ██████████████████████████████ |
 | 15–20× | 10 | ██████████████ |
 | 20–30× | 17 | ███████████████████████ |
 | 30–40× | 3 | ████ |
-| 40–60× | 3 | ████ |
+| 40–60× | 2 | ███ |
 | 60–100× | 2 | ███ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 14.3× | 0.0× `SAMN04197021` – 69.1× `SAMN04029017` |
-| Reads mapped | 99.5% | 82.0% `SAMN04197021` – 99.8% `SAMN04197010` |
-| Properly paired | 97.8% | 79.9% `SAMN04197021` – 98.7% `SAMN04197010` |
-| Missingness F_MISS | 0.106 | 0.070 `SAMN33331040` – 0.993 `SAMN04197021` |
-| Inbreeding coefficient F | 0.081 | -0.053 `SAMN18145494` – 0.996 `SAMN04197021` |
+| Mean depth | 17.0× | 10.8× `SAMN33443926` – 69.1× `SAMN04029017` |
+| Reads mapped | 99.5% | 99.2% `SAMN33331021` – 99.7% `SAMN43910178` |
+| Properly paired | 97.8% | 87.4% `SAMN33331038` – 98.4% `SAMN33443922` |
+| Missingness F_MISS | 0.101 | 0.070 `SAMN33331040` – 0.119 `SAMN33443926` |
+| Inbreeding coefficient F | 0.049 | -0.039 `SAMN33443923` – 0.225 `SAMN33331017` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,540 pairs, 1,528 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 8 | ██████████████████████████████ |  |
+| 0.088–0.133 | 2 | ████████ | second degree from here |
+| 0.133–0.177 | 1 | ████ |  |
+| 0.177–0.221 | 1 | ████ | first degree from here |
 
 ## References
 
@@ -85,6 +93,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_052056855.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (56 of 78):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/sturnus-vulgaris/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 21.5 GiB file
+bcftools view -S pass.txt -Oz -o sturnus-vulgaris.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_052056855.1/vcfs/filtered.vcf.gz
+
+# their alignments, 746.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_052056855.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_052056855.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

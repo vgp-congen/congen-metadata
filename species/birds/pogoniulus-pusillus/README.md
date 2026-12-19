@@ -8,8 +8,6 @@ Population-genomic variant calls for 21 *Pogoniulus pusillus* samples ([NCBI tax
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 21 *Pogoniulus pusillus* samples ([NCBI tax
 | Reference assembly | [`GCA_015220805.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_015220805.1/) — bPogPus1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 21, all from SRA runs |
+| Pass sample QC | **20** of 21 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 20 wild |
+| Location, passing | 19 with coordinates · 1 with a place name only |
 | Variant sites | 58,892,278 |
 
 <details>
@@ -38,9 +39,9 @@ Population-genomic variant calls for 21 *Pogoniulus pusillus* samples ([NCBI tax
 
 ## Sample QC
 
-All 21 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 20 of 21 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 17.9×** (IQR 15.7–20.4), over mapped reads.
+**Mean depth 17.8×** (IQR 15.6–19.7), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -48,15 +49,16 @@ All 21 samples: sample QC has not been done for this species. Per-sample values 
 | 15–20× | 11 | ██████████████████████████████ |
 | 20–30× | 4 | ███████████ |
 | 30–40× | 1 | ███ |
-| 40–60× | 1 | ███ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 17.9× | 12.0× `SAMN47555421` – 55.9× `SAMN15098508` |
-| Reads mapped | 98.7% | 93.2% `SAMN47555421` – 99.5% `SAMN35984648` |
-| Properly paired | 92.8% | 87.2% `SAMN15098508` – 97.2% `SAMN35984648` |
-| Missingness F_MISS | 0.050 | 0.025 `SAMN35984767` – 0.209 `SAMN15098508` |
-| Inbreeding coefficient F | 0.499 | 0.253 `SAMN47555428` – 0.723 `SAMN35984648` |
+| Mean depth | 17.8× | 12.0× `SAMN47555421` – 35.4× `SAMN35984648` |
+| Reads mapped | 98.8% | 93.2% `SAMN47555421` – 99.5% `SAMN35984648` |
+| Properly paired | 94.2% | 88.1% `SAMN47555421` – 97.2% `SAMN35984648` |
+| Missingness F_MISS | 0.044 | 0.025 `SAMN35984767` – 0.065 `SAMN47555421` |
+| Inbreeding coefficient F | 0.501 | 0.253 `SAMN47555428` – 0.723 `SAMN35984648` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 190 pairs, 190 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -76,6 +78,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015220805.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (20 of 21):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/pogoniulus-pusillus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 9.2 GiB file
+bcftools view -S pass.txt -Oz -o pogoniulus-pusillus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015220805.1/vcfs/raw.vcf.gz
+
+# their alignments, 202.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015220805.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015220805.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

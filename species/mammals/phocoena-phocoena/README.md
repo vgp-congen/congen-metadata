@@ -8,8 +8,6 @@ Population-genomic variant calls for 70 *Phocoena phocoena* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 70 *Phocoena phocoena* samples ([NCBI taxon
 | Reference assembly | [`GCA_963924675.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963924675.1/) — mPhoPho1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 70 across 76 sheet rows, all from SRA runs |
+| Pass sample QC | **65** of 70 · 5 fail: QC problem 1, duplicate 4 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 65 wild |
+| Location, passing | 62 with a place name only · 3 with none |
 | Variant sites | 56,973,123 |
 
 <details>
@@ -38,28 +39,35 @@ Population-genomic variant calls for 70 *Phocoena phocoena* samples ([NCBI taxon
 
 ## Sample QC
 
-All 70 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 65 of 70 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 11.2×** (IQR 9.9–17.9), over mapped reads.
+**Mean depth 10.9×** (IQR 9.9–13.9), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 1 | █ |
 | 5–10× | 18 | █████████████████ |
 | 10–15× | 31 | ██████████████████████████████ |
 | 15–20× | 4 | ████ |
-| 20–30× | 9 | █████████ |
-| 30–40× | 2 | ██ |
-| 40–60× | 4 | ████ |
+| 20–30× | 7 | ███████ |
+| 30–40× | 1 | █ |
+| 40–60× | 3 | ███ |
 | 60–100× | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 11.2× | 3.0× `SAMN36664763` – 65.0× `SAMN14122076` |
-| Reads mapped | 99.9% | 80.2% `SAMN36664763` – 100.0% `SAMN36664770` |
-| Properly paired | 98.1% | 79.6% `SAMN36664763` – 99.1% `SAMN36664788` |
-| Missingness F_MISS | 0.086 | 0.037 `SAMEA5533081` – 0.580 `SAMN36664763` |
-| Inbreeding coefficient F | 0.115 | -0.223 `SAMN36664762` – 0.692 `SAMN36664763` |
+| Mean depth | 10.9× | 8.5× `SAMN36664769` – 65.0× `SAMN14122076` |
+| Reads mapped | 99.9% | 99.1% `SAMN36664773` – 100.0% `SAMN36664770` |
+| Properly paired | 98.0% | 96.3% `SAMN36664722` – 99.1% `SAMN36664788` |
+| Missingness F_MISS | 0.087 | 0.037 `SAMEA5533082` – 0.126 `SAMN36664737` |
+| Inbreeding coefficient F | 0.117 | -0.223 `SAMN36664762` – 0.513 `SAMN36664738` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 2,080 pairs, 2,078 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 1 | ██████████████████████████████ |  |
+| 0.088–0.133 | 0 |  | second degree from here |
+| 0.133–0.177 | 1 | ██████████████████████████████ |  |
 
 ## References
 
@@ -81,6 +89,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963924675.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (65 of 70):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/phocoena-phocoena/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 29.2 GiB file
+bcftools view -S pass.txt -Oz -o phocoena-phocoena.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963924675.1/vcfs/filtered.vcf.gz
+
+# their alignments, 1031.4 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963924675.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963924675.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

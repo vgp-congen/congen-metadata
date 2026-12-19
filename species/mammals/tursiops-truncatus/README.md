@@ -8,8 +8,6 @@ Population-genomic variant calls for 65 *Tursiops truncatus* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 65 *Tursiops truncatus* samples ([NCBI taxo
 | Reference assembly | [`GCA_011762595.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_011762595.2/) — mTurTru1.mat.Y, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 65 across 71 sheet rows, all from SRA runs |
+| Pass sample QC | **62** of 65 · 3 fail: non-WGS 1, QC problem 1, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 57 wild · 1 captive, origin unknown · 4 unknown |
+| Location, passing | 58 with a place name only · 4 with none |
 | Variant sites | 44,820,036 |
 
 <details>
@@ -38,26 +39,35 @@ Population-genomic variant calls for 65 *Tursiops truncatus* samples ([NCBI taxo
 
 ## Sample QC
 
-All 65 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 62 of 65 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 11.9×** (IQR 10.2–13.4), over mapped reads.
+**Mean depth 11.9×** (IQR 10.3–13.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 15 | ███████████ |
+| 5–10× | 14 | ██████████ |
 | 10–15× | 42 | ██████████████████████████████ |
 | 15–20× | 3 | ██ |
-| 20–30× | 3 | ██ |
+| 20–30× | 1 | █ |
 | 30–40× | 0 |  |
 | 40–60× | 2 | █ |
 
 |  | median | range |
 |---|---|---|
 | Mean depth | 11.9× | 8.3× `SAMN18839493` – 52.6× `SAMN09426418` |
-| Reads mapped | 99.9% | 98.8% `SAMN06114300` – 99.9% `SAMN18839515` |
-| Properly paired | 97.2% | 78.8% `SAMN06114300` – 99.3% `SAMN09426418` |
-| Missingness F_MISS | 0.047 | 0.024 `SAMN09426418` – 0.260 `SAMN12326775` |
-| Inbreeding coefficient F | 0.145 | -0.051 `SAMN18839519` – 0.555 `SAMN00000070` |
+| Reads mapped | 99.9% | 99.0% `SAMN18839466` – 99.9% `SAMN18839515` |
+| Properly paired | 97.3% | 78.9% `SAMN18839515` – 99.3% `SAMN09426418` |
+| Missingness F_MISS | 0.047 | 0.024 `SAMN09426418` – 0.182 `SAMN18839515` |
+| Inbreeding coefficient F | 0.128 | -0.051 `SAMN18839519` – 0.555 `SAMN00000070` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,891 pairs, 1,879 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 9 | ██████████████████████████████ |  |
+| 0.088–0.133 | 1 | ███ | second degree from here |
+| 0.133–0.177 | 1 | ███ |  |
+| 0.177–0.221 | 1 | ███ | first degree from here |
 
 ## References
 
@@ -83,6 +93,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_011762595.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (62 of 65):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/tursiops-truncatus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 21.6 GiB file
+bcftools view -S pass.txt -Oz -o tursiops-truncatus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_011762595.2/vcfs/filtered.vcf.gz
+
+# their alignments, 1066.5 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_011762595.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_011762595.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 12 *Trachurus trachurus* samples ([NCBI taxon 36212](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36212)), produced by snpArcher against `GCA_905171665.2` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_905171665.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 1 of 12 samples pass (pool-seq 11). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 12 *Trachurus trachurus* samples ([NCBI tax
 | Reference assembly | [`GCA_905171665.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905171665.2/) — fTraTra1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 12, all from SRA runs |
+| Pass sample QC | **1** of 12 · 11 fail: pool-seq 11 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 1 wild |
+| Location, passing | 1 with coordinates |
 | Variant sites | 42,076,196 |
 
 <details>
@@ -38,26 +41,21 @@ Population-genomic variant calls for 12 *Trachurus trachurus* samples ([NCBI tax
 
 ## Sample QC
 
-All 12 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The one sample of 12 that passes sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 91.4×** (IQR 76.1–104.8), over mapped reads.
+**Mean depth 19.3×**, over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 15–20× | 1 | ████ |
-| 20–30× | 0 |  |
-| 30–40× | 0 |  |
-| 40–60× | 0 |  |
-| 60–100× | 7 | ██████████████████████████████ |
-| 100×+ | 4 | █████████████████ |
+| 15–20× | 1 | ██████████████████████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 91.4× | 19.3× `SAMEA7524436` – 122.5× `SAMN34252021` |
-| Reads mapped | 99.2% | 94.1% `SAMEA7524436` – 99.3% `SAMN34252023` |
-| Properly paired | 86.3% | 76.5% `SAMEA7524436` – 91.4% `SAMN34252025` |
-| Missingness F_MISS | 0.052 | 0.048 `SAMN34252028` – 0.163 `SAMEA7524436` |
-| Inbreeding coefficient F | -0.452 | -0.598 `SAMN34252028` – 0.211 `SAMEA7524436` |
+| Mean depth | 19.3× | `SAMEA7524436` |
+| Reads mapped | 94.1% | `SAMEA7524436` |
+| Properly paired | 76.5% | `SAMEA7524436` |
+| Missingness F_MISS | 0.163 | `SAMEA7524436` |
+| Inbreeding coefficient F | 0.211 | `SAMEA7524436` |
 
 ## References
 
@@ -75,6 +73,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_905171665.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (1 of 12):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/trachurus-trachurus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 6.6 GiB file
+bcftools view -S pass.txt -Oz -o trachurus-trachurus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_905171665.2/vcfs/raw.vcf.gz
+
+# their alignments, 13.8 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_905171665.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_905171665.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

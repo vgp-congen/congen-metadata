@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon 75038](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=75038)), produced by snpArcher against `GCA_020382885.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_020382885.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Wild** · only 1 of 10 passing samples are wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon
 | Reference assembly | [`GCA_020382885.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020382885.1/) — fScaArg1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 12, all from SRA runs |
+| Pass sample QC | **10** of 12 · 2 fail: non-WGS 1, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 1 wild (possible) · 8 hatchery/farmed stock (possible) · 1 unknown |
+| Location, passing | 2 with coordinates · 8 with none |
 | Variant sites | 24,443,300 |
 
 <details>
@@ -38,27 +41,38 @@ Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon
 
 ## Sample QC
 
-All 12 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 10 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 90.4×** (IQR 61.4–104.2), over mapped reads.
+**Mean depth 100.2×** (IQR 76.1–104.5), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 10–15× | 1 | ██████ |
-| 15–20× | 1 | ██████ |
+| 15–20× | 0 |  |
 | 20–30× | 1 | ██████ |
 | 30–40× | 0 |  |
 | 40–60× | 0 |  |
-| 60–100× | 4 | ████████████████████████ |
+| 60–100× | 3 | ██████████████████ |
 | 100×+ | 5 | ██████████████████████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 90.4× | 11.0× `SAMN17189441` – 119.3× `SAMN16361240` |
-| Reads mapped | 99.2% | 98.1% `SAMN12623616` – 99.3% `SAMN16287476` |
-| Properly paired | 94.9% | 52.0% `SAMN15158754` – 96.5% `SAMN12541486` |
-| Missingness F_MISS | 0.021 | 0.020 `SAMN16361240` – 0.249 `SAMN15158754` |
-| Inbreeding coefficient F | 0.367 | -0.704 `SAMN33355758` – 0.628 `SAMN15158754` |
+| Mean depth | 100.2× | 11.0× `SAMN17189441` – 119.3× `SAMN16361240` |
+| Reads mapped | 99.3% | 98.1% `SAMN12623616` – 99.3% `SAMN16287476` |
+| Properly paired | 95.1% | 88.9% `SAMN12623616` – 96.5% `SAMN12541486` |
+| Missingness F_MISS | 0.021 | 0.020 `SAMN16361240` – 0.184 `SAMN12623616` |
+| Inbreeding coefficient F | 0.367 | -0.027 `SAMN12623616` – 0.377 `SAMN17189441` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 45 pairs, 41 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 0 |  |  |
+| 0.088–0.133 | 0 |  | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 0 |  | first degree from here |
+| 0.221–0.265 | 3 | ██████████████████████████████ |  |
+| 0.265–0.309 | 1 | ██████████ |  |
 
 ## References
 
@@ -82,6 +96,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (10 of 12):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/scatophagus-argus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 3.0 GiB file
+bcftools view -S pass.txt -Oz -o scatophagus-argus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz
+
+# their alignments, 200.7 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

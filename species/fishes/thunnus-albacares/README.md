@@ -8,8 +8,6 @@ Population-genomic variant calls for 11 *Thunnus albacares* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk, with 1 note to note.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 11 *Thunnus albacares* samples ([NCBI taxon
 | Reference assembly | [`GCA_914725855.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_914725855.1/) — fThuAlb1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 11 across 31 sheet rows, all from SRA runs |
+| Pass sample QC | **10** of 11 · 1 fail: duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 10 wild |
+| Location, passing | 1 with coordinates · 9 with a place name only |
 | Variant sites | 25,562,549 |
 | ⚠︎ Not on the VGP ordinal list | the ordinal list gives `GCA_914725855.3`, `GCF_914725855.1` for this species |
 
@@ -39,9 +40,9 @@ Population-genomic variant calls for 11 *Thunnus albacares* samples ([NCBI taxon
 
 ## Sample QC
 
-All 11 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 10 of 11 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 14.8×** (IQR 12.4–19.4), over mapped reads.
+**Mean depth 14.1×** (IQR 12.2–18.4), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -51,15 +52,17 @@ All 11 samples: sample QC has not been done for this species. Per-sample values 
 | 30–40× | 0 |  |
 | 40–60× | 0 |  |
 | 60–100× | 0 |  |
-| 100×+ | 2 | ██████████ |
+| 100×+ | 1 | █████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 14.8× | 10.7× `SAMEA4032484` – 134.7× `SAMN36466073` |
-| Reads mapped | 99.1% | 93.2% `SAMEA4032525` – 99.8% `SAMN36466074` |
-| Properly paired | 86.8% | 72.5% `SAMEA4032512` – 97.2% `SAMN36466073` |
-| Missingness F_MISS | 0.069 | 0.018 `SAMN36466073` – 0.182 `SAMEA8654761` |
-| Inbreeding coefficient F | 0.079 | -0.070 `SAMEA8654761` – 0.179 `SAMEA4032503` |
+| Mean depth | 14.1× | 10.7× `SAMEA4032484` – 134.7× `SAMN36466073` |
+| Reads mapped | 99.0% | 93.2% `SAMEA4032525` – 99.8% `SAMN36466073` |
+| Properly paired | 86.5% | 72.5% `SAMEA4032512` – 97.2% `SAMN36466073` |
+| Missingness F_MISS | 0.070 | 0.018 `SAMN36466073` – 0.182 `SAMEA8654761` |
+| Inbreeding coefficient F | 0.102 | -0.070 `SAMEA8654761` – 0.179 `SAMEA4032503` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 45 pairs, 45 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -79,6 +82,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_914725855.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (10 of 11):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/thunnus-albacares/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 2.9 GiB file
+bcftools view -S pass.txt -Oz -o thunnus-albacares.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_914725855.1/vcfs/raw.vcf.gz
+
+# their alignments, 91.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_914725855.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_914725855.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

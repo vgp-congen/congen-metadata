@@ -8,8 +8,6 @@ Population-genomic variant calls for 150 *Pungitius pungitius* samples ([NCBI ta
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 150 *Pungitius pungitius* samples ([NCBI ta
 | Reference assembly | [`GCA_949316345.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949316345.1/) — fPunPun2.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 150, all from SRA runs |
+| Pass sample QC | **149** of 150 · 1 fail: duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 146 wild · 3 captive breeding |
+| Location, passing | 147 with coordinates · 2 with a place name only |
 | Variant sites | 33,773,354 |
 
 <details>
@@ -38,14 +39,14 @@ Population-genomic variant calls for 150 *Pungitius pungitius* samples ([NCBI ta
 
 ## Sample QC
 
-All 150 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 149 of 150 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 10.9×** (IQR 9.6–13.2), over mapped reads.
+**Mean depth 10.8×** (IQR 9.6–13.1), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 52 | ████████████████████ |
-| 10–15× | 78 | ██████████████████████████████ |
+| 10–15× | 77 | ██████████████████████████████ |
 | 15–20× | 12 | █████ |
 | 20–30× | 2 | █ |
 | 30–40× | 2 | █ |
@@ -53,11 +54,23 @@ All 150 samples: sample QC has not been done for this species. Per-sample values
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 10.9× | 7.9× `SAMEA110411374` – 54.6× `SAMEA112785306` |
+| Mean depth | 10.8× | 7.9× `SAMEA110411374` – 54.6× `SAMEA112785306` |
 | Reads mapped | 98.7% | 89.4% `SAMEA110411360` – 99.1% `SAMEA110410823` |
 | Properly paired | 94.4% | 84.5% `SAMEA110411360` – 96.8% `SAMEA110411307` |
 | Missingness F_MISS | 0.086 | 0.050 `SAMEA112785307` – 0.158 `SAMEA110411419` |
-| Inbreeding coefficient F | 0.444 | -0.071 `SAMEA110411229` – 0.916 `SAMEA110411013` |
+| Inbreeding coefficient F | 0.433 | -0.071 `SAMEA110411229` – 0.916 `SAMEA110411013` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 11,026 pairs, 10,885 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 101 | ██████████████████████████████ |  |
+| 0.088–0.133 | 19 | ██████ | second degree from here |
+| 0.133–0.177 | 8 | ██ |  |
+| 0.177–0.221 | 6 | ██ | first degree from here |
+| 0.221–0.265 | 1 | █ |  |
+| 0.265–0.309 | 5 | █ |  |
+| 0.309–0.354 | 1 | █ |  |
 
 ## References
 
@@ -83,6 +96,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316345.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (149 of 150):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/pungitius-pungitius/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 23.6 GiB file
+bcftools view -S pass.txt -Oz -o pungitius-pungitius.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949316345.1/vcfs/raw.vcf.gz
+
+# their alignments, 458.1 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316345.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316345.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

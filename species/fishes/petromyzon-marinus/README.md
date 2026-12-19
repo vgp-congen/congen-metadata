@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 14 *Petromyzon marinus* samples ([NCBI taxon 7757](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7757)), produced by snpArcher against `GCA_048934315.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_048934315.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 9 of 14 samples pass (QC problem 4, duplicate 1). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 14 *Petromyzon marinus* samples ([NCBI taxo
 | Reference assembly | [`GCA_048934315.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048934315.1/) — UKy_Petmar_22M1.pri1.0, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 14, all from SRA runs |
+| Pass sample QC | **9** of 14 · 5 fail: QC problem 4, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 9 wild |
+| Location, passing | 6 with a place name only · 3 with none |
 | Variant sites | 32,564,742 |
 
 <details>
@@ -38,29 +41,29 @@ Population-genomic variant calls for 14 *Petromyzon marinus* samples ([NCBI taxo
 
 ## Sample QC
 
-All 14 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 9 of 14 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 57.6×** (IQR 5.3–91.2), over mapped reads.
+**Mean depth 81.2×** (IQR 57.2–94.7), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 4 | ██████████████████████████████ |
-| 5–10× | 0 |  |
 | 10–15× | 1 | ████████ |
 | 15–20× | 1 | ████████ |
 | 20–30× | 0 |  |
 | 30–40× | 0 |  |
-| 40–60× | 2 | ███████████████ |
+| 40–60× | 1 | ████████ |
 | 60–100× | 4 | ██████████████████████████████ |
 | 100×+ | 2 | ███████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 57.6× | 2.4× `SAMN55037059` – 119.0× `SAMN37687927` |
-| Reads mapped | 99.8% | 99.2% `SAMN52826238` – 99.9% `SAMN44282437` |
-| Properly paired | 95.5% | 94.0% `SAMN06921184` – 97.6% `SAMN57239938` |
-| Missingness F_MISS | 0.105 | 0.093 `SAMN37687933` – 0.455 `SAMN55037059` |
-| Inbreeding coefficient F | 0.347 | -0.054 `SAMN37687933` – 0.698 `SAMN55037059` |
+| Mean depth | 81.2× | 12.6× `SAMN08109816` – 119.0× `SAMN37687927` |
+| Reads mapped | 99.8% | 99.6% `SAMN08109817` – 99.9% `SAMN44282437` |
+| Properly paired | 95.0% | 94.0% `SAMN06921184` – 96.3% `SAMN08109817` |
+| Missingness F_MISS | 0.101 | 0.093 `SAMN37687933` – 0.194 `SAMN08109816` |
+| Inbreeding coefficient F | 0.339 | -0.054 `SAMN37687933` – 0.442 `SAMN08109816` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 36 pairs, 36 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -84,6 +87,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (9 of 14):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/petromyzon-marinus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 5.3 GiB file
+bcftools view -S pass.txt -Oz -o petromyzon-marinus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/vcfs/filtered.vcf.gz
+
+# their alignments, 481.3 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

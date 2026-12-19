@@ -8,8 +8,6 @@ Population-genomic variant calls for 312 *Podarcis muralis* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 312 *Podarcis muralis* samples ([NCBI taxon
 | Reference assembly | [`GCA_964188315.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964188315.1/) — rPodMur119.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 312, all from SRA runs |
+| Pass sample QC | **304** of 312 · 8 fail: duplicate 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 304 wild |
+| Location, passing | 189 with coordinates · 115 with a place name only |
 | Variant sites | 276,662,296 |
 
 <details>
@@ -38,15 +39,15 @@ Population-genomic variant calls for 312 *Podarcis muralis* samples ([NCBI taxon
 
 ## Sample QC
 
-All 312 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 304 of 312 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 12.7×** (IQR 11.2–16.6), over mapped reads.
+**Mean depth 13.0×** (IQR 11.2–16.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 12 | ██ |
-| 10–15× | 181 | ██████████████████████████████ |
-| 15–20× | 114 | ███████████████████ |
+| 10–15× | 173 | ██████████████████████████████ |
+| 15–20× | 114 | ████████████████████ |
 | 20–30× | 3 | █ |
 | 30–40× | 1 | █ |
 | 40–60× | 0 |  |
@@ -54,11 +55,21 @@ All 312 samples: sample QC has not been done for this species. Per-sample values
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 12.7× | 9.2× `SAMN36866722` – 81.6× `SAMN16078633` |
+| Mean depth | 13.0× | 9.2× `SAMN36866722` – 81.6× `SAMN16078633` |
 | Reads mapped | 99.5% | 85.3% `SAMN36866722` – 99.8% `SAMN49742203` |
-| Properly paired | 90.3% | 78.6% `SAMN36866722` – 95.8% `SAMN49742229` |
+| Properly paired | 90.2% | 78.6% `SAMN36866722` – 95.8% `SAMN49742229` |
 | Missingness F_MISS | 0.095 | 0.050 `SAMN16078633` – 0.125 `SAMN36866728` |
 | Inbreeding coefficient F | 0.289 | 0.005 `SAMEA113594743` – 0.853 `SAMN36866735` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 46,056 pairs, 46,035 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 12 | ██████████████████████████████ |  |
+| 0.088–0.133 | 3 | ████████ | second degree from here |
+| 0.133–0.177 | 2 | █████ |  |
+| 0.177–0.221 | 2 | █████ | first degree from here |
+| 0.221–0.265 | 2 | █████ |  |
 
 ## References
 
@@ -86,6 +97,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (304 of 312):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/reptiles/podarcis-muralis/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 568.9 GiB file
+bcftools view -S pass.txt -Oz -o podarcis-muralis.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/vcfs/filtered.vcf.gz
+
+# their alignments, 3297.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

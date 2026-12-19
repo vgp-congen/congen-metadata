@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 19 *Sprattus sprattus* samples ([NCBI taxon 196075](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=196075)), produced by snpArcher against `GCA_963457725.1` and published on GenomeArk.
 
-> [!TIP]
+> [!CAUTION]
 > **PASS** · validated 2026-12-03 · `GCA_963457725.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · no sample passes (pool-seq 19). See [`sample_qc_evidence.md`](sample_qc_evidence.md).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,7 @@ Population-genomic variant calls for 19 *Sprattus sprattus* samples ([NCBI taxon
 | Reference assembly | [`GCA_963457725.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963457725.1/) — fSprSpr1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 19, all from SRA runs |
+| Pass sample QC | **0** of 19 · 19 fail: pool-seq 19 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
 | Variant sites | 44,793,943 |
 
 <details>
@@ -38,23 +39,7 @@ Population-genomic variant calls for 19 *Sprattus sprattus* samples ([NCBI taxon
 
 ## Sample QC
 
-All 19 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
-
-**Mean depth 43.2×** (IQR 37.8–50.8), over mapped reads.
-
-| mean depth | samples |  |
-|---|---:|---|
-| 30–40× | 9 | ██████████████████████████████ |
-| 40–60× | 9 | ██████████████████████████████ |
-| 60–100× | 1 | ███ |
-
-|  | median | range |
-|---|---|---|
-| Mean depth | 43.2× | 30.6× `SAMN37653119` – 66.2× `SAMN37653124` |
-| Reads mapped | 99.4% | 93.4% `SAMN37653115` – 99.5% `SAMN37653122` |
-| Properly paired | 91.0% | 84.4% `SAMN37653115` – 91.6% `SAMN37653117` |
-| Missingness F_MISS | 0.069 | 0.061 `SAMN37653117` – 0.080 `SAMN37653110` |
-| Inbreeding coefficient F | -0.270 | -1.249 `SAMN37653113` – -0.219 `SAMN37653114` |
+No sample passes sample QC; see [`sample_qc_evidence.md`](sample_qc_evidence.md).
 
 ## References
 

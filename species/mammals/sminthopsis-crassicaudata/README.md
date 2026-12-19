@@ -3,12 +3,14 @@
 
 Population-genomic variant calls for 13 *Sminthopsis crassicaudata* samples ([NCBI taxon 9301](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9301)), produced by snpArcher against `GCA_048593235.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_048593235.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 1 of 13 samples pass (pool-seq 8, non-WGS 12, QC problem 4). See [Dataset](#dataset).
+>
+> **Wild** · none of the 1 passing samples is wild. See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +22,9 @@ Population-genomic variant calls for 13 *Sminthopsis crassicaudata* samples ([NC
 | Reference assembly | [`GCA_048593235.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048593235.1/) — ASM4859323v1, Chromosome |
 | Variant caller | — |
 | Samples | 13 across 48 sheet rows, all from SRA runs |
+| Pass sample QC | **1** of 13 · 12 fail: pool-seq 8, non-WGS 12, QC problem 4 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 1 lab strain/research colony |
+| Location, passing | 1 with coordinates |
 | Variant sites | 620,289,024 |
 
 <details>
@@ -37,26 +42,21 @@ Population-genomic variant calls for 13 *Sminthopsis crassicaudata* samples ([NC
 
 ## Sample QC
 
-All 13 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The one sample of 13 that passes sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 11.9×** (IQR 10.7–13.4), over mapped reads.
+**Mean depth 49.5×**, over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 2 | ███████ |
-| 10–15× | 9 | ██████████████████████████████ |
-| 15–20× | 1 | ███ |
-| 20–30× | 0 |  |
-| 30–40× | 0 |  |
-| 40–60× | 1 | ███ |
+| 40–60× | 1 | ██████████████████████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 11.9× | 8.2× `SAMEA120519483` – 49.5× `SAMN26430055` |
-| Reads mapped | 95.0% | 93.3% `SAMEA120519490` – 98.7% `SAMN26430055` |
-| Properly paired | 86.2% | 83.9% `SAMEA120519490` – 94.5% `SAMN26430055` |
-| Missingness F_MISS | 0.426 | 0.007 `SAMN26430055` – 0.565 `SAMEA120519489` |
-| Inbreeding coefficient F | 0.332 | -0.010 `SAMEA120519484` – 0.946 `SAMN26430055` |
+| Mean depth | 49.5× | `SAMN26430055` |
+| Reads mapped | 98.7% | `SAMN26430055` |
+| Properly paired | 94.5% | `SAMN26430055` |
+| Missingness F_MISS | 0.007 | `SAMN26430055` |
+| Inbreeding coefficient F | 0.946 | `SAMN26430055` |
 
 ## References
 
@@ -74,6 +74,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (1 of 13):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/sminthopsis-crassicaudata/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 50.7 GiB file
+bcftools view -S pass.txt -Oz -o sminthopsis-crassicaudata.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/filtered.vcf.gz
+
+# their alignments, 87.3 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

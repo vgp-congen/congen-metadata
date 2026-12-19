@@ -8,8 +8,6 @@ Population-genomic variant calls for 262 *Sylvia atricapilla* samples ([NCBI tax
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 262 *Sylvia atricapilla* samples ([NCBI tax
 | Reference assembly | [`GCA_009819655.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009819655.1/) — bSylAtr1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 262 across 1036 sheet rows, all from SRA runs |
+| Pass sample QC | **261** of 262 · 1 fail: duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 261 wild |
+| Location, passing | 1 with coordinates · 260 with a place name only |
 | Variant sites | 137,299,078 |
 | ⚠︎ Accession | the config declares `GCF_009819655.1`; the data is published under `GCA_009819655.1` |
 
@@ -39,9 +40,9 @@ Population-genomic variant calls for 262 *Sylvia atricapilla* samples ([NCBI tax
 
 ## Sample QC
 
-All 262 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 261 of 262 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 22.3×** (IQR 16.9–42.6), over mapped reads.
+**Mean depth 22.2×** (IQR 16.8–42.6), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
@@ -51,16 +52,27 @@ All 262 samples: sample QC has not been done for this species. Per-sample values
 | 20–30× | 53 | ████████████████████ |
 | 30–40× | 16 | ██████ |
 | 40–60× | 80 | ██████████████████████████████ |
-| 60–100× | 2 | █ |
+| 60–100× | 1 | █ |
 | 100×+ | 1 | █ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 22.3× | 5.3× `SAMN14333314` – 112.2× `SAMN14488516` |
+| Mean depth | 22.2× | 5.3× `SAMN14333314` – 112.2× `SAMN14488516` |
 | Reads mapped | 98.9% | 73.2% `SAMN14488508` – 99.4% `SAMN14333314` |
 | Properly paired | 95.3% | 69.0% `SAMEA114268152` – 98.8% `SAMEA114383929` |
 | Missingness F_MISS | 0.063 | 0.022 `SAMN14083235` – 0.210 `SAMEA114383960` |
-| Inbreeding coefficient F | 0.058 | -0.709 `SAMEA114268111` – 0.393 `SAMN14333314` |
+| Inbreeding coefficient F | 0.057 | -0.709 `SAMEA114268111` – 0.393 `SAMN14333314` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 33,930 pairs, 32,908 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 997 | ██████████████████████████████ |  |
+| 0.088–0.133 | 11 | █ | second degree from here |
+| 0.133–0.177 | 6 | █ |  |
+| 0.177–0.221 | 7 | █ | first degree from here |
+| 0.221–0.265 | 0 |  |  |
+| 0.265–0.309 | 1 | █ |  |
 
 ## References
 
@@ -86,6 +98,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819655.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (261 of 262):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/sylvia-atricapilla/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 276.6 GiB file
+bcftools view -S pass.txt -Oz -o sylvia-atricapilla.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819655.1/vcfs/filtered.vcf.gz
+
+# their alignments, 5835.7 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819655.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819655.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

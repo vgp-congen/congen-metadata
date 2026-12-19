@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 62 *Takifugu rubripes* samples ([NCBI taxon 31033](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=31033)), produced by snpArcher against `GCA_901000725.3` and published on GenomeArk.
 
-> [!TIP]
+> [!NOTE]
 > **PASS** · validated 2026-12-03 · `GCA_901000725.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Wild** · fewer than half of the passing samples are wild (29 of 61). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 62 *Takifugu rubripes* samples ([NCBI taxon
 | Reference assembly | [`GCA_901000725.3`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_901000725.3/) — fTakRub1.3, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 62, all from SRA runs |
+| Pass sample QC | **61** of 62 · 1 fail: duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 29 wild · 26 hatchery/farmed stock · 2 lab strain/research colony · 4 unknown |
+| Location, passing | 59 with coordinates · 2 with none |
 | Variant sites | 8,574,981 |
 
 <details>
@@ -38,14 +41,14 @@ Population-genomic variant calls for 62 *Takifugu rubripes* samples ([NCBI taxon
 
 ## Sample QC
 
-All 62 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 61 of 62 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 11.9×** (IQR 10.6–13.3), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 5–10× | 8 | █████ |
-| 10–15× | 44 | ██████████████████████████████ |
+| 5–10× | 8 | ██████ |
+| 10–15× | 43 | ██████████████████████████████ |
 | 15–20× | 4 | ███ |
 | 20–30× | 0 |  |
 | 30–40× | 1 | █ |
@@ -58,6 +61,16 @@ All 62 samples: sample QC has not been done for this species. Per-sample values 
 | Properly paired | 97.6% | 84.8% `SAMD00019987` – 98.6% `SAMD00108306` |
 | Missingness F_MISS | 0.120 | 0.079 `SAMD00108306` – 0.192 `SAMEA104384834` |
 | Inbreeding coefficient F | 0.063 | -0.187 `SAMEA104384834` – 0.891 `SAMD00019953` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,830 pairs, 1,779 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 23 | ██████████████████████████████ |  |
+| 0.088–0.133 | 14 | ██████████████████ | second degree from here |
+| 0.133–0.177 | 5 | ███████ |  |
+| 0.177–0.221 | 7 | █████████ | first degree from here |
+| 0.221–0.265 | 2 | ███ |  |
 
 ## References
 
@@ -83,6 +96,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (61 of 62):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/takifugu-rubripes/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 3.2 GiB file
+bcftools view -S pass.txt -Oz -o takifugu-rubripes.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/vcfs/raw.vcf.gz
+
+# their alignments, 202.0 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

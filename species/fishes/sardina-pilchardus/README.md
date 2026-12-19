@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 43 *Sardina pilchardus* samples ([NCBI taxon 27697](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27697)), produced by snpArcher against `GCA_963854185.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_963854185.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · only 8 of 43 samples pass (pool-seq 34, QC problem 1). See [Dataset](#dataset).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 43 *Sardina pilchardus* samples ([NCBI taxo
 | Reference assembly | [`GCA_963854185.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963854185.1/) — fSarPil1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 43 across 49 sheet rows, all from SRA runs |
+| Pass sample QC | **8** of 43 · 35 fail: pool-seq 34, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 8 wild |
+| Location, passing | 8 with coordinates |
 | Variant sites | 69,423,311 |
 
 <details>
@@ -38,28 +41,28 @@ Population-genomic variant calls for 43 *Sardina pilchardus* samples ([NCBI taxo
 
 ## Sample QC
 
-All 43 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 8 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 91.4×** (IQR 87.2–92.9), over mapped reads.
+**Mean depth 19.7×** (IQR 15.0–30.9), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 1 | █ |
-| 5–10× | 0 |  |
-| 10–15× | 2 | ██ |
-| 15–20× | 3 | ███ |
-| 20–30× | 1 | █ |
+| 10–15× | 2 | ████████████████████ |
+| 15–20× | 3 | ██████████████████████████████ |
+| 20–30× | 1 | ██████████ |
 | 30–40× | 0 |  |
-| 40–60× | 1 | █ |
-| 60–100× | 35 | ██████████████████████████████ |
+| 40–60× | 1 | ██████████ |
+| 60–100× | 1 | ██████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 91.4× | 0.1× `SAMN29996646` – 95.2× `SAMN46401034` |
-| Reads mapped | 99.0% | 0.9% `SAMN29996646` – 99.2% `SAMN17179034` |
-| Properly paired | 86.8% | 0.7% `SAMN29996646` – 93.8% `SAMN17179034` |
-| Missingness F_MISS | 0.085 | 0.082 `SAMN46401031` – 0.969 `SAMN29996646` |
-| Inbreeding coefficient F | -0.511 | -0.539 `SAMN46401037` – 0.991 `SAMN29996646` |
+| Mean depth | 19.7× | 14.6× `SAMN17179034` – 74.7× `SAMEA4809152` |
+| Reads mapped | 99.0% | 98.4% `SAMN09664902` – 99.2% `SAMN17179034` |
+| Properly paired | 91.5% | 75.5% `SAMEA4809152` – 93.8% `SAMN17179034` |
+| Missingness F_MISS | 0.164 | 0.115 `SAMN09664902` – 0.216 `SAMEA4809152` |
+| Inbreeding coefficient F | 0.249 | 0.110 `SAMEA4809152` – 0.283 `SAMN17179034` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 28 pairs, 28 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
 
 ## References
 
@@ -81,6 +84,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (8 of 43):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/sardina-pilchardus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 27.5 GiB file
+bcftools view -S pass.txt -Oz -o sardina-pilchardus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/vcfs/raw.vcf.gz
+
+# their alignments, 140.9 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

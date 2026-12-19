@@ -8,8 +8,6 @@ Population-genomic variant calls for 43 *Vulpes vulpes* samples ([NCBI taxon 962
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 43 *Vulpes vulpes* samples ([NCBI taxon 962
 | Reference assembly | [`GCA_964106825.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964106825.2/) — mVulVul1.hap1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 43 across 69 sheet rows, all from SRA runs |
+| Pass sample QC | **43** of 43 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 30 wild · 4 domesticated · 1 cross/hybrid · 8 unknown |
+| Location, passing | 30 with coordinates · 4 with a place name only · 9 with none |
 | Variant sites | 52,036,066 |
 
 <details>
@@ -37,7 +38,7 @@ Population-genomic variant calls for 43 *Vulpes vulpes* samples ([NCBI taxon 962
 
 ## Sample QC
 
-All 43 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 43 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
 **Mean depth 18.0×** (IQR 14.2–23.2), over mapped reads.
 
@@ -58,6 +59,17 @@ All 43 samples: sample QC has not been done for this species. Per-sample values 
 | Properly paired | 97.6% | 75.1% `SAMN06553695` – 98.6% `SAMN43533643` |
 | Missingness F_MISS | 0.036 | 0.024 `SAMN43533645` – 0.118 `SAMN43533632` |
 | Inbreeding coefficient F | 0.343 | -0.091 `SAMN43533649` – 0.557 `SAMN43533650` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 903 pairs, 888 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 5 | ██████████████████████████████ |  |
+| 0.088–0.133 | 5 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 0 |  |  |
+| 0.177–0.221 | 3 | ██████████████████ | first degree from here |
+| 0.221–0.265 | 1 | ██████ |  |
+| 0.265–0.309 | 1 | ██████ |  |
 
 ## References
 
@@ -81,6 +93,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (43 of 43):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/vulpes-vulpes/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 22.1 GiB file
+bcftools view -S pass.txt -Oz -o vulpes-vulpes.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/vcfs/filtered.vcf.gz
+
+# their alignments, 1022.8 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

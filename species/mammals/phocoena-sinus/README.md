@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 20 *Phocoena sinus* samples ([NCBI taxon 42100](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=42100)), produced by snpArcher against `GCA_008692025.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_008692025.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
+> **Sample QC** · This species should be rerun before use. The run used only part of the public sequencing data for 9 of its 20 animals (see the `missing accessions` flags), and two samples fail to show known first-degree relatives. Per-sample heterozygosity and kinship from these files may be unreliable. See [`sample_qc_evidence.md`](sample_qc_evidence.md).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,6 +20,9 @@ Population-genomic variant calls for 20 *Phocoena sinus* samples ([NCBI taxon 42
 | Reference assembly | [`GCA_008692025.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_008692025.1/) — mPhoSin1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 20 across 21 sheet rows, all from SRA runs |
+| Pass sample QC | **18** of 20 · 2 fail: QC problem 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 18 wild |
+| Location, passing | 15 with coordinates · 3 with a place name only |
 | Variant sites | 6,465,635 |
 
 <details>
@@ -38,26 +41,37 @@ Population-genomic variant calls for 20 *Phocoena sinus* samples ([NCBI taxon 42
 
 ## Sample QC
 
-All 20 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 18 of 20 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 44.6×** (IQR 40.1–46.9), over mapped reads.
+**Mean depth 45.1×** (IQR 43.3–47.1), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
 | 5–10× | 1 | ██ |
 | 10–15× | 1 | ██ |
-| 15–20× | 1 | ██ |
-| 20–30× | 1 | ██ |
+| 15–20× | 0 |  |
+| 20–30× | 0 |  |
 | 30–40× | 1 | ██ |
 | 40–60× | 15 | ██████████████████████████████ |
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 44.6× | 8.3× `SAMN20563476` – 53.0× `SAMN20563460` |
+| Mean depth | 45.1× | 8.3× `SAMN20563476` – 53.0× `SAMN20563460` |
 | Reads mapped | 99.9% | 96.4% `SAMN20563476` – 100.0% `SAMN20563478` |
 | Properly paired | 99.0% | 91.2% `SAMN12325353` – 99.4% `SAMN20563462` |
-| Missingness F_MISS | 0.024 | 0.019 `SAMN20563467` – 0.216 `SAMN12325353` |
-| Inbreeding coefficient F | 0.149 | -1.608 `SAMN20563464` – 0.261 `SAMN20563460` |
+| Missingness F_MISS | 0.023 | 0.019 `SAMN20563467` – 0.216 `SAMN12325353` |
+| Inbreeding coefficient F | 0.153 | -1.196 `SAMN12325353` – 0.261 `SAMN20563460` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 153 pairs, 33 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 2 | █ |  |
+| 0.088–0.133 | 56 | ██████████████████████████████ | second degree from here |
+| 0.133–0.177 | 52 | ████████████████████████████ |  |
+| 0.177–0.221 | 8 | ████ | first degree from here |
+| 0.221–0.265 | 0 |  |  |
+| 0.265–0.309 | 2 | █ |  |
 
 ## References
 
@@ -75,6 +89,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (18 of 20):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/phocoena-sinus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 1.4 GiB file
+bcftools view -S pass.txt -Oz -o phocoena-sinus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/vcfs/filtered.vcf.gz
+
+# their alignments, 845.2 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/bams/$s.bam.csi ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|

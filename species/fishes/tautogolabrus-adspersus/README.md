@@ -8,8 +8,6 @@ Population-genomic variant calls for 150 *Tautogolabrus adspersus* samples ([NCB
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · not yet done for this species: no sample has been checked.
->
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
 ## Dataset
@@ -20,6 +18,9 @@ Population-genomic variant calls for 150 *Tautogolabrus adspersus* samples ([NCB
 | Reference assembly | [`GCA_020745685.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020745685.1/) — fTauAds1.pri.cur, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 150, all from SRA runs |
+| Pass sample QC | **131** of 150 · 19 fail: QC problem 19 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
+| Sample type, passing | 131 wild |
+| Location, passing | 131 with coordinates |
 | Variant sites | 23,646,774 |
 
 <details>
@@ -37,13 +38,12 @@ Population-genomic variant calls for 150 *Tautogolabrus adspersus* samples ([NCB
 
 ## Sample QC
 
-All 150 samples: sample QC has not been done for this species. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+The 131 of 150 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
 
-**Mean depth 11.3×** (IQR 9.1–14.3), over mapped reads.
+**Mean depth 11.9×** (IQR 9.7–14.8), over mapped reads.
 
 | mean depth | samples |  |
 |---|---:|---|
-| 0–5× | 19 | █████████ |
 | 5–10× | 37 | ██████████████████ |
 | 10–15× | 63 | ██████████████████████████████ |
 | 15–20× | 21 | ██████████ |
@@ -51,11 +51,19 @@ All 150 samples: sample QC has not been done for this species. Per-sample values
 
 |  | median | range |
 |---|---|---|
-| Mean depth | 11.3× | 1.0× `SAMN35437697` – 24.7× `SAMN35437787` |
-| Reads mapped | 99.2% | 30.5% `SAMN35437689` – 99.8% `SAMN35437661` |
-| Properly paired | 97.3% | 25.4% `SAMN35437689` – 98.4% `SAMN35437661` |
-| Missingness F_MISS | 0.081 | 0.055 `SAMN35437787` – 0.932 `SAMN35437697` |
-| Inbreeding coefficient F | 0.111 | -0.246 `SAMN35437291` – 0.557 `SAMN35437261` |
+| Mean depth | 11.9× | 7.2× `SAMN35437899` – 24.7× `SAMN35437787` |
+| Reads mapped | 99.4% | 88.2% `SAMN35437924` – 99.8% `SAMN35437661` |
+| Properly paired | 97.5% | 86.6% `SAMN35437924` – 98.4% `SAMN35437661` |
+| Missingness F_MISS | 0.079 | 0.055 `SAMN35437787` – 0.105 `SAMN35437899` |
+| Inbreeding coefficient F | 0.111 | -0.246 `SAMN35437291` – 0.216 `SAMN35437623` |
+
+**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 8,515 pairs, 8,504 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+
+| KING | pairs |  |  |
+|---|---:|---|---|
+| 0.044–0.088 | 8 | ██████████████████████████████ |  |
+| 0.088–0.133 | 2 | ████████ | second degree from here |
+| 0.133–0.177 | 1 | ████ |  |
 
 ## References
 
@@ -71,6 +79,24 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 ## Getting the data
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+
+**Only the samples that pass sample QC** (131 of 150):
+
+```bash
+# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
+curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/tautogolabrus-adspersus/sample_qc.tsv \
+  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+
+# the VCF with only those samples; reads the whole 15.9 GiB file
+bcftools view -S pass.txt -Oz -o tautogolabrus-adspersus.pass.vcf.gz \
+  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/vcfs/raw.vcf.gz
+
+# their alignments, 530.7 GiB
+while read s; do
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/bams/$s.bam ./bams/
+  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/bams/$s.bam.bai ./bams/
+done < pass.txt
+```
 
 |  | Size |  |
 |---|---:|---|
