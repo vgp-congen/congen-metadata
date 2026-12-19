@@ -1,0 +1,686 @@
+[
+ {
+  "calls": {
+   "SAMN43533630": {
+    "action": "relative",
+    "at": "2026-11-23",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533631:0.241",
+    "via": "king:relative-first"
+   },
+   "SAMN43533637": {
+    "action": "relative",
+    "at": "2026-11-23",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533639:0.191",
+    "via": "king:relative-first"
+   },
+   "SAMN43533654": {
+    "action": "relative",
+    "at": "2026-11-23",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533653:0.284, SAMN43533656:0.193",
+    "via": "king:relative-first"
+   },
+   "SAMN43533656": {
+    "action": "relative",
+    "at": "2026-11-23",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533653:0.199",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "vulVul",
+  "finished_at": "2026-11-23",
+  "key": "mammals/vulpes-vulpes",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100551,
+   "norm": null
+  },
+  "populations": {
+   "SAMN06553695": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN19522950": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN19522951": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN19522952": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN19522953": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN19522954": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN19522955": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN19522960": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN19522961": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN34035552": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN43533624": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533625": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533626": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533627": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533628": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533629": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533630": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533631": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533632": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533633": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533634": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533635": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533637": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533638": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533639": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533640": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533642": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533643": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533644": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533645": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533648": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533649": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN43533650": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533651": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533652": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533653": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533654": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533656": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN43533657": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN47229186": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN47229187": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN47229188": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN47229189": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   }
+  },
+  "proposals": {
+   "king:relative-first|SAMN43533630|relative": "accepted",
+   "king:relative-first|SAMN43533637|relative": "accepted",
+   "king:relative-first|SAMN43533654|relative": "accepted",
+   "king:relative-first|SAMN43533656|relative": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_964106825.2",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Vulpes vulpes",
+  "started_at": "2026-11-23",
+  "status": "done",
+  "updated_at": "2026-11-23",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN06553695": {
+    "action": "flag",
+    "at": "2026-12-11",
+    "reason": "low prop paired; high percentage duplicates",
+    "via": "manual"
+   },
+   "SAMN43533630": {
+    "action": "relative",
+    "at": "2026-12-11",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533631:0.241",
+    "via": "king:relative-first"
+   },
+   "SAMN43533637": {
+    "action": "relative",
+    "at": "2026-12-11",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533639:0.191",
+    "via": "king:relative-first"
+   },
+   "SAMN43533654": {
+    "action": "relative",
+    "at": "2026-12-11",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533653:0.284, SAMN43533656:0.193",
+    "via": "king:relative-first"
+   },
+   "SAMN43533656": {
+    "action": "relative",
+    "at": "2026-12-11",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN43533653:0.199",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "vulVul",
+  "finished_at": "2026-12-11",
+  "key": "mammals/vulpes-vulpes",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100551,
+   "norm": null
+  },
+  "populations": {
+   "SAMN06553695": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN19522950": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN19522951": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN19522952": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN19522953": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN19522954": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN19522955": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN19522960": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN19522961": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN34035552": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North Africa"
+   },
+   "SAMN43533624": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533625": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533626": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533627": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533628": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533629": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533630": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533631": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533632": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533633": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533634": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533635": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533637": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533638": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533639": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533640": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533642": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533643": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533644": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533645": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533648": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533649": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Eurasia"
+   },
+   "SAMN43533650": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533651": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533652": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533653": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533654": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533656": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN43533657": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN47229186": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN47229187": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN47229188": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   },
+   "SAMN47229189": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "North America"
+   }
+  },
+  "proposals": {
+   "king:relative-first|SAMN43533630|relative": "accepted",
+   "king:relative-first|SAMN43533637|relative": "accepted",
+   "king:relative-first|SAMN43533654|relative": "accepted",
+   "king:relative-first|SAMN43533656|relative": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_964106825.2",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Vulpes vulpes",
+  "started_at": "2026-12-11",
+  "status": "done",
+  "updated_at": "2026-12-11",
+  "value_maps": {}
+ }
+]
