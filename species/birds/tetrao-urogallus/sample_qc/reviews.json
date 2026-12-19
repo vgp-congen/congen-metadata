@@ -1,0 +1,355 @@
+[
+ {
+  "calls": {},
+  "code": "tetUro",
+  "finished_at": "2026-11-22",
+  "key": "birds/tetrao-urogallus",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100388,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {},
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_951394365.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Tetrao urogallus",
+  "started_at": "2026-11-22",
+  "status": "done",
+  "updated_at": "2026-11-22",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMEA111437128": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437129": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437130": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437131": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437132": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437133": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437134": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437135": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437136": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437137": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437139": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437140": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437141": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437142": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   },
+   "SAMEA111437143": {
+    "action": "keep",
+    "at": "2026-11-25",
+    "reason": "kept on review",
+    "via": "manual"
+   }
+  },
+  "code": "tetUro",
+  "finished_at": "2026-11-25",
+  "key": "birds/tetrao-urogallus",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 100388,
+   "norm": null
+  },
+  "populations": {
+   "SAMEA111437128": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Bulgaria"
+   },
+   "SAMEA111437129": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Bulgaria"
+   },
+   "SAMEA111437130": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Austria"
+   },
+   "SAMEA111437131": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Slovakia"
+   },
+   "SAMEA111437132": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Bulgaria"
+   },
+   "SAMEA111437133": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Bulgaria"
+   },
+   "SAMEA111437134": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Slovakia"
+   },
+   "SAMEA111437135": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Austria"
+   },
+   "SAMEA111437136": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Austria"
+   },
+   "SAMEA111437137": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Sweden"
+   },
+   "SAMEA111437139": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Bulgaria"
+   },
+   "SAMEA111437140": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Austria"
+   },
+   "SAMEA111437141": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Slovakia"
+   },
+   "SAMEA111437142": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Slovakia"
+   },
+   "SAMEA111437143": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Austria"
+   }
+  },
+  "proposals": {},
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_951394365.1",
+   "congen_commit": "b394df425f3850e395608e49465456075582abe7",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Tetrao urogallus",
+  "started_at": "2026-11-25",
+  "status": "done",
+  "updated_at": "2026-11-25",
+  "value_maps": {}
+ }
+]

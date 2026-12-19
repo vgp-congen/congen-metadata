@@ -1,0 +1,220 @@
+[
+ {
+  "calls": {
+   "SAMN41257755": {
+    "action": "duplicate",
+    "at": "2026-12-10",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN19821493 (higher read_depth); kinship ≥0.354 with SAMN19821493:0.498",
+    "via": "king:duplicate"
+   },
+   "SAMN41257756": {
+    "action": "duplicate",
+    "at": "2026-12-10",
+    "reason": "king:duplicate: cluster of 2, keeps SAMN19821494 (higher read_depth); kinship ≥0.354 with SAMN19821494:0.498",
+    "via": "king:duplicate"
+   }
+  },
+  "code": "rhiAff",
+  "finished_at": "2026-12-10",
+  "key": "mammals/rhinolophus-affinis",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 101843,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN41257755|duplicate": "accepted",
+   "king:duplicate|SAMN41257756|duplicate": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_043728065.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Rhinolophus affinis",
+  "started_at": "2026-12-10",
+  "status": "done",
+  "updated_at": "2026-12-10",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN41257755": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "cluster of 2, keeps SAMN19821493 (higher read_depth); kinship ≥0.354 with SAMN19821493:0.498",
+    "via": "manual"
+   },
+   "SAMN41257756": {
+    "action": "duplicate",
+    "at": "2026-12-14",
+    "reason": "cluster of 2, keeps SAMN19821493 (higher read_depth); kinship ≥0.354 with SAMN19821493:0.498",
+    "via": "manual"
+   }
+  },
+  "code": "rhiAff",
+  "finished_at": "2026-12-14",
+  "key": "mammals/rhinolophus-affinis",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 101843,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:duplicate|SAMN41257755|duplicate": "rejected",
+   "king:duplicate|SAMN41257756|duplicate": "rejected"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_043728065.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Rhinolophus affinis",
+  "started_at": "2026-12-14",
+  "status": "done",
+  "updated_at": "2026-12-14",
+  "value_maps": {}
+ }
+]

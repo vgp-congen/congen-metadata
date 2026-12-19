@@ -1,0 +1,658 @@
+[
+ {
+  "calls": {
+   "SAMN35437261": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=2.84 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437401": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=4.99 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437671": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.52 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437676": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.38 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437677": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.54 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437680": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.56 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437682": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.46 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437683": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.29 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437689": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.23 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437690": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.73 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437693": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.41 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437697": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.99 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437707": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.52 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437708": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.96 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437711": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.7 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437712": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.57 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437714": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.69 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437716": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.17 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437718": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=1.76 < 5",
+    "via": "qc:read_depth<5"
+   }
+  },
+  "code": "tauAds",
+  "finished_at": "2026-12-07",
+  "key": "fishes/tautogolabrus-adspersus",
+  "pca_basis": {
+   "excluded": [
+    "SAMN35437261",
+    "SAMN35437401"
+   ],
+   "kind": "recomputed",
+   "n_snps": 85876,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "qc:called_depth<5|SAMN35437261|flag": "accepted",
+   "qc:called_depth<5|SAMN35437401|flag": "accepted",
+   "qc:called_depth<5|SAMN35437671|flag": "accepted",
+   "qc:called_depth<5|SAMN35437676|flag": "accepted",
+   "qc:called_depth<5|SAMN35437677|flag": "accepted",
+   "qc:called_depth<5|SAMN35437680|flag": "accepted",
+   "qc:called_depth<5|SAMN35437682|flag": "accepted",
+   "qc:called_depth<5|SAMN35437683|flag": "accepted",
+   "qc:called_depth<5|SAMN35437689|flag": "accepted",
+   "qc:called_depth<5|SAMN35437690|flag": "accepted",
+   "qc:called_depth<5|SAMN35437693|flag": "accepted",
+   "qc:called_depth<5|SAMN35437697|flag": "accepted",
+   "qc:called_depth<5|SAMN35437707|flag": "accepted",
+   "qc:called_depth<5|SAMN35437708|flag": "accepted",
+   "qc:called_depth<5|SAMN35437711|flag": "accepted",
+   "qc:called_depth<5|SAMN35437712|flag": "accepted",
+   "qc:called_depth<5|SAMN35437714|flag": "accepted",
+   "qc:called_depth<5|SAMN35437716|flag": "accepted",
+   "qc:called_depth<5|SAMN35437718|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437261|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437401|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437671|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437676|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437677|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437680|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437682|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437683|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437689|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437690|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437693|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437697|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437707|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437708|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437711|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437712|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437714|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437716|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437718|flag": "accepted",
+   "qc:f_miss>0.5|SAMN35437671|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437676|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437677|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437680|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437682|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437683|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437689|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437690|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437693|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437697|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437707|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437708|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437711|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437712|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437714|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437716|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437718|fail": "accepted",
+   "qc:het_f<-0.1|SAMN35437291|flag": "rejected",
+   "qc:het_f<-0.1|SAMN35437851|flag": "rejected",
+   "qc:mapped<50|SAMN35437671|fail": "accepted",
+   "qc:mapped<50|SAMN35437676|fail": "accepted",
+   "qc:mapped<50|SAMN35437677|fail": "accepted",
+   "qc:mapped<50|SAMN35437680|fail": "accepted",
+   "qc:mapped<50|SAMN35437682|fail": "accepted",
+   "qc:mapped<50|SAMN35437683|fail": "accepted",
+   "qc:mapped<50|SAMN35437689|fail": "accepted",
+   "qc:mapped<50|SAMN35437690|fail": "accepted",
+   "qc:mapped<50|SAMN35437693|fail": "accepted",
+   "qc:mapped<50|SAMN35437697|fail": "accepted",
+   "qc:mapped<50|SAMN35437707|fail": "accepted",
+   "qc:mapped<50|SAMN35437708|fail": "accepted",
+   "qc:mapped<50|SAMN35437711|fail": "accepted",
+   "qc:mapped<50|SAMN35437712|fail": "accepted",
+   "qc:mapped<50|SAMN35437714|fail": "accepted",
+   "qc:mapped<50|SAMN35437716|fail": "accepted",
+   "qc:mapped<50|SAMN35437718|fail": "accepted",
+   "qc:mapped<80|SAMN35437671|flag": "accepted",
+   "qc:mapped<80|SAMN35437676|flag": "accepted",
+   "qc:mapped<80|SAMN35437677|flag": "accepted",
+   "qc:mapped<80|SAMN35437680|flag": "accepted",
+   "qc:mapped<80|SAMN35437682|flag": "accepted",
+   "qc:mapped<80|SAMN35437683|flag": "accepted",
+   "qc:mapped<80|SAMN35437689|flag": "accepted",
+   "qc:mapped<80|SAMN35437690|flag": "accepted",
+   "qc:mapped<80|SAMN35437693|flag": "accepted",
+   "qc:mapped<80|SAMN35437697|flag": "accepted",
+   "qc:mapped<80|SAMN35437707|flag": "accepted",
+   "qc:mapped<80|SAMN35437708|flag": "accepted",
+   "qc:mapped<80|SAMN35437711|flag": "accepted",
+   "qc:mapped<80|SAMN35437712|flag": "accepted",
+   "qc:mapped<80|SAMN35437714|flag": "accepted",
+   "qc:mapped<80|SAMN35437716|flag": "accepted",
+   "qc:mapped<80|SAMN35437718|flag": "accepted",
+   "qc:read_depth<5|SAMN35437261|fail": "accepted",
+   "qc:read_depth<5|SAMN35437401|fail": "accepted",
+   "qc:read_depth<5|SAMN35437671|fail": "accepted",
+   "qc:read_depth<5|SAMN35437676|fail": "accepted",
+   "qc:read_depth<5|SAMN35437677|fail": "accepted",
+   "qc:read_depth<5|SAMN35437680|fail": "accepted",
+   "qc:read_depth<5|SAMN35437682|fail": "accepted",
+   "qc:read_depth<5|SAMN35437683|fail": "accepted",
+   "qc:read_depth<5|SAMN35437689|fail": "accepted",
+   "qc:read_depth<5|SAMN35437690|fail": "accepted",
+   "qc:read_depth<5|SAMN35437693|fail": "accepted",
+   "qc:read_depth<5|SAMN35437697|fail": "accepted",
+   "qc:read_depth<5|SAMN35437707|fail": "accepted",
+   "qc:read_depth<5|SAMN35437708|fail": "accepted",
+   "qc:read_depth<5|SAMN35437711|fail": "accepted",
+   "qc:read_depth<5|SAMN35437712|fail": "accepted",
+   "qc:read_depth<5|SAMN35437714|fail": "accepted",
+   "qc:read_depth<5|SAMN35437716|fail": "accepted",
+   "qc:read_depth<5|SAMN35437718|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_020745685.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Tautogolabrus adspersus",
+  "started_at": "2026-12-07",
+  "status": "done",
+  "updated_at": "2026-12-07",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN35437261": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "qc:read_depth<5: read_depth=2.84 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437291": {
+    "action": "flag",
+    "at": "2026-12-09",
+    "reason": "qc:het_f<-0.1: het_f=-0.246 < -0.1",
+    "via": "qc:het_f<-0.1"
+   },
+   "SAMN35437401": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "qc:read_depth<5: read_depth=4.99 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN35437671": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437676": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437677": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437680": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437682": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437683": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437689": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437690": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437693": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437697": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437707": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437708": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437711": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437712": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437714": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437716": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437718": {
+    "action": "fail",
+    "at": "2026-12-09",
+    "reason": "low depth & high missingness",
+    "via": "manual"
+   },
+   "SAMN35437851": {
+    "action": "flag",
+    "at": "2026-12-09",
+    "reason": "qc:het_f<-0.1: het_f=-0.105 < -0.1",
+    "via": "qc:het_f<-0.1"
+   }
+  },
+  "code": "tauAds",
+  "finished_at": "2026-12-09",
+  "key": "fishes/tautogolabrus-adspersus",
+  "pca_basis": {
+   "excluded": [
+    "SAMN35437261",
+    "SAMN35437401"
+   ],
+   "kind": "recomputed",
+   "n_snps": 85876,
+   "norm": "pairwise"
+  },
+  "populations": {},
+  "proposals": {
+   "qc:called_depth<5|SAMN35437261|flag": "rejected",
+   "qc:called_depth<5|SAMN35437401|flag": "accepted",
+   "qc:called_depth<5|SAMN35437671|flag": "rejected",
+   "qc:called_depth<5|SAMN35437676|flag": "accepted",
+   "qc:called_depth<5|SAMN35437677|flag": "accepted",
+   "qc:called_depth<5|SAMN35437680|flag": "accepted",
+   "qc:called_depth<5|SAMN35437682|flag": "accepted",
+   "qc:called_depth<5|SAMN35437683|flag": "accepted",
+   "qc:called_depth<5|SAMN35437689|flag": "accepted",
+   "qc:called_depth<5|SAMN35437690|flag": "accepted",
+   "qc:called_depth<5|SAMN35437693|flag": "accepted",
+   "qc:called_depth<5|SAMN35437697|flag": "accepted",
+   "qc:called_depth<5|SAMN35437707|flag": "accepted",
+   "qc:called_depth<5|SAMN35437708|flag": "accepted",
+   "qc:called_depth<5|SAMN35437711|flag": "accepted",
+   "qc:called_depth<5|SAMN35437712|flag": "accepted",
+   "qc:called_depth<5|SAMN35437714|flag": "accepted",
+   "qc:called_depth<5|SAMN35437716|flag": "accepted",
+   "qc:called_depth<5|SAMN35437718|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437261|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437401|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437671|flag": "rejected",
+   "qc:f_miss>0.2|SAMN35437676|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437677|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437680|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437682|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437683|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437689|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437690|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437693|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437697|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437707|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437708|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437711|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437712|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437714|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437716|flag": "accepted",
+   "qc:f_miss>0.2|SAMN35437718|flag": "accepted",
+   "qc:f_miss>0.5|SAMN35437671|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437676|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437677|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437680|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437682|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437683|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437689|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437690|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437693|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437697|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437707|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437708|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437711|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437712|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437714|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437716|fail": "accepted",
+   "qc:f_miss>0.5|SAMN35437718|fail": "accepted",
+   "qc:het_f<-0.1|SAMN35437291|flag": "accepted",
+   "qc:het_f<-0.1|SAMN35437851|flag": "accepted",
+   "qc:mapped<50|SAMN35437671|fail": "accepted",
+   "qc:mapped<50|SAMN35437676|fail": "accepted",
+   "qc:mapped<50|SAMN35437677|fail": "accepted",
+   "qc:mapped<50|SAMN35437680|fail": "accepted",
+   "qc:mapped<50|SAMN35437682|fail": "accepted",
+   "qc:mapped<50|SAMN35437683|fail": "accepted",
+   "qc:mapped<50|SAMN35437689|fail": "accepted",
+   "qc:mapped<50|SAMN35437690|fail": "accepted",
+   "qc:mapped<50|SAMN35437693|fail": "accepted",
+   "qc:mapped<50|SAMN35437697|fail": "accepted",
+   "qc:mapped<50|SAMN35437707|fail": "accepted",
+   "qc:mapped<50|SAMN35437708|fail": "accepted",
+   "qc:mapped<50|SAMN35437711|fail": "accepted",
+   "qc:mapped<50|SAMN35437712|fail": "accepted",
+   "qc:mapped<50|SAMN35437714|fail": "accepted",
+   "qc:mapped<50|SAMN35437716|fail": "accepted",
+   "qc:mapped<50|SAMN35437718|fail": "accepted",
+   "qc:mapped<80|SAMN35437671|flag": "rejected",
+   "qc:mapped<80|SAMN35437676|flag": "accepted",
+   "qc:mapped<80|SAMN35437677|flag": "accepted",
+   "qc:mapped<80|SAMN35437680|flag": "accepted",
+   "qc:mapped<80|SAMN35437682|flag": "accepted",
+   "qc:mapped<80|SAMN35437683|flag": "accepted",
+   "qc:mapped<80|SAMN35437689|flag": "accepted",
+   "qc:mapped<80|SAMN35437690|flag": "accepted",
+   "qc:mapped<80|SAMN35437693|flag": "accepted",
+   "qc:mapped<80|SAMN35437697|flag": "accepted",
+   "qc:mapped<80|SAMN35437707|flag": "accepted",
+   "qc:mapped<80|SAMN35437708|flag": "accepted",
+   "qc:mapped<80|SAMN35437711|flag": "accepted",
+   "qc:mapped<80|SAMN35437712|flag": "accepted",
+   "qc:mapped<80|SAMN35437714|flag": "accepted",
+   "qc:mapped<80|SAMN35437716|flag": "accepted",
+   "qc:mapped<80|SAMN35437718|flag": "accepted",
+   "qc:read_depth<5|SAMN35437261|fail": "accepted",
+   "qc:read_depth<5|SAMN35437401|fail": "accepted",
+   "qc:read_depth<5|SAMN35437671|fail": "accepted",
+   "qc:read_depth<5|SAMN35437676|fail": "accepted",
+   "qc:read_depth<5|SAMN35437677|fail": "accepted",
+   "qc:read_depth<5|SAMN35437680|fail": "accepted",
+   "qc:read_depth<5|SAMN35437682|fail": "accepted",
+   "qc:read_depth<5|SAMN35437683|fail": "accepted",
+   "qc:read_depth<5|SAMN35437689|fail": "accepted",
+   "qc:read_depth<5|SAMN35437690|fail": "accepted",
+   "qc:read_depth<5|SAMN35437693|fail": "accepted",
+   "qc:read_depth<5|SAMN35437697|fail": "accepted",
+   "qc:read_depth<5|SAMN35437707|fail": "accepted",
+   "qc:read_depth<5|SAMN35437708|fail": "accepted",
+   "qc:read_depth<5|SAMN35437711|fail": "accepted",
+   "qc:read_depth<5|SAMN35437712|fail": "accepted",
+   "qc:read_depth<5|SAMN35437714|fail": "accepted",
+   "qc:read_depth<5|SAMN35437716|fail": "accepted",
+   "qc:read_depth<5|SAMN35437718|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_020745685.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Tautogolabrus adspersus",
+  "started_at": "2026-12-09",
+  "status": "done",
+  "updated_at": "2026-12-09",
+  "value_maps": {}
+ }
+]

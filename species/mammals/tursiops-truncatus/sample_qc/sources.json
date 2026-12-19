@@ -1,0 +1,92 @@
+{
+ "species": "mammals/tursiops-truncatus",
+ "code": "turTru",
+ "accession": "GCA_011762595.2",
+ "built": "2026-12-18",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_011762595.2",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 6285,
+    "md5": "88558c5a67fd9a4722dfbe9229ceb728",
+    "sha256": "09ce0937bbe009904400fb4ef8e73f8aa2891f8d434aecda52371b4ae0414804",
+    "genomeark_etag": "88558c5a67fd9a4722dfbe9229ceb728",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 3282,
+    "md5": "a704a08e61c990acccb05a49b6426da8",
+    "sha256": "06c77456af552c6ab3a8e8a67bc6031289ab598043d45be89af018ff434356d6",
+    "genomeark_etag": "a704a08e61c990acccb05a49b6426da8",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 2764,
+    "md5": "953631e429ad35e79c28f75a6f65c7b8",
+    "sha256": "75be0b6c278dc5fcee9a756380908c9e518ac7e726f8a42113a2a513cfaae75c",
+    "genomeark_etag": "953631e429ad35e79c28f75a6f65c7b8",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 1967,
+    "md5": "c077ad02ac23191a0ab8ec86f37eb62a",
+    "sha256": "5f6b7bf7c816a3383075de919ade26fa89e776ee7163767de929e0ac93bb50d0",
+    "genomeark_etag": "c077ad02ac23191a0ab8ec86f37eb62a",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 41800,
+    "md5": "0a3820532805285bf96ecf4427cc00d5",
+    "sha256": "b0a4c35512af2cb6df4f99a05373c1ed07431ce6fad3a830704484a4b39f8e00",
+    "genomeark_etag": "0a3820532805285bf96ecf4427cc00d5",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 850,
+    "md5": "4000b1fb24a267ec9fdb5515906d59c1",
+    "sha256": "dd24c2732836f46b8c6f71a94b26d13f6e2373b7b9a90de282f07384b26ddc02",
+    "genomeark_etag": "4000b1fb24a267ec9fdb5515906d59c1",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 1560,
+    "md5": "677fa2e5d2bf4d03e4163da5e3da0bea",
+    "sha256": "75d3c94f1b0403722835ac332e60ccb8b975a21e9b3cb68aa50e844b564d7a60",
+    "genomeark_etag": "677fa2e5d2bf4d03e4163da5e3da0bea",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "74851e842a6a7b220f2413359610ea4141c951f8",
+  "dataset_json_harvested_at": "2026-09-28T23:33:27Z"
+ },
+ "congen_qc_review": {
+  "commit": "edf6d9338e123165cc1d0d79b7fdd24fa70954d9",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-04",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-15",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

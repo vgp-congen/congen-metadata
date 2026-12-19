@@ -1,0 +1,240 @@
+[
+ {
+  "calls": {
+   "SAMN40463417": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN40463416:0.212",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "pseCor",
+  "finished_at": "2026-12-08",
+  "key": "amphibians/pseudophryne-corroboree",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 102222,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:relative-first|SAMN40463417|relative": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_028390025.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Pseudophryne corroboree",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN40463417": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN40463416:0.212",
+    "via": "king:relative-second"
+   },
+   "SAMN40463422": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN40463430:0.126",
+    "via": "king:relative-second"
+   },
+   "SAMN40463425": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN40463427:0.105, SAMN40463429:0.100",
+    "via": "king:relative-second"
+   },
+   "SAMN40463428": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN40463429:0.124",
+    "via": "king:relative-second"
+   },
+   "SAMN40463429": {
+    "action": "flag",
+    "at": "2026-12-08",
+    "reason": "double the read depth of the other samples.",
+    "via": "manual"
+   },
+   "SAMN40463435": {
+    "action": "relative",
+    "at": "2026-12-08",
+    "reason": "king:relative-second: greedy removal; kinship ≥0.0884 with SAMN40463434:0.119",
+    "via": "king:relative-second"
+   }
+  },
+  "code": "pseCor",
+  "finished_at": "2026-12-08",
+  "key": "amphibians/pseudophryne-corroboree",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "plink",
+   "n_snps": 102222,
+   "norm": null
+  },
+  "populations": {},
+  "proposals": {
+   "king:relative-second|SAMN40463417|relative": "accepted",
+   "king:relative-second|SAMN40463422|relative": "accepted",
+   "king:relative-second|SAMN40463425|relative": "accepted",
+   "king:relative-second|SAMN40463428|relative": "accepted",
+   "king:relative-second|SAMN40463435|relative": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "second"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_028390025.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Pseudophryne corroboree",
+  "started_at": "2026-12-08",
+  "status": "done",
+  "updated_at": "2026-12-08",
+  "value_maps": {}
+ }
+]

@@ -1,0 +1,1808 @@
+[
+ {
+  "calls": {
+   "SAMN04197005": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197009": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.23 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197010": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.2 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197011": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.15 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197012": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.23 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197013": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.05 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197014": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197015": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197016": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.22 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197017": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197018": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.05 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197019": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197020": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197021": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.02 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197022": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.18 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197023": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.04 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197024": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197025": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.21 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197026": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.21 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197027": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.18 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197028": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "qc:read_depth<5: read_depth=0.14 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN18145494": {
+    "action": "fail",
+    "at": "2026-12-07",
+    "reason": "aberrant correlation between missingness and coverage",
+    "via": "manual"
+   },
+   "SAMN33331017": {
+    "action": "relative",
+    "at": "2026-12-07",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN33331024:0.179",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "stuVul",
+  "finished_at": "2026-12-07",
+  "key": "birds/sturnus-vulgaris",
+  "pca_basis": {
+   "excluded": [
+    "SAMN18145494",
+    "SAMN33331017"
+   ],
+   "kind": "recomputed",
+   "n_snps": 100445,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN04029017": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33331017": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331018": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331019": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331020": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331021": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331022": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331023": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331024": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331025": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331026": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331027": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331028": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331029": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331030": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331031": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331032": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331033": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331034": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331035": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331036": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331037": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331038": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33331039": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331040": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33331041": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "West Australia"
+   },
+   "SAMN33443906": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443907": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443908": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443909": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443910": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443911": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443912": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443913": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "East Australia"
+   },
+   "SAMN33443914": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443915": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443916": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443917": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443918": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443919": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443920": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443921": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "America"
+   },
+   "SAMN33443922": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33443923": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33443924": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33443925": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33443926": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33443927": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33443928": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN33443929": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Europe"
+   },
+   "SAMN43910173": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "New Zealand"
+   },
+   "SAMN43910174": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "New Zealand"
+   },
+   "SAMN43910177": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "New Zealand"
+   },
+   "SAMN43910178": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "New Zealand"
+   },
+   "SAMN43910179": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "New Zealand"
+   },
+   "SAMN43910180": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "New Zealand"
+   }
+  },
+  "proposals": {
+   "king:relative-first|SAMN33331017|relative": "accepted",
+   "qc:called_depth<5|SAMN04197005|flag": "rejected",
+   "qc:called_depth<5|SAMN04197009|flag": "rejected",
+   "qc:called_depth<5|SAMN04197010|flag": "rejected",
+   "qc:called_depth<5|SAMN04197011|flag": "rejected",
+   "qc:called_depth<5|SAMN04197012|flag": "rejected",
+   "qc:called_depth<5|SAMN04197013|flag": "rejected",
+   "qc:called_depth<5|SAMN04197014|flag": "rejected",
+   "qc:called_depth<5|SAMN04197015|flag": "rejected",
+   "qc:called_depth<5|SAMN04197016|flag": "rejected",
+   "qc:called_depth<5|SAMN04197017|flag": "rejected",
+   "qc:called_depth<5|SAMN04197018|flag": "rejected",
+   "qc:called_depth<5|SAMN04197019|flag": "rejected",
+   "qc:called_depth<5|SAMN04197020|flag": "rejected",
+   "qc:called_depth<5|SAMN04197021|flag": "rejected",
+   "qc:called_depth<5|SAMN04197022|flag": "rejected",
+   "qc:called_depth<5|SAMN04197023|flag": "rejected",
+   "qc:called_depth<5|SAMN04197024|flag": "rejected",
+   "qc:called_depth<5|SAMN04197025|flag": "rejected",
+   "qc:called_depth<5|SAMN04197026|flag": "rejected",
+   "qc:called_depth<5|SAMN04197027|flag": "rejected",
+   "qc:called_depth<5|SAMN04197028|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197005|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197009|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197010|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197011|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197012|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197013|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197014|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197015|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197016|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197017|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197018|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197019|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197020|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197021|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197022|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197023|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197024|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197025|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197026|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197027|flag": "rejected",
+   "qc:f_miss>0.2|SAMN04197028|flag": "rejected",
+   "qc:f_miss>0.2|SAMN18145494|flag": "rejected",
+   "qc:f_miss>0.5|SAMN04197005|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197009|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197010|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197011|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197012|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197013|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197014|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197015|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197016|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197017|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197018|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197019|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197020|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197021|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197022|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197023|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197024|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197025|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197026|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197027|fail": "rejected",
+   "qc:f_miss>0.5|SAMN04197028|fail": "rejected",
+   "qc:read_depth<5|SAMN04197005|fail": "accepted",
+   "qc:read_depth<5|SAMN04197009|fail": "accepted",
+   "qc:read_depth<5|SAMN04197010|fail": "accepted",
+   "qc:read_depth<5|SAMN04197011|fail": "accepted",
+   "qc:read_depth<5|SAMN04197012|fail": "accepted",
+   "qc:read_depth<5|SAMN04197013|fail": "accepted",
+   "qc:read_depth<5|SAMN04197014|fail": "accepted",
+   "qc:read_depth<5|SAMN04197015|fail": "accepted",
+   "qc:read_depth<5|SAMN04197016|fail": "accepted",
+   "qc:read_depth<5|SAMN04197017|fail": "accepted",
+   "qc:read_depth<5|SAMN04197018|fail": "accepted",
+   "qc:read_depth<5|SAMN04197019|fail": "accepted",
+   "qc:read_depth<5|SAMN04197020|fail": "accepted",
+   "qc:read_depth<5|SAMN04197021|fail": "accepted",
+   "qc:read_depth<5|SAMN04197022|fail": "accepted",
+   "qc:read_depth<5|SAMN04197023|fail": "accepted",
+   "qc:read_depth<5|SAMN04197024|fail": "accepted",
+   "qc:read_depth<5|SAMN04197025|fail": "accepted",
+   "qc:read_depth<5|SAMN04197026|fail": "accepted",
+   "qc:read_depth<5|SAMN04197027|fail": "accepted",
+   "qc:read_depth<5|SAMN04197028|fail": "accepted"
+  },
+  "reviewer": "reviewer 1",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "f_miss",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_052056855.1",
+   "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Sturnus vulgaris",
+  "started_at": "2026-12-07",
+  "status": "done",
+  "updated_at": "2026-12-07",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN04197005": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197009": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.23 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197010": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.2 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197011": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.15 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197012": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.23 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197013": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.05 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197014": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197015": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197016": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.22 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197017": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197018": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.05 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197019": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197020": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197021": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.02 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197022": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.18 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197023": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.04 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197024": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197025": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.21 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197026": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.21 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197027": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.18 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197028": {
+    "action": "fail",
+    "at": "2026-12-11",
+    "reason": "qc:read_depth<5: read_depth=0.14 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN18145494": {
+    "action": "flag",
+    "at": "2026-12-11",
+    "reason": "qc:f_miss>0.2: f_miss=0.214 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN33331017": {
+    "action": "relative",
+    "at": "2026-12-11",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN33331024:0.179",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "stuVul",
+  "finished_at": "2026-12-12",
+  "key": "birds/sturnus-vulgaris",
+  "pca_basis": {
+   "excluded": [],
+   "kind": "recomputed",
+   "n_snps": 100519,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN04029017": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN18145494": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331017": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331018": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331019": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331020": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331021": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331022": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331023": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331024": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331025": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331026": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331027": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331028": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331029": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331030": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331031": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331032": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331033": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331034": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331035": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331036": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331037": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331038": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33331039": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331040": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33331041": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop1"
+   },
+   "SAMN33443906": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443907": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443908": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443909": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443910": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443911": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443912": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443913": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop2"
+   },
+   "SAMN33443914": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443915": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443916": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443917": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443918": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443919": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443920": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443921": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop3"
+   },
+   "SAMN33443922": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN33443923": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN33443924": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN33443925": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN33443926": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN33443927": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN33443928": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN33443929": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop4"
+   },
+   "SAMN43910173": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop5"
+   },
+   "SAMN43910174": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop5"
+   },
+   "SAMN43910177": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop5"
+   },
+   "SAMN43910178": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop5"
+   },
+   "SAMN43910179": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop5"
+   },
+   "SAMN43910180": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "pop5"
+   }
+  },
+  "proposals": {
+   "king:relative-first|SAMN33331017|relative": "accepted",
+   "qc:called_depth<5|SAMN04197005|flag": "accepted",
+   "qc:called_depth<5|SAMN04197009|flag": "accepted",
+   "qc:called_depth<5|SAMN04197010|flag": "accepted",
+   "qc:called_depth<5|SAMN04197011|flag": "accepted",
+   "qc:called_depth<5|SAMN04197012|flag": "accepted",
+   "qc:called_depth<5|SAMN04197013|flag": "accepted",
+   "qc:called_depth<5|SAMN04197014|flag": "accepted",
+   "qc:called_depth<5|SAMN04197015|flag": "accepted",
+   "qc:called_depth<5|SAMN04197016|flag": "accepted",
+   "qc:called_depth<5|SAMN04197017|flag": "accepted",
+   "qc:called_depth<5|SAMN04197018|flag": "accepted",
+   "qc:called_depth<5|SAMN04197019|flag": "accepted",
+   "qc:called_depth<5|SAMN04197020|flag": "accepted",
+   "qc:called_depth<5|SAMN04197021|flag": "accepted",
+   "qc:called_depth<5|SAMN04197022|flag": "accepted",
+   "qc:called_depth<5|SAMN04197023|flag": "accepted",
+   "qc:called_depth<5|SAMN04197024|flag": "accepted",
+   "qc:called_depth<5|SAMN04197025|flag": "accepted",
+   "qc:called_depth<5|SAMN04197026|flag": "accepted",
+   "qc:called_depth<5|SAMN04197027|flag": "accepted",
+   "qc:called_depth<5|SAMN04197028|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197005|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197009|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197010|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197011|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197012|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197013|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197014|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197015|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197016|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197017|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197018|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197019|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197020|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197021|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197022|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197023|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197024|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197025|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197026|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197027|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197028|flag": "accepted",
+   "qc:f_miss>0.2|SAMN18145494|flag": "accepted",
+   "qc:f_miss>0.5|SAMN04197005|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197009|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197010|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197011|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197012|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197013|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197014|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197015|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197016|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197017|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197018|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197019|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197020|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197021|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197022|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197023|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197024|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197025|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197026|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197027|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197028|fail": "accepted",
+   "qc:read_depth<5|SAMN04197005|fail": "accepted",
+   "qc:read_depth<5|SAMN04197009|fail": "accepted",
+   "qc:read_depth<5|SAMN04197010|fail": "accepted",
+   "qc:read_depth<5|SAMN04197011|fail": "accepted",
+   "qc:read_depth<5|SAMN04197012|fail": "accepted",
+   "qc:read_depth<5|SAMN04197013|fail": "accepted",
+   "qc:read_depth<5|SAMN04197014|fail": "accepted",
+   "qc:read_depth<5|SAMN04197015|fail": "accepted",
+   "qc:read_depth<5|SAMN04197016|fail": "accepted",
+   "qc:read_depth<5|SAMN04197017|fail": "accepted",
+   "qc:read_depth<5|SAMN04197018|fail": "accepted",
+   "qc:read_depth<5|SAMN04197019|fail": "accepted",
+   "qc:read_depth<5|SAMN04197020|fail": "accepted",
+   "qc:read_depth<5|SAMN04197021|fail": "accepted",
+   "qc:read_depth<5|SAMN04197022|fail": "accepted",
+   "qc:read_depth<5|SAMN04197023|fail": "accepted",
+   "qc:read_depth<5|SAMN04197024|fail": "accepted",
+   "qc:read_depth<5|SAMN04197025|fail": "accepted",
+   "qc:read_depth<5|SAMN04197026|fail": "accepted",
+   "qc:read_depth<5|SAMN04197027|fail": "accepted",
+   "qc:read_depth<5|SAMN04197028|fail": "accepted"
+  },
+  "reviewer": "reviewer 2",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_052056855.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Sturnus vulgaris",
+  "started_at": "2026-12-12",
+  "status": "done",
+  "updated_at": "2026-12-12",
+  "value_maps": {}
+ },
+ {
+  "calls": {
+   "SAMN04197005": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197009": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.23 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197010": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.2 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197011": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.15 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197012": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.23 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197013": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.05 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197014": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197015": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197016": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.22 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197017": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197018": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.05 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197019": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197020": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.09 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197021": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.02 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197022": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.18 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197023": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.04 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197024": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.08 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197025": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.21 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197026": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.21 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197027": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.18 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN04197028": {
+    "action": "fail",
+    "at": "2026-12-15",
+    "reason": "qc:read_depth<5: read_depth=0.14 < 5",
+    "via": "qc:read_depth<5"
+   },
+   "SAMN18145494": {
+    "action": "flag",
+    "at": "2026-12-15",
+    "reason": "qc:f_miss>0.2: f_miss=0.214 > 0.2",
+    "via": "qc:f_miss>0.2"
+   },
+   "SAMN33331017": {
+    "action": "relative",
+    "at": "2026-12-15",
+    "reason": "king:relative-first: greedy removal; kinship ≥0.177 with SAMN33331024:0.179",
+    "via": "king:relative-first"
+   }
+  },
+  "code": "stuVul",
+  "finished_at": "2026-12-15",
+  "key": "birds/sturnus-vulgaris",
+  "pca_basis": {
+   "excluded": [
+    "SAMN18145494",
+    "SAMN33331017"
+   ],
+   "kind": "recomputed",
+   "n_snps": 100445,
+   "norm": "pairwise"
+  },
+  "populations": {
+   "SAMN04029017": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33331018": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331019": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33331020": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331021": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331022": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331023": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331024": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33331025": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33331026": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331027": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331028": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331029": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331030": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331031": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331032": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331033": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331034": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331035": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331036": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33331037": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33331038": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33331039": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33331040": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33331041": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "SW_Australia"
+   },
+   "SAMN33443906": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443907": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443908": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443909": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443910": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443911": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443912": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443913": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN33443914": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443915": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443916": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443917": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443918": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443919": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443920": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443921": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "US"
+   },
+   "SAMN33443922": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33443923": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33443924": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33443925": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33443926": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33443927": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33443928": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN33443929": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "England"
+   },
+   "SAMN43910173": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN43910174": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN43910177": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN43910178": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN43910179": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   },
+   "SAMN43910180": {
+    "basis": "manual selection",
+    "note": "",
+    "population": "Australia_NewZeeland"
+   }
+  },
+  "proposals": {
+   "king:relative-first|SAMN33331017|relative": "accepted",
+   "qc:called_depth<5|SAMN04197005|flag": "accepted",
+   "qc:called_depth<5|SAMN04197009|flag": "accepted",
+   "qc:called_depth<5|SAMN04197010|flag": "accepted",
+   "qc:called_depth<5|SAMN04197011|flag": "accepted",
+   "qc:called_depth<5|SAMN04197012|flag": "accepted",
+   "qc:called_depth<5|SAMN04197013|flag": "accepted",
+   "qc:called_depth<5|SAMN04197014|flag": "accepted",
+   "qc:called_depth<5|SAMN04197015|flag": "accepted",
+   "qc:called_depth<5|SAMN04197016|flag": "accepted",
+   "qc:called_depth<5|SAMN04197017|flag": "accepted",
+   "qc:called_depth<5|SAMN04197018|flag": "accepted",
+   "qc:called_depth<5|SAMN04197019|flag": "accepted",
+   "qc:called_depth<5|SAMN04197020|flag": "accepted",
+   "qc:called_depth<5|SAMN04197021|flag": "accepted",
+   "qc:called_depth<5|SAMN04197022|flag": "accepted",
+   "qc:called_depth<5|SAMN04197023|flag": "accepted",
+   "qc:called_depth<5|SAMN04197024|flag": "accepted",
+   "qc:called_depth<5|SAMN04197025|flag": "accepted",
+   "qc:called_depth<5|SAMN04197026|flag": "accepted",
+   "qc:called_depth<5|SAMN04197027|flag": "accepted",
+   "qc:called_depth<5|SAMN04197028|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197005|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197009|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197010|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197011|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197012|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197013|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197014|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197015|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197016|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197017|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197018|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197019|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197020|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197021|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197022|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197023|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197024|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197025|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197026|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197027|flag": "accepted",
+   "qc:f_miss>0.2|SAMN04197028|flag": "accepted",
+   "qc:f_miss>0.2|SAMN18145494|flag": "accepted",
+   "qc:f_miss>0.5|SAMN04197005|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197009|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197010|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197011|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197012|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197013|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197014|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197015|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197016|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197017|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197018|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197019|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197020|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197021|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197022|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197023|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197024|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197025|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197026|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197027|fail": "accepted",
+   "qc:f_miss>0.5|SAMN04197028|fail": "accepted",
+   "qc:read_depth<5|SAMN04197005|fail": "accepted",
+   "qc:read_depth<5|SAMN04197009|fail": "accepted",
+   "qc:read_depth<5|SAMN04197010|fail": "accepted",
+   "qc:read_depth<5|SAMN04197011|fail": "accepted",
+   "qc:read_depth<5|SAMN04197012|fail": "accepted",
+   "qc:read_depth<5|SAMN04197013|fail": "accepted",
+   "qc:read_depth<5|SAMN04197014|fail": "accepted",
+   "qc:read_depth<5|SAMN04197015|fail": "accepted",
+   "qc:read_depth<5|SAMN04197016|fail": "accepted",
+   "qc:read_depth<5|SAMN04197017|fail": "accepted",
+   "qc:read_depth<5|SAMN04197018|fail": "accepted",
+   "qc:read_depth<5|SAMN04197019|fail": "accepted",
+   "qc:read_depth<5|SAMN04197020|fail": "accepted",
+   "qc:read_depth<5|SAMN04197021|fail": "accepted",
+   "qc:read_depth<5|SAMN04197022|fail": "accepted",
+   "qc:read_depth<5|SAMN04197023|fail": "accepted",
+   "qc:read_depth<5|SAMN04197024|fail": "accepted",
+   "qc:read_depth<5|SAMN04197025|fail": "accepted",
+   "qc:read_depth<5|SAMN04197026|fail": "accepted",
+   "qc:read_depth<5|SAMN04197027|fail": "accepted",
+   "qc:read_depth<5|SAMN04197028|fail": "accepted"
+  },
+  "reviewer": "reviewer 3",
+  "rules": {
+   "king": {
+    "duplicate": 0.354,
+    "enabled": true,
+    "keep": "read_depth",
+    "relative": "first"
+   },
+   "metadata": [],
+   "qc": [
+    {
+     "enabled": true,
+     "field": "read_depth",
+     "id": "read_depth<5",
+     "op": "<",
+     "proposes": "fail",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "called_depth",
+     "id": "called_depth<5",
+     "op": "<",
+     "proposes": "flag",
+     "value": 5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.5",
+     "op": ">",
+     "proposes": "fail",
+     "value": 0.5
+    },
+    {
+     "enabled": true,
+     "field": "f_miss",
+     "id": "f_miss>0.2",
+     "op": ">",
+     "proposes": "flag",
+     "value": 0.2
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<50",
+     "op": "<",
+     "proposes": "fail",
+     "value": 50
+    },
+    {
+     "enabled": true,
+     "field": "percent_mapped",
+     "id": "mapped<80",
+     "op": "<",
+     "proposes": "flag",
+     "value": 80
+    },
+    {
+     "enabled": true,
+     "field": "het_f",
+     "id": "het_f<-0.1",
+     "op": "<",
+     "proposes": "flag",
+     "value": -0.1
+    }
+   ]
+  },
+  "schema": 1,
+  "source": {
+   "accession": "GCA_052056855.1",
+   "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526",
+   "tool_version": "0.2.0a1"
+  },
+  "species": "Sturnus vulgaris",
+  "started_at": "2026-12-15",
+  "status": "done",
+  "updated_at": "2026-12-15",
+  "value_maps": {}
+ }
+]

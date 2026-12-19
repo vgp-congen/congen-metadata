@@ -206,12 +206,19 @@ Coordinates are not checked against place names.
 | Record details | Details that bear on the sample type, such as `recorded subspecies: …` or `DNA from cultured cells` |
 | `flag: <problem>` | A reviewer flagged the sample as questionable but did not fail it, or the Decision log kept a sample a reviewer failed and recorded the problem as a flag. QC problems are given with the sample's value |
 
+## Species note
+
+When review finds a problem with a species' data as a whole, such as a run that needs redoing, a person writes a short
+note on the species. It is kept in `sample_qc_note.md`, shown at the top of `sample_qc_evidence.md` and as a warning
+in the species README, and logged in the Decision log.
+
 ## Judgment calls
 
-Everything above that follows directly from the records and the QC output is applied as stated and not logged. Two
+Everything above that follows directly from the records and the QC output is applied as stated and not logged. Three
 kinds of call need judgment:
 - the sample type of each group of samples;
-- any departure from these methods on review, such as a pair ruled not to be duplicates.
+- any departure from these methods on review, such as a pair ruled not to be duplicates;
+- a species note.
 
 These calls are made with a large language model, Claude Opus 5.5 (Anthropic), combined with human review. Claude reads
 the records and papers and proposes each call with the evidence it rests on. A person then reviews the species'
@@ -233,6 +240,7 @@ gives the date, the decision, the evidence and who made the call:
 |---|---|
 | `sample_qc.tsv` | One row per sample. Tab-separated, LF line endings |
 | `sample_qc_evidence.md` | For each sample: why it failed, and what its sample type and location rest on. Also the QC flags, the sources, and the log of judgment calls |
+| `sample_qc_note.md` | Only when there is a [species note](#species-note): the note, one short paragraph |
 | `sample_qc/reviews.json` | The finished QC reviews used. Reviewers are relabelled `reviewer 1`, `reviewer 2` and so on within the species, and times are cut to dates. Calls, reasons and settings are unchanged |
 | `sample_qc/runs.tsv` | SRA run metadata for the sheet's runs |
 | `sample_qc/biosamples.tsv` | BioSample attributes as published, one row per sample and attribute |

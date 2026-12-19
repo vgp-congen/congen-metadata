@@ -1,0 +1,112 @@
+{
+ "species": "birds/sturnus-vulgaris",
+ "code": "stuVul",
+ "accession": "GCA_052056855.1",
+ "built": "2026-12-18",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_052056855.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 7183,
+    "md5": "1f493b35973b061c3ddb365d30ba1377",
+    "sha256": "c93fae30d556972cecac185dafa373fd8ba08875c39a7c3dc47414605c9ad20d",
+    "genomeark_etag": "1f493b35973b061c3ddb365d30ba1377",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 3862,
+    "md5": "4981a8ee2420833ca252b493be2ae4f1",
+    "sha256": "1d6f870f279b83913bbc59d619cb8f7052342807b0998237a2a505ce2de0dc80",
+    "genomeark_etag": "4981a8ee2420833ca252b493be2ae4f1",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 3282,
+    "md5": "aabb1b6e5633dce5f7dce194964551c9",
+    "sha256": "425f5008ffb588bfc5e8ecdcacbfd95c68564f4db94e9cf53c6798603497375f",
+    "genomeark_etag": "aabb1b6e5633dce5f7dce194964551c9",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 2325,
+    "md5": "4dad45595c70a5b63b7dd32469e81e8f",
+    "sha256": "f68f972f19bd8a245a8abd7ac89f33ef66769cae65dcbbb6767e949d0e8d5734",
+    "genomeark_etag": "4dad45595c70a5b63b7dd32469e81e8f",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 34308,
+    "md5": "36637666c5fdcb59e2dcf7202703fc0d",
+    "sha256": "8e3a5ad4f54ac5e4c612fad757c43b5f27ffa46e71f457b75d59b6494a1935ca",
+    "genomeark_etag": "36637666c5fdcb59e2dcf7202703fc0d",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 746,
+    "md5": "4f1ec61457f0429580a3ef4d90918384",
+    "sha256": "c18c57cb3e1d216eb9680631e055e02b841a2c70cf3f04b1ab8dc636ffe82111",
+    "genomeark_etag": "4f1ec61457f0429580a3ef4d90918384",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 1368,
+    "md5": "576c4fbdd218ed805e4d025f4ca35012",
+    "sha256": "c4d840129fac1fb7fbd3b67358351cd02fc2f0876596fab9cd9d733dca08d617",
+    "genomeark_etag": "576c4fbdd218ed805e4d025f4ca35012",
+    "matches_genomeark": true
+   },
+   "qc/plink.mindrem.id": {
+    "size": 278,
+    "md5": "90f862de76d981dbc7f8b5dc30d0e52c",
+    "sha256": "2959aa652f2fd49497db79768d08b714e0a3332d1f8219c3738fdfb378d17bfb",
+    "genomeark_etag": "90f862de76d981dbc7f8b5dc30d0e52c",
+    "matches_genomeark": true
+   },
+   "qc/plink.irem": {
+    "size": 315,
+    "md5": "e6591e1f2a902dfa44bde64e61b87ab5",
+    "sha256": "8ad3e170720b9a95d8eb0a1e07904e41f8ee360651769780107d3217604ec930",
+    "genomeark_etag": "e6591e1f2a902dfa44bde64e61b87ab5",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "84cb20fab49fddb2e2e73ccc7ad5011e695bd410",
+  "dataset_json_harvested_at": "2026-09-11T16:34:10Z"
+ },
+ "congen_qc_review": {
+  "commit": "edf6d9338e123165cc1d0d79b7fdd24fa70954d9",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-07",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-12",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   },
+   {
+    "reviewer": "reviewer 3",
+    "finished": "2026-12-15",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15",
+   "2026-12-16"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}

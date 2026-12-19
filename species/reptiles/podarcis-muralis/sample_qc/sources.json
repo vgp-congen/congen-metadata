@@ -1,0 +1,97 @@
+{
+ "species": "reptiles/podarcis-muralis",
+ "code": "podMur",
+ "accession": "GCA_964188315.1",
+ "built": "2026-12-18",
+ "genomeark": {
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1",
+  "files": {
+   "qc/qc_report.tsv": {
+    "size": 29708,
+    "md5": "ad11e4ebe1394a044456c087586b33fd",
+    "sha256": "a5145c57524fed55f53842da09590ecb08c9afc03c1460f43d280f07944ee9d0",
+    "genomeark_etag": "ad11e4ebe1394a044456c087586b33fd",
+    "matches_genomeark": true
+   },
+   "qc/individuals.het": {
+    "size": 16793,
+    "md5": "e7e1f088b14f5e89320b194a4b539a26",
+    "sha256": "e0388520a448614d22916c994c6ce486682a0da759060ad69ff04011a7ef6210",
+    "genomeark_etag": "e7e1f088b14f5e89320b194a4b539a26",
+    "matches_genomeark": true
+   },
+   "qc/individuals.imiss": {
+    "size": 13846,
+    "md5": "c3ebbae332d8dd995dee096b340ecbf4",
+    "sha256": "9b190c720d44da6f5423bc49c04a6407602f4ca56f4c362a07ca25c8e20fb3b3",
+    "genomeark_etag": "c3ebbae332d8dd995dee096b340ecbf4",
+    "matches_genomeark": true
+   },
+   "qc/individuals.idepth": {
+    "size": 9889,
+    "md5": "6481f650faf5285bf253f7f011b7ea99",
+    "sha256": "a0aabecce65175f0d684d2a3cb485d1850209c7464fd8a1868dfbf1f6801187f",
+    "genomeark_etag": "6481f650faf5285bf253f7f011b7ea99",
+    "matches_genomeark": true
+   },
+   "qc/plink.king": {
+    "size": 927410,
+    "md5": "54b13cab20b68d837a56d7580124c886",
+    "sha256": "4c8b33cead237193df98d10b322f547452543d69406e1a186163da87fedc734d",
+    "genomeark_etag": "54b13cab20b68d837a56d7580124c886",
+    "matches_genomeark": true
+   },
+   "qc/plink.king.id": {
+    "size": 4289,
+    "md5": "b2ee86855ad3b306b4547abf993c5554",
+    "sha256": "33389d5f0bb152541b5629ccd9596c784e309d3c7b0cd3dd2e413e33bec20ed3",
+    "genomeark_etag": "b2ee86855ad3b306b4547abf993c5554",
+    "matches_genomeark": true
+   },
+   "qc/plink.fam": {
+    "size": 7716,
+    "md5": "1b08d85e0b4f893bc46cb534f5b8f843",
+    "sha256": "34e4d839cf6633040c461723509af6662336a3ce93c04938b5acbd1f98042839",
+    "genomeark_etag": "1b08d85e0b4f893bc46cb534f5b8f843",
+    "matches_genomeark": true
+   }
+  },
+  "note": "Copies are byte-identical to GenomeArk when md5 equals the ETag recorded in dataset.json."
+ },
+ "congen_metadata": {
+  "commit": "2ae9ef579fbb58315b3be7a3fae1d6657cd582d8",
+  "dataset_json_harvested_at": "2026-11-02T18:04:06Z"
+ },
+ "congen_qc_review": {
+  "commit": "edf6d9338e123165cc1d0d79b7fdd24fa70954d9",
+  "reviews": [
+   {
+    "reviewer": "reviewer 1",
+    "finished": "2026-12-08",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "7f5c794326d3b9748a79314a1d7d4c4b3add0a5a"
+   },
+   {
+    "reviewer": "reviewer 2",
+    "finished": "2026-12-11",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   },
+   {
+    "reviewer": "reviewer 3",
+    "finished": "2026-12-14",
+    "tool_version": "0.2.0a1",
+    "congen_commit": "909ad697e2d33ede858fae611d43db4c0d091526"
+   }
+  ]
+ },
+ "ncbi": {
+  "sra_runinfo_fetched": [
+   "2026-12-15"
+  ],
+  "biosamples_fetched": [
+   "2026-12-15"
+  ],
+  "biosample_attributes_dropped": {}
+ }
+}
