@@ -1,19 +1,14 @@
 # Validation status
 
-Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.2.
+Most recent validation `2026-12-22T17:28:56Z` · congen-metadata-tools 0.6.2.
 
 | State | Species |
 |---|---|
-| **FAIL** | 3 |
+| **FAIL** | 4 |
 | **PASS WITH WARNINGS** | 1 |
 | **PASS WITH NOTES** | 3 |
-| **PENDING** | 1 |
-| **PASS** | 101 |
-
-## Corpus
-
-- **G020** GCA_017639515.1 (Carcharodon carcharias) is published and in the VGP list, but has no species directory
-- **G020** GCA_030014295.1 (Loxodonta africana) is published and in the VGP list, but has no species directory
+| **PENDING** | 4 |
+| **PASS** | 102 |
 
 ## Species
 
@@ -23,6 +18,7 @@ Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.2.
 | [birds/acridotheres-tristis](species/birds/acridotheres-tristis/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/anser-albifrons](species/birds/anser-albifrons/VALIDATION.md) | PASS | 2026-12-09 | — |
 | [birds/anser-anser](species/birds/anser-anser/VALIDATION.md) | PASS WITH NOTES | 2026-12-03 | 1 note |
+| [birds/anser-brachyrhynchus](species/birds/anser-brachyrhynchus/VALIDATION.md) | PENDING | 2026-12-22 | 1 warning |
 | [birds/anser-cygnoides](species/birds/anser-cygnoides/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/anser-erythropus](species/birds/anser-erythropus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [birds/anser-fabalis](species/birds/anser-fabalis/VALIDATION.md) | PASS WITH NOTES | 2026-12-03 | 1 note |
@@ -61,6 +57,7 @@ Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.2.
 | [fishes/astyanax-mexicanus](species/fishes/astyanax-mexicanus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/aulonocara-stuartgranti](species/fishes/aulonocara-stuartgranti/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/betta-splendens](species/fishes/betta-splendens/VALIDATION.md) | PASS | 2026-12-03 | — |
+| [fishes/carcharodon-carcharias](species/fishes/carcharodon-carcharias/VALIDATION.md) | PASS | 2026-12-22 | — |
 | [fishes/coregonus-lavaretus](species/fishes/coregonus-lavaretus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/cyclopterus-lumpus](species/fishes/cyclopterus-lumpus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [fishes/esox-lucius](species/fishes/esox-lucius/VALIDATION.md) | PASS | 2026-12-03 | — |
@@ -104,7 +101,10 @@ Most recent validation `2026-12-17T00:18:10Z` · congen-metadata-tools 0.6.2.
 | [mammals/eubalaena-glacialis](species/mammals/eubalaena-glacialis/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/hyperoodon-ampullatus](species/mammals/hyperoodon-ampullatus/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/lemur-catta](species/mammals/lemur-catta/VALIDATION.md) | PASS | 2026-12-03 | — |
+| [mammals/loxodonta-africana](species/mammals/loxodonta-africana/VALIDATION.md) | PENDING | 2026-12-22 | 1 warning |
+| [mammals/lutra-lutra](species/mammals/lutra-lutra/VALIDATION.md) | PENDING | 2026-12-22 | 1 warning |
 | [mammals/lycaon-pictus](species/mammals/lycaon-pictus/VALIDATION.md) | PASS | 2026-12-03 | — |
+| [mammals/macaca-nemestrina](species/mammals/macaca-nemestrina/VALIDATION.md) | FAIL | 2026-12-22 | 1 error, 1 warning |
 | [mammals/manis-pentadactyla](species/mammals/manis-pentadactyla/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/megaptera-novaeangliae](species/mammals/megaptera-novaeangliae/VALIDATION.md) | PASS | 2026-12-03 | — |
 | [mammals/monodon-monoceros](species/mammals/monodon-monoceros/VALIDATION.md) | PASS | 2026-12-03 | — |

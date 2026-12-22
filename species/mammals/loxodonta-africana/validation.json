@@ -1,0 +1,232 @@
+{
+  "subject": "mammals/loxodonta-africana",
+  "state": "PENDING",
+  "validated_at": "2026-12-22T17:28:56Z",
+  "tool_version": "0.6.2",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:7dc47cf96984a633373236ea21a2756c66742bfce67a8b4b81d76bf936a401cc",
+    "sample_sheet.csv": "sha256:22e15408e640bb01dfdce85e485bf837cc7d2ebe2aec779d294ed60e6c5dabc4",
+    "README.txt": "sha256:e3491b979bd42011d3741679a0b33f0ec6d93026b411aa182cf4e39786228480"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_030014295.1",
+    "objects": {},
+    "bams": {
+      "count": 160,
+      "digest": "sha256:459c9e5d5e6b48dcc83c35afd89dada76fbc52d8658f98a13d345cc0f76fd1c4"
+    }
+  },
+  "findings": [
+    {
+      "id": "G010",
+      "severity": "warn",
+      "subject": "mammals/loxodonta-africana",
+      "message": "no vcfs/raw.vcf.gz",
+      "detail": "160 BAM(s) present, no VCF",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F001",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: every VCF contig exists in the declared assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F002",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: VCF contig lengths match the assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F003",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: contig names use one consistent naming scheme",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F004",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: BAM @SQ matches the VCF contigs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F008",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: qc/contig_map.tsv agrees with the VCF contigs",
+      "detail": "needs contig_map, vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F009",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: assembly sequences absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F011",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: no whole assembled molecule is absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P001",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: variant_calling.ploidy matches the recorded --sample-ploidy",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P002",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: gatk.het_prior matches the recorded --heterozygosity",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P003",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: variant_calling.tool matches the caller recorded in the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S001",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: sheet samples == VCF samples",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S003",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: VCF samples == published BAMs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S005",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: qc/individuals.samps.txt agrees with the VCF",
+      "detail": "needs qc_samples, vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S006",
+      "severity": "skipped",
+      "subject": "mammals/loxodonta-africana",
+      "message": "skipped: the published sample sheet matches the repo copy",
+      "detail": "needs s3_sheet",
+      "path": null,
+      "line": null
+    }
+  ],
+  "status": {
+    "subject": "mammals/loxodonta-africana",
+    "state": "partial",
+    "accession": "GCA_030014295.1",
+    "declared_accession": "GCA_030014295.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "published_readme",
+      "repo_readme"
+    ],
+    "missing": [
+      "raw_vcf",
+      "vcf_index",
+      "qc",
+      "callable_sites"
+    ],
+    "missing_optional": [
+      "filtered_vcf"
+    ],
+    "counts": {
+      "sheet_samples": 174,
+      "bams": 160,
+      "vcf_samples": null
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

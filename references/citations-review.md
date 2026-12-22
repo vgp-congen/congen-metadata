@@ -65,6 +65,17 @@ University of Iceland · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PR
 - ★ [10.7554/elife.80781](https://doi.org/10.7554/elife.80781) — Árnason E et al. (2023) Sweepstakes reproductive success via pervasive and recurrent selective sweeps
 - NO PUBLICATION FOUND
 
+## PRJEB77639 — 151 samples · mammals/loxodonta-africana
+
+Population genomics of African elephants
+University of Copenhagen · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB77639)
+
+<!-- considered: 10.1038/s41467-026-71262-w -->
+
+- NOT YET REVIEWED
+- ★ [10.1038/s41467-026-71262-w](https://doi.org/10.1038/s41467-026-71262-w) — Pečnerová P et al. (2026) The genomic impact of population connectivity and decline in Africa's elephants
+- NO PUBLICATION FOUND
+
 ## PRJNA1008404 — 147 samples · reptiles/podarcis-muralis
 
 WGS of Podarcis muralis from Italy
@@ -501,6 +512,14 @@ Vertebrate Genome Project · [BioProject](https://www.ncbi.nlm.nih.gov/bioprojec
 
 WGS_from_laboratory_crosses_of_cichlid_fish
 Wellcome Sanger Institute · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB48145)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJEB43634 — 45 samples · mammals/lutra-lutra
+
+Otter_Population_Genomics
+Wellcome Sanger Institute · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB43634)
 
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
@@ -1189,6 +1208,17 @@ Institute of Marine Research · [BioProject](https://www.ncbi.nlm.nih.gov/biopro
 - ★ [10.1073/pnas.2114904119](https://doi.org/10.1073/pnas.2114904119) — Sodeland M et al. (2022) Stabilizing selection on Atlantic cod supergenes through a millennium of extensive exploitation
 - NO PUBLICATION FOUND
 
+## PRJNA906309 — 19 samples · mammals/lutra-lutra
+
+Lutra lutra Raw sequence reads
+National Taiwan Normal University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA906309)
+
+<!-- considered: 10.1111/eva.13630 -->
+
+- NOT YET REVIEWED
+- ★ [10.1111/eva.13630](https://doi.org/10.1111/eva.13630) — Li SH et al. (2024) Low but highly geographically structured genomic diversity of East Asian Eurasian otters and its conservation implications
+- NO PUBLICATION FOUND
+
 ## PRJNA513877 — 18 samples · birds/columba-livia
 
 C.  livia genome resquencing
@@ -1222,6 +1252,18 @@ Guangdong Academy of Agricultural Sciences · [BioProject](https://www.ncbi.nlm.
 
 - NOT YET REVIEWED
 - ★ [10.1186/s12864-021-07822-9](https://doi.org/10.1186/s12864-021-07822-9) — Deng Y et al. (2021) Integrative analysis of histomorphology, transcriptome and whole genome resequencing identified DIO2 gene as a crucial gene for the protuberant knob located on forehead in geese
+- NO PUBLICATION FOUND
+
+## PRJNA761769 — 18 samples · mammals/loxodonta-africana
+
+Ivory poaching and the rapid evolution of tusklessness in African elephants
+PRINCETON UNIVERSITY · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA761769)
+
+<!-- considered: 10.1038/s41467-026-71262-w 10.1016/j.isci.2022.104826 -->
+
+- NOT YET REVIEWED
+- [10.1038/s41467-026-71262-w](https://doi.org/10.1038/s41467-026-71262-w) — Pečnerová P et al. (2026) The genomic impact of population connectivity and decline in Africa's elephants
+- [10.1016/j.isci.2022.104826](https://doi.org/10.1016/j.isci.2022.104826) — van der Valk T et al. (2022) Evolutionary consequences of genomic deletions and insertions in the woolly mammoth genome
 - NO PUBLICATION FOUND
 
 ## PRJDB13385 — 17 samples · birds/aquila-chrysaetos
@@ -1445,6 +1487,14 @@ University of Oxford · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJ
 - ★ [10.1111/mec.17830](https://doi.org/10.1111/mec.17830) — Estandía A et al. (2025) Islands Promote Diversification of the Silvereye Species Complex: A Phylogenomic Analysis of a Great Speciator
 - NO PUBLICATION FOUND
 
+## PRJNA507022 — 12 samples · mammals/macaca-nemestrina
+
+Macaca nemestrina Genome sequencing
+University of California, San Francisco · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA507022)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA643514 — 12 samples · birds/zonotrichia-albicollis
 
 Genome-wide variation in DNA methylation in white-throated sparrows
@@ -1498,6 +1548,17 @@ Largemouth Black Bass Raw sequence reads
 Hangzhou Academy of Agricultural Sciences · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1086802)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA1288056 — 11 samples · fishes/carcharodon-carcharias
+
+White shark nuclear sequence data
+University of Florida · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1288056)
+
+<!-- considered: 10.1073/pnas.2507931122 -->
+
+- NOT YET REVIEWED
+- ★ [10.1073/pnas.2507931122](https://doi.org/10.1073/pnas.2507931122) — Laso-Jadart R et al. (2025) A genomic test of sex-biased dispersal in white sharks
 - NO PUBLICATION FOUND
 
 ## PRJNA1424374 — 11 samples · birds/geothlypis-trichas
@@ -1885,6 +1946,17 @@ Universite Laval · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA13
 
 - NOT YET REVIEWED
 - ★ [10.1093/g3journal/jkag086](https://doi.org/10.1093/g3journal/jkag086) — Delaive S et al. (2026) The genomic architecture of local adaptation in two connected populations of three-spined stickleback
+- NO PUBLICATION FOUND
+
+## PRJNA251427 — 7 samples · mammals/macaca-nemestrina
+
+Pig-tailed Macaque reference genome and diversity panel
+Baylor College of Medicine · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA251427)
+
+<!-- considered: 10.1371/journal.pbio.3000954 -->
+
+- NOT YET REVIEWED
+- ★ [10.1371/journal.pbio.3000954](https://doi.org/10.1371/journal.pbio.3000954) — Vanderpool D et al. (2020) Primate phylogenomics uncovers multiple rapid radiations and ancient interspecific introgression
 - NO PUBLICATION FOUND
 
 ## PRJNA255814 — 7 samples · birds/passer-domesticus
@@ -2393,6 +2465,14 @@ university of veterinary medicine vienna · [BioProject](https://www.ncbi.nlm.ni
 - ★ [10.1101/2024.05.06.592690](https://doi.org/10.1101/2024.05.06.592690) — Meißner R et al. (2024) Unraveling Genome- and Immunome-wide Genetic Diversity in Jaguars (  <i>Panthera onca</i>  ): Implications for Targeted Conservation
 - NO PUBLICATION FOUND
 
+## PRJNA1133980 — 3 samples · fishes/carcharodon-carcharias
+
+Carcharodon carcharias strain:not provided | isolate:not provided | breed:not provided | cultivar:not provided Raw sequence reads
+Nord University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1133980)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA160933 — 3 samples · mammals/ovis-canadensis
 
 Ovis aries diversity study
@@ -2406,6 +2486,14 @@ International Sheep Genomics Consortium · [BioProject](https://www.ncbi.nlm.nih
 - [10.1101/2025.02.07.637078](https://doi.org/10.1101/2025.02.07.637078) — Light-Maka I et al. (2025) Bronze Age  <i>Yersinia pestis</i>  genome from sheep sheds light on hosts and evolution of a prehistoric plague lineage
 - [10.3390/ani14030444](https://doi.org/10.3390/ani14030444) — Sun X et al. (2024) Whole-Genome Resequencing Reveals Genetic Diversity and Wool Trait-Related Genes in Liangshan Semi-Fine-Wool Sheep
 - [10.3389/fgene.2023.1109490](https://doi.org/10.3389/fgene.2023.1109490) — Gaspar D et al. (2023) Genome-wide assessment of the population structure and genetic diversity of four Portuguese native sheep breeds
+- NO PUBLICATION FOUND
+
+## PRJNA247496 — 3 samples · mammals/loxodonta-africana
+
+Multiple Mammalian Genomes for Comparative Annotation - Elephant diversity project
+Broad Institute · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA247496)
+
+- NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
 ## PRJNA267002 — 3 samples · birds/gallus-gallus
@@ -2481,6 +2569,17 @@ Uppsala University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA
 - ★ [10.1073/pnas.2022620118](https://doi.org/10.1073/pnas.2022620118) — Enbody ED et al. (2021) Ecological adaptation in European eels is based on phenotypic plasticity
 - NO PUBLICATION FOUND
 
+## PRJNA718817 — 3 samples · mammals/macaca-nemestrina
+
+Macaca sp. Raw sequence reads
+McMaster University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA718817)
+
+<!-- considered: 10.1098/rspb.2021.1756 -->
+
+- NOT YET REVIEWED
+- ★ [10.1098/rspb.2021.1756](https://doi.org/10.1098/rspb.2021.1756) — Evans BJ et al. (2021) Mitonuclear interactions and introgression genomics of macaque monkeys (<i>Macaca</i>) highlight the influence of behaviour on genome evolution
+- NO PUBLICATION FOUND
+
 ## PRJNA72723 — 3 samples · mammals/balaenoptera-acutorostrata
 
 Cetacea Genome sequencing and assembly
@@ -2527,6 +2626,14 @@ China Agricultural University · [BioProject](https://www.ncbi.nlm.nih.gov/biopr
 - ★ [10.1016/j.psj.2024.104073](https://doi.org/10.1016/j.psj.2024.104073) — Jin J et al. (2024) Calcium deposition in chicken eggshells: role of host genetics and gut microbiota
 - ★ [10.1186/s40168-025-02054-5](https://doi.org/10.1186/s40168-025-02054-5) — Lan F et al. (2025) Deciphering the coordinated roles of the host genome, duodenal mucosal genes, and microbiota in regulating complex traits in chickens
 - ★ [10.1186/s12864-024-10551-4](https://doi.org/10.1186/s12864-024-10551-4) — Li X et al. (2024) Runs of homozygosity and selection signature analyses reveal putative genomic regions for artificial selection in layer breeding
+- NO PUBLICATION FOUND
+
+## PRJNA991482 — 3 samples · fishes/carcharodon-carcharias
+
+Subspecies of the white shark (Carcharodon carcharias)
+Nord University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA991482)
+
+- NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
 ## PRJNA389516 — 2 samples · mammals/balaenoptera-musculus · mammals/eubalaena-glacialis
@@ -2628,6 +2735,14 @@ Max Planck Institute for Evolutionary Anthropology · [BioProject](https://www.n
 
 Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation.
 Texas A&M University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031993)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA1081818 — 2 samples · mammals/lutra-lutra
+
+Historical genomic variation of Eurasian otters (Lutra lutra) in Britain, from hunting trophies
+Cardiff University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1081818)
 
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
@@ -2850,6 +2965,19 @@ CIBIO · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA591356)
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
+## PRJNA622303 — 2 samples · mammals/loxodonta-africana
+
+How to Make an Elephant
+Northern Arizona University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA622303)
+
+<!-- considered: 10.1093/molbev/msab127 10.1038/s41467-026-71262-w 10.1016/j.isci.2022.104826 -->
+
+- NOT YET REVIEWED
+- ★ [10.1093/molbev/msab127](https://doi.org/10.1093/molbev/msab127) — Tollis M et al. (2021) Elephant Genomes Reveal Accelerated Evolution in Mechanisms Underlying Disease Defenses
+- [10.1038/s41467-026-71262-w](https://doi.org/10.1038/s41467-026-71262-w) — Pečnerová P et al. (2026) The genomic impact of population connectivity and decline in Africa's elephants
+- [10.1016/j.isci.2022.104826](https://doi.org/10.1016/j.isci.2022.104826) — van der Valk T et al. (2022) Evolutionary consequences of genomic deletions and insertions in the woolly mammoth genome
+- NO PUBLICATION FOUND
+
 ## PRJNA625614 — 2 samples · fishes/lateolabrax-maculatus
 
 BSA analysis of Lateolabrax maculatus alkalinity resistance
@@ -3012,6 +3140,18 @@ Camel genome sequencing; introgression
 University of Mohaghegh Ardabili · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA808262)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA841998 — 2 samples · mammals/lutra-lutra
+
+Otter's genomics
+PUCRS · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA841998)
+
+<!-- considered: 10.1111/eva.13630 10.1093/molbev/msad104 -->
+
+- NOT YET REVIEWED
+- [10.1111/eva.13630](https://doi.org/10.1111/eva.13630) — Li SH et al. (2024) Low but highly geographically structured genomic diversity of East Asian Eurasian otters and its conservation implications
+- [10.1093/molbev/msad104](https://doi.org/10.1093/molbev/msad104) — Graham AM et al. (2023) Reduction of Paraoxonase Expression Followed by Inactivation across Independent Semiaquatic Mammals Suggests Stepwise Path to Pseudogenization
 - NO PUBLICATION FOUND
 
 ## PRJNA956953 — 2 samples · mammals/notamacropus-eugenii
@@ -3381,6 +3521,14 @@ G10K · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008646)
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
+## PRJNA1008651 — 1 sample · fishes/carcharodon-carcharias
+
+Carcharodon carcharias (Great white shark) genome, sCarCar2, sequence data
+G10K · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008651)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA1008657 — 1 sample · fishes/hemiscyllium-ocellatum
 
 Hemiscyllium ocellatum (epaulette shark) genome, sHemOce1, sequence data
@@ -3449,6 +3597,14 @@ Northeast Forestry University · [BioProject](https://www.ncbi.nlm.nih.gov/biopr
 
 - NOT YET REVIEWED
 - ★ [10.1093/gigascience/giaf003](https://doi.org/10.1093/gigascience/giaf003) — Lan T et al. (2025) Enhancing inbreeding estimation and global conservation insights through chromosome-level assemblies of the Chinese and Malayan pangolin
+- NO PUBLICATION FOUND
+
+## PRJNA1126701 — 1 sample · fishes/carcharodon-carcharias
+
+Carcharodon carcharias Genome sequencing and assembly
+University of California, Santa Cruz · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1126701)
+
+- NOT YET REVIEWED
 - NO PUBLICATION FOUND
 
 ## PRJNA1130443 — 1 sample · birds/catharus-ustulatus
@@ -3804,6 +3960,17 @@ Vetmeduni Vienna · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA26
 - [10.1371/journal.pone.0204028](https://doi.org/10.1371/journal.pone.0204028) — Khalkhali-Evrigh R et al. (2018) Genetic variants analysis of three dromedary camels using whole genome sequencing data
 - NO PUBLICATION FOUND
 
+## PRJNA269969 — 1 sample · fishes/carcharodon-carcharias
+
+Carcharodon carcharias Genome sequencing and assembly
+Cornell University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA269969)
+
+<!-- considered: 10.1073/pnas.1819778116 -->
+
+- NOT YET REVIEWED
+- ★ [10.1073/pnas.1819778116](https://doi.org/10.1073/pnas.1819778116) — Marra NJ et al. (2019) White shark genome reveals ancient elasmobranch adaptations associated with wound healing and the maintenance of genome stability
+- NO PUBLICATION FOUND
+
 ## PRJNA284903 — 1 sample · birds/cyanistes-caeruleus
 
 Characterization of the genome and transcriptome of the blue tit Cyanistes caeruleus: polymorphisms, sex-biased expression and selection signals
@@ -4011,6 +4178,14 @@ Broad Institute · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399
 
 Phocoena phocoena isolate:BS71 Genome sequencing and assembly
 Broad Institute · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399454)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA404647 — 1 sample · birds/anser-brachyrhynchus
+
+Whole genome sequencing of pink-footed goose
+Aarhus University, Denmark · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA404647)
 
 - NOT YET REVIEWED
 - NO PUBLICATION FOUND
@@ -4548,6 +4723,14 @@ South China Agricultural University · [BioProject](https://www.ncbi.nlm.nih.gov
 - ★ [10.1093/gigascience/giad003](https://doi.org/10.1093/gigascience/giad003) — Zhao Q et al. (2022) Chromosome-level genome assembly of goose provides insight into the adaptation and growth of local goose breeds
 - NO PUBLICATION FOUND
 
+## PRJNA738642 — 1 sample · mammals/macaca-nemestrina
+
+macaques genome data
+Institute of Zoology, Chinese Academy of Sciences · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA738642)
+
+- NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
 ## PRJNA741394 — 1 sample · mammals/neovison-vison
 
 Neogale vison isolate:M4711 Genome sequencing and assembly
@@ -4832,6 +5015,18 @@ Rice's whales resequencing
 University of California Los Angeles · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1246661)
 
 - NOT YET REVIEWED
+- NO PUBLICATION FOUND
+
+## PRJNA398316 — 0 samples · mammals/macaca-nemestrina
+
+Southeast Asian macaque monkeys single end RADseq data, raw sequence reads
+McMaster University · [BioProject](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA398316)
+
+<!-- considered: 10.1098/rsos.180736 10.1098/rsos.170351 -->
+
+- NOT YET REVIEWED
+- ★ [10.1098/rsos.170351](https://doi.org/10.1098/rsos.170351) — Evans BJ et al. (2017) Speciation over the edge: gene flow among non-human primate species across a formidable biogeographic barrier
+- [10.1098/rsos.180736](https://doi.org/10.1098/rsos.180736) — Evans BJ et al. (2018) Correction to 'Speciation over the edge: gene flow among non-human primate species across a formidable biogeographic barrier'
 - NO PUBLICATION FOUND
 
 ## PRJNA562003 — 0 samples · fishes/cyclopterus-lumpus

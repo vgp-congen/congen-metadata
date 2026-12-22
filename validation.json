@@ -1,38 +1,20 @@
 {
-  "validated_at": "2026-12-17T00:18:10Z",
+  "validated_at": "2026-12-22T17:28:56Z",
   "tool_version": "0.6.2",
   "counts": {
-    "PASS": 101,
+    "PASS": 102,
     "PASS WITH WARNINGS": 1,
     "PASS WITH NOTES": 3,
-    "FAIL": 3,
-    "PENDING": 1
+    "FAIL": 4,
+    "PENDING": 4
   },
-  "corpus_findings": [
-    {
-      "id": "G020",
-      "severity": "warn",
-      "subject": "<corpus>",
-      "message": "GCA_017639515.1 (Carcharodon carcharias) is published and in the VGP list, but has no species directory",
-      "detail": null,
-      "path": null,
-      "line": null
-    },
-    {
-      "id": "G020",
-      "severity": "warn",
-      "subject": "<corpus>",
-      "message": "GCA_030014295.1 (Loxodonta africana) is published and in the VGP list, but has no species directory",
-      "detail": null,
-      "path": null,
-      "line": null
-    }
-  ],
+  "corpus_findings": [],
   "species": {
     "amphibians/pseudophryne-corroboree": "PASS",
     "birds/acridotheres-tristis": "PASS",
     "birds/anser-albifrons": "PASS",
     "birds/anser-anser": "PASS WITH NOTES",
+    "birds/anser-brachyrhynchus": "PENDING",
     "birds/anser-cygnoides": "PASS",
     "birds/anser-erythropus": "PASS",
     "birds/anser-fabalis": "PASS WITH NOTES",
@@ -71,6 +53,7 @@
     "fishes/astyanax-mexicanus": "PASS",
     "fishes/aulonocara-stuartgranti": "PASS",
     "fishes/betta-splendens": "PASS",
+    "fishes/carcharodon-carcharias": "PASS",
     "fishes/coregonus-lavaretus": "PASS",
     "fishes/cyclopterus-lumpus": "PASS",
     "fishes/esox-lucius": "PASS",
@@ -114,7 +97,10 @@
     "mammals/eubalaena-glacialis": "PASS",
     "mammals/hyperoodon-ampullatus": "PASS",
     "mammals/lemur-catta": "PASS",
+    "mammals/loxodonta-africana": "PENDING",
+    "mammals/lutra-lutra": "PENDING",
     "mammals/lycaon-pictus": "PASS",
+    "mammals/macaca-nemestrina": "FAIL",
     "mammals/manis-pentadactyla": "PASS",
     "mammals/megaptera-novaeangliae": "PASS",
     "mammals/monodon-monoceros": "PASS",

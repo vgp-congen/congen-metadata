@@ -1,0 +1,234 @@
+{
+  "subject": "mammals/macaca-nemestrina",
+  "state": "FAIL",
+  "validated_at": "2026-12-22T17:28:56Z",
+  "tool_version": "0.6.2",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:af60e3a1d6d63afb50364655d8adaab5a8b140927f97a1c9e791e08ea4aa8bef",
+    "sample_sheet.csv": "sha256:535d38e57ee9d627e2432194a0596444d71f6a0e198ce9fa762a68b0f1d1585c",
+    "README.txt": "sha256:c0d3122d219c1fbec663deca1ac0906be69413c141685ea2b37b1171b6815bcc"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_043159975.1",
+    "objects": {
+      "filtered.vcf.gz": "etag:fafd8e9ba09d7ce6d4c7f46ccc88a390-2441",
+      "sample_sheet.csv": "etag:08a154ffc1db06f2bebae7806f7b3d2b"
+    },
+    "bams": {
+      "count": 23,
+      "digest": "sha256:601c6ca2dd516086aea066467b159fb9fb4196c282408daaad4c30fc28becc48"
+    }
+  },
+  "findings": [
+    {
+      "id": "E003",
+      "severity": "error",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "README.txt cites 1 bioproject(s) that contribute no runs to the sheet",
+      "detail": "PRJNA398316",
+      "path": "species/mammals/macaca-nemestrina/README.txt",
+      "line": null
+    },
+    {
+      "id": "G010",
+      "severity": "warn",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "no vcfs/raw.vcf.gz",
+      "detail": "23 BAM(s) present, no VCF",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F001",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: every VCF contig exists in the declared assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F002",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: VCF contig lengths match the assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F003",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: contig names use one consistent naming scheme",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F004",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: BAM @SQ matches the VCF contigs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F008",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: qc/contig_map.tsv agrees with the VCF contigs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F009",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: assembly sequences absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F011",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: no whole assembled molecule is absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P001",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: variant_calling.ploidy matches the recorded --sample-ploidy",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P002",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: gatk.het_prior matches the recorded --heterozygosity",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P003",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: variant_calling.tool matches the caller recorded in the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S001",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: sheet samples == VCF samples",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S003",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: VCF samples == published BAMs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S005",
+      "severity": "skipped",
+      "subject": "mammals/macaca-nemestrina",
+      "message": "skipped: qc/individuals.samps.txt agrees with the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    }
+  ],
+  "status": {
+    "subject": "mammals/macaca-nemestrina",
+    "state": "partial",
+    "accession": "GCA_043159975.1",
+    "declared_accession": "GCA_043159975.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "filtered_vcf",
+      "published_readme",
+      "qc",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [
+      "raw_vcf"
+    ],
+    "missing_optional": [],
+    "counts": {
+      "sheet_samples": 23,
+      "bams": 23,
+      "vcf_samples": null
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

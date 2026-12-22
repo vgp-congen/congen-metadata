@@ -1,0 +1,225 @@
+{
+  "subject": "mammals/lutra-lutra",
+  "state": "PENDING",
+  "validated_at": "2026-12-22T17:28:56Z",
+  "tool_version": "0.6.2",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:3f75dd6d83ec40c2ba1d9ba587c5d5336638301fa5b5d69352a1e1d8ec76a1fa",
+    "sample_sheet.csv": "sha256:953a59750577e2ba292a3c9cd1f91c1f36f540728cb1544d48699aa21907243c",
+    "README.txt": "sha256:ab21eb4465ee3e1a43ac74be5c134b7b948869e896e673eb61479f8bbfb21361"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_902655055.2",
+    "objects": {
+      "filtered.vcf.gz": "etag:2fabacc777432db45d5c009603cc3584-3485",
+      "sample_sheet.csv": "etag:19707586b7e1df7fab89ad5078f3ca42"
+    },
+    "bams": {
+      "count": 68,
+      "digest": "sha256:b1c1d0afd7080bb960b8be905b732a78070708c036dc0a2e0b3873629af03d0f"
+    }
+  },
+  "findings": [
+    {
+      "id": "G010",
+      "severity": "warn",
+      "subject": "mammals/lutra-lutra",
+      "message": "no vcfs/raw.vcf.gz",
+      "detail": "68 BAM(s) present, no VCF",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F001",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: every VCF contig exists in the declared assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F002",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: VCF contig lengths match the assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F003",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: contig names use one consistent naming scheme",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F004",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: BAM @SQ matches the VCF contigs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F008",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: qc/contig_map.tsv agrees with the VCF contigs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F009",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: assembly sequences absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F011",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: no whole assembled molecule is absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P001",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: variant_calling.ploidy matches the recorded --sample-ploidy",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P002",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: gatk.het_prior matches the recorded --heterozygosity",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P003",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: variant_calling.tool matches the caller recorded in the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S001",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: sheet samples == VCF samples",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S003",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: VCF samples == published BAMs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S005",
+      "severity": "skipped",
+      "subject": "mammals/lutra-lutra",
+      "message": "skipped: qc/individuals.samps.txt agrees with the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    }
+  ],
+  "status": {
+    "subject": "mammals/lutra-lutra",
+    "state": "partial",
+    "accession": "GCA_902655055.2",
+    "declared_accession": "GCA_902655055.2",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "filtered_vcf",
+      "published_readme",
+      "qc",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [
+      "raw_vcf"
+    ],
+    "missing_optional": [],
+    "counts": {
+      "sheet_samples": 68,
+      "bams": 68,
+      "vcf_samples": null
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

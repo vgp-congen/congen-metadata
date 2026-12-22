@@ -1,0 +1,1368 @@
+{
+  "accession": "GCA_043159975.1",
+  "assembly": {
+    "assembly_level": "Chromosome",
+    "assembly_name": "mMacNem.hap1",
+    "common_name": null,
+    "organism_name": "Macaca nemestrina",
+    "paired_accession": "GCF_043159975.1",
+    "tax_id": 9545
+  },
+  "cohort": {
+    "max_coverage": null,
+    "mean_coverage": null,
+    "min_coverage": null,
+    "n_sites": 82691733
+  },
+  "declared_accession": "GCA_043159975.1",
+  "harvested_at": "2026-12-22T17:29:25Z",
+  "notes": [
+    "no raw.vcf.gz published, so no recorded provenance"
+  ],
+  "objects": {
+    "README.txt": {
+      "etag": "3806e74d05fe24bbd204c9c9569cc0fe",
+      "size": 241
+    },
+    "bams/SAMN02922335.bam": {
+      "etag": "3b48eacb14d5811e6e60e509615a8c97-7079",
+      "size": 59382171484
+    },
+    "bams/SAMN02922335.bam.csi": {
+      "etag": "523a45f0eac824a812c12d5955eeb338",
+      "size": 4705551
+    },
+    "bams/SAMN02922336.bam": {
+      "etag": "14124c303697eb789b41557f0c87197e-7082",
+      "size": 59404736050
+    },
+    "bams/SAMN02922336.bam.csi": {
+      "etag": "45566a377863a64484c974f40dfc7518",
+      "size": 4706038
+    },
+    "bams/SAMN02922337.bam": {
+      "etag": "c4785f180dab51740ef9f33ad70d0e1e-5657",
+      "size": 47448010821
+    },
+    "bams/SAMN02922337.bam.csi": {
+      "etag": "63129bbce56f60be98f8e734c8de4387",
+      "size": 4670350
+    },
+    "bams/SAMN02922338.bam": {
+      "etag": "687eac4cdc2467de3181a25b214335c9-6914",
+      "size": 57990801233
+    },
+    "bams/SAMN02922338.bam.csi": {
+      "etag": "c35ccbd0601a0986779017aac4ee9828",
+      "size": 4694887
+    },
+    "bams/SAMN02922339.bam": {
+      "etag": "f791691e2e911f35225ffd0f3d70461c-6620",
+      "size": 55532281914
+    },
+    "bams/SAMN02922339.bam.csi": {
+      "etag": "0137deac5e8963d44eaadec0379883ae",
+      "size": 4701023
+    },
+    "bams/SAMN02922340.bam": {
+      "etag": "31cf483c9162a811f79b7cb4bfc0f2df-7204",
+      "size": 60426077805
+    },
+    "bams/SAMN02922340.bam.csi": {
+      "etag": "fafea7f8a17a0513b7837e868bbb040b",
+      "size": 4714561
+    },
+    "bams/SAMN03121842.bam": {
+      "etag": "fc19b4b5c48cf9b5793c93161e306a91-9857",
+      "size": 82682117720
+    },
+    "bams/SAMN03121842.bam.csi": {
+      "etag": "4231f4f90d368c7fc207302348406a2a",
+      "size": 4885773
+    },
+    "bams/SAMN07508148.bam": {
+      "etag": "7806daf6846a49096def5f09823aa759-5354",
+      "size": 44905208416
+    },
+    "bams/SAMN07508148.bam.csi": {
+      "etag": "b59a2057ab1a442ce6887b9175d0de4c",
+      "size": 4772784
+    },
+    "bams/SAMN07508151.bam": {
+      "etag": "429b4b613ea855f3a1dcf540e7572987-4492",
+      "size": 37678857808
+    },
+    "bams/SAMN07508151.bam.csi": {
+      "etag": "3a0e018a64fbe3fbdbc7399d41f1ce2f",
+      "size": 4738960
+    },
+    "bams/SAMN07508154.bam": {
+      "etag": "d69560568eae09d602521d2ac0d0d72f-4125",
+      "size": 34602665698
+    },
+    "bams/SAMN07508154.bam.csi": {
+      "etag": "0bf309fa18a0a7c2e1f056d0e0faf830",
+      "size": 4721068
+    },
+    "bams/SAMN10499710.bam": {
+      "etag": "fca7e0f6f4737f9909859236f0b2df34-5172",
+      "size": 43384911518
+    },
+    "bams/SAMN10499710.bam.csi": {
+      "etag": "b9ec867bfbd9e2d085d0882797c48a42",
+      "size": 4815570
+    },
+    "bams/SAMN10499711.bam": {
+      "etag": "3e33d6e10bfe97a481d0190751da11bb-5367",
+      "size": 45015408986
+    },
+    "bams/SAMN10499711.bam.csi": {
+      "etag": "584b515bb3a717c4f2436003bf1849ec",
+      "size": 4813017
+    },
+    "bams/SAMN10499712.bam": {
+      "etag": "a09eea5ac0e912de60a753e20312622d-5423",
+      "size": 45483222183
+    },
+    "bams/SAMN10499712.bam.csi": {
+      "etag": "d35347d2998779522c1fee07bec1f462",
+      "size": 4812969
+    },
+    "bams/SAMN10499713.bam": {
+      "etag": "d8b5a38013a060c08db10ab4dcefbd18-5672",
+      "size": 47575428569
+    },
+    "bams/SAMN10499713.bam.csi": {
+      "etag": "7a284133df1342f6b5870ced9181eee8",
+      "size": 4836764
+    },
+    "bams/SAMN10499714.bam": {
+      "etag": "6fab13e9e69363b673cf4d01b7924c72-5955",
+      "size": 49947596572
+    },
+    "bams/SAMN10499714.bam.csi": {
+      "etag": "fba6bf65ec750192f120aef88340c34b",
+      "size": 4830270
+    },
+    "bams/SAMN10499715.bam": {
+      "etag": "da1afe969da94074eafc6a1bc8f45063-5256",
+      "size": 44089509300
+    },
+    "bams/SAMN10499715.bam.csi": {
+      "etag": "84dfb24c9cc0132bb74522aa71d9c794",
+      "size": 4784562
+    },
+    "bams/SAMN10499716.bam": {
+      "etag": "0175655912b13c6ba7819798dc31618f-5346",
+      "size": 44844010452
+    },
+    "bams/SAMN10499716.bam.csi": {
+      "etag": "3e6c3a5d9b08b72f872731b125d24aec",
+      "size": 4809201
+    },
+    "bams/SAMN10499717.bam": {
+      "etag": "a080a43285b9215e8233f7eed0704e15-5156",
+      "size": 43247446323
+    },
+    "bams/SAMN10499717.bam.csi": {
+      "etag": "41b276a6000bc2a149878ca35e891b91",
+      "size": 4801053
+    },
+    "bams/SAMN10499718.bam": {
+      "etag": "0f624c6d0d30b1e3a4cae9e502409cf5-5036",
+      "size": 42244947210
+    },
+    "bams/SAMN10499718.bam.csi": {
+      "etag": "f0f9a6c34458327db3578d5dc25c2de9",
+      "size": 4798295
+    },
+    "bams/SAMN10499719.bam": {
+      "etag": "11f221b188bc4c3ac3e16ec6a4be71e8-5540",
+      "size": 46466508717
+    },
+    "bams/SAMN10499719.bam.csi": {
+      "etag": "e1445135213ce60dd7c37212c4465483",
+      "size": 4811540
+    },
+    "bams/SAMN10499720.bam": {
+      "etag": "7f37b7fe4d0b7a1bf3f924a22f025da7-5625",
+      "size": 47178133139
+    },
+    "bams/SAMN10499720.bam.csi": {
+      "etag": "30f3597b4c0ab9dd25fc43f4621984e1",
+      "size": 4816134
+    },
+    "bams/SAMN10499721.bam": {
+      "etag": "191058e07aca67c3c0ea0fb14c3f96c0-5532",
+      "size": 46403938615
+    },
+    "bams/SAMN10499721.bam.csi": {
+      "etag": "a4ee8cdadd94fc54186ee2def2901ba6",
+      "size": 4810805
+    },
+    "bams/SAMN19736185.bam": {
+      "etag": "72da23cae8a222439abe13538f4733e5-8840",
+      "size": 74148949163
+    },
+    "bams/SAMN19736185.bam.csi": {
+      "etag": "a8132afd030a1c357eb37c607a3f7f84",
+      "size": 5188687
+    },
+    "callable_sites/callable_sites.bed": {
+      "etag": "5d4a85da3ff869d2ad40e994b9c9b306-2",
+      "size": 9345218
+    },
+    "callable_sites/coverage.bed": {
+      "etag": "2b58fc3c2acce381ab933d02846eb25f",
+      "size": 7132316
+    },
+    "callable_sites/coverage_thresholds.tsv": {
+      "etag": "9a5f295421903ec54d59101b2bc910e2",
+      "size": 308
+    },
+    "callable_sites/mappability.bed": {
+      "etag": "2f6945cec3cc78431c825f3759ce5cc0-2",
+      "size": 8902932
+    },
+    "callable_sites/mappability.bedgraph": {
+      "etag": "ff7c8e157a386908084eb45943f00db3-681",
+      "size": 5705345661
+    },
+    "qc/contig_map.tsv": {
+      "etag": "a65ed6627ebbc1cbf260663afab62c7a",
+      "size": 10887
+    },
+    "qc/individuals.FILTER.summary": {
+      "etag": "3b877664eeaaf5ca6bbfe72dc7e6cdc5",
+      "size": 421
+    },
+    "qc/individuals.het": {
+      "etag": "19572b7c1168b1a49d232648d61b0c2d",
+      "size": 1179
+    },
+    "qc/individuals.idepth": {
+      "etag": "e199a6511d4606c24d927482c1a3a256",
+      "size": 710
+    },
+    "qc/individuals.imiss": {
+      "etag": "0dbb9a0f433bd71567de9997fab595a8",
+      "size": 1010
+    },
+    "qc/individuals.samps.txt": {
+      "etag": "d08ebb6ab7cb1ffdf1f75074314050fe",
+      "size": 299
+    },
+    "qc/plink.2.Q": {
+      "etag": "f7b74797f8bee3fefb4d4d451bbe5b55",
+      "size": 414
+    },
+    "qc/plink.3.Q": {
+      "etag": "94e9ad1523418cfd7faff6f659e4f238",
+      "size": 621
+    },
+    "qc/plink.bed": {
+      "etag": "0571413983351cc5309c8d22b6a5faa7",
+      "size": 601515
+    },
+    "qc/plink.bim": {
+      "etag": "33379ce5d394c610fa3e6b1a4e683390",
+      "size": 2502294
+    },
+    "qc/plink.bim_fixed": {
+      "etag": "3195fb65d960ecb3103abcb3b18b6e21",
+      "size": 2001034
+    },
+    "qc/plink.dist": {
+      "etag": "c5b6356ce51dd915e2b1f7cf8471a8be",
+      "size": 3994
+    },
+    "qc/plink.dist.id": {
+      "etag": "cc98e88ed993d2eeb1863791ca5af232",
+      "size": 345
+    },
+    "qc/plink.eigenval": {
+      "etag": "28f2d02e4f7eda22897e9ce369a32274",
+      "size": 80
+    },
+    "qc/plink.eigenvec": {
+      "etag": "f8a559e0d817ba4e516cb4a1a79ca1a2",
+      "size": 2737
+    },
+    "qc/plink.fam": {
+      "etag": "857c6a9f34998a13c2d331d14b4305eb",
+      "size": 552
+    },
+    "qc/plink.king": {
+      "etag": "f44c40b930bea9082a654674da725213",
+      "size": 5540
+    },
+    "qc/plink.king.id": {
+      "etag": "1afa00b9dc540de8835f53664435b1d2",
+      "size": 354
+    },
+    "qc/plink.log": {
+      "etag": "9d40384fb419e29e89d886b1b9f46e94",
+      "size": 1223
+    },
+    "qc/plink.nosex": {
+      "etag": "cc98e88ed993d2eeb1863791ca5af232",
+      "size": 345
+    },
+    "qc/plink_input.vcf.gz": {
+      "etag": "5433ff63678d33d67d844fa52df7d138-3",
+      "size": 18516015
+    },
+    "qc/plink_input.vcf.gz.csi": {
+      "etag": "5578e815dc1fb5d017357025dbe63d82",
+      "size": 762890
+    },
+    "qc/pruned.vcf.gz": {
+      "etag": "8de4ae5e1ae1ad75d1d88dc9b608fb32-3",
+      "size": 18524224
+    },
+    "qc/qc_dashboard.html": {
+      "etag": "f27f2c23d05473907873a8b9b7c30db3-2",
+      "size": 9080844
+    },
+    "qc/qc_report.tsv": {
+      "etag": "9d4a12244184ba223c252cb7374c2f3c",
+      "size": 2318
+    },
+    "qc/ref.fai": {
+      "etag": "4cb9a26883ddf2fd6361b57043703c23",
+      "size": 11688
+    },
+    "qc/snpqc.txt": {
+      "etag": "99b562b2836d8e4f0e928f6c98b3be5c",
+      "size": 6177222
+    },
+    "sample_sheet.csv": {
+      "etag": "08a154ffc1db06f2bebae7806f7b3d2b",
+      "size": 2551
+    },
+    "vcfs/filtered.vcf.gz": {
+      "etag": "fafd8e9ba09d7ce6d4c7f46ccc88a390-2441",
+      "size": 20474944449
+    },
+    "vcfs/filtered.vcf.gz.tbi": {
+      "etag": "961deef74d5b5242eeb88097d8aeff34",
+      "size": 2961968
+    }
+  },
+  "opaque_subdirs": {
+    "callable_sites": [
+      "callable_loci.zarr",
+      "depths",
+      "depths.zarr",
+      "genmap_index"
+    ]
+  },
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_043159975.1",
+  "published": true,
+  "samples": {
+    "SAMN02922335": {
+      "covered_bases": 3076846127,
+      "depth_at_called_sites": 18.5393,
+      "f_inbreeding": 0.08466,
+      "f_missing": 0.06904,
+      "fraction_passed": 0.8935,
+      "mean_depth": 21.83,
+      "n_missing": 5709041,
+      "n_sites_called": 78204886,
+      "percent_duplicates": 0.8,
+      "percent_mapped": 99.22,
+      "percent_properly_paired": 97.26,
+      "reads_after_filtering": 688378370,
+      "reads_before_filtering": 770413198,
+      "total_reads": 688378370
+    },
+    "SAMN02922336": {
+      "covered_bases": 3075834159,
+      "depth_at_called_sites": 19.7559,
+      "f_inbreeding": 0.0355,
+      "f_missing": 0.0702712,
+      "fraction_passed": 0.9163,
+      "mean_depth": 22.81,
+      "n_missing": 5810851,
+      "n_sites_called": 77996786,
+      "percent_duplicates": 0.8,
+      "percent_mapped": 98.86,
+      "percent_properly_paired": 96.78,
+      "reads_after_filtering": 721825200,
+      "reads_before_filtering": 787770824,
+      "total_reads": 721825200
+    },
+    "SAMN02922337": {
+      "covered_bases": 3070398374,
+      "depth_at_called_sites": 15.7828,
+      "f_inbreeding": 0.08894,
+      "f_missing": 0.0770798,
+      "fraction_passed": 0.8973,
+      "mean_depth": 17.85,
+      "n_missing": 6373866,
+      "n_sites_called": 77715485,
+      "percent_duplicates": 0.64,
+      "percent_mapped": 98.53,
+      "percent_properly_paired": 96.21,
+      "reads_after_filtering": 565719308,
+      "reads_before_filtering": 630444414,
+      "total_reads": 565719308
+    },
+    "SAMN02922338": {
+      "covered_bases": 3075548227,
+      "depth_at_called_sites": 17.2622,
+      "f_inbreeding": 0.09627,
+      "f_missing": 0.0702307,
+      "fraction_passed": 0.8442,
+      "mean_depth": 20.18,
+      "n_missing": 5807497,
+      "n_sites_called": 78195537,
+      "percent_duplicates": 0.76,
+      "percent_mapped": 98.94,
+      "percent_properly_paired": 96.18,
+      "reads_after_filtering": 637637474,
+      "reads_before_filtering": 755352902,
+      "total_reads": 637637474
+    },
+    "SAMN02922339": {
+      "covered_bases": 3076850709,
+      "depth_at_called_sites": 17.0962,
+      "f_inbreeding": 0.07075,
+      "f_missing": 0.0720296,
+      "fraction_passed": 0.8151,
+      "mean_depth": 19.81,
+      "n_missing": 5956252,
+      "n_sites_called": 78079238,
+      "percent_duplicates": 0.85,
+      "percent_mapped": 98.99,
+      "percent_properly_paired": 96.58,
+      "reads_after_filtering": 628192738,
+      "reads_before_filtering": 770731194,
+      "total_reads": 628192738
+    },
+    "SAMN02922340": {
+      "covered_bases": 3080270512,
+      "depth_at_called_sites": 21.0839,
+      "f_inbreeding": 0.08483,
+      "f_missing": 0.0612405,
+      "fraction_passed": 0.9258,
+      "mean_depth": 23.95,
+      "n_missing": 5064079,
+      "n_sites_called": 78662938,
+      "percent_duplicates": 0.9,
+      "percent_mapped": 98.82,
+      "percent_properly_paired": 96.36,
+      "reads_after_filtering": 758830284,
+      "reads_before_filtering": 819606472,
+      "total_reads": 758830284
+    },
+    "SAMN03121842": {
+      "covered_bases": 3082621353,
+      "depth_at_called_sites": 26.8791,
+      "f_inbreeding": 0.04722,
+      "f_missing": 0.0722385,
+      "fraction_passed": 0.9533,
+      "mean_depth": 32.28,
+      "n_missing": 5973524,
+      "n_sites_called": 77923387,
+      "percent_duplicates": 0.94,
+      "percent_mapped": 99.25,
+      "percent_properly_paired": 98.72,
+      "reads_after_filtering": 1052010004,
+      "reads_before_filtering": 1103491856,
+      "total_reads": 1052010004
+    },
+    "SAMN07508148": {
+      "covered_bases": 3070780566,
+      "depth_at_called_sites": 23.074,
+      "f_inbreeding": 0.06577,
+      "f_missing": 0.0553973,
+      "fraction_passed": 0.957,
+      "mean_depth": 25.81,
+      "n_missing": 4580898,
+      "n_sites_called": 78826985,
+      "percent_duplicates": 5.99,
+      "percent_mapped": 99.58,
+      "percent_properly_paired": 97.98,
+      "reads_after_filtering": 581830190,
+      "reads_before_filtering": 608004154,
+      "total_reads": 581830190
+    },
+    "SAMN07508151": {
+      "covered_bases": 3076729275,
+      "depth_at_called_sites": 19.2124,
+      "f_inbreeding": 0.08064,
+      "f_missing": 0.0504621,
+      "fraction_passed": 0.9559,
+      "mean_depth": 21.36,
+      "n_missing": 4172802,
+      "n_sites_called": 79309619,
+      "percent_duplicates": 5.81,
+      "percent_mapped": 99.58,
+      "percent_properly_paired": 98.11,
+      "reads_after_filtering": 480806162,
+      "reads_before_filtering": 502964656,
+      "total_reads": 480806162
+    },
+    "SAMN07508154": {
+      "covered_bases": 3083010003,
+      "depth_at_called_sites": 17.7561,
+      "f_inbreeding": 0.063,
+      "f_missing": 0.0595901,
+      "fraction_passed": 0.9331,
+      "mean_depth": 19.45,
+      "n_missing": 4927611,
+      "n_sites_called": 78620097,
+      "percent_duplicates": 5.65,
+      "percent_mapped": 99.47,
+      "percent_properly_paired": 97.74,
+      "reads_after_filtering": 437941046,
+      "reads_before_filtering": 469320584,
+      "total_reads": 437941046
+    },
+    "SAMN10499710": {
+      "covered_bases": 3093744530,
+      "depth_at_called_sites": 23.946,
+      "f_inbreeding": 0.06673,
+      "f_missing": 0.0499971,
+      "fraction_passed": 0.9655,
+      "mean_depth": 27.09,
+      "n_missing": 4134347,
+      "n_sites_called": 79322540,
+      "percent_duplicates": 8.52,
+      "percent_mapped": 99.67,
+      "percent_properly_paired": 97.79,
+      "reads_after_filtering": 629850668,
+      "reads_before_filtering": 652326102,
+      "total_reads": 629850668
+    },
+    "SAMN10499711": {
+      "covered_bases": 3081212875,
+      "depth_at_called_sites": 24.4256,
+      "f_inbreeding": 0.03318,
+      "f_missing": 0.0451255,
+      "fraction_passed": 0.956,
+      "mean_depth": 27.76,
+      "n_missing": 3731506,
+      "n_sites_called": 79705944,
+      "percent_duplicates": 8.25,
+      "percent_mapped": 99.63,
+      "percent_properly_paired": 97.77,
+      "reads_after_filtering": 645588800,
+      "reads_before_filtering": 675298408,
+      "total_reads": 645588800
+    },
+    "SAMN10499712": {
+      "covered_bases": 3081459657,
+      "depth_at_called_sites": 24.1471,
+      "f_inbreeding": 0.03469,
+      "f_missing": 0.0473247,
+      "fraction_passed": 0.9525,
+      "mean_depth": 27.59,
+      "n_missing": 3913362,
+      "n_sites_called": 79538911,
+      "percent_duplicates": 8.59,
+      "percent_mapped": 99.63,
+      "percent_properly_paired": 97.78,
+      "reads_after_filtering": 644093860,
+      "reads_before_filtering": 676206436,
+      "total_reads": 644093860
+    },
+    "SAMN10499713": {
+      "covered_bases": 3100348542,
+      "depth_at_called_sites": 25.4201,
+      "f_inbreeding": 0.05943,
+      "f_missing": 0.0418821,
+      "fraction_passed": 0.9511,
+      "mean_depth": 28.76,
+      "n_missing": 3463303,
+      "n_sites_called": 79992560,
+      "percent_duplicates": 9.02,
+      "percent_mapped": 99.63,
+      "percent_properly_paired": 97.99,
+      "reads_after_filtering": 673749466,
+      "reads_before_filtering": 708400486,
+      "total_reads": 673749466
+    },
+    "SAMN10499714": {
+      "covered_bases": 3084619996,
+      "depth_at_called_sites": 26.1452,
+      "f_inbreeding": 0.04087,
+      "f_missing": 0.042545,
+      "fraction_passed": 0.9457,
+      "mean_depth": 29.95,
+      "n_missing": 3518121,
+      "n_sites_called": 79917828,
+      "percent_duplicates": 7.87,
+      "percent_mapped": 99.63,
+      "percent_properly_paired": 97.98,
+      "reads_after_filtering": 692713504,
+      "reads_before_filtering": 732486042,
+      "total_reads": 692713504
+    },
+    "SAMN10499715": {
+      "covered_bases": 3077976238,
+      "depth_at_called_sites": 23.5523,
+      "f_inbreeding": 0.02983,
+      "f_missing": 0.0503819,
+      "fraction_passed": 0.943,
+      "mean_depth": 26.51,
+      "n_missing": 4166169,
+      "n_sites_called": 79310182,
+      "percent_duplicates": 7.6,
+      "percent_mapped": 99.6,
+      "percent_properly_paired": 97.82,
+      "reads_after_filtering": 610859734,
+      "reads_before_filtering": 647801502,
+      "total_reads": 610859734
+    },
+    "SAMN10499716": {
+      "covered_bases": 3080875631,
+      "depth_at_called_sites": 24.209,
+      "f_inbreeding": 0.03294,
+      "f_missing": 0.0466573,
+      "fraction_passed": 0.9505,
+      "mean_depth": 27.63,
+      "n_missing": 3858173,
+      "n_sites_called": 79576849,
+      "percent_duplicates": 7.22,
+      "percent_mapped": 99.64,
+      "percent_properly_paired": 97.97,
+      "reads_after_filtering": 633941196,
+      "reads_before_filtering": 666981096,
+      "total_reads": 633941196
+    },
+    "SAMN10499717": {
+      "covered_bases": 3081548883,
+      "depth_at_called_sites": 23.5217,
+      "f_inbreeding": 0.05247,
+      "f_missing": 0.0456603,
+      "fraction_passed": 0.9447,
+      "mean_depth": 26.59,
+      "n_missing": 3775732,
+      "n_sites_called": 79694622,
+      "percent_duplicates": 8.44,
+      "percent_mapped": 99.62,
+      "percent_properly_paired": 97.98,
+      "reads_after_filtering": 619529674,
+      "reads_before_filtering": 655765722,
+      "total_reads": 619529674
+    },
+    "SAMN10499718": {
+      "covered_bases": 3079594746,
+      "depth_at_called_sites": 23.3313,
+      "f_inbreeding": 0.06302,
+      "f_missing": 0.0486411,
+      "fraction_passed": 0.9561,
+      "mean_depth": 26.23,
+      "n_missing": 4022217,
+      "n_sites_called": 79438601,
+      "percent_duplicates": 8.79,
+      "percent_mapped": 99.65,
+      "percent_properly_paired": 97.87,
+      "reads_after_filtering": 612670482,
+      "reads_before_filtering": 640787606,
+      "total_reads": 612670482
+    },
+    "SAMN10499719": {
+      "covered_bases": 3083434613,
+      "depth_at_called_sites": 24.6894,
+      "f_inbreeding": 0.06766,
+      "f_missing": 0.0442881,
+      "fraction_passed": 0.9506,
+      "mean_depth": 27.93,
+      "n_missing": 3662258,
+      "n_sites_called": 79800301,
+      "percent_duplicates": 9.4,
+      "percent_mapped": 99.62,
+      "percent_properly_paired": 97.99,
+      "reads_after_filtering": 656366606,
+      "reads_before_filtering": 690476104,
+      "total_reads": 656366606
+    },
+    "SAMN10499720": {
+      "covered_bases": 3081181016,
+      "depth_at_called_sites": 25.1225,
+      "f_inbreeding": 0.04949,
+      "f_missing": 0.0481882,
+      "fraction_passed": 0.9412,
+      "mean_depth": 28.59,
+      "n_missing": 3984762,
+      "n_sites_called": 79479922,
+      "percent_duplicates": 8.26,
+      "percent_mapped": 99.62,
+      "percent_properly_paired": 97.97,
+      "reads_after_filtering": 664919566,
+      "reads_before_filtering": 706476530,
+      "total_reads": 664919566
+    },
+    "SAMN10499721": {
+      "covered_bases": 3095158677,
+      "depth_at_called_sites": 25.0571,
+      "f_inbreeding": 0.08925,
+      "f_missing": 0.0474305,
+      "fraction_passed": 0.9481,
+      "mean_depth": 27.95,
+      "n_missing": 3922108,
+      "n_sites_called": 79544715,
+      "percent_duplicates": 8.55,
+      "percent_mapped": 99.6,
+      "percent_properly_paired": 97.78,
+      "reads_after_filtering": 650115776,
+      "reads_before_filtering": 685708684,
+      "total_reads": 650115776
+    },
+    "SAMN19736185": {
+      "covered_bases": 3034026765,
+      "depth_at_called_sites": 26.085,
+      "f_inbreeding": 0.14508,
+      "f_missing": 0.142177,
+      "fraction_passed": 0.976,
+      "mean_depth": 33.19,
+      "n_missing": 11756845,
+      "n_sites_called": 73536468,
+      "percent_duplicates": 12.41,
+      "percent_mapped": 99.67,
+      "percent_properly_paired": 98.82,
+      "reads_after_filtering": 1723295854,
+      "reads_before_filtering": 1765594802,
+      "total_reads": 1723295854
+    }
+  },
+  "schema": 1,
+  "sra": {
+    "SRR14200841": [
+      {
+        "bioproject": "PRJNA718817",
+        "biosample": "SAMN07508154",
+        "run": "SRR14200841"
+      }
+    ],
+    "SRR14200859": [
+      {
+        "bioproject": "PRJNA718817",
+        "biosample": "SAMN07508151",
+        "run": "SRR14200859"
+      }
+    ],
+    "SRR14200860": [
+      {
+        "bioproject": "PRJNA718817",
+        "biosample": "SAMN07508148",
+        "run": "SRR14200860"
+      }
+    ],
+    "SRR14843530": [
+      {
+        "bioproject": "PRJNA738642",
+        "biosample": "SAMN19736185",
+        "run": "SRR14843530"
+      }
+    ],
+    "SRR1562346": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922335",
+        "run": "SRR1562346"
+      }
+    ],
+    "SRR1562347": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922337",
+        "run": "SRR1562347"
+      }
+    ],
+    "SRR1562348": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922337",
+        "run": "SRR1562348"
+      }
+    ],
+    "SRR1562349": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922339",
+        "run": "SRR1562349"
+      }
+    ],
+    "SRR1562350": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922339",
+        "run": "SRR1562350"
+      }
+    ],
+    "SRR1562351": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922338",
+        "run": "SRR1562351"
+      }
+    ],
+    "SRR1562352": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922338",
+        "run": "SRR1562352"
+      }
+    ],
+    "SRR1562353": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922340",
+        "run": "SRR1562353"
+      }
+    ],
+    "SRR1562354": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922340",
+        "run": "SRR1562354"
+      }
+    ],
+    "SRR1562355": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922336",
+        "run": "SRR1562355"
+      }
+    ],
+    "SRR1562356": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922336",
+        "run": "SRR1562356"
+      }
+    ],
+    "SRR1562357": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN02922335",
+        "run": "SRR1562357"
+      }
+    ],
+    "SRR1698392": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN03121842",
+        "run": "SRR1698392"
+      }
+    ],
+    "SRR1698393": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN03121842",
+        "run": "SRR1698393"
+      }
+    ],
+    "SRR1698395": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN03121842",
+        "run": "SRR1698395"
+      }
+    ],
+    "SRR1698397": [
+      {
+        "bioproject": "PRJNA251427",
+        "biosample": "SAMN03121842",
+        "run": "SRR1698397"
+      }
+    ],
+    "SRR8261986": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499716",
+        "run": "SRR8261986"
+      }
+    ],
+    "SRR8261987": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499719",
+        "run": "SRR8261987"
+      }
+    ],
+    "SRR8261988": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499719",
+        "run": "SRR8261988"
+      }
+    ],
+    "SRR8261990": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499718",
+        "run": "SRR8261990"
+      }
+    ],
+    "SRR8261991": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499718",
+        "run": "SRR8261991"
+      }
+    ],
+    "SRR8261992": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499718",
+        "run": "SRR8261992"
+      }
+    ],
+    "SRR8261994": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499715",
+        "run": "SRR8261994"
+      }
+    ],
+    "SRR8261995": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499716",
+        "run": "SRR8261995"
+      }
+    ],
+    "SRR8261996": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499716",
+        "run": "SRR8261996"
+      }
+    ],
+    "SRR8261998": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499716",
+        "run": "SRR8261998"
+      }
+    ],
+    "SRR8261999": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499716",
+        "run": "SRR8261999"
+      }
+    ],
+    "SRR8262000": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499716",
+        "run": "SRR8262000"
+      }
+    ],
+    "SRR8262001": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499721",
+        "run": "SRR8262001"
+      }
+    ],
+    "SRR8262003": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499720",
+        "run": "SRR8262003"
+      }
+    ],
+    "SRR8262004": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499710",
+        "run": "SRR8262004"
+      }
+    ],
+    "SRR8262005": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499710",
+        "run": "SRR8262005"
+      }
+    ],
+    "SRR8262006": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499710",
+        "run": "SRR8262006"
+      }
+    ],
+    "SRR8262007": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499710",
+        "run": "SRR8262007"
+      }
+    ],
+    "SRR8262008": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499710",
+        "run": "SRR8262008"
+      }
+    ],
+    "SRR8262009": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499710",
+        "run": "SRR8262009"
+      }
+    ],
+    "SRR8262010": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499711",
+        "run": "SRR8262010"
+      }
+    ],
+    "SRR8262011": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499711",
+        "run": "SRR8262011"
+      }
+    ],
+    "SRR8262012": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499720",
+        "run": "SRR8262012"
+      }
+    ],
+    "SRR8262013": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499720",
+        "run": "SRR8262013"
+      }
+    ],
+    "SRR8262014": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499717",
+        "run": "SRR8262014"
+      }
+    ],
+    "SRR8262015": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499718",
+        "run": "SRR8262015"
+      }
+    ],
+    "SRR8262016": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499718",
+        "run": "SRR8262016"
+      }
+    ],
+    "SRR8262017": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499719",
+        "run": "SRR8262017"
+      }
+    ],
+    "SRR8262018": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499715",
+        "run": "SRR8262018"
+      }
+    ],
+    "SRR8262019": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499715",
+        "run": "SRR8262019"
+      }
+    ],
+    "SRR8262020": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499721",
+        "run": "SRR8262020"
+      }
+    ],
+    "SRR8262021": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499717",
+        "run": "SRR8262021"
+      }
+    ],
+    "SRR8262022": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499714",
+        "run": "SRR8262022"
+      }
+    ],
+    "SRR8262023": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499714",
+        "run": "SRR8262023"
+      }
+    ],
+    "SRR8262024": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499714",
+        "run": "SRR8262024"
+      }
+    ],
+    "SRR8262025": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499714",
+        "run": "SRR8262025"
+      }
+    ],
+    "SRR8262026": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499715",
+        "run": "SRR8262026"
+      }
+    ],
+    "SRR8262027": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499715",
+        "run": "SRR8262027"
+      }
+    ],
+    "SRR8262028": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499715",
+        "run": "SRR8262028"
+      }
+    ],
+    "SRR8262030": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499711",
+        "run": "SRR8262030"
+      }
+    ],
+    "SRR8262032": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499711",
+        "run": "SRR8262032"
+      }
+    ],
+    "SRR8262033": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499711",
+        "run": "SRR8262033"
+      }
+    ],
+    "SRR8262036": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499712",
+        "run": "SRR8262036"
+      }
+    ],
+    "SRR8262037": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499712",
+        "run": "SRR8262037"
+      }
+    ],
+    "SRR8262038": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499717",
+        "run": "SRR8262038"
+      }
+    ],
+    "SRR8262039": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499717",
+        "run": "SRR8262039"
+      }
+    ],
+    "SRR8262040": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499712",
+        "run": "SRR8262040"
+      }
+    ],
+    "SRR8262041": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499712",
+        "run": "SRR8262041"
+      }
+    ],
+    "SRR8262042": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499717",
+        "run": "SRR8262042"
+      }
+    ],
+    "SRR8262043": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499717",
+        "run": "SRR8262043"
+      }
+    ],
+    "SRR8262045": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499717",
+        "run": "SRR8262045"
+      }
+    ],
+    "SRR8262046": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499720",
+        "run": "SRR8262046"
+      }
+    ],
+    "SRR8262047": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499711",
+        "run": "SRR8262047"
+      }
+    ],
+    "SRR8262049": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499719",
+        "run": "SRR8262049"
+      }
+    ],
+    "SRR8262050": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499721",
+        "run": "SRR8262050"
+      }
+    ],
+    "SRR8262051": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499719",
+        "run": "SRR8262051"
+      }
+    ],
+    "SRR8262052": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499720",
+        "run": "SRR8262052"
+      }
+    ],
+    "SRR8262053": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499721",
+        "run": "SRR8262053"
+      }
+    ],
+    "SRR8262054": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499721",
+        "run": "SRR8262054"
+      }
+    ],
+    "SRR8262055": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499721",
+        "run": "SRR8262055"
+      }
+    ],
+    "SRR8262056": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499720",
+        "run": "SRR8262056"
+      }
+    ],
+    "SRR8262057": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499714",
+        "run": "SRR8262057"
+      }
+    ],
+    "SRR8262058": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499714",
+        "run": "SRR8262058"
+      }
+    ],
+    "SRR8262059": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499713",
+        "run": "SRR8262059"
+      }
+    ],
+    "SRR8262060": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499713",
+        "run": "SRR8262060"
+      }
+    ],
+    "SRR8262062": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499712",
+        "run": "SRR8262062"
+      }
+    ],
+    "SRR8262063": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499713",
+        "run": "SRR8262063"
+      }
+    ],
+    "SRR8262064": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499713",
+        "run": "SRR8262064"
+      }
+    ],
+    "SRR8262065": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499713",
+        "run": "SRR8262065"
+      }
+    ],
+    "SRR8262066": [
+      {
+        "bioproject": "PRJNA507022",
+        "biosample": "SAMN10499713",
+        "run": "SRR8262066"
+      }
+    ]
+  },
+  "subject": "mammals/macaca-nemestrina",
+  "tool_version": "0.6.2",
+  "vcf": {}
+}

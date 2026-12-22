@@ -1,0 +1,99 @@
+{
+  "subject": "fishes/carcharodon-carcharias",
+  "state": "PASS",
+  "validated_at": "2026-12-22T17:28:56Z",
+  "tool_version": "0.6.2",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:3024a1102ba1a3864e1861c1b7e6915876be47c9ffcb2f1c1d21fa87558fe24b",
+    "sample_sheet.csv": "sha256:0e3df0e1267a5cee9de2d6cebf8717df3a846940624eba83581d9e48eb22ea4f",
+    "README.txt": "sha256:ea6e5eb8237ce7a6179f22398e73d213d712d7043b4dd412601876ffc85b292e"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_017639515.1",
+    "objects": {
+      "raw.vcf.gz": "etag:1be947b2ad8083d017f06255327ad304-728",
+      "raw.vcf.gz.tbi": "etag:bce2a4dc1d31e50d9aa6c8418a1e9526",
+      "sample_sheet.csv": "etag:d272618d4ed329b7da6444df1933a035"
+    },
+    "bams": {
+      "count": 20,
+      "digest": "sha256:a092197dc1503ea1b8022461b3d3bd04f68769946d4544ce936551482ed603c0"
+    }
+  },
+  "findings": [],
+  "status": {
+    "subject": "fishes/carcharodon-carcharias",
+    "state": "complete",
+    "accession": "GCA_017639515.1",
+    "declared_accession": "GCA_017639515.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "published_readme",
+      "qc",
+      "raw_vcf",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [],
+    "missing_optional": [
+      "filtered_vcf"
+    ],
+    "counts": {
+      "sheet_samples": 20,
+      "bams": 20,
+      "vcf_samples": 20
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

@@ -1,0 +1,3574 @@
+{
+  "accession": "GCA_030014295.1",
+  "assembly": {
+    "assembly_level": "Chromosome",
+    "assembly_name": "mLoxAfr1.hap2",
+    "common_name": null,
+    "organism_name": "Loxodonta africana",
+    "paired_accession": "GCF_030014295.1",
+    "tax_id": 9785
+  },
+  "cohort": {
+    "max_coverage": null,
+    "mean_coverage": null,
+    "min_coverage": null,
+    "n_sites": null
+  },
+  "declared_accession": "GCA_030014295.1",
+  "harvested_at": "2026-12-22T17:29:24Z",
+  "notes": [
+    "no raw.vcf.gz published, so no recorded provenance"
+  ],
+  "objects": {
+    "README.txt": {
+      "etag": "8cc53113ab0b8f874fa5f6fa466e1a3a",
+      "size": 229
+    },
+    "bams/SAMEA115942035.bam": {
+      "etag": "907161890b5f0006e7dbbc37aafc5f42-7314",
+      "size": 61353337251
+    },
+    "bams/SAMEA115942035.bam.csi": {
+      "etag": "2316e5e421738960fa80f9254282010e",
+      "size": 5496885
+    },
+    "bams/SAMEA115942036.bam": {
+      "etag": "028767d17ef2e4ce9fe8569159b1a116-4246",
+      "size": 35615574168
+    },
+    "bams/SAMEA115942036.bam.csi": {
+      "etag": "8d5c5aa30a1c2c0660219a145838c07a",
+      "size": 5351846
+    },
+    "bams/SAMEA115942037.bam": {
+      "etag": "9b2b51818a26a53331e1d19b7eb94e95-5590",
+      "size": 46885823780
+    },
+    "bams/SAMEA115942037.bam.csi": {
+      "etag": "a67b97f0b607fa3179a291a5c6df6384",
+      "size": 5371331
+    },
+    "bams/SAMEA115942038.bam": {
+      "etag": "0f25791c6bf0212a5e3f4205b9cb1a56-6303",
+      "size": 52872901557
+    },
+    "bams/SAMEA115942038.bam.csi": {
+      "etag": "bd46d79010a27f88822de756ee5e9f63",
+      "size": 5394407
+    },
+    "bams/SAMEA115942039.bam": {
+      "etag": "5bf1c54df4ce39093b8f16c48967e476-5450",
+      "size": 45712295260
+    },
+    "bams/SAMEA115942039.bam.csi": {
+      "etag": "1fd9ac3add1ff5bc6a1fc523c8cd90a6",
+      "size": 5371884
+    },
+    "bams/SAMEA115942041.bam": {
+      "etag": "eab1cdc45f15863e39c858a92ca48a1c-6024",
+      "size": 50532022435
+    },
+    "bams/SAMEA115942041.bam.csi": {
+      "etag": "10a4ff3a485cc1429995d3e54953a34a",
+      "size": 5449126
+    },
+    "bams/SAMEA115942042.bam": {
+      "etag": "62edb596436940c2cf07fbe360b040ee-5390",
+      "size": 45212532740
+    },
+    "bams/SAMEA115942042.bam.csi": {
+      "etag": "a59f030e7ec763684de4d035202d5be3",
+      "size": 5358910
+    },
+    "bams/SAMEA115942043.bam": {
+      "etag": "da3ed09e16c89595c51409f08158259b-5042",
+      "size": 42291973439
+    },
+    "bams/SAMEA115942043.bam.csi": {
+      "etag": "8e971677005a765879e6f580e39d86c2",
+      "size": 5345455
+    },
+    "bams/SAMEA115942044.bam": {
+      "etag": "63cc6860ba1afbe50f791f8b387dbfc4-4853",
+      "size": 40703781686
+    },
+    "bams/SAMEA115942044.bam.csi": {
+      "etag": "398ee1f2c4d2c178a8820a55bb361280",
+      "size": 5342628
+    },
+    "bams/SAMEA115942045.bam": {
+      "etag": "36d6de76a3d9974e794c19dad260731d-4689",
+      "size": 39328908358
+    },
+    "bams/SAMEA115942045.bam.csi": {
+      "etag": "c054607920a9047f869d1fc30bc2f021",
+      "size": 5354754
+    },
+    "bams/SAMEA115942046.bam": {
+      "etag": "91f42488e7f1e0a4ac8b1336db7603a3-5961",
+      "size": 49996520184
+    },
+    "bams/SAMEA115942046.bam.csi": {
+      "etag": "b708afb9d1b27251c868a870d8da745b",
+      "size": 5459546
+    },
+    "bams/SAMEA115942047.bam": {
+      "etag": "2417e097d104537fe9eaf72b487fd46f-5968",
+      "size": 50059320266
+    },
+    "bams/SAMEA115942047.bam.csi": {
+      "etag": "ef8f0c50b9d04e2f799d6a860d32e003",
+      "size": 5442862
+    },
+    "bams/SAMEA115942049.bam": {
+      "etag": "05dfb39fde7d63715b3738d08abc9b04-7249",
+      "size": 60802736045
+    },
+    "bams/SAMEA115942049.bam.csi": {
+      "etag": "44c521c4c0423d35f19c1650ad7d1b11",
+      "size": 5461898
+    },
+    "bams/SAMEA115942050.bam": {
+      "etag": "5e98011f9aaa0a28471fb4ed65c77870-4718",
+      "size": 39577201209
+    },
+    "bams/SAMEA115942050.bam.csi": {
+      "etag": "8c51b673e03cd1f39d374b929c0bdc2e",
+      "size": 5411488
+    },
+    "bams/SAMEA115942051.bam": {
+      "etag": "3130e923be5c127ad4151294c970a3ed-1972",
+      "size": 16541334496
+    },
+    "bams/SAMEA115942051.bam.csi": {
+      "etag": "372da92c6d36fafc0077b1ba60ca7130",
+      "size": 2623818
+    },
+    "bams/SAMEA115942052.bam": {
+      "etag": "2411be313f3eeebedc5f82e226ada886-6541",
+      "size": 54868065257
+    },
+    "bams/SAMEA115942052.bam.csi": {
+      "etag": "c095db527ed886c5be251b6d5bb90793",
+      "size": 5451203
+    },
+    "bams/SAMEA115942053.bam": {
+      "etag": "9ceba23a85dabdc541ff89d8b0ee9c6b-5812",
+      "size": 48748526522
+    },
+    "bams/SAMEA115942053.bam.csi": {
+      "etag": "f9d4c8addb2813d1a0d9641b0ebf030d",
+      "size": 1999690
+    },
+    "bams/SAMEA115942054.bam": {
+      "etag": "f9774527b3d37d67e7f54f7e5d87e9ad-5795",
+      "size": 48609395509
+    },
+    "bams/SAMEA115942054.bam.csi": {
+      "etag": "26d196c2c765d39e2a24421e381c337b",
+      "size": 1282683
+    },
+    "bams/SAMEA115942056.bam": {
+      "etag": "e2b0b1e471516c4627b9f896cb75bd30-6218",
+      "size": 52154437027
+    },
+    "bams/SAMEA115942056.bam.csi": {
+      "etag": "ca756cf1f08d307120c343dda74c2fd1",
+      "size": 5453776
+    },
+    "bams/SAMEA115942060.bam": {
+      "etag": "fcd3ea42f70cc02469f119bbc9c58d38-5024",
+      "size": 42139211169
+    },
+    "bams/SAMEA115942060.bam.csi": {
+      "etag": "07e4854c560df86d813a5430b58c623d",
+      "size": 5380694
+    },
+    "bams/SAMEA115942061.bam": {
+      "etag": "042809bc4b479f168c1ba9ea735550d9-4545",
+      "size": 38119475879
+    },
+    "bams/SAMEA115942061.bam.csi": {
+      "etag": "c30b92a8041815c9e5f6bbced12689b8",
+      "size": 5334395
+    },
+    "bams/SAMEA115942062.bam": {
+      "etag": "093f54986b132a19d9787362e72f171f-6458",
+      "size": 54171597838
+    },
+    "bams/SAMEA115942062.bam.csi": {
+      "etag": "25ed4645971776fcf3c023c7aefe196a",
+      "size": 5474306
+    },
+    "bams/SAMEA115942063.bam": {
+      "etag": "2d251a594e0bacf54169f195b6a535af-5439",
+      "size": 45619506254
+    },
+    "bams/SAMEA115942063.bam.csi": {
+      "etag": "5a4cba4a399ad76ae0beb412f9c6fa0a",
+      "size": 5419138
+    },
+    "bams/SAMEA115942064.bam": {
+      "etag": "8010e1032209c145e94d9501cf365986-4799",
+      "size": 40249783405
+    },
+    "bams/SAMEA115942064.bam.csi": {
+      "etag": "92570ff3d0747e4750145415ea69a073",
+      "size": 5338535
+    },
+    "bams/SAMEA115942065.bam": {
+      "etag": "e1f1f462449c118d3dc9f309229777c2-6125",
+      "size": 51376085105
+    },
+    "bams/SAMEA115942065.bam.csi": {
+      "etag": "edefd9669933258e424932aaabd092de",
+      "size": 5424819
+    },
+    "bams/SAMEA115942066.bam": {
+      "etag": "6f411088ee7fffef167e530cb06b1556-4479",
+      "size": 37568928383
+    },
+    "bams/SAMEA115942066.bam.csi": {
+      "etag": "404395d2959e319d87699cb86973f2ab",
+      "size": 5346782
+    },
+    "bams/SAMEA115942067.bam": {
+      "etag": "3ced9a13eeafc5ced03b536c2dcaf14f-4982",
+      "size": 41790774329
+    },
+    "bams/SAMEA115942067.bam.csi": {
+      "etag": "7755af92cc14ef65fbe09bb97043cd56",
+      "size": 5374104
+    },
+    "bams/SAMEA115942085.bam": {
+      "etag": "f81859038092fc8902ca1e1e3fcee9fb-7504",
+      "size": 62944762013
+    },
+    "bams/SAMEA115942085.bam.csi": {
+      "etag": "85034544db840481af3a4643131efee7",
+      "size": 675322
+    },
+    "bams/SAMEA115942086.bam": {
+      "etag": "1366bb7dd54c8b362878046ff2424118-7773",
+      "size": 65201378202
+    },
+    "bams/SAMEA115942086.bam.csi": {
+      "etag": "1c9daad2976f33f2fe3793da9389483c",
+      "size": 5491689
+    },
+    "bams/SAMEA115942105.bam": {
+      "etag": "0edfdee54a66f1c4be77feb3eec0db9e-5111",
+      "size": 42866480004
+    },
+    "bams/SAMEA115942105.bam.csi": {
+      "etag": "e0f140a1a15a6a6dbc7e5ef357a7458f",
+      "size": 5392974
+    },
+    "bams/SAMEA115942106.bam": {
+      "etag": "2e7e5dbda66695fe0f7ff627d8e62b69-4860",
+      "size": 40766923942
+    },
+    "bams/SAMEA115942106.bam.csi": {
+      "etag": "4d65251e7d7a580b0aa113dc32485034",
+      "size": 5348108
+    },
+    "bams/SAMEA115942107.bam": {
+      "etag": "e4ffbcae9b939ce649f288ac820121cc-5432",
+      "size": 45561063072
+    },
+    "bams/SAMEA115942107.bam.csi": {
+      "etag": "7035c5ceb54524a9220a25f334b33a94",
+      "size": 5389523
+    },
+    "bams/SAMEA115942113.bam": {
+      "etag": "683dc903013e36da2a4e0c98eee5eb04-3734",
+      "size": 31320343368
+    },
+    "bams/SAMEA115942113.bam.csi": {
+      "etag": "1ce8345eaed4fa748e3a159c28f567a5",
+      "size": 5224047
+    },
+    "bams/SAMEA115942114.bam": {
+      "etag": "ed04c6824240bc009abdd71446f81b3f-5882",
+      "size": 49334193712
+    },
+    "bams/SAMEA115942114.bam.csi": {
+      "etag": "5d4bb6338a1ed88bdf67556a9853d3ee",
+      "size": 5386752
+    },
+    "bams/SAMEA115942115.bam": {
+      "etag": "1e095b7885451643c5b051822490c1c5-5332",
+      "size": 44726109004
+    },
+    "bams/SAMEA115942115.bam.csi": {
+      "etag": "9ee4a3850729e31c3d1e45b4928f39cc",
+      "size": 5410840
+    },
+    "bams/SAMEA115942116.bam": {
+      "etag": "0ae94045741deb5019202ab85de843c5-4985",
+      "size": 41809785285
+    },
+    "bams/SAMEA115942116.bam.csi": {
+      "etag": "b81b6de09c059ea1933786f745dd2c30",
+      "size": 5318407
+    },
+    "bams/SAMEA115942117.bam": {
+      "etag": "0ff9933f9e986825b6d5414405cebaea-5341",
+      "size": 44795745808
+    },
+    "bams/SAMEA115942117.bam.csi": {
+      "etag": "83444d20dff1059fc040ff4f8ce91fd2",
+      "size": 5388172
+    },
+    "bams/SAMEA115942119.bam": {
+      "etag": "0c83c16042ec1951f29878d9934d21c7-7156",
+      "size": 60024610836
+    },
+    "bams/SAMEA115942119.bam.csi": {
+      "etag": "249cd7ea130623e85d996d30c7806818",
+      "size": 5521704
+    },
+    "bams/SAMEA115942120.bam": {
+      "etag": "8a5129d155318de9200e5fc04e7cfcfb-4718",
+      "size": 39570789347
+    },
+    "bams/SAMEA115942120.bam.csi": {
+      "etag": "2a99ee401a560def8b343646ee4d6434",
+      "size": 5339368
+    },
+    "bams/SAMEA115942121.bam": {
+      "etag": "0141f8d87ef6b7010db6cf1158d54fc7-7470",
+      "size": 62661210585
+    },
+    "bams/SAMEA115942121.bam.csi": {
+      "etag": "8f41c34554047e802f9944bdd54dcfb7",
+      "size": 5492889
+    },
+    "bams/SAMEA115942122.bam": {
+      "etag": "1076fd8478bc51d42f4e0c8eb7f00172-7767",
+      "size": 65152665751
+    },
+    "bams/SAMEA115942122.bam.csi": {
+      "etag": "762ab77a33ff77afb9ea5adad34b6347",
+      "size": 5502008
+    },
+    "bams/SAMEA115942123.bam": {
+      "etag": "34a5765f64b0bb01a6f84fa1d5f0a84f-6925",
+      "size": 58085845628
+    },
+    "bams/SAMEA115942123.bam.csi": {
+      "etag": "7fa551d239ae33eb9121cb1bbef385c3",
+      "size": 5436720
+    },
+    "bams/SAMEA115942124.bam": {
+      "etag": "0bc570cb959cefa91f1f3c3b99f6fc62-4335",
+      "size": 36362663038
+    },
+    "bams/SAMEA115942124.bam.csi": {
+      "etag": "d805084f797a57fefadadb977a628ce0",
+      "size": 5369897
+    },
+    "bams/SAMEA115942125.bam": {
+      "etag": "2410ef53b6b17fcf3966c23f21fbea68-5241",
+      "size": 43964467622
+    },
+    "bams/SAMEA115942125.bam.csi": {
+      "etag": "27ac27a5e4bdc0de39e1054787fe68da",
+      "size": 5368863
+    },
+    "bams/SAMEA115942126.bam": {
+      "etag": "b6dafcabbdbe1b6103b65a39286626a8-6776",
+      "size": 56838301504
+    },
+    "bams/SAMEA115942126.bam.csi": {
+      "etag": "f07c7640f17d963eac65d897e4930f92",
+      "size": 5468653
+    },
+    "bams/SAMEA115942127.bam": {
+      "etag": "c65fca98b9bba147972b73dc0153b0a6-6856",
+      "size": 57505414282
+    },
+    "bams/SAMEA115942127.bam.csi": {
+      "etag": "b17c2806ef4f827e57e5ca16e2a4f88b",
+      "size": 5465849
+    },
+    "bams/SAMEA115942128.bam": {
+      "etag": "d86dd4ebc29db374431a9810ba651fc4-5978",
+      "size": 50140156792
+    },
+    "bams/SAMEA115942128.bam.csi": {
+      "etag": "3ff632a089cfffd1b8e8d646a7cdead4",
+      "size": 5407956
+    },
+    "bams/SAMEA115942129.bam": {
+      "etag": "25f644d5071e6d063764bba9123cf35f-6468",
+      "size": 54250841868
+    },
+    "bams/SAMEA115942129.bam.csi": {
+      "etag": "cc6c67ec384019e866a987628fa56117",
+      "size": 5430569
+    },
+    "bams/SAMEA115942130.bam": {
+      "etag": "d8bf2bfa06ea3397aac51d62be803157-5855",
+      "size": 49108144715
+    },
+    "bams/SAMEA115942130.bam.csi": {
+      "etag": "18ac04bc4adf04992be2bbafd9965a36",
+      "size": 5408344
+    },
+    "bams/SAMEA115942131.bam": {
+      "etag": "45ff0f5d55e697586fbc610fe3e65aa3-4352",
+      "size": 36500762056
+    },
+    "bams/SAMEA115942131.bam.csi": {
+      "etag": "351c14722b8d8d3e52c10c6871eda83f",
+      "size": 5379491
+    },
+    "bams/SAMEA115942132.bam": {
+      "etag": "6200fbbb1697aef55292eecf4836aad2-3904",
+      "size": 32743088334
+    },
+    "bams/SAMEA115942132.bam.csi": {
+      "etag": "2c18723a06a68203b939dad6629e3995",
+      "size": 5335323
+    },
+    "bams/SAMEA115942133.bam": {
+      "etag": "0fd505079fa4416a9f622710487aa3a3-3223",
+      "size": 27030272734
+    },
+    "bams/SAMEA115942133.bam.csi": {
+      "etag": "a1558e83bb7a25a65cccb4d8e2b51972",
+      "size": 5139276
+    },
+    "bams/SAMEA115942134.bam": {
+      "etag": "26f9384fde81efdbd41604463d527b85-3987",
+      "size": 33444382720
+    },
+    "bams/SAMEA115942134.bam.csi": {
+      "etag": "fc0254759fd2e06c617117cb651e016f",
+      "size": 5332614
+    },
+    "bams/SAMEA115942150.bam": {
+      "etag": "1e537079ff1be114aad3882955a28d6f-2489",
+      "size": 20873130092
+    },
+    "bams/SAMEA115942150.bam.csi": {
+      "etag": "f109581330abef88bac299cdae3be214",
+      "size": 3945619
+    },
+    "bams/SAMEA115942151.bam": {
+      "etag": "57a82c772646cf90af433a1829581bfc-4923",
+      "size": 41289507493
+    },
+    "bams/SAMEA115942151.bam.csi": {
+      "etag": "90dc431b1095f9011e35fc4deb4894dd",
+      "size": 5332239
+    },
+    "bams/SAMEA115942152.bam": {
+      "etag": "c4eba685863d145523d8738fcf72c9ad-4859",
+      "size": 40754991868
+    },
+    "bams/SAMEA115942152.bam.csi": {
+      "etag": "b92f656dff8e9588981ebd2c1e38e4ad",
+      "size": 5345945
+    },
+    "bams/SAMEA115942153.bam": {
+      "etag": "c2ee71bb845304184d59c3eebeca6c8f-6109",
+      "size": 51242432237
+    },
+    "bams/SAMEA115942153.bam.csi": {
+      "etag": "5fa3ec59c7af0b94058b31c7041b30d6",
+      "size": 5472082
+    },
+    "bams/SAMEA115942154.bam": {
+      "etag": "7fb3163e12498d241848ff842e96361a-5018",
+      "size": 42091832906
+    },
+    "bams/SAMEA115942154.bam.csi": {
+      "etag": "a4c1a420d45086e734eb187074d387ca",
+      "size": 5338026
+    },
+    "bams/SAMEA115942155.bam": {
+      "etag": "c265aa5f65959807b5d5553d78fea69c-5545",
+      "size": 46509404221
+    },
+    "bams/SAMEA115942155.bam.csi": {
+      "etag": "73877dbedd9354ed56232610fb67d90b",
+      "size": 5474016
+    },
+    "bams/SAMEA115942157.bam": {
+      "etag": "e45828da70d1012fc13f4bbd48188d11-4916",
+      "size": 41230201904
+    },
+    "bams/SAMEA115942157.bam.csi": {
+      "etag": "172cad60e6e4b71d40998ead29ed5917",
+      "size": 5339359
+    },
+    "bams/SAMEA115942158.bam": {
+      "etag": "c750c3c583ca08694bc1038d5048c0a2-5186",
+      "size": 43497618337
+    },
+    "bams/SAMEA115942158.bam.csi": {
+      "etag": "3f6bbc792dcf294e8a3edbdf0cf0966f",
+      "size": 5358522
+    },
+    "bams/SAMEA115942159.bam": {
+      "etag": "a73627da8b177654c10549b01be3e4fa-5980",
+      "size": 50155590977
+    },
+    "bams/SAMEA115942159.bam.csi": {
+      "etag": "e0bf5a002d3532154033388543e65677",
+      "size": 5373834
+    },
+    "bams/SAMEA115942160.bam": {
+      "etag": "e2064020583597bef45e1a027a55b4a2-5566",
+      "size": 46685786244
+    },
+    "bams/SAMEA115942160.bam.csi": {
+      "etag": "c4eb59dfaf01b084def97443110f2f34",
+      "size": 5394022
+    },
+    "bams/SAMEA115942161.bam": {
+      "etag": "33e2cd13d44879e5b1dd7b425be2e3fb-3528",
+      "size": 29588996114
+    },
+    "bams/SAMEA115942161.bam.csi": {
+      "etag": "6fb0f7d5e172ea15ab8ccf7e2682c4e6",
+      "size": 5237926
+    },
+    "bams/SAMEA115942162.bam": {
+      "etag": "8955cc7cc03467da72475d75b335e19c-3122",
+      "size": 26181593255
+    },
+    "bams/SAMEA115942162.bam.csi": {
+      "etag": "67f79430aadf4beadbfe1fb1980725f1",
+      "size": 5183917
+    },
+    "bams/SAMEA115942163.bam": {
+      "etag": "af56a725614d77aaed2786a477d190dd-3311",
+      "size": 27772537326
+    },
+    "bams/SAMEA115942163.bam.csi": {
+      "etag": "fbec3dd26b05f8342823207316cacdb9",
+      "size": 5194981
+    },
+    "bams/SAMEA115942164.bam": {
+      "etag": "97778a63e082722c12cb0c457e670806-3955",
+      "size": 33172376249
+    },
+    "bams/SAMEA115942164.bam.csi": {
+      "etag": "db7a0839ac3768fc72be3e7c244c8617",
+      "size": 5332693
+    },
+    "bams/SAMEA115942165.bam": {
+      "etag": "a59a2d9097af8dc57827db95dad73d0b-6113",
+      "size": 51278636244
+    },
+    "bams/SAMEA115942165.bam.csi": {
+      "etag": "45a4d8cc458373e397cf6264794be520",
+      "size": 5525440
+    },
+    "bams/SAMEA115942166.bam": {
+      "etag": "2502f27291635e2711528b910c625be8-6739",
+      "size": 56527515199
+    },
+    "bams/SAMEA115942166.bam.csi": {
+      "etag": "661cd1f67850c54de0f2a2901881d31f",
+      "size": 5540267
+    },
+    "bams/SAMEA115942167.bam": {
+      "etag": "0d8f0a5db2ba3397d3b3efb394c61e15-1647",
+      "size": 13810592839
+    },
+    "bams/SAMEA115942167.bam.csi": {
+      "etag": "64fa3b468fea79144fc59a8a46b2e30a",
+      "size": 1925938
+    },
+    "bams/SAMEA115942168.bam": {
+      "etag": "5eb36f0b08dc5fe7b711aad632408e25-7842",
+      "size": 65775332742
+    },
+    "bams/SAMEA115942168.bam.csi": {
+      "etag": "9c3ccf0609643786324d80df6a07b343",
+      "size": 5475334
+    },
+    "bams/SAMEA115942169.bam": {
+      "etag": "dc10b88e673768e88feab2a4526b012d-6462",
+      "size": 54200444913
+    },
+    "bams/SAMEA115942169.bam.csi": {
+      "etag": "fc72df5354b0a625453da8f95d338611",
+      "size": 5457964
+    },
+    "bams/SAMEA115942172.bam": {
+      "etag": "8d3da492ad4b1771715f6a8cece03c5a-5690",
+      "size": 47729163779
+    },
+    "bams/SAMEA115942172.bam.csi": {
+      "etag": "09bc2af016a7c35094870f21e8851ee8",
+      "size": 5354637
+    },
+    "bams/SAMEA115942173.bam": {
+      "etag": "be664c01e833a5adadf5edeebbb602d2-4268",
+      "size": 35800843070
+    },
+    "bams/SAMEA115942173.bam.csi": {
+      "etag": "7befc0eda126e700ccc1106d5d0b3d83",
+      "size": 5301575
+    },
+    "bams/SAMEA115942174.bam": {
+      "etag": "49bd7766e03e2aa06836472611094f99-5661",
+      "size": 47480135209
+    },
+    "bams/SAMEA115942174.bam.csi": {
+      "etag": "df59577c5600c362eea3ab26146100a6",
+      "size": 5561661
+    },
+    "bams/SAMEA115942175.bam": {
+      "etag": "fa3addd6c90cf838f731abff55c0e156-6054",
+      "size": 50781599845
+    },
+    "bams/SAMEA115942175.bam.csi": {
+      "etag": "0519124f9c02e720a56444d97d0744c9",
+      "size": 5458660
+    },
+    "bams/SAMEA115942177.bam": {
+      "etag": "b64b84cd90d2f49d944a06cd7221e28e-5597",
+      "size": 46947191553
+    },
+    "bams/SAMEA115942177.bam.csi": {
+      "etag": "70fa6244bcfd4f2748003b750a358ccb",
+      "size": 5472504
+    },
+    "bams/SAMEA115942178.bam": {
+      "etag": "15831852e818d5a4a625dce0fdc014d5-4765",
+      "size": 39964722884
+    },
+    "bams/SAMEA115942178.bam.csi": {
+      "etag": "f4e3330fa92ebc1fd3a080e49bbd3038",
+      "size": 5442715
+    },
+    "bams/SAMEA115942180.bam": {
+      "etag": "fb0523c83447885b881d9d5ddae49957-1917",
+      "size": 16080278805
+    },
+    "bams/SAMEA115942180.bam.csi": {
+      "etag": "a0c595a9c619ca0b60bc608cd0e43745",
+      "size": 4868774
+    },
+    "bams/SAMEA115942181.bam": {
+      "etag": "5e4b793533d52010d333d788dbfa5648-2073",
+      "size": 17383018063
+    },
+    "bams/SAMEA115942181.bam.csi": {
+      "etag": "bb7bc3a2ace0f03173764f12d40ed6a9",
+      "size": 4822209
+    },
+    "bams/SAMEA115942182.bam": {
+      "etag": "7de70dc8bff27368d2e94e82c8b6463c-2285",
+      "size": 19164620660
+    },
+    "bams/SAMEA115942182.bam.csi": {
+      "etag": "ac01b59f1451f6c6642c2da6d2adf671",
+      "size": 4895256
+    },
+    "bams/SAMEA115942185.bam": {
+      "etag": "00a7ccf77bd99fcc041edeebe3d73b1d-4992",
+      "size": 41872905567
+    },
+    "bams/SAMEA115942185.bam.csi": {
+      "etag": "76d2b3b1201edeb7c883e2aa8ef14b0d",
+      "size": 5355506
+    },
+    "bams/SAMEA115942186.bam": {
+      "etag": "096ac20113ad8d8e698eaca6a24218bd-6326",
+      "size": 53063818086
+    },
+    "bams/SAMEA115942186.bam.csi": {
+      "etag": "68040a035527a8e36046de72122b7b6e",
+      "size": 5412074
+    },
+    "bams/SAMEA115942187.bam": {
+      "etag": "28a1d5355c19e68f58d0fbe17a8c98c3-5210",
+      "size": 43698347822
+    },
+    "bams/SAMEA115942187.bam.csi": {
+      "etag": "d97ffba2e68de5ae6438b09cb5c5a72e",
+      "size": 5369371
+    },
+    "bams/SAMEA115942190.bam": {
+      "etag": "6057b3a8efb5196162031d707f1fa165-5341",
+      "size": 44796873152
+    },
+    "bams/SAMEA115942190.bam.csi": {
+      "etag": "0fd271fe76f9fcc54ebb76c4cbda5a50",
+      "size": 5566043
+    },
+    "bams/SAMEA115942191.bam": {
+      "etag": "721f4dbd902355eadb43fd26f1228dbf-2935",
+      "size": 24612393921
+    },
+    "bams/SAMEA115942191.bam.csi": {
+      "etag": "fba5aaf82a74411196815a441a8b66ea",
+      "size": 5185689
+    },
+    "bams/SAMEA115942192.bam": {
+      "etag": "12726d0fa1892699904da862ce1e2b2e-1730",
+      "size": 14510732295
+    },
+    "bams/SAMEA115942192.bam.csi": {
+      "etag": "168f9530f72c3d90c996e0dcd1d057cd",
+      "size": 730371
+    },
+    "bams/SAMEA115942193.bam": {
+      "etag": "4dd9e53a2742e569503b0be769644be5-4140",
+      "size": 34727331037
+    },
+    "bams/SAMEA115942193.bam.csi": {
+      "etag": "e44928f32a0fbe5ecb0c6865e2336fdd",
+      "size": 5332624
+    },
+    "bams/SAMEA115942194.bam": {
+      "etag": "2976f669bf4a395675fda4593a40181c-3347",
+      "size": 28069295580
+    },
+    "bams/SAMEA115942194.bam.csi": {
+      "etag": "35be66c2b1f9363ae5e8d8ba45c9782a",
+      "size": 5244220
+    },
+    "bams/SAMEA115942195.bam": {
+      "etag": "94fdbcfb6156106586884c3d6dc5909b-3527",
+      "size": 29584729615
+    },
+    "bams/SAMEA115942195.bam.csi": {
+      "etag": "6834b9e8169ad5b4d63ddcf9e44b7410",
+      "size": 5269061
+    },
+    "bams/SAMEA115942196.bam": {
+      "etag": "6e52d8544dd36d3b9c1f7e21e87cdc57-3869",
+      "size": 32450713518
+    },
+    "bams/SAMEA115942196.bam.csi": {
+      "etag": "f0f338e41cab14964cec4f233b1ca998",
+      "size": 5285390
+    },
+    "bams/SAMEA115942197.bam": {
+      "etag": "455fd2024cc675341ba4bc2b0b6ea484-3035",
+      "size": 25452627742
+    },
+    "bams/SAMEA115942197.bam.csi": {
+      "etag": "5ca26c5813e9277e38f46df728b6d9f6",
+      "size": 5216501
+    },
+    "bams/SAMEA115942198.bam": {
+      "etag": "631524a91f5e0d1ab2b881d1a4385050-3840",
+      "size": 32204974400
+    },
+    "bams/SAMEA115942198.bam.csi": {
+      "etag": "f6d845d85c6e4e1ef6e1775088a53699",
+      "size": 5296488
+    },
+    "bams/SAMEA115942199.bam": {
+      "etag": "1297e6ba7c678c32d01956c442095ac8-3830",
+      "size": 32128264972
+    },
+    "bams/SAMEA115942199.bam.csi": {
+      "etag": "ec87d22fe6f95513d90d4eb0729f10a7",
+      "size": 5283593
+    },
+    "bams/SAMEA115942200.bam": {
+      "etag": "bbcc0fe78ddd93e5f45b8580b3ef5eb7-4381",
+      "size": 36745500306
+    },
+    "bams/SAMEA115942200.bam.csi": {
+      "etag": "64f44e0012716cd3814b3e4d752c68b4",
+      "size": 5331314
+    },
+    "bams/SAMEA115942201.bam": {
+      "etag": "f240cd372db3ae0fff2141705c7e1370-3024",
+      "size": 25362376592
+    },
+    "bams/SAMEA115942201.bam.csi": {
+      "etag": "f67b303f6b735b1041859f2ff0418324",
+      "size": 5200384
+    },
+    "bams/SAMEA115942202.bam": {
+      "etag": "a239f40ca32997d3c28042152b47fa4a-2008",
+      "size": 16836949244
+    },
+    "bams/SAMEA115942202.bam.csi": {
+      "etag": "ffc5edf43e1e1bb404e35602195b32d5",
+      "size": 1319335
+    },
+    "bams/SAMEA115942203.bam": {
+      "etag": "5c536e8aa7ae03477bd1c69a4039dfda-3168",
+      "size": 26575001748
+    },
+    "bams/SAMEA115942203.bam.csi": {
+      "etag": "6e4c247747e277682b12e2f7a3a9d50e",
+      "size": 5171318
+    },
+    "bams/SAMEA115942204.bam": {
+      "etag": "fe253f83ee586f4dc9d39a1c707c0e66-4077",
+      "size": 34193472656
+    },
+    "bams/SAMEA115942204.bam.csi": {
+      "etag": "3e2da89083420199b5bf1d85b7183eee",
+      "size": 5361020
+    },
+    "bams/SAMEA115942205.bam": {
+      "etag": "e09cbd51308da2346a6a84ddb0ace675-2858",
+      "size": 23973800985
+    },
+    "bams/SAMEA115942205.bam.csi": {
+      "etag": "cdc9180050061a7f966cd2272beabd73",
+      "size": 5164979
+    },
+    "bams/SAMEA115942206.bam": {
+      "etag": "e39b341191a62a86f1fc2d95c015cc45-4014",
+      "size": 33664896647
+    },
+    "bams/SAMEA115942206.bam.csi": {
+      "etag": "8781947f4cc02abb9d2b9c63b0fd58f1",
+      "size": 5339819
+    },
+    "bams/SAMEA115942207.bam": {
+      "etag": "4d844e6129d103e63742a390e2f3e045-3849",
+      "size": 32279669389
+    },
+    "bams/SAMEA115942207.bam.csi": {
+      "etag": "1e529af5a32bf5be2c787edf951aced0",
+      "size": 5305555
+    },
+    "bams/SAMEA115942208.bam": {
+      "etag": "110505c06cc1814389bf2df670ec518d-3232",
+      "size": 27111895157
+    },
+    "bams/SAMEA115942208.bam.csi": {
+      "etag": "64effe54cf57920f7e1647c44f8a1a6a",
+      "size": 5244166
+    },
+    "bams/SAMEA115942209.bam": {
+      "etag": "3f0a04b448b420bd2eb7d3bb7428d899-3154",
+      "size": 26455409135
+    },
+    "bams/SAMEA115942209.bam.csi": {
+      "etag": "80cb642b768ff28ed10644e697aedbb0",
+      "size": 5224619
+    },
+    "bams/SAMEA115942210.bam": {
+      "etag": "13bed2a5c8a449d11ce8723ac1b4c852-4770",
+      "size": 40010567454
+    },
+    "bams/SAMEA115942210.bam.csi": {
+      "etag": "3bc5c9cca9bbe5d2c0851bb492228f2b",
+      "size": 5339850
+    },
+    "bams/SAMEA115942211.bam": {
+      "etag": "bf71adbd1cde988ddda0e1a0097f58fd-2770",
+      "size": 23232995155
+    },
+    "bams/SAMEA115942211.bam.csi": {
+      "etag": "37043bcef160b9b5c31dff7ab21b7b15",
+      "size": 4976289
+    },
+    "bams/SAMEA115942212.bam": {
+      "etag": "c2cff25b36b8ba87e318624ef3ee82ef-6252",
+      "size": 52437890929
+    },
+    "bams/SAMEA115942212.bam.csi": {
+      "etag": "3c1f81d7b9554eebec364a7ec236b693",
+      "size": 5427999
+    },
+    "bams/SAMEA115942213.bam": {
+      "etag": "721076463ea823b1f341772fc9105be2-5639",
+      "size": 47298474344
+    },
+    "bams/SAMEA115942213.bam.csi": {
+      "etag": "f636ce4d2ffad72fee107a7508f2144f",
+      "size": 5418597
+    },
+    "bams/SAMEA115942214.bam": {
+      "etag": "bb4c87f38c9392c672f7d0455265abeb-5075",
+      "size": 42571671765
+    },
+    "bams/SAMEA115942214.bam.csi": {
+      "etag": "5e6108e78db93de017430d608f4bf735",
+      "size": 5381669
+    },
+    "bams/SAMEA115942215.bam": {
+      "etag": "1faf3f47e75c885eb0226a9f32eba9d8-5009",
+      "size": 42018530043
+    },
+    "bams/SAMEA115942215.bam.csi": {
+      "etag": "1b5305fe1162c9450138d5687f3152c3",
+      "size": 5337862
+    },
+    "bams/SAMEA115942216.bam": {
+      "etag": "f37e28bd67ca2d2e426fec644af3bfd4-3635",
+      "size": 30492113727
+    },
+    "bams/SAMEA115942216.bam.csi": {
+      "etag": "e764e73b56ff26b4937a4ecfa21261e6",
+      "size": 5266301
+    },
+    "bams/SAMEA115942217.bam": {
+      "etag": "0443ba9878aeecc783d989acdcd4c3f2-5793",
+      "size": 48588099731
+    },
+    "bams/SAMEA115942217.bam.csi": {
+      "etag": "98f4bdea716385168a84f2aee81475d0",
+      "size": 5429648
+    },
+    "bams/SAMEA115942218.bam": {
+      "etag": "3c25ddd58f616374d2140e29a70dbb84-5730",
+      "size": 48059147959
+    },
+    "bams/SAMEA115942218.bam.csi": {
+      "etag": "d6375ab65a3a33a44df02a9ad258ca68",
+      "size": 5409266
+    },
+    "bams/SAMEA115942219.bam": {
+      "etag": "c8f49a617b025ea53110ca9cd133e9c7-4649",
+      "size": 38992512925
+    },
+    "bams/SAMEA115942219.bam.csi": {
+      "etag": "77c2bcaa2c2735b57979cfc151faa41c",
+      "size": 5315585
+    },
+    "bams/SAMEA115942220.bam": {
+      "etag": "dce6b5e0bc64ce5bd1198136313e0a1c-5028",
+      "size": 42175995505
+    },
+    "bams/SAMEA115942220.bam.csi": {
+      "etag": "93ed8c9675a125fb8039d73c6c2054a1",
+      "size": 5337210
+    },
+    "bams/SAMEA115942221.bam": {
+      "etag": "1d979cdd22aab3a1c67333870c2fa50f-7169",
+      "size": 60137126568
+    },
+    "bams/SAMEA115942221.bam.csi": {
+      "etag": "747310fa737f1adf13d25be1afc6af83",
+      "size": 5458126
+    },
+    "bams/SAMEA115942222.bam": {
+      "etag": "738e04e86d5a921adf559700682d1c92-4976",
+      "size": 41740111479
+    },
+    "bams/SAMEA115942222.bam.csi": {
+      "etag": "9bff8351847b22a9f05577ca90280427",
+      "size": 5334240
+    },
+    "bams/SAMEA115942223.bam": {
+      "etag": "c89e5a29bb49b7f9c801ea2030dc03d8-4911",
+      "size": 41190212924
+    },
+    "bams/SAMEA115942223.bam.csi": {
+      "etag": "a8af3bf88eabc85eb4cb28ff9678258d",
+      "size": 5331175
+    },
+    "bams/SAMEA115942224.bam": {
+      "etag": "4843ebbf79e39f81ae7a296cb5cb6689-4577",
+      "size": 38387788921
+    },
+    "bams/SAMEA115942224.bam.csi": {
+      "etag": "6cfb65a4d79ef5db6fde8c4499e6e6d2",
+      "size": 5332212
+    },
+    "bams/SAMEA115942225.bam": {
+      "etag": "3c3f3c3c93e75d2df4b63fe03bb245d8-4743",
+      "size": 39785519148
+    },
+    "bams/SAMEA115942225.bam.csi": {
+      "etag": "9f4c67c5d4ec3dd4f8fe5347d66bc055",
+      "size": 5316550
+    },
+    "bams/SAMEA115942226.bam": {
+      "etag": "619fe761847cfbf5ff781516ef143c25-5580",
+      "size": 46805790359
+    },
+    "bams/SAMEA115942226.bam.csi": {
+      "etag": "e46ef555d188036cd9c2c91e86f5d9a3",
+      "size": 5405586
+    },
+    "bams/SAMEA115942227.bam": {
+      "etag": "b49c8fb814d9e99f00ced7b8f26425aa-4761",
+      "size": 39936256755
+    },
+    "bams/SAMEA115942227.bam.csi": {
+      "etag": "3d299ffc262fb509fd74e848f80a6af5",
+      "size": 5321225
+    },
+    "bams/SAMEA115942228.bam": {
+      "etag": "60ce421664632d82cc2ef96bf490f85d-4991",
+      "size": 41859207304
+    },
+    "bams/SAMEA115942228.bam.csi": {
+      "etag": "a83ff6c7842568f38cc709e48e7440c7",
+      "size": 5337004
+    },
+    "bams/SAMEA115942229.bam": {
+      "etag": "f583b5a7747562675e62bde1c3d9eab7-5067",
+      "size": 42501967827
+    },
+    "bams/SAMEA115942229.bam.csi": {
+      "etag": "45441aef36a2af47837baa317db5cd96",
+      "size": 5324743
+    },
+    "bams/SAMEA115942230.bam": {
+      "etag": "d0f63466f705d63d5a697262a906cecb-5728",
+      "size": 48045782421
+    },
+    "bams/SAMEA115942230.bam.csi": {
+      "etag": "ab03c71b7691c594e1bd47e0d9179556",
+      "size": 5402571
+    },
+    "bams/SAMEA115942231.bam": {
+      "etag": "1fc52c2fc161171c2c8e015e25afba01-6295",
+      "size": 52803489071
+    },
+    "bams/SAMEA115942231.bam.csi": {
+      "etag": "f345e11ff799e64d69474f0d5dcf591e",
+      "size": 5443803
+    },
+    "bams/SAMEA115942232.bam": {
+      "etag": "ad4ea37cd879e6156dcc9a9d6b3828ee-5046",
+      "size": 42327946559
+    },
+    "bams/SAMEA115942232.bam.csi": {
+      "etag": "d612813dbd6539858a1018c22dd1470b",
+      "size": 5347157
+    },
+    "bams/SAMEA115942233.bam": {
+      "etag": "6c898b8ad532bf9e2cdeb3f7a8a9cc17-6008",
+      "size": 50390433192
+    },
+    "bams/SAMEA115942233.bam.csi": {
+      "etag": "c88db7ff5951926ac913132308be5a69",
+      "size": 5404764
+    },
+    "bams/SAMEA115942235.bam": {
+      "etag": "d02f200264ae59ebe6fd5fcd265338da-6030",
+      "size": 50579853511
+    },
+    "bams/SAMEA115942235.bam.csi": {
+      "etag": "bc5f9e469f7931a76256a3a777f26450",
+      "size": 5421301
+    },
+    "bams/SAMEA115942236.bam": {
+      "etag": "17f356b5c82287f41bdf9d9d6e54c856-4959",
+      "size": 41592445424
+    },
+    "bams/SAMEA115942236.bam.csi": {
+      "etag": "392269d5b39a074bd5249040ea31ca6d",
+      "size": 5367959
+    },
+    "bams/SAMEA115942238.bam": {
+      "etag": "b19535eaf756a2379b101a9a9f25ecfa-4792",
+      "size": 40191625132
+    },
+    "bams/SAMEA115942238.bam.csi": {
+      "etag": "633ce32e40fbf1d322281a615d1b3c11",
+      "size": 5332163
+    },
+    "bams/SAMEA115942239.bam": {
+      "etag": "52cfc2924555a1c558eb75fa7def994a-5406",
+      "size": 45341726278
+    },
+    "bams/SAMEA115942239.bam.csi": {
+      "etag": "ea10375211955ee8e3b466542dc15765",
+      "size": 5343055
+    },
+    "bams/SAMEA115942240.bam": {
+      "etag": "590a3b44a88c006c27d79096134e2b3a-4737",
+      "size": 39732316215
+    },
+    "bams/SAMEA115942240.bam.csi": {
+      "etag": "24a95c6c986a185155a5fe4885b3b622",
+      "size": 5474737
+    },
+    "bams/SAMEA115942241.bam": {
+      "etag": "3fda6249faa3742280da19ddc206d124-4455",
+      "size": 37370426577
+    },
+    "bams/SAMEA115942241.bam.csi": {
+      "etag": "e33d7845ab6be87cc8072d183ee4df9a",
+      "size": 5352255
+    },
+    "bams/SAMEA115942242.bam": {
+      "etag": "9518e7f5fd716741997b7edc369b0a79-5367",
+      "size": 45014818850
+    },
+    "bams/SAMEA115942242.bam.csi": {
+      "etag": "5624bc6ee8240f15665d10009eaed2e0",
+      "size": 5356382
+    },
+    "bams/SAMEA115942243.bam": {
+      "etag": "7f14242ffe09dbd9daac37585f5dcf45-5637",
+      "size": 47282716715
+    },
+    "bams/SAMEA115942243.bam.csi": {
+      "etag": "910b6ddc7b6825b73ddb7b7fdfd50080",
+      "size": 5396430
+    },
+    "bams/SAMEA115942244.bam": {
+      "etag": "6caf7135c06a456c2d9e4abfcb3113f5-6441",
+      "size": 54030533029
+    },
+    "bams/SAMEA115942244.bam.csi": {
+      "etag": "8d9828673705b332e7b07172e2aaf97d",
+      "size": 5447959
+    },
+    "bams/SAMEA115942245.bam": {
+      "etag": "13831195b91b3d8ccaa579b4b78d3df0-4692",
+      "size": 39357171268
+    },
+    "bams/SAMEA115942245.bam.csi": {
+      "etag": "e8093a0a548500651c3fee156a386440",
+      "size": 5345588
+    },
+    "bams/SAMEA115942246.bam": {
+      "etag": "781263431693eee7065b836bf3cda3d8-5961",
+      "size": 49997892355
+    },
+    "bams/SAMEA115942246.bam.csi": {
+      "etag": "58790e69baba9a26737553e2d5a57fb3",
+      "size": 5429681
+    },
+    "bams/SAMEA115942247.bam": {
+      "etag": "41c169036a55aa663419ac54fe7aa730-5134",
+      "size": 43060372537
+    },
+    "bams/SAMEA115942247.bam.csi": {
+      "etag": "9786fcd808f6675f7ef5119d60601272",
+      "size": 5351940
+    },
+    "bams/SAMEA115942249.bam": {
+      "etag": "49cc2a2c590ce3b6057cc384273993fd-4508",
+      "size": 37809973231
+    },
+    "bams/SAMEA115942249.bam.csi": {
+      "etag": "c4965e6dd1293729b891428316e7b1b2",
+      "size": 5337397
+    },
+    "bams/SAMEA115942251.bam": {
+      "etag": "42edb5e460b116815be7a18db13d43e5-4738",
+      "size": 39743254516
+    },
+    "bams/SAMEA115942251.bam.csi": {
+      "etag": "6a224f15c15e43b9812f2b8f2f87e076",
+      "size": 5335186
+    },
+    "bams/SAMEA115942252.bam": {
+      "etag": "ff770c10e72163731a3b42e0c7aac289-4587",
+      "size": 38476714395
+    },
+    "bams/SAMEA115942252.bam.csi": {
+      "etag": "0cd33b085724ec6713096cd00a5169f1",
+      "size": 5345006
+    },
+    "bams/SAMEA115942253.bam": {
+      "etag": "5dc8a2d4d605e0f7a4f5cce91f4c322a-4790",
+      "size": 40180777194
+    },
+    "bams/SAMEA115942253.bam.csi": {
+      "etag": "8ff82c567ba87b92bf4b740b70a72488",
+      "size": 5356406
+    },
+    "bams/SAMEA115942254.bam": {
+      "etag": "79c02c16d31ed29e34b6bc741b00141c-5505",
+      "size": 46170961462
+    },
+    "bams/SAMEA115942254.bam.csi": {
+      "etag": "f33a07f91e286732ffe740f28fd90177",
+      "size": 5449214
+    },
+    "bams/SAMEA115942255.bam": {
+      "etag": "b62c12e5b01e86898fdf72e78b1f2e09-5038",
+      "size": 42259144069
+    },
+    "bams/SAMEA115942255.bam.csi": {
+      "etag": "7bb3189c6bfa1dc186cce6f828e9a9c7",
+      "size": 5348168
+    },
+    "bams/SAMEA115942256.bam": {
+      "etag": "b45b631cb7599ca76dae261a21ae3cd9-6755",
+      "size": 56663722831
+    },
+    "bams/SAMEA115942256.bam.csi": {
+      "etag": "f6a842c8b2d98998a0461937fddb2120",
+      "size": 5547253
+    },
+    "bams/SAMEA115942257.bam": {
+      "etag": "86208443e454982f2330f52b80b27537-5571",
+      "size": 46726567787
+    },
+    "bams/SAMEA115942257.bam.csi": {
+      "etag": "033f68cec0dbfafed0bf3f0918fcb2eb",
+      "size": 5400871
+    },
+    "bams/SAMEA115942258.bam": {
+      "etag": "2a02634ca821e3fe839702289a3f7e15-6547",
+      "size": 54913132645
+    },
+    "bams/SAMEA115942258.bam.csi": {
+      "etag": "c766fefc4260cd059838a2d09464a7dd",
+      "size": 5502404
+    },
+    "bams/SAMEA115942259.bam": {
+      "etag": "799989feda72e2208157e6d6772cec3a-5324",
+      "size": 44660930494
+    },
+    "bams/SAMEA115942259.bam.csi": {
+      "etag": "6f5cf7b7baa8a97cff940245f82a62ef",
+      "size": 5402090
+    },
+    "bams/SAMEA115942260.bam": {
+      "etag": "f5d284dffc6b877773c71ed32510dcec-5442",
+      "size": 45643458467
+    },
+    "bams/SAMEA115942260.bam.csi": {
+      "etag": "6f329c5fc8a267c59834866ae33e9e32",
+      "size": 5392558
+    },
+    "bams/SAMN03447156.bam": {
+      "etag": "f19404d11d02aaf6bf8d38ff55011a6f-8017",
+      "size": 67246946635
+    },
+    "bams/SAMN03447156.bam.csi": {
+      "etag": "59669b4f741e79cbc5274392670d78bd",
+      "size": 5267586
+    },
+    "bams/SAMN03447172.bam": {
+      "etag": "1980d525876a78657894ed12398a5067-8496",
+      "size": 71268374220
+    },
+    "bams/SAMN03447172.bam.csi": {
+      "etag": "657e33b375bf892dce3090a9761b0f16",
+      "size": 5353939
+    },
+    "bams/SAMN03447174.bam": {
+      "etag": "5b98a786aa6003fb3040d0461c7b476a-9411",
+      "size": 78939206550
+    },
+    "bams/SAMN03447174.bam.csi": {
+      "etag": "bb482e018a31098ac736eb16647e3f2d",
+      "size": 5337271
+    },
+    "bams/SAMN15049832.bam": {
+      "etag": "9dc35004a326bfb8cd8fb1477c1942b6-5197",
+      "size": 87191017174
+    },
+    "bams/SAMN15049832.bam.csi": {
+      "etag": "8979e916fc0f0f7d63bed727e7f37d5a",
+      "size": 5389970
+    },
+    "bams/SAMN16401426.bam": {
+      "etag": "801d2080309886e665c7ded2cd383a19-8023",
+      "size": 67294442383
+    },
+    "bams/SAMN16401426.bam.csi": {
+      "etag": "6f4c81bde8ccc899b12029cc2bf6aa95",
+      "size": 5356556
+    },
+    "bams/SAMN21438824.bam": {
+      "etag": "71704c6140e1c2c6966899383c0fdb3e-4398",
+      "size": 36886231266
+    },
+    "bams/SAMN21438824.bam.csi": {
+      "etag": "458577b3df3bb3a3c8d2ce6f6d63ad53",
+      "size": 5337281
+    },
+    "bams/SAMN21438825.bam": {
+      "etag": "e9449908e6b303d4aa4ebd1faa51d0b3-4103",
+      "size": 34413944595
+    },
+    "bams/SAMN21438825.bam.csi": {
+      "etag": "d156af1f0ae650b762c502e1472ff35a",
+      "size": 5326664
+    },
+    "bams/SAMN21438826.bam": {
+      "etag": "f859f26c5d65b2dfb6d1375ef777a2f1-4949",
+      "size": 41508926762
+    },
+    "bams/SAMN21438826.bam.csi": {
+      "etag": "832c1ea6a3b980dc00042ceb25a9caad",
+      "size": 5369996
+    },
+    "bams/SAMN21438827.bam": {
+      "etag": "c1e9341764bacd2abca3f3151f662839-2398",
+      "size": 20113715675
+    },
+    "bams/SAMN21438827.bam.csi": {
+      "etag": "eedfd7347862136381387563a17b1347",
+      "size": 5132144
+    },
+    "bams/SAMN21438828.bam.csi": {
+      "etag": "851f61d8292288ff7b9b17aadc99ff33",
+      "size": 5335600
+    },
+    "bams/SAMN21438829.bam.csi": {
+      "etag": "f6d0a3e4ca36f8c34de6b16475ce35b8",
+      "size": 5337739
+    },
+    "bams/SAMN21438830.bam.csi": {
+      "etag": "810943ae9f83845b38a2ed3a56e4a2ff",
+      "size": 5353247
+    },
+    "bams/SAMN21438831.bam.csi": {
+      "etag": "34cf046665476f3efae9c04589bf5c19",
+      "size": 5369849
+    }
+  },
+  "opaque_subdirs": {},
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_030014295.1",
+  "published": true,
+  "samples": {},
+  "schema": 1,
+  "sra": {
+    "ERR14017478": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942035",
+        "run": "ERR14017478"
+      }
+    ],
+    "ERR14017481": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942035",
+        "run": "ERR14017481"
+      }
+    ],
+    "ERR14017483": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942036",
+        "run": "ERR14017483"
+      }
+    ],
+    "ERR14017484": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942036",
+        "run": "ERR14017484"
+      }
+    ],
+    "ERR14017487": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942036",
+        "run": "ERR14017487"
+      }
+    ],
+    "ERR14017489": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942037",
+        "run": "ERR14017489"
+      }
+    ],
+    "ERR14017492": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942037",
+        "run": "ERR14017492"
+      }
+    ],
+    "ERR14017494": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942038",
+        "run": "ERR14017494"
+      }
+    ],
+    "ERR14017495": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942038",
+        "run": "ERR14017495"
+      }
+    ],
+    "ERR14017499": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942039",
+        "run": "ERR14017499"
+      }
+    ],
+    "ERR14017502": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942039",
+        "run": "ERR14017502"
+      }
+    ],
+    "ERR14017504": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942041",
+        "run": "ERR14017504"
+      }
+    ],
+    "ERR14017508": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942041",
+        "run": "ERR14017508"
+      }
+    ],
+    "ERR14017509": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942042",
+        "run": "ERR14017509"
+      }
+    ],
+    "ERR14017512": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942042",
+        "run": "ERR14017512"
+      }
+    ],
+    "ERR14017513": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942042",
+        "run": "ERR14017513"
+      }
+    ],
+    "ERR14017514": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942043",
+        "run": "ERR14017514"
+      }
+    ],
+    "ERR14017518": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942043",
+        "run": "ERR14017518"
+      }
+    ],
+    "ERR14017520": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942044",
+        "run": "ERR14017520"
+      }
+    ],
+    "ERR14017523": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942044",
+        "run": "ERR14017523"
+      }
+    ],
+    "ERR14017525": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942045",
+        "run": "ERR14017525"
+      }
+    ],
+    "ERR14017528": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942045",
+        "run": "ERR14017528"
+      }
+    ],
+    "ERR14017531": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942046",
+        "run": "ERR14017531"
+      }
+    ],
+    "ERR14017533": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942046",
+        "run": "ERR14017533"
+      }
+    ],
+    "ERR14017535": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942047",
+        "run": "ERR14017535"
+      }
+    ],
+    "ERR14017538": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942047",
+        "run": "ERR14017538"
+      }
+    ],
+    "ERR14017541": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942049",
+        "run": "ERR14017541"
+      }
+    ],
+    "ERR14017542": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942049",
+        "run": "ERR14017542"
+      }
+    ],
+    "ERR14017545": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942050",
+        "run": "ERR14017545"
+      }
+    ],
+    "ERR14017549": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942050",
+        "run": "ERR14017549"
+      }
+    ],
+    "ERR14017550": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942051",
+        "run": "ERR14017550"
+      }
+    ],
+    "ERR14017551": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942051",
+        "run": "ERR14017551"
+      }
+    ],
+    "ERR14017554": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942051",
+        "run": "ERR14017554"
+      }
+    ],
+    "ERR14017555": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942052",
+        "run": "ERR14017555"
+      }
+    ],
+    "ERR14017558": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942052",
+        "run": "ERR14017558"
+      }
+    ],
+    "ERR14017559": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942052",
+        "run": "ERR14017559"
+      }
+    ],
+    "ERR14017560": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942053",
+        "run": "ERR14017560"
+      }
+    ],
+    "ERR14017564": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942054",
+        "run": "ERR14017564"
+      }
+    ],
+    "ERR14017565": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942054",
+        "run": "ERR14017565"
+      }
+    ],
+    "ERR14017568": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942056",
+        "run": "ERR14017568"
+      }
+    ],
+    "ERR14017572": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942056",
+        "run": "ERR14017572"
+      }
+    ],
+    "ERR14017577": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942056",
+        "run": "ERR14017577"
+      }
+    ],
+    "ERR14017584": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942060",
+        "run": "ERR14017584"
+      }
+    ],
+    "ERR14017588": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942060",
+        "run": "ERR14017588"
+      }
+    ],
+    "ERR14017590": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942061",
+        "run": "ERR14017590"
+      }
+    ],
+    "ERR14017593": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942061",
+        "run": "ERR14017593"
+      }
+    ],
+    "ERR14017595": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942062",
+        "run": "ERR14017595"
+      }
+    ],
+    "ERR14017596": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942062",
+        "run": "ERR14017596"
+      }
+    ],
+    "ERR14017598": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942062",
+        "run": "ERR14017598"
+      }
+    ],
+    "ERR14017600": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942063",
+        "run": "ERR14017600"
+      }
+    ],
+    "ERR14017603": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942063",
+        "run": "ERR14017603"
+      }
+    ],
+    "ERR14017605": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942064",
+        "run": "ERR14017605"
+      }
+    ],
+    "ERR14017608": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942064",
+        "run": "ERR14017608"
+      }
+    ],
+    "ERR14017609": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942065",
+        "run": "ERR14017609"
+      }
+    ],
+    "ERR14017614": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942066",
+        "run": "ERR14017614"
+      }
+    ],
+    "ERR14017618": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942066",
+        "run": "ERR14017618"
+      }
+    ],
+    "ERR14017619": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942067",
+        "run": "ERR14017619"
+      }
+    ],
+    "ERR14017623": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942067",
+        "run": "ERR14017623"
+      }
+    ],
+    "ERR14017706": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942085",
+        "run": "ERR14017706"
+      }
+    ],
+    "ERR14017707": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942085",
+        "run": "ERR14017707"
+      }
+    ],
+    "ERR14017712": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942086",
+        "run": "ERR14017712"
+      }
+    ],
+    "ERR14017799": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942105",
+        "run": "ERR14017799"
+      }
+    ],
+    "ERR14017802": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942105",
+        "run": "ERR14017802"
+      }
+    ],
+    "ERR14017804": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942106",
+        "run": "ERR14017804"
+      }
+    ],
+    "ERR14017807": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942106",
+        "run": "ERR14017807"
+      }
+    ],
+    "ERR14017808": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942107",
+        "run": "ERR14017808"
+      }
+    ],
+    "ERR14017818": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942113",
+        "run": "ERR14017818"
+      }
+    ],
+    "ERR14017822": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942113",
+        "run": "ERR14017822"
+      }
+    ],
+    "ERR14017828": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942114",
+        "run": "ERR14017828"
+      }
+    ],
+    "ERR14017835": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942115",
+        "run": "ERR14017835"
+      }
+    ],
+    "ERR14017836": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942115",
+        "run": "ERR14017836"
+      }
+    ],
+    "ERR14017838": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942116",
+        "run": "ERR14017838"
+      }
+    ],
+    "ERR14017841": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942116",
+        "run": "ERR14017841"
+      }
+    ],
+    "ERR14017842": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942117",
+        "run": "ERR14017842"
+      }
+    ],
+    "ERR14017845": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942117",
+        "run": "ERR14017845"
+      }
+    ],
+    "ERR14017846": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942117",
+        "run": "ERR14017846"
+      }
+    ],
+    "ERR14017848": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942119",
+        "run": "ERR14017848"
+      }
+    ],
+    "ERR14017854": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942120",
+        "run": "ERR14017854"
+      }
+    ],
+    "ERR14017857": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942120",
+        "run": "ERR14017857"
+      }
+    ],
+    "ERR14017859": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942121",
+        "run": "ERR14017859"
+      }
+    ],
+    "ERR14017860": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942121",
+        "run": "ERR14017860"
+      }
+    ],
+    "ERR14017864": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942122",
+        "run": "ERR14017864"
+      }
+    ],
+    "ERR14017865": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942122",
+        "run": "ERR14017865"
+      }
+    ],
+    "ERR14017868": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942123",
+        "run": "ERR14017868"
+      }
+    ],
+    "ERR14017869": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942123",
+        "run": "ERR14017869"
+      }
+    ],
+    "ERR14017873": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942124",
+        "run": "ERR14017873"
+      }
+    ],
+    "ERR14017876": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942124",
+        "run": "ERR14017876"
+      }
+    ],
+    "ERR14017877": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942125",
+        "run": "ERR14017877"
+      }
+    ],
+    "ERR14017881": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942125",
+        "run": "ERR14017881"
+      }
+    ],
+    "ERR14017882": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942126",
+        "run": "ERR14017882"
+      }
+    ],
+    "ERR14017886": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942126",
+        "run": "ERR14017886"
+      }
+    ],
+    "ERR14017887": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942127",
+        "run": "ERR14017887"
+      }
+    ],
+    "ERR14017888": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942127",
+        "run": "ERR14017888"
+      }
+    ],
+    "ERR14017892": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942128",
+        "run": "ERR14017892"
+      }
+    ],
+    "ERR14017895": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942128",
+        "run": "ERR14017895"
+      }
+    ],
+    "ERR14017896": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942129",
+        "run": "ERR14017896"
+      }
+    ],
+    "ERR14017899": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942129",
+        "run": "ERR14017899"
+      }
+    ],
+    "ERR14017902": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942130",
+        "run": "ERR14017902"
+      }
+    ],
+    "ERR14017906": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942131",
+        "run": "ERR14017906"
+      }
+    ],
+    "ERR14017907": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942131",
+        "run": "ERR14017907"
+      }
+    ],
+    "ERR14017908": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942132",
+        "run": "ERR14017908"
+      }
+    ],
+    "ERR14017909": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942132",
+        "run": "ERR14017909"
+      }
+    ],
+    "ERR14017910": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942133",
+        "run": "ERR14017910"
+      }
+    ],
+    "ERR14017911": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942133",
+        "run": "ERR14017911"
+      }
+    ],
+    "ERR14017912": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942134",
+        "run": "ERR14017912"
+      }
+    ],
+    "ERR14017913": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942134",
+        "run": "ERR14017913"
+      }
+    ],
+    "ERR14017974": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942150",
+        "run": "ERR14017974"
+      }
+    ],
+    "ERR14017975": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942150",
+        "run": "ERR14017975"
+      }
+    ],
+    "ERR14017978": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942150",
+        "run": "ERR14017978"
+      }
+    ],
+    "ERR14017979": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942151",
+        "run": "ERR14017979"
+      }
+    ],
+    "ERR14017980": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942151",
+        "run": "ERR14017980"
+      }
+    ],
+    "ERR14017984": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942152",
+        "run": "ERR14017984"
+      }
+    ],
+    "ERR14017987": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942152",
+        "run": "ERR14017987"
+      }
+    ],
+    "ERR14017989": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942153",
+        "run": "ERR14017989"
+      }
+    ],
+    "ERR14017992": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942153",
+        "run": "ERR14017992"
+      }
+    ],
+    "ERR14017994": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942154",
+        "run": "ERR14017994"
+      }
+    ],
+    "ERR14017997": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942154",
+        "run": "ERR14017997"
+      }
+    ],
+    "ERR14017998": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942155",
+        "run": "ERR14017998"
+      }
+    ],
+    "ERR14018002": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942155",
+        "run": "ERR14018002"
+      }
+    ],
+    "ERR14018005": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942157",
+        "run": "ERR14018005"
+      }
+    ],
+    "ERR14018008": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942157",
+        "run": "ERR14018008"
+      }
+    ],
+    "ERR14018010": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942158",
+        "run": "ERR14018010"
+      }
+    ],
+    "ERR14018013": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942158",
+        "run": "ERR14018013"
+      }
+    ],
+    "ERR14018015": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942159",
+        "run": "ERR14018015"
+      }
+    ],
+    "ERR14018018": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942159",
+        "run": "ERR14018018"
+      }
+    ],
+    "ERR14018020": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942160",
+        "run": "ERR14018020"
+      }
+    ],
+    "ERR14018023": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942160",
+        "run": "ERR14018023"
+      }
+    ],
+    "ERR14018024": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942161",
+        "run": "ERR14018024"
+      }
+    ],
+    "ERR14018025": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942161",
+        "run": "ERR14018025"
+      }
+    ],
+    "ERR14018026": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942162",
+        "run": "ERR14018026"
+      }
+    ],
+    "ERR14018027": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942162",
+        "run": "ERR14018027"
+      }
+    ],
+    "ERR14018028": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942163",
+        "run": "ERR14018028"
+      }
+    ],
+    "ERR14018029": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942163",
+        "run": "ERR14018029"
+      }
+    ],
+    "ERR14018030": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942164",
+        "run": "ERR14018030"
+      }
+    ],
+    "ERR14018031": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942164",
+        "run": "ERR14018031"
+      }
+    ],
+    "ERR14018032": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942165",
+        "run": "ERR14018032"
+      }
+    ],
+    "ERR14018033": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942165",
+        "run": "ERR14018033"
+      }
+    ],
+    "ERR14018036": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942165",
+        "run": "ERR14018036"
+      }
+    ],
+    "ERR14018037": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942166",
+        "run": "ERR14018037"
+      }
+    ],
+    "ERR14018038": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942166",
+        "run": "ERR14018038"
+      }
+    ],
+    "ERR14018041": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942166",
+        "run": "ERR14018041"
+      }
+    ],
+    "ERR14018042": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942167",
+        "run": "ERR14018042"
+      }
+    ],
+    "ERR14018044": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942168",
+        "run": "ERR14018044"
+      }
+    ],
+    "ERR14018045": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942168",
+        "run": "ERR14018045"
+      }
+    ],
+    "ERR14018051": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942169",
+        "run": "ERR14018051"
+      }
+    ],
+    "ERR14018052": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942169",
+        "run": "ERR14018052"
+      }
+    ],
+    "ERR14018055": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942172",
+        "run": "ERR14018055"
+      }
+    ],
+    "ERR14018061": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942173",
+        "run": "ERR14018061"
+      }
+    ],
+    "ERR14018065": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942174",
+        "run": "ERR14018065"
+      }
+    ],
+    "ERR14018068": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942174",
+        "run": "ERR14018068"
+      }
+    ],
+    "ERR14018072": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942175",
+        "run": "ERR14018072"
+      }
+    ],
+    "ERR14018075": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942177",
+        "run": "ERR14018075"
+      }
+    ],
+    "ERR14018079": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942177",
+        "run": "ERR14018079"
+      }
+    ],
+    "ERR14018081": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942178",
+        "run": "ERR14018081"
+      }
+    ],
+    "ERR14018084": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942178",
+        "run": "ERR14018084"
+      }
+    ],
+    "ERR14018090": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942180",
+        "run": "ERR14018090"
+      }
+    ],
+    "ERR14018091": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942181",
+        "run": "ERR14018091"
+      }
+    ],
+    "ERR14018092": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942182",
+        "run": "ERR14018092"
+      }
+    ],
+    "ERR14018096": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942185",
+        "run": "ERR14018096"
+      }
+    ],
+    "ERR14018099": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942185",
+        "run": "ERR14018099"
+      }
+    ],
+    "ERR14018100": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942186",
+        "run": "ERR14018100"
+      }
+    ],
+    "ERR14018103": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942186",
+        "run": "ERR14018103"
+      }
+    ],
+    "ERR14018106": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942187",
+        "run": "ERR14018106"
+      }
+    ],
+    "ERR14018115": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942190",
+        "run": "ERR14018115"
+      }
+    ],
+    "ERR14018116": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942191",
+        "run": "ERR14018116"
+      }
+    ],
+    "ERR14018117": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942191",
+        "run": "ERR14018117"
+      }
+    ],
+    "ERR14018118": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942192",
+        "run": "ERR14018118"
+      }
+    ],
+    "ERR14018119": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942193",
+        "run": "ERR14018119"
+      }
+    ],
+    "ERR14018120": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942193",
+        "run": "ERR14018120"
+      }
+    ],
+    "ERR14018121": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942194",
+        "run": "ERR14018121"
+      }
+    ],
+    "ERR14018122": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942194",
+        "run": "ERR14018122"
+      }
+    ],
+    "ERR14018123": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942195",
+        "run": "ERR14018123"
+      }
+    ],
+    "ERR14018124": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942195",
+        "run": "ERR14018124"
+      }
+    ],
+    "ERR14018125": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942196",
+        "run": "ERR14018125"
+      }
+    ],
+    "ERR14018126": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942196",
+        "run": "ERR14018126"
+      }
+    ],
+    "ERR14018127": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942197",
+        "run": "ERR14018127"
+      }
+    ],
+    "ERR14018128": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942197",
+        "run": "ERR14018128"
+      }
+    ],
+    "ERR14018129": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942198",
+        "run": "ERR14018129"
+      }
+    ],
+    "ERR14018130": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942198",
+        "run": "ERR14018130"
+      }
+    ],
+    "ERR14018131": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942199",
+        "run": "ERR14018131"
+      }
+    ],
+    "ERR14018132": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942199",
+        "run": "ERR14018132"
+      }
+    ],
+    "ERR14018133": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942200",
+        "run": "ERR14018133"
+      }
+    ],
+    "ERR14018134": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942200",
+        "run": "ERR14018134"
+      }
+    ],
+    "ERR14018135": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942201",
+        "run": "ERR14018135"
+      }
+    ],
+    "ERR14018136": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942201",
+        "run": "ERR14018136"
+      }
+    ],
+    "ERR14018137": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942202",
+        "run": "ERR14018137"
+      }
+    ],
+    "ERR14018138": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942203",
+        "run": "ERR14018138"
+      }
+    ],
+    "ERR14018139": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942203",
+        "run": "ERR14018139"
+      }
+    ],
+    "ERR14018140": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942204",
+        "run": "ERR14018140"
+      }
+    ],
+    "ERR14018141": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942204",
+        "run": "ERR14018141"
+      }
+    ],
+    "ERR14018142": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942205",
+        "run": "ERR14018142"
+      }
+    ],
+    "ERR14018143": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942206",
+        "run": "ERR14018143"
+      }
+    ],
+    "ERR14018144": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942206",
+        "run": "ERR14018144"
+      }
+    ],
+    "ERR14018145": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942207",
+        "run": "ERR14018145"
+      }
+    ],
+    "ERR14018146": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942207",
+        "run": "ERR14018146"
+      }
+    ],
+    "ERR14018147": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942208",
+        "run": "ERR14018147"
+      }
+    ],
+    "ERR14018148": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942208",
+        "run": "ERR14018148"
+      }
+    ],
+    "ERR14018149": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942209",
+        "run": "ERR14018149"
+      }
+    ],
+    "ERR14018151": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942210",
+        "run": "ERR14018151"
+      }
+    ],
+    "ERR14018154": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942211",
+        "run": "ERR14018154"
+      }
+    ],
+    "ERR14018155": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942211",
+        "run": "ERR14018155"
+      }
+    ],
+    "ERR14018158": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942212",
+        "run": "ERR14018158"
+      }
+    ],
+    "ERR14018159": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942212",
+        "run": "ERR14018159"
+      }
+    ],
+    "ERR14018162": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942213",
+        "run": "ERR14018162"
+      }
+    ],
+    "ERR14018167": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942214",
+        "run": "ERR14018167"
+      }
+    ],
+    "ERR14018170": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942214",
+        "run": "ERR14018170"
+      }
+    ],
+    "ERR14018171": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942214",
+        "run": "ERR14018171"
+      }
+    ],
+    "ERR14018173": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942215",
+        "run": "ERR14018173"
+      }
+    ],
+    "ERR14018176": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942215",
+        "run": "ERR14018176"
+      }
+    ],
+    "ERR14018178": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942216",
+        "run": "ERR14018178"
+      }
+    ],
+    "ERR14018182": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942217",
+        "run": "ERR14018182"
+      }
+    ],
+    "ERR14018185": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942217",
+        "run": "ERR14018185"
+      }
+    ],
+    "ERR14018188": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942218",
+        "run": "ERR14018188"
+      }
+    ],
+    "ERR14018191": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942218",
+        "run": "ERR14018191"
+      }
+    ],
+    "ERR14018193": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942219",
+        "run": "ERR14018193"
+      }
+    ],
+    "ERR14018196": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942219",
+        "run": "ERR14018196"
+      }
+    ],
+    "ERR14018198": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942220",
+        "run": "ERR14018198"
+      }
+    ],
+    "ERR14018201": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942220",
+        "run": "ERR14018201"
+      }
+    ],
+    "ERR14018204": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942221",
+        "run": "ERR14018204"
+      }
+    ],
+    "ERR14018207": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942222",
+        "run": "ERR14018207"
+      }
+    ],
+    "ERR14018210": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942223",
+        "run": "ERR14018210"
+      }
+    ],
+    "ERR14018211": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942223",
+        "run": "ERR14018211"
+      }
+    ],
+    "ERR14018215": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942224",
+        "run": "ERR14018215"
+      }
+    ],
+    "ERR14018218": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942224",
+        "run": "ERR14018218"
+      }
+    ],
+    "ERR14018219": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942225",
+        "run": "ERR14018219"
+      }
+    ],
+    "ERR14018223": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942225",
+        "run": "ERR14018223"
+      }
+    ],
+    "ERR14018224": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942226",
+        "run": "ERR14018224"
+      }
+    ],
+    "ERR14018228": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942226",
+        "run": "ERR14018228"
+      }
+    ],
+    "ERR14018229": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942227",
+        "run": "ERR14018229"
+      }
+    ],
+    "ERR14018233": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942227",
+        "run": "ERR14018233"
+      }
+    ],
+    "ERR14018235": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942228",
+        "run": "ERR14018235"
+      }
+    ],
+    "ERR14018238": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942228",
+        "run": "ERR14018238"
+      }
+    ],
+    "ERR14018240": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942229",
+        "run": "ERR14018240"
+      }
+    ],
+    "ERR14018243": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942229",
+        "run": "ERR14018243"
+      }
+    ],
+    "ERR14018244": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942230",
+        "run": "ERR14018244"
+      }
+    ],
+    "ERR14018248": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942230",
+        "run": "ERR14018248"
+      }
+    ],
+    "ERR14018251": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942231",
+        "run": "ERR14018251"
+      }
+    ],
+    "ERR14018253": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942231",
+        "run": "ERR14018253"
+      }
+    ],
+    "ERR14018254": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942232",
+        "run": "ERR14018254"
+      }
+    ],
+    "ERR14018258": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942232",
+        "run": "ERR14018258"
+      }
+    ],
+    "ERR14018260": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942233",
+        "run": "ERR14018260"
+      }
+    ],
+    "ERR14018263": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942233",
+        "run": "ERR14018263"
+      }
+    ],
+    "ERR14018265": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942235",
+        "run": "ERR14018265"
+      }
+    ],
+    "ERR14018269": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942235",
+        "run": "ERR14018269"
+      }
+    ],
+    "ERR14018271": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942236",
+        "run": "ERR14018271"
+      }
+    ],
+    "ERR14018274": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942236",
+        "run": "ERR14018274"
+      }
+    ],
+    "ERR14018277": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942238",
+        "run": "ERR14018277"
+      }
+    ],
+    "ERR14018280": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942238",
+        "run": "ERR14018280"
+      }
+    ],
+    "ERR14018282": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942239",
+        "run": "ERR14018282"
+      }
+    ],
+    "ERR14018285": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942239",
+        "run": "ERR14018285"
+      }
+    ],
+    "ERR14018286": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942240",
+        "run": "ERR14018286"
+      }
+    ],
+    "ERR14018287": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942240",
+        "run": "ERR14018287"
+      }
+    ],
+    "ERR14018290": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942240",
+        "run": "ERR14018290"
+      }
+    ],
+    "ERR14018291": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942241",
+        "run": "ERR14018291"
+      }
+    ],
+    "ERR14018295": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942241",
+        "run": "ERR14018295"
+      }
+    ],
+    "ERR14018297": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942242",
+        "run": "ERR14018297"
+      }
+    ],
+    "ERR14018300": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942242",
+        "run": "ERR14018300"
+      }
+    ],
+    "ERR14018301": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942242",
+        "run": "ERR14018301"
+      }
+    ],
+    "ERR14018303": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942243",
+        "run": "ERR14018303"
+      }
+    ],
+    "ERR14018306": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942243",
+        "run": "ERR14018306"
+      }
+    ],
+    "ERR14018307": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942244",
+        "run": "ERR14018307"
+      }
+    ],
+    "ERR14018311": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942244",
+        "run": "ERR14018311"
+      }
+    ],
+    "ERR14018313": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942245",
+        "run": "ERR14018313"
+      }
+    ],
+    "ERR14018317": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942245",
+        "run": "ERR14018317"
+      }
+    ],
+    "ERR14018320": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942246",
+        "run": "ERR14018320"
+      }
+    ],
+    "ERR14018322": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942246",
+        "run": "ERR14018322"
+      }
+    ],
+    "ERR14018324": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942247",
+        "run": "ERR14018324"
+      }
+    ],
+    "ERR14018327": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942247",
+        "run": "ERR14018327"
+      }
+    ],
+    "ERR14018333": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942249",
+        "run": "ERR14018333"
+      }
+    ],
+    "ERR14018336": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942249",
+        "run": "ERR14018336"
+      }
+    ],
+    "ERR14018339": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942251",
+        "run": "ERR14018339"
+      }
+    ],
+    "ERR14018342": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942251",
+        "run": "ERR14018342"
+      }
+    ],
+    "ERR14018344": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942252",
+        "run": "ERR14018344"
+      }
+    ],
+    "ERR14018347": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942252",
+        "run": "ERR14018347"
+      }
+    ],
+    "ERR14018349": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942253",
+        "run": "ERR14018349"
+      }
+    ],
+    "ERR14018352": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942253",
+        "run": "ERR14018352"
+      }
+    ],
+    "ERR14018354": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942254",
+        "run": "ERR14018354"
+      }
+    ],
+    "ERR14018357": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942254",
+        "run": "ERR14018357"
+      }
+    ],
+    "ERR14018358": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942255",
+        "run": "ERR14018358"
+      }
+    ],
+    "ERR14018364": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942256",
+        "run": "ERR14018364"
+      }
+    ],
+    "ERR14018369": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942257",
+        "run": "ERR14018369"
+      }
+    ],
+    "ERR14018372": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942257",
+        "run": "ERR14018372"
+      }
+    ],
+    "ERR14018374": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942258",
+        "run": "ERR14018374"
+      }
+    ],
+    "ERR14018377": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942258",
+        "run": "ERR14018377"
+      }
+    ],
+    "ERR14018378": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942259",
+        "run": "ERR14018378"
+      }
+    ],
+    "ERR14018379": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942259",
+        "run": "ERR14018379"
+      }
+    ],
+    "ERR14018384": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942260",
+        "run": "ERR14018384"
+      }
+    ],
+    "ERR14018387": [
+      {
+        "bioproject": "PRJEB77639",
+        "biosample": "SAMEA115942260",
+        "run": "ERR14018387"
+      }
+    ],
+    "SRR11869865": [
+      {
+        "bioproject": "PRJNA622303",
+        "biosample": "SAMN15049832",
+        "run": "SRR11869865"
+      }
+    ],
+    "SRR11869866": [
+      {
+        "bioproject": "PRJNA622303",
+        "biosample": "SAMN15049832",
+        "run": "SRR11869866"
+      }
+    ],
+    "SRR12799663": [
+      {
+        "bioproject": "PRJNA622303",
+        "biosample": "SAMN16401426",
+        "run": "SRR12799663"
+      }
+    ],
+    "SRR12799664": [
+      {
+        "bioproject": "PRJNA622303",
+        "biosample": "SAMN16401426",
+        "run": "SRR12799664"
+      }
+    ],
+    "SRR15902559": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438833",
+        "run": "SRR15902559"
+      }
+    ],
+    "SRR15902560": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438832",
+        "run": "SRR15902560"
+      }
+    ],
+    "SRR15902561": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438831",
+        "run": "SRR15902561"
+      }
+    ],
+    "SRR15902562": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438830",
+        "run": "SRR15902562"
+      }
+    ],
+    "SRR15902563": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438829",
+        "run": "SRR15902563"
+      }
+    ],
+    "SRR15902564": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438828",
+        "run": "SRR15902564"
+      }
+    ],
+    "SRR15902565": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438827",
+        "run": "SRR15902565"
+      }
+    ],
+    "SRR15902566": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438826",
+        "run": "SRR15902566"
+      }
+    ],
+    "SRR15902567": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438841",
+        "run": "SRR15902567"
+      }
+    ],
+    "SRR15902568": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438840",
+        "run": "SRR15902568"
+      }
+    ],
+    "SRR15902569": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438839",
+        "run": "SRR15902569"
+      }
+    ],
+    "SRR15902570": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438838",
+        "run": "SRR15902570"
+      }
+    ],
+    "SRR15902571": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438837",
+        "run": "SRR15902571"
+      }
+    ],
+    "SRR15902572": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438836",
+        "run": "SRR15902572"
+      }
+    ],
+    "SRR15902573": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438835",
+        "run": "SRR15902573"
+      }
+    ],
+    "SRR15902574": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438834",
+        "run": "SRR15902574"
+      }
+    ],
+    "SRR15902575": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438825",
+        "run": "SRR15902575"
+      }
+    ],
+    "SRR15902576": [
+      {
+        "bioproject": "PRJNA761769",
+        "biosample": "SAMN21438824",
+        "run": "SRR15902576"
+      }
+    ],
+    "SRR1929636": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447156",
+        "run": "SRR1929636"
+      }
+    ],
+    "SRR1929647": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447156",
+        "run": "SRR1929647"
+      }
+    ],
+    "SRR1929765": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447156",
+        "run": "SRR1929765"
+      }
+    ],
+    "SRR1929776": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447172",
+        "run": "SRR1929776"
+      }
+    ],
+    "SRR1929789": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447174",
+        "run": "SRR1929789"
+      }
+    ],
+    "SRR1929797": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447172",
+        "run": "SRR1929797"
+      }
+    ],
+    "SRR1929817": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447172",
+        "run": "SRR1929817"
+      }
+    ],
+    "SRR1929944": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447174",
+        "run": "SRR1929944"
+      }
+    ],
+    "SRR1929954": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447156",
+        "run": "SRR1929954"
+      }
+    ],
+    "SRR1930022": [
+      {
+        "bioproject": "PRJNA247496",
+        "biosample": "SAMN03447174",
+        "run": "SRR1930022"
+      }
+    ]
+  },
+  "subject": "mammals/loxodonta-africana",
+  "tool_version": "0.6.2",
+  "vcf": {}
+}

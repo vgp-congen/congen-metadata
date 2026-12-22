@@ -1,0 +1,225 @@
+{
+  "subject": "birds/anser-brachyrhynchus",
+  "state": "PENDING",
+  "validated_at": "2026-12-22T17:28:56Z",
+  "tool_version": "0.6.2",
+  "catalog": "sha256:dbc9887f337be90ffeaf8969ba8d9b12d91b2fc7eaa925a182b7e55be6737b3a",
+  "checks_run": [
+    "E001",
+    "E002",
+    "E003",
+    "F001",
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F008",
+    "F009",
+    "F011",
+    "F020",
+    "F022",
+    "F023",
+    "F024",
+    "F025",
+    "G001",
+    "G010",
+    "G011",
+    "G012",
+    "G013",
+    "G014",
+    "P001",
+    "P002",
+    "P003",
+    "R001",
+    "R002",
+    "R003",
+    "R010",
+    "R013",
+    "R015",
+    "R016",
+    "R017",
+    "R020",
+    "R022",
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006",
+    "S007"
+  ],
+  "checks_available": 43,
+  "inputs": {
+    "config.yaml": "sha256:c1d66b542566d94c42656966b650c57f0348279e739d640f888e40e1cf137b95",
+    "sample_sheet.csv": "sha256:007ac49e8ef145a118b98cf98d3cb7c761178db1e21449d0d9368a836881fb13",
+    "README.txt": "sha256:d70976434f11f283507b3619698aac62a5a06531c4d3dd8407aaa5528a6740b8"
+  },
+  "data": {
+    "published": true,
+    "accession": "GCA_964034855.1",
+    "objects": {
+      "filtered.vcf.gz": "etag:1a8fe1ca2cf9f069fd45f2bc3cdf3933-762",
+      "sample_sheet.csv": "etag:f6d1116f595ff1e6533cdb6253cbf979"
+    },
+    "bams": {
+      "count": 17,
+      "digest": "sha256:879555268493c3967b20d748b831d3e9a6eafe67ec3651a2de54a465ab549f4a"
+    }
+  },
+  "findings": [
+    {
+      "id": "G010",
+      "severity": "warn",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "no vcfs/raw.vcf.gz",
+      "detail": "17 BAM(s) present, no VCF",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F001",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: every VCF contig exists in the declared assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F002",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: VCF contig lengths match the assembly",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F003",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: contig names use one consistent naming scheme",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F004",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: BAM @SQ matches the VCF contigs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F008",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: qc/contig_map.tsv agrees with the VCF contigs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F009",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: assembly sequences absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "F011",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: no whole assembled molecule is absent from the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P001",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: variant_calling.ploidy matches the recorded --sample-ploidy",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P002",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: gatk.het_prior matches the recorded --heterozygosity",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "P003",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: variant_calling.tool matches the caller recorded in the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S001",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: sheet samples == VCF samples",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S003",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: VCF samples == published BAMs",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    },
+    {
+      "id": "S005",
+      "severity": "skipped",
+      "subject": "birds/anser-brachyrhynchus",
+      "message": "skipped: qc/individuals.samps.txt agrees with the VCF",
+      "detail": "needs vcf_header",
+      "path": null,
+      "line": null
+    }
+  ],
+  "status": {
+    "subject": "birds/anser-brachyrhynchus",
+    "state": "partial",
+    "accession": "GCA_964034855.1",
+    "declared_accession": "GCA_964034855.1",
+    "accession_differs": false,
+    "present": [
+      "bams",
+      "callable_sites",
+      "filtered_vcf",
+      "published_readme",
+      "qc",
+      "repo_readme",
+      "vcf_index"
+    ],
+    "missing": [
+      "raw_vcf"
+    ],
+    "missing_optional": [],
+    "counts": {
+      "sheet_samples": 17,
+      "bams": 17,
+      "vcf_samples": null
+    }
+  },
+  "superseded": null,
+  "stale_reason": null
+}

@@ -1,0 +1,727 @@
+{
+  "accession": "GCA_964034855.1",
+  "assembly": {
+    "assembly_level": "Chromosome",
+    "assembly_name": "bAnsBra1.1",
+    "common_name": null,
+    "organism_name": "Anser brachyrhynchus",
+    "paired_accession": "GCF_964034855.1",
+    "tax_id": 132585
+  },
+  "cohort": {
+    "max_coverage": null,
+    "mean_coverage": null,
+    "min_coverage": null,
+    "n_sites": 30269590
+  },
+  "declared_accession": "GCA_964034855.1",
+  "harvested_at": "2026-12-22T17:28:58Z",
+  "notes": [
+    "no raw.vcf.gz published, so no recorded provenance"
+  ],
+  "objects": {
+    "README.txt": {
+      "etag": "3bcc94e9c8e530292776e7afa5ba3e3f",
+      "size": 218
+    },
+    "bams/SAMEA104378307.bam": {
+      "etag": "decb9c0a0f5af30870be2947c15862eb-2900",
+      "size": 24321162193
+    },
+    "bams/SAMEA104378307.bam.csi": {
+      "etag": "7d547b5316eb2fd5de0138f00b53b8cd",
+      "size": 1800521
+    },
+    "bams/SAMEA112262535.bam": {
+      "etag": "cc16a11ff6d261ef1e1707cfb0b7d653-3459",
+      "size": 29011938173
+    },
+    "bams/SAMEA112262535.bam.csi": {
+      "etag": "6199c781241ff947fd8c205e5e8f7028",
+      "size": 1931708
+    },
+    "bams/SAMEA112262536.bam": {
+      "etag": "0eb792ef0e2a10ebc154f30157cf1e2c-1976",
+      "size": 16575557695
+    },
+    "bams/SAMEA112262536.bam.csi": {
+      "etag": "e39018fa11d27dfc51fbf38ff2532fcb",
+      "size": 1841325
+    },
+    "bams/SAMEA112262537.bam": {
+      "etag": "1c9e4a42c31a912711690bb851f71acc-1902",
+      "size": 15950755051
+    },
+    "bams/SAMEA112262537.bam.csi": {
+      "etag": "be3453e3431e31064a33ee265f211bfd",
+      "size": 1853602
+    },
+    "bams/SAMEA112262538.bam": {
+      "etag": "c6f289ccb427b626c6a96c3fd98927ef-3246",
+      "size": 27227281994
+    },
+    "bams/SAMEA112262538.bam.csi": {
+      "etag": "8d90e91ce581bbb65bb14c880a2d67eb",
+      "size": 1902870
+    },
+    "bams/SAMEA112262539.bam": {
+      "etag": "b0ba6324bb9690c23c7270d6430a3034-4290",
+      "size": 35981064953
+    },
+    "bams/SAMEA112262539.bam.csi": {
+      "etag": "38b3ec4ed43d21577d7fd0cc9e8f9680",
+      "size": 1956264
+    },
+    "bams/SAMEA112262540.bam": {
+      "etag": "4520ba28b7108c26b026cc1f149cb696-3617",
+      "size": 30335076660
+    },
+    "bams/SAMEA112262540.bam.csi": {
+      "etag": "f669edbc78571a8957f41e313bf378ba",
+      "size": 1914208
+    },
+    "bams/SAMEA112262541.bam": {
+      "etag": "b53939f928bdd19403a792c82050af17-3294",
+      "size": 27627105783
+    },
+    "bams/SAMEA112262541.bam.csi": {
+      "etag": "23573489509251e83169852d2a8bb38e",
+      "size": 1926886
+    },
+    "bams/SAMEA112262542.bam": {
+      "etag": "a2360dafdefa78d948aa0b72be1ad01e-2474",
+      "size": 20747946758
+    },
+    "bams/SAMEA112262542.bam.csi": {
+      "etag": "03073782efc1cae7db0be70b40b73227",
+      "size": 1840096
+    },
+    "bams/SAMEA112262543.bam": {
+      "etag": "59f2f6fc7391a3fad80acc48d3665b8d-1449",
+      "size": 12150631406
+    },
+    "bams/SAMEA112262543.bam.csi": {
+      "etag": "e2609c0f5cafaf44cdb8af61a51fa5d7",
+      "size": 1770026
+    },
+    "bams/SAMEA112262544.bam": {
+      "etag": "b96fed866a0e24486b488c0f1e6a96b1-1838",
+      "size": 15414136376
+    },
+    "bams/SAMEA112262544.bam.csi": {
+      "etag": "6bd926c8526f71e261bf3ed2354f62fd",
+      "size": 1830555
+    },
+    "bams/SAMEA112262545.bam": {
+      "etag": "d34a82d88edce179e22c0c06ebdcd73b-1886",
+      "size": 15812843582
+    },
+    "bams/SAMEA112262545.bam.csi": {
+      "etag": "666db8bcb577de36812e614cee826f38",
+      "size": 1849664
+    },
+    "bams/SAMEA112262546.bam": {
+      "etag": "a78fa8289e4c24123ab6894de9f8e270-2308",
+      "size": 19356259190
+    },
+    "bams/SAMEA112262546.bam.csi": {
+      "etag": "5291e09dee3f2acfc3220c0563bdc6d5",
+      "size": 1839759
+    },
+    "bams/SAMEA112262547.bam": {
+      "etag": "d52003bb068754a0744326633e077774-1406",
+      "size": 11791359872
+    },
+    "bams/SAMEA112262547.bam.csi": {
+      "etag": "49a9b1aef0aa74bdc23c43a1a89bdb9b",
+      "size": 1800074
+    },
+    "bams/SAMEA112262548.bam": {
+      "etag": "ec8f0353118ccd4bf4282a814bb3b4af-1772",
+      "size": 14862661884
+    },
+    "bams/SAMEA112262548.bam.csi": {
+      "etag": "077eb362de19261a9adccc5d07262fde",
+      "size": 1816294
+    },
+    "bams/SAMEA112262549.bam": {
+      "etag": "260463dbadb594fc976739cd3b636a9e-1899",
+      "size": 15927053066
+    },
+    "bams/SAMEA112262549.bam.csi": {
+      "etag": "7ff87a1be640090d19cba5c616057328",
+      "size": 1850317
+    },
+    "bams/SAMN07629812.bam": {
+      "etag": "a0581958213d1ef1b56dcfddedbc9c10-2966",
+      "size": 24878481914
+    },
+    "bams/SAMN07629812.bam.csi": {
+      "etag": "3bc4bede7eb994d3a5a75864c4b5c445",
+      "size": 1982745
+    },
+    "callable_sites/callable_sites.bed": {
+      "etag": "385dcc56c267644d91879b64a3e9695c",
+      "size": 2588556
+    },
+    "callable_sites/coverage.bed": {
+      "etag": "993174c9bc193a1cae1fa309e713bf88",
+      "size": 3098092
+    },
+    "callable_sites/coverage_thresholds.tsv": {
+      "etag": "49e953379f33aec1d8e94031fb818c5b",
+      "size": 306
+    },
+    "callable_sites/mappability.bed": {
+      "etag": "ede5bc88627eb4824c4bece8533e98c4",
+      "size": 2270032
+    },
+    "callable_sites/mappability.bedgraph": {
+      "etag": "3e4781bba37462ae7efe06b5607e9302-314",
+      "size": 2626854640
+    },
+    "qc/contig_map.tsv": {
+      "etag": "37d3830515e773b5a8bd5b13d2694d0a",
+      "size": 21697
+    },
+    "qc/individuals.FILTER.summary": {
+      "etag": "9fff9fa09e4a635376ad156156cb3c0f",
+      "size": 410
+    },
+    "qc/individuals.het": {
+      "etag": "b94182ef624092c89b8f1a52af60b0db",
+      "size": 911
+    },
+    "qc/individuals.idepth": {
+      "etag": "eb0bb29eff34a2bbd627dd24d4e16da6",
+      "size": 564
+    },
+    "qc/individuals.imiss": {
+      "etag": "6420ac5c10ea5611b63dc32c53f696d7",
+      "size": 776
+    },
+    "qc/individuals.samps.txt": {
+      "etag": "aed3b6964f1fefcf4dc802063bc1285d",
+      "size": 253
+    },
+    "qc/plink.2.Q": {
+      "etag": "6429a20e8346c7e3aec3501672ebc951",
+      "size": 306
+    },
+    "qc/plink.3.Q": {
+      "etag": "3c53ac66011b875dfa9362e108a73963",
+      "size": 459
+    },
+    "qc/plink.bed": {
+      "etag": "259c6fee0cef55516295c25a890f7d49",
+      "size": 503538
+    },
+    "qc/plink.bim": {
+      "etag": "be2b11ab8541025116f701b351377fe3",
+      "size": 2435987
+    },
+    "qc/plink.bim_fixed": {
+      "etag": "6355982c49e5157590902f3b0b5f9619",
+      "size": 1932452
+    },
+    "qc/plink.dist": {
+      "etag": "a313763916e740b88772041f24b1446d",
+      "size": 2150
+    },
+    "qc/plink.dist.id": {
+      "etag": "a18c49c81d9f3a8dbe3c43371c1c02bd",
+      "size": 287
+    },
+    "qc/plink.eigenval": {
+      "etag": "77a38d21bda3a5f52d470fba1efe0431",
+      "size": 80
+    },
+    "qc/plink.eigenvec": {
+      "etag": "f43bbb1dcc83ed2451e152dc4ae955de",
+      "size": 2059
+    },
+    "qc/plink.fam": {
+      "etag": "1c030b8e62aa863ae4452a10b872dc4a",
+      "size": 440
+    },
+    "qc/plink.king": {
+      "etag": "8a9a3b080b00013187c933088786262a",
+      "size": 3052
+    },
+    "qc/plink.king.id": {
+      "etag": "49ce121f1ee0a1dad55889d5f56412d4",
+      "size": 296
+    },
+    "qc/plink.log": {
+      "etag": "27f127edea949ca600a2a29c4bc7bee4",
+      "size": 1223
+    },
+    "qc/plink.nosex": {
+      "etag": "a18c49c81d9f3a8dbe3c43371c1c02bd",
+      "size": 287
+    },
+    "qc/plink_input.vcf.gz": {
+      "etag": "27e35b28f93880cc477e55a6afd87664-3",
+      "size": 17065857
+    },
+    "qc/plink_input.vcf.gz.csi": {
+      "etag": "4988f38a12bd823ef56025449229da0b",
+      "size": 457245
+    },
+    "qc/pruned.vcf.gz": {
+      "etag": "37c5a111f41d93e29649b773dc5e394a-3",
+      "size": 17068916
+    },
+    "qc/qc_dashboard.html": {
+      "etag": "3db5e86f4ac2b8994c7dde46e3125c4e-2",
+      "size": 8978671
+    },
+    "qc/qc_report.tsv": {
+      "etag": "34e0149a77aac8a54efac6dbc2f068bb",
+      "size": 1790
+    },
+    "qc/ref.fai": {
+      "etag": "64fe2df5163094ed05a7b370738a2f69",
+      "size": 23068
+    },
+    "qc/snpqc.txt": {
+      "etag": "c5b4c7e10f173b36e8c9cbac1af38f65",
+      "size": 6184995
+    },
+    "sample_sheet.csv": {
+      "etag": "f6d1116f595ff1e6533cdb6253cbf979",
+      "size": 610
+    },
+    "vcfs/filtered.vcf.gz": {
+      "etag": "1a8fe1ca2cf9f069fd45f2bc3cdf3933-762",
+      "size": 6385332984
+    },
+    "vcfs/filtered.vcf.gz.tbi": {
+      "etag": "9f1148bcd7a065c5a85a6639878cb2a7",
+      "size": 1109471
+    }
+  },
+  "opaque_subdirs": {
+    "callable_sites": [
+      "callable_loci.zarr",
+      "depths",
+      "depths.zarr",
+      "genmap_index"
+    ]
+  },
+  "prefix": "downstream_analyses/conservation_genomics/variant_calling/GCA_964034855.1",
+  "published": true,
+  "samples": {
+    "SAMEA104378307": {
+      "covered_bases": 1265847062,
+      "depth_at_called_sites": 16.6133,
+      "f_inbreeding": 0.07427,
+      "f_missing": 0.058754,
+      "fraction_passed": 0.9459,
+      "mean_depth": 19.52,
+      "n_missing": 1778461,
+      "n_sites_called": 28958765,
+      "percent_duplicates": 6.52,
+      "percent_mapped": 99.61,
+      "percent_properly_paired": 97.23,
+      "reads_after_filtering": 273982710,
+      "reads_before_filtering": 289647784,
+      "total_reads": 273982710
+    },
+    "SAMEA112262535": {
+      "covered_bases": 1283366923,
+      "depth_at_called_sites": 53.5602,
+      "f_inbreeding": 0.05819,
+      "f_missing": 0.0183451,
+      "fraction_passed": 0.9821,
+      "mean_depth": 62.58,
+      "n_missing": 555298,
+      "n_sites_called": 30035306,
+      "percent_duplicates": 7.01,
+      "percent_mapped": 99.56,
+      "percent_properly_paired": 97.92,
+      "reads_after_filtering": 590831590,
+      "reads_before_filtering": 601576304,
+      "total_reads": 590831590
+    },
+    "SAMEA112262536": {
+      "covered_bases": 1280034153,
+      "depth_at_called_sites": 32.5674,
+      "f_inbreeding": 0.03511,
+      "f_missing": 0.0252209,
+      "fraction_passed": 0.9849,
+      "mean_depth": 35.71,
+      "n_missing": 763427,
+      "n_sites_called": 29849970,
+      "percent_duplicates": 8.27,
+      "percent_mapped": 99.61,
+      "percent_properly_paired": 98.17,
+      "reads_after_filtering": 338591634,
+      "reads_before_filtering": 343793998,
+      "total_reads": 338591634
+    },
+    "SAMEA112262537": {
+      "covered_bases": 1282182024,
+      "depth_at_called_sites": 30.5505,
+      "f_inbreeding": 0.03313,
+      "f_missing": 0.0221988,
+      "fraction_passed": 0.9853,
+      "mean_depth": 33.87,
+      "n_missing": 671949,
+      "n_sites_called": 29941087,
+      "percent_duplicates": 8.79,
+      "percent_mapped": 99.58,
+      "percent_properly_paired": 97.89,
+      "reads_after_filtering": 326336482,
+      "reads_before_filtering": 331197116,
+      "total_reads": 326336482
+    },
+    "SAMEA112262538": {
+      "covered_bases": 1263241616,
+      "depth_at_called_sites": 49.1923,
+      "f_inbreeding": 0.04124,
+      "f_missing": 0.0205796,
+      "fraction_passed": 0.9842,
+      "mean_depth": 58.99,
+      "n_missing": 622935,
+      "n_sites_called": 29963728,
+      "percent_duplicates": 7.38,
+      "percent_mapped": 99.43,
+      "percent_properly_paired": 97.85,
+      "reads_after_filtering": 562020086,
+      "reads_before_filtering": 571040126,
+      "total_reads": 562020086
+    },
+    "SAMEA112262539": {
+      "covered_bases": 1264065511,
+      "depth_at_called_sites": 65.2426,
+      "f_inbreeding": 0.04202,
+      "f_missing": 0.0193597,
+      "fraction_passed": 0.9828,
+      "mean_depth": 78.28,
+      "n_missing": 586009,
+      "n_sites_called": 30004058,
+      "percent_duplicates": 8.54,
+      "percent_mapped": 99.44,
+      "percent_properly_paired": 97.74,
+      "reads_after_filtering": 754706602,
+      "reads_before_filtering": 767896128,
+      "total_reads": 754706602
+    },
+    "SAMEA112262540": {
+      "covered_bases": 1264034507,
+      "depth_at_called_sites": 52.7174,
+      "f_inbreeding": 0.03547,
+      "f_missing": 0.0198726,
+      "fraction_passed": 0.9832,
+      "mean_depth": 63.21,
+      "n_missing": 601536,
+      "n_sites_called": 29986732,
+      "percent_duplicates": 7.53,
+      "percent_mapped": 99.47,
+      "percent_properly_paired": 97.88,
+      "reads_after_filtering": 603132612,
+      "reads_before_filtering": 613447232,
+      "total_reads": 603132612
+    },
+    "SAMEA112262541": {
+      "covered_bases": 1283135733,
+      "depth_at_called_sites": 54.078,
+      "f_inbreeding": 0.0482,
+      "f_missing": 0.0198572,
+      "fraction_passed": 0.9867,
+      "mean_depth": 62.1,
+      "n_missing": 601069,
+      "n_sites_called": 29987166,
+      "percent_duplicates": 7.84,
+      "percent_mapped": 99.58,
+      "percent_properly_paired": 98.1,
+      "reads_after_filtering": 588605726,
+      "reads_before_filtering": 596531372,
+      "total_reads": 588605726
+    },
+    "SAMEA112262542": {
+      "covered_bases": 1260993513,
+      "depth_at_called_sites": 37.8433,
+      "f_inbreeding": 0.05613,
+      "f_missing": 0.0260512,
+      "fraction_passed": 0.9614,
+      "mean_depth": 41.4,
+      "n_missing": 788559,
+      "n_sites_called": 29924563,
+      "percent_duplicates": 8.3,
+      "percent_mapped": 99.45,
+      "percent_properly_paired": 96.73,
+      "reads_after_filtering": 405123304,
+      "reads_before_filtering": 421401860,
+      "total_reads": 405123304
+    },
+    "SAMEA112262543": {
+      "covered_bases": 1276426014,
+      "depth_at_called_sites": 26.3852,
+      "f_inbreeding": 0.02892,
+      "f_missing": 0.0279618,
+      "fraction_passed": 0.9878,
+      "mean_depth": 26.59,
+      "n_missing": 846391,
+      "n_sites_called": 29768276,
+      "percent_duplicates": 7.03,
+      "percent_mapped": 99.58,
+      "percent_properly_paired": 97.65,
+      "reads_after_filtering": 248048812,
+      "reads_before_filtering": 251115254,
+      "total_reads": 248048812
+    },
+    "SAMEA112262544": {
+      "covered_bases": 1261422113,
+      "depth_at_called_sites": 28.1996,
+      "f_inbreeding": 0.02025,
+      "f_missing": 0.0239216,
+      "fraction_passed": 0.9839,
+      "mean_depth": 31.64,
+      "n_missing": 724096,
+      "n_sites_called": 29885183,
+      "percent_duplicates": 9.26,
+      "percent_mapped": 99.43,
+      "percent_properly_paired": 97.6,
+      "reads_after_filtering": 308452078,
+      "reads_before_filtering": 313512170,
+      "total_reads": 308452078
+    },
+    "SAMEA112262545": {
+      "covered_bases": 1282546966,
+      "depth_at_called_sites": 30.0106,
+      "f_inbreeding": 0.02648,
+      "f_missing": 0.0218751,
+      "fraction_passed": 0.9828,
+      "mean_depth": 32.77,
+      "n_missing": 662150,
+      "n_sites_called": 29950402,
+      "percent_duplicates": 7.64,
+      "percent_mapped": 99.57,
+      "percent_properly_paired": 97.92,
+      "reads_after_filtering": 311645902,
+      "reads_before_filtering": 317091116,
+      "total_reads": 311645902
+    },
+    "SAMEA112262546": {
+      "covered_bases": 1260840049,
+      "depth_at_called_sites": 36.4414,
+      "f_inbreeding": 0.00444,
+      "f_missing": 0.0247123,
+      "fraction_passed": 0.9831,
+      "mean_depth": 39.53,
+      "n_missing": 748030,
+      "n_sites_called": 29844793,
+      "percent_duplicates": 8.58,
+      "percent_mapped": 97.47,
+      "percent_properly_paired": 95.65,
+      "reads_after_filtering": 386833260,
+      "reads_before_filtering": 393492636,
+      "total_reads": 386833260
+    },
+    "SAMEA112262547": {
+      "covered_bases": 1280506095,
+      "depth_at_called_sites": 23.3298,
+      "f_inbreeding": 0.01581,
+      "f_missing": 0.0267065,
+      "fraction_passed": 0.9837,
+      "mean_depth": 24.3,
+      "n_missing": 808394,
+      "n_sites_called": 29826724,
+      "percent_duplicates": 7.55,
+      "percent_mapped": 99.48,
+      "percent_properly_paired": 97.91,
+      "reads_after_filtering": 229577554,
+      "reads_before_filtering": 233370416,
+      "total_reads": 229577554
+    },
+    "SAMEA112262548": {
+      "covered_bases": 1260070782,
+      "depth_at_called_sites": 29.2267,
+      "f_inbreeding": 0.00843,
+      "f_missing": 0.0251937,
+      "fraction_passed": 0.984,
+      "mean_depth": 31.15,
+      "n_missing": 762602,
+      "n_sites_called": 29840875,
+      "percent_duplicates": 9.19,
+      "percent_mapped": 99.4,
+      "percent_properly_paired": 97.78,
+      "reads_after_filtering": 301124310,
+      "reads_before_filtering": 306034282,
+      "total_reads": 301124310
+    },
+    "SAMEA112262549": {
+      "covered_bases": 1282027270,
+      "depth_at_called_sites": 28.9194,
+      "f_inbreeding": 0.00844,
+      "f_missing": 0.0233413,
+      "fraction_passed": 0.9829,
+      "mean_depth": 32.07,
+      "n_missing": 706532,
+      "n_sites_called": 29924741,
+      "percent_duplicates": 7.82,
+      "percent_mapped": 98.97,
+      "percent_properly_paired": 97.18,
+      "reads_after_filtering": 308089664,
+      "reads_before_filtering": 313445956,
+      "total_reads": 308089664
+    },
+    "SAMN07629812": {
+      "covered_bases": 1280515601,
+      "depth_at_called_sites": 39.464,
+      "f_inbreeding": 0.07738,
+      "f_missing": 0.033892,
+      "fraction_passed": 0.9972,
+      "mean_depth": 49.95,
+      "n_missing": 1025896,
+      "n_sites_called": 29574620,
+      "percent_duplicates": 1.33,
+      "percent_mapped": 99.54,
+      "percent_properly_paired": 97.73,
+      "reads_after_filtering": 541375450,
+      "reads_before_filtering": 542881538,
+      "total_reads": 541375450
+    }
+  },
+  "schema": 1,
+  "sra": {
+    "ERR11530888": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262535",
+        "run": "ERR11530888"
+      }
+    ],
+    "ERR11530889": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262536",
+        "run": "ERR11530889"
+      }
+    ],
+    "ERR11530890": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262537",
+        "run": "ERR11530890"
+      }
+    ],
+    "ERR11530891": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262538",
+        "run": "ERR11530891"
+      }
+    ],
+    "ERR11530892": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262539",
+        "run": "ERR11530892"
+      }
+    ],
+    "ERR11530893": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262540",
+        "run": "ERR11530893"
+      }
+    ],
+    "ERR11530894": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262541",
+        "run": "ERR11530894"
+      }
+    ],
+    "ERR11530895": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262542",
+        "run": "ERR11530895"
+      }
+    ],
+    "ERR11530896": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262543",
+        "run": "ERR11530896"
+      }
+    ],
+    "ERR11530897": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262544",
+        "run": "ERR11530897"
+      }
+    ],
+    "ERR11530898": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262545",
+        "run": "ERR11530898"
+      }
+    ],
+    "ERR11530899": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262546",
+        "run": "ERR11530899"
+      }
+    ],
+    "ERR11530900": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262547",
+        "run": "ERR11530900"
+      }
+    ],
+    "ERR11530901": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262548",
+        "run": "ERR11530901"
+      }
+    ],
+    "ERR11530902": [
+      {
+        "bioproject": "PRJEB35788",
+        "biosample": "SAMEA112262549",
+        "run": "ERR11530902"
+      }
+    ],
+    "ERR2193525": [
+      {
+        "bioproject": "PRJEB20373",
+        "biosample": "SAMEA104378307",
+        "run": "ERR2193525"
+      }
+    ],
+    "ERR2193526": [
+      {
+        "bioproject": "PRJEB20373",
+        "biosample": "SAMEA104378307",
+        "run": "ERR2193526"
+      }
+    ],
+    "ERR2193527": [
+      {
+        "bioproject": "PRJEB20373",
+        "biosample": "SAMEA104378307",
+        "run": "ERR2193527"
+      }
+    ],
+    "SRR6026617": [
+      {
+        "bioproject": "PRJNA404647",
+        "biosample": "SAMN07629812",
+        "run": "SRR6026617"
+      }
+    ]
+  },
+  "subject": "birds/anser-brachyrhynchus",
+  "tool_version": "0.6.2",
+  "vcf": {}
+}
