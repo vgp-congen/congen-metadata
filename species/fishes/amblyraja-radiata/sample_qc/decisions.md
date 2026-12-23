@@ -1,6 +1,6 @@
 # *Amblyraja radiata* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **13 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -9,8 +9,6 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC3](#dec3) | Data type | What data type is the reference individual, and which reviewer calls count? | settled |
 | [DEC9](#dec9) | Data type | Which paper generated the reference individual's 10x runs? | settled |
 | [DEC10](#dec10) | Sample type | Where were these animals born? | settled |
-| [DEC13](#dec13) | QC or identity | Does the introgressed HB allele of the chromosome 2 size supergene call for a hybrid flag or introgression: notes under POLICY 48? | settled |
-| [DEC1](#dec1) | Relatedness | Which sequences form the primary autosomal panel, and which are sex-linked? | settled |
 | [DEC2](#dec2) | Relatedness | What do kinship values look like here, and are any relationships resolvable? | settled |
 | [DEC4](#dec4) | Other | Can the reference individual's current genotypes be used for ordinary population genomics? | settled |
 | [DEC5](#dec5) | Other | Can GN17945's current genotypes be used for ordinary population genomics? | settled |
@@ -18,6 +16,8 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC7](#dec7) | Other | Which P1 animals are GN21821, GN21822 and GN21823, and where is GN21823 from? | settled |
 | [DEC11](#dec11) | Other | Which biological populations are supported? | settled |
 | [DEC12](#dec12) | Relatedness | What is the default unrelated subset? | settled |
+| [DEC14](#dec14) | Other | Which chromosome should autosome-only analyses exclude? | settled |
+| [DEC15](#dec15) | Other | Where should the inferred genotypes and their effect on population structure be reported? | settled |
 | [DEC8](#dec8) | Metadata | Should GN21821 and GN21822 keep the record's Gulf of Maine coordinates? | settled |
 
 ## DEC3
@@ -64,36 +64,6 @@ P1 Methods and Reporting Summary; P3 2.2; reference record and P2 Supplementary 
 **Evidence**  
 P1; P2; P3; D1  
 Policy 19
-
-## DEC13
-
-**Does the introgressed HB allele of the chromosome 2 size supergene call for a hybrid flag or introgression: notes under POLICY 48?**
-
-QC or identity · Settled by an agent · 2026-12-21 · Affects SAMN09948523; SAMN44979962-SAMN44979980; SAMN44979991; SAMN44979992
-
-No flag and no per-sample note. The HB allele is historical introgression at one locus, segregating as a common polymorphism of the Northwest Atlantic population, not recent crossing of any animal. It is described at population level in populations.tsv (Northwest Atlantic) and calls.md. No animal shows evidence of recent interspecific crossing.
-
-**Rationale**  
-P1 places the introgression within about 160,000 years and finds HB in 11 of its 21 NWA genomes; named genotypes exist for only three of our samples (GN19258, GN19262 HB/HB; GN19147 HB/HS), so per-sample notes would mark 3 of the 11 carriers among our 21 non-reference NWA samples; private sites are even across samples (521-752, at most 2.3% in one), with no sign of another species in any genome.
-
-**Evidence**  
-P1:Results; P1:Supplementary Data 1; kinship/samples_stats.tsv (private_sites); calls.md "Reassessment 2026-12-21"  
-Policy 48
-
-## DEC1
-
-**Which sequences form the primary autosomal panel, and which are sex-linked?**
-
-Relatedness · Settled by an agent · 2026-12-20 · Affects species
-
-Primary panel: the 47 numbered chromosomes other than 44 and 46 (CM021366.1-CM021414.1 except CM021409.1 and CM021411.1). CM021409.1 (assembly label X, SUPER_44) and CM021411.1 (chromosome 46, X-like in this cohort) are analysed separately as sex-linked; CM021416.1 (MT) organellar; unlocalized and unplaced scaffolds unassigned.
-
-**Rationale**  
-The assembly labels CM021409.1 X but it shows no sex pattern; CM021411.1 shows half depth and near-zero heterozygosity in all 26 recorded males and in none of 21 recorded females, as expected of a male-hemizygous X.
-
-**Evidence**  
-D5; P2; D1 (/sex of 46 matched isolates); reference BioSample sex; kinship/chromosome_stats.tsv; calls.md "Chromosome panel"  
-Policy 25
 
 ## DEC2
 
@@ -199,6 +169,52 @@ No relationship supported ([DEC2](#dec2)); both populations well represented (No
 **Evidence**  
 unrelated.tsv; [DEC2](#dec2); [DEC4](#dec4); [DEC5](#dec5); [DEC6](#dec6)  
 Policy 14
+
+## DEC14
+
+**Which chromosome should autosome-only analyses exclude?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects species
+
+Exclude chromosome 46 (CM021411.1) as X. The assembly-labelled X (CM021409.1, SUPER_44) is autosomal. Flag this in the species notes. Reproducing the original QC panel requires omitting both, leaving 47 primary chromosomes. All other panel choices stand.
+
+**Rationale**  
+Niwa et al. resolve the label discrepancy. Depth and heterozygosity separate the 26 males and 21 females only on chromosome 46.
+
+**Evidence**  
+P5:Results and SI Appendix Fig. S2; D5; kinship/sex.tsv; kinship/chromosome_stats.tsv; publication/notes.md  
+Policy 44
+
+<details>
+<summary>Earlier decisions · DEC1</summary>
+
+**DEC1** · 2026-12-20 · agent  
+Primary panel: the 47 numbered chromosomes other than 44 and 46 (CM021366.1-CM021414.1 except CM021409.1 and CM021411.1). CM021409.1 (assembly label X, SUPER_44) and CM021411.1 (chromosome 46, X-like in this cohort) are analysed separately as sex-linked; CM021416.1 (MT) organellar; unlocalized and unplaced scaffolds unassigned.
+
+</details>
+
+## DEC15
+
+**Where should the inferred genotypes and their effect on population structure be reported?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects species
+
+Include individual QC VCF inferences and the PCA comparison in the publication notes only. Retain both populations and all QC and cohort decisions. No hybrid flag or individual introgression note.
+
+**Rationale**  
+Historical introgression at one segregating locus. Local PC1 tracks report PC2 within the Northwest. Both interval halves give the same assignments. P1 supports all three counts and names both heterozygotes.
+
+**Evidence**  
+P1:Fig. 2, Methods, Discussion, Supplementary Data 1; investigations/skate_chromosomes.py; publication/notes.md  
+Policy 42, 48
+
+<details>
+<summary>Earlier decisions · DEC13</summary>
+
+**DEC13** · 2026-12-21 · agent  
+No flag and no per-sample note. The HB allele is historical introgression at one locus, segregating as a common polymorphism of the Northwest Atlantic population, not recent crossing of any animal. It is described at population level in populations.tsv (Northwest Atlantic) and calls.md. No animal shows evidence of recent interspecific crossing.
+
+</details>
 
 ## DEC8
 

@@ -4,7 +4,15 @@ Fresh review under SPEC 0.2 by v2-a1, 2026-12-20. 50 sheet samples: 49 Illumina 
 Lesturgie et al. 2025 (P1, PRJNA1189519) and the reference individual sAmbRad1 (SAMN09948523, six 10x runs in
 PRJNA1008113, P2). Reading notes, quotes and the row-by-row matching are in `papers_notes.md`.
 
-## Chromosome panel (DEC1)
+## Publication review, 2026-12-23 (DEC14 and DEC15)
+
+**Autosome filtering.** On GCA_010909765.2, exclude chromosome 46 (CM021411.1) as X. The assembly-labelled X (CM021409.1, SUPER_44) is autosomal. Niwa et al. [P5:Results and SI Appendix Fig. S2] resolve the uncertainty in the earlier review below. See D5 for accessions and the 47 recorded-sex comparisons below for support. P5 reused some of the same GenomeArk skates. The kinship panel and its description record the original analysis, which conservatively excluded both sequences. No sample call or analysis panel changed.
+
+**Supergene.** The strong Northwest PC2 split tracks the chromosome 2 interval in P1. The local PCA and sensitivity checks are in the publication notes. All 50 inferred genotypes are confined to that note. P1 Methods identify GN19146 as well as GN19147, correcting the earlier count of named Northwest examples. This common polymorphism supports neither a recent hybrid flag nor a finer population split.
+
+Run `python3 species/amblyraja-radiata/investigations/skate_chromosomes.py` with NumPy and Matplotlib. The script reproduces report PC1 and PC2 on the same 47 animals and projects the other three for display only. For the 21 Northwest study skates it centers and scales local genotypes using their allele frequencies and imputes missing values to their means. It orients local PC1 toward GN19258 and splits at −0.10 and +0.10, within the gaps between the observed groups (−0.235 to −0.159, −0.003 to +0.006 and +0.224 to +0.261 including projections). The 179 and 221 SNP halves split at 32.5 Mb, and a separate 713 SNP analysis removes report thinning and global frequency and call filters. All three checks retained the local polymorphism and 90% call criteria.
+
+## Original chromosome panel (DEC1, interpretation updated by DEC14)
 
 The NCBI sequence report (D5) names 49 chromosomes; chromosome "X" is CM021409.1 (SUPER_44), chromosome 46 is
 CM021411.1, MT is CM021416.1. P2 says the thorny skate X was assembled; no Y is. The reference is male.
@@ -254,8 +262,7 @@ structure (GoM against Newfoundland; clines within NEA) is not resolved.
 Fitted: the 47 QC-passing samples without a DNA concern; 31,898 sites. PC1 14.1%, PC2 2.4%, PC3 2.2%. PC1 separates
 NEA (about -0.12) from NWA (0.15 to 0.18) with nothing between; GN21823 is with NEA. PC2 splits NWA samples; the two
 with a published HB/HB supergene genotype (GN19258, GN19262; P1 Supplementary Data 1) are at its positive end and
-the HB/HS animal GN19147 near zero, so PC2 may follow the chromosome 2 supergene rather than geography. That was not
-tested and changes no call. PC3 spreads NEA samples.
+the HB/HS animal GN19147 near zero. The follow-up above (DEC15) tested this association. PC3 spreads NEA samples.
 
 ## Default subset (DEC12)
 
@@ -437,7 +444,7 @@ independent review was requested.
 - **Remaining gaps:** P3's online supporting information (Table S1, full sample information) not obtained (Wiley bot
   check); not needed for any call, as D1 and P1 cover the same specimens. No paper names the Western Norway animal or
   gives its point; GN21823's identity rests on the count and cluster inference (DEC7). The pairing of GN21821/GN21822
-  with sAmbRad2/sAmbRad3 is tentative and changes nothing. Which sequence carries the true X is unresolved (DEC1).
+  with sAmbRad2/sAmbRad3 is tentative and changes nothing. The X assignment was resolved later (DEC14).
   No §3.1 GenomeArk read-level check was made: GN17945's failure does not depend on one, and the concerns for the
   reference and GN19413 name the read-level check that could settle them.
 - **Independent check:** Fable reviewed every consequential call (reference data type and DNA quality, GN17945,

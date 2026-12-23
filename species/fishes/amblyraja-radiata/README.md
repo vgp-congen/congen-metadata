@@ -7,13 +7,16 @@
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
+> [!WARNING]
+> **Autosome filtering for GCA_010909765.2** — Exclude chromosome 46 (`CM021411.1`), the X chromosome in thorny skate. The sequence labelled X (`CM021409.1`, SUPER_44) is autosomal. Keeping all numbered chromosomes would retain the X and drop an autosome. [Evidence](sample_qc/notes.md)
+
 ## Sampling and population structure
 
 [![Sampling locations and PCA](overview.png)](overview.png)
 
 The map shows **44 of 47** default samples. Larger symbols indicate more samples at a site. **3** have only a place name. The PCA uses **47 fitted samples** and 31,898 SNPs.
 
-PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. PC2 splits Northwest Atlantic samples, possibly by the chromosome 2 supergene (untested).
+PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. Within the Northwest Atlantic, PC2 tracks the chromosome 2 supergene (r = 0.977 with local PC1 in 20 fitted skates). The publication notes show the result after removing this interval.
 
 [Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
@@ -39,7 +42,7 @@ PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
@@ -52,6 +55,12 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Which chromosome should I exclude?](sample_qc/notes.md#which-chromosome-should-i-exclude)
+- [Why does PC2 split the Northwest Atlantic skates?](sample_qc/notes.md#why-does-pc2-split-the-northwest-atlantic-skates)
+- [Inferred supergene genotypes](sample_qc/notes.md#inferred-supergene-genotypes)
 
 ## Getting the data
 

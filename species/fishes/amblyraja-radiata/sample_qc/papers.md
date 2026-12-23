@@ -1,6 +1,6 @@
 # *Amblyraja radiata* · Source papers
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 Which study generated the reads in each BioProject, as established in the species review. Credit these studies when using the data. Papers that only reuse the data are listed under each project.
 
@@ -54,3 +54,5 @@ P1 (Lesturgie et al. 2025) used the assembly but not these reads. Incidental Eur
 ## Other papers in the review
 
 **P3** · [Denton JSS, Kneebone J, Yang L, Lynghammar A, McElroy D, Corrigan S, Jakobsdottir K, Miri C, Simpson M, Naylor GJP (2024). Mitogenomic evidence of population differentiation of thorny skate, Amblyraja radiata, in the North Atlantic. Journal of Fish Biology 104(5):1513-1524](https://doi.org/10.1111/jfb.15689)
+
+**P5** · [Niwa T, Uno Y, Ohishi Y, Kadota M, Aburatani N, Kiyatake I, Katooka D, Yorozu M, Tsuzuki N, Toyoda A, Takagi W, Nakamura M, Kuraku S (2025). Sharks and rays have the oldest vertebrate sex chromosome with unique sex determination mechanisms. PNAS 122(30):e2513676122](https://doi.org/10.1073/pnas.2513676122)

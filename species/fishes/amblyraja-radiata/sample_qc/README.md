@@ -1,6 +1,6 @@
 # *Amblyraja radiata* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
 **47 of 50** samples in the default cohort across 2 populations. **49 of 50** pass QC.
 
@@ -113,9 +113,9 @@ Sampling sites span the North Atlantic; GN21823 (Western Norway, no published po
 
 ## Population structure
 
-![PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. PC2 splits Northwest Atlantic samples, possibly by the chromosome 2 supergene (untested).](figures/pca.png)
+![PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. Within the Northwest Atlantic, PC2 tracks the chromosome 2 supergene (r = 0.977 with local PC1 in 20 fitted skates). The publication notes show the result after removing this interval.](figures/pca.png)
 
-PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. PC2 splits Northwest Atlantic samples, possibly by the chromosome 2 supergene (untested).
+PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. Within the Northwest Atlantic, PC2 tracks the chromosome 2 supergene (r = 0.977 with local PC1 in 20 fitted skates). The publication notes show the result after removing this interval.
 
 47 fitted, 0 projected, 3 not in the PCA. 31,898 SNPs on the autosomal panel. Percentages show variance in the fit.
 
@@ -137,6 +137,14 @@ Filtered F is higher in Northeast than Northwest Atlantic samples against pooled
 
 50 of 50 samples have filtered estimates. Pipeline F is available for 50 of them.
 
+## Skate supergene
+
+![Skate supergene](figures/skate-supergene.png)
+
+## Skate x
+
+![Skate x](figures/skate-x.png)
+
 ## Populations
 
 ### Northeast Atlantic
@@ -145,7 +153,9 @@ Filtered F is higher in Northeast than Northwest Atlantic samples against pooled
 
 ### Northwest Atlantic
 
-22 samples. The NWA cluster of P1 ("individuals from CAN and GoM"), K = 1 within it, with weak GoM-CAN differentiation on PC2 [P1:Results]. Here one KING cluster (within-cluster median -0.023). Members: the Gulf of Maine and Newfoundland samples and the reference individual (Gulf of Maine record; its KING row is low but closest to NWA, median -0.094 against -0.268 to NEA). Gulf of Maine and Newfoundland are not separated: P3's mitogenomic FST between them is significant but low (0.056) with reciprocal gene flow [P3:Table 3] [P3:Discussion], and P1 finds K = 1 and FST 0.002-0.004 within the cluster [P1:Results] (reassessed under POLICY 42, 2026-12-21). Residual structure: the chromosome 2 supergene (about 17-48 Mb), whose HB allele introgressed from another species within about 160,000 years and is polymorphic only here (HB/HB 9, HB/HS 2, HS/HS 10 among P1's 21 NWA genomes) [P1:Results]; genome-wide PC2 within this group may follow it (untested): GN19258 and GN19262 (HB/HB) sit at its positive end and GN19147 (HB/HS) near zero [P1:Supplementary Data 1] ([DEC13](decisions.md#dec13)).
+22 samples. The NWA cluster of P1 ("individuals from CAN and GoM"), K = 1 within it, with weak GoM-CAN differentiation on PC2 [P1:Results]. Here one KING cluster (within-cluster median -0.023). Members: the Gulf of Maine and Newfoundland samples and the reference individual (Gulf of Maine record; its KING row is low but closest to NWA, median -0.094 against -0.268 to NEA). Gulf of Maine and Newfoundland are not separated: P3's mitogenomic FST between them is significant but low (0.056) with reciprocal gene flow [P3:Table 3] [P3:Discussion], and P1 finds K = 1 and FST 0.002-0.004 within the cluster [P1:Results] (reassessed under POLICY 42, 2026-12-21). Residual structure: the chromosome 2 supergene (about 17-48 Mb), whose HB allele introgressed from another species within about 160,000 years and is polymorphic only here (HB/HB 9, HB/HS 2, HS/HS 10 among P1's 21 NWA genomes) [P1:Results]; local PC1 tracks report PC2 in the 20 fitted Northwest skates (r = 0.977). After removing the interval and refitting, r = 0.378. The three genotype groups do not warrant further population splits [P1:Fig. 2] ([DEC15](decisions.md#dec15), publication notes).
+
+[Chromosome assignments and population structure in thorny skate](notes.md)
 
 ## Evidence and history
 
@@ -153,4 +163,4 @@ Filtered F is higher in Northeast than Northwest Atlantic samples against pooled
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

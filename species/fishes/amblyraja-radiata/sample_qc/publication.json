@@ -5,18 +5,19 @@
   "group": "fishes",
   "assembly": "GCA_010909765.2",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-r7",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex-review",
+    "released_on": "2026-12-23",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "42709da20aa41cc5459eab5778de926fcd38dbd3",
     "note": null
   },
   "agents": [
     "v2-a1",
-    "v2-r7"
+    "v2-r7",
+    "codex-review"
   ],
   "counts": {
     "sequenced": 50,
@@ -44,7 +45,7 @@
     {
       "name": "Northwest Atlantic",
       "assigned": 22,
-      "evidence": "The NWA cluster of P1 (\"individuals from CAN and GoM\"), K = 1 within it, with weak GoM-CAN differentiation on PC2 [P1:Results]. Here one KING cluster (within-cluster median -0.023). Members: the Gulf of Maine and Newfoundland samples and the reference individual (Gulf of Maine record; its KING row is low but closest to NWA, median -0.094 against -0.268 to NEA). Gulf of Maine and Newfoundland are not separated: P3's mitogenomic FST between them is significant but low (0.056) with reciprocal gene flow [P3:Table 3] [P3:Discussion], and P1 finds K = 1 and FST 0.002-0.004 within the cluster [P1:Results] (reassessed under POLICY 42, 2026-12-21). Residual structure: the chromosome 2 supergene (about 17-48 Mb), whose HB allele introgressed from another species within about 160,000 years and is polymorphic only here (HB/HB 9, HB/HS 2, HS/HS 10 among P1's 21 NWA genomes) [P1:Results]; genome-wide PC2 within this group may follow it (untested): GN19258 and GN19262 (HB/HB) sit at its positive end and GN19147 (HB/HS) near zero [P1:Supplementary Data 1] (DEC13).",
+      "evidence": "The NWA cluster of P1 (\"individuals from CAN and GoM\"), K = 1 within it, with weak GoM-CAN differentiation on PC2 [P1:Results]. Here one KING cluster (within-cluster median -0.023). Members: the Gulf of Maine and Newfoundland samples and the reference individual (Gulf of Maine record; its KING row is low but closest to NWA, median -0.094 against -0.268 to NEA). Gulf of Maine and Newfoundland are not separated: P3's mitogenomic FST between them is significant but low (0.056) with reciprocal gene flow [P3:Table 3] [P3:Discussion], and P1 finds K = 1 and FST 0.002-0.004 within the cluster [P1:Results] (reassessed under POLICY 42, 2026-12-21). Residual structure: the chromosome 2 supergene (about 17-48 Mb), whose HB allele introgressed from another species within about 160,000 years and is polymorphic only here (HB/HB 9, HB/HS 2, HS/HS 10 among P1's 21 NWA genomes) [P1:Results]; local PC1 tracks report PC2 in the 20 fitted Northwest skates (r = 0.977). After removing the interval and refitting, r = 0.378. The three genotype groups do not warrant further population splits [P1:Fig. 2] (DEC15, publication notes).",
       "pass_qc": 22,
       "wild_pass": 22,
       "selected": 20,
@@ -243,7 +244,7 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. PC2 splits Northwest Atlantic samples, possibly by the chromosome 2 supergene (untested).",
+      "caption": "PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. Within the Northwest Atlantic, PC2 tracks the chromosome 2 supergene (r = 0.977 with local PC1 in 20 fitted skates). The publication notes show the result after removing this interval.",
       "options": "1-2 1-3",
       "color_by": "population",
       "note": "47 fitted, 0 projected, 3 not in the PCA. 31,898 SNPs on the autosomal panel. Percentages show variance in the fit."
@@ -263,6 +264,18 @@
       "options": "compare",
       "color_by": "population",
       "note": "50 of 50 samples have filtered estimates. Pipeline F is available for 50 of them."
+    },
+    {
+      "name": "skate-supergene",
+      "file": "figures/skate-supergene.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "skate-x",
+      "file": "figures/skate-x.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {
