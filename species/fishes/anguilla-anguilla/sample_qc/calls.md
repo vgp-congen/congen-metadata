@@ -7,7 +7,7 @@ under each topic.
 
 ## Sources and collections
 
-- **PRJNA812038 (50):** Liu et al. 2022 (P1), read as the accepted manuscript P2. Glass eels and silver eels from
+- **PRJNA812038 (50):** Liu et al. 2022 (P1), checked against the accepted manuscript P2. Glass eels and silver eels from
   seven sites (Iceland to Morocco). `data_availability`.
 - **PRJNA668259 (3):** Enbody et al. 2021 (P3). Glass eels from the Severn (2002) and Ringhals (2019).
   `data_availability`.
@@ -17,9 +17,9 @@ under each topic.
 - **PRJNA1007610 (1):** the VGP reference individual fAngAng1 (10x linked reads). No paper found.
 - **PRJNA693699 (1):** the Grand-Lieu lake Hi-C library of Parey et al. 2023 (P7, P8). `data_availability`.
 
-Gaps: P1's published version and Supporting Information (Table S1 sample list, Note S1 contamination), the Dryad
-per-individual metadata (D5) and P4's Table S1 could not be obtained (Cloudflare, Dryad bearer token). They would name
-the hybrid and contaminated fish (DEC4, DEC5) and EU_2's catch site (DEC7).
+On 2026-12-23 we checked P1, Tables S1 and S3 and Note S1, and P4 Table S1. These resolve sample identities
+and the locality of EU_2. DEC11–DEC14 update DEC4–DEC7 without changing QC status or cohort membership.
+The separate Dryad metadata (D5) remain unavailable.
 
 ## Sample type (DEC1)
 
@@ -71,7 +71,7 @@ generated" and cites P5 as the draft assembly that used them.
 generated" and only reuses it. **Call:** `none found` for this run. All three runs are the same animal, so typing and
 provenance are unaffected.
 
-## Hybrids: Sto_02, Sto_03, Bur_05 (DEC4)
+## Hybrids: Sto_02, Sto_03, Bur_05 (DEC11)
 
 **Question.** P2 reports "Three individuals (two from Iceland and one from Ireland) were detected as hybrids with
 American eel (one F1 hybrid and two backcrosses in the direction of European eel), determined using species-diagnostic
@@ -86,7 +86,7 @@ KING with everyone else.
 - **Heterozygosity.** Only SAMN26366608 (Sto_02), SAMN26366609 (Sto_03) and SAMN26366577 (Bur_05) show excess
   heterozygosity: het_ratio 1.12, 1.17 and 1.12 against a PRJNA812038 median of 1.00, and filtered F -0.063, -0.104
   and -0.056 against 0.048.
-- **Allele balance.** It is ordinary: ab_shift 0.024-0.044 and c_hom ordinary. So this is not mixed DNA.
+- **Allele balance.** It is ordinary: ab_shift 0.024-0.044 and c_hom ordinary. This favours hybrid ancestry over a mixture.
 - **Median KING.** Theirs are the three most negative in the cohort (-0.040 to -0.057).
 - **By chromosome.** Heterozygosity relative to depth-matched peers:
 
@@ -119,21 +119,15 @@ KING with everyone else.
 - *Contamination?* Contamination would distort allele balance, and theirs is ordinary.
 - *Another Icelandic or Irish fish instead?* None of the other 20 shows any of these signals.
 
-**Contrary point.** P2 counts "32" non-hybrid glass eels. That equals 39 glass eels less four Moroccans and three
-hybrids, which implies all three hybrids were glass eels. Bur_05's record says Adult (2010). Either the record stage or
-the paper's arithmetic is off. Recorded in Bur_05's `attention`; it does not weaken the genetic identification.
+**Source confirmation (DEC11, supersedes DEC4).** The initial review inferred the three identities without
+the supplement. P1 Table S1 independently names Sto_03 as the F1 and Sto_02 and Bur_05 as backcrosses towards
+European eel. The table and sample record both identify Bur_05 as a 2010 adult. The aggregate count of 32
+non-hybrid glass eels in the paper's RDA section does not override the individual record.
 
-**Call.** The three are the paper's hybrids, inferred.
-- Note `flag: hybrid between Anguilla anguilla and Anguilla rostrata`. Both species are named because the source study
-  identified them with diagnostic SNPs. No independently identified American eel is in the cohort, but POLICY 48 asks
-  for comparison specimens only when available.
-- The three are withheld from the default cohort and projected in the PCA. Type stays `wild`.
-- Roles are not assigned. Sto_03, uniformly raised and sharing most with both others, looks like the F1, and the
-  42-allele overlap of the other two fits two backcrosses, but the withholding is the same either way.
-- Confidence high for the group.
+**Call.** All three pass QC, remain wild and are flagged as hybrids between Anguilla anguilla and Anguilla rostrata.
+The study used diagnostic SNPs. We withhold all three from the default cohort and project them in the PCA.
 
-**Independent reviewer.** Agreed: group match high confidence, named flag, roles unresolved. It raised the Bur_05
-stage conflict, recorded above.
+**Independent reviewer.** Agreed on the group and flag before Table S1 was available and raised the stage question.
 
 ## DNA quality
 
@@ -146,7 +140,7 @@ ab_shift median is 0.039 at 8-13x and 0.019 at 15-25x, so comparisons are depth-
 - C>T private counts are small (0-41).
 - Transversion-only heterozygosity moves the same way in every sample (tv_delta_het_rate -0.011 to -0.002).
 
-### Seb_03, Seb_05, Seb_06, Seb_07: fail by judgement (DEC5)
+### Seb_03, Seb_05, Seb_06, Seb_07: fail by judgement (DEC12)
 
 **Question.** P2 reports "Four individuals from Morocco showed higher heterozygosity (0.01161 to 0.01229) ... most
 likely due to cross-sample contamination ... with contamination rate ranging from 3.4% to 6.0%. We therefore excluded
@@ -178,7 +172,7 @@ and SAMN26366606 (Seb_07). Seb_01, Seb_02 and Seb_04 are ordinary.
   allele balance is distorted, unlike the hybrids.
 - *Low depth?* No: they are 10-13x, deeper than many ordinary fish.
 
-**Call.** The match is inferred from the count and these signals together, high confidence. **Fail by judgement:**
+**Call.** P1 Note S1 confirms all four identities inferred in DEC5 (updated in DEC12). **Fail by judgement:**
 `excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source
 study)`.
 - *Why not pass with concern?* The problem is documented for these data by the study that generated them, and our
@@ -187,10 +181,16 @@ study)`.
 - *Why not pass with a note?* Both heterozygosity and kinship are materially biased.
 - The cause stays the authors' attribution. "Mixed DNA" is not used as our own diagnosis.
 
-**Independent reviewer.** Agreed (fail, not concern). It noted the contrary point that at 3-6% most genotypes are
-still right and that P2 says "most likely".
+**Independent reviewer.** Agreed on failure. The estimated fractions of mixed DNA come from simulations.
 
-### SAMN12623627 (fAngAng1, genome individual): pass with a DNA quality note (DEC6)
+**Directional check (DEC12).** P1 Note S1 proposed two sources. Across 56 candidates the strongest matches
+to minority reads were Seb_04 for Seb_03 (+15.6 percentage points) and Seb_07 for Seb_05 (+18.6 points).
+Both signals span all 19 chromosomes and persist at depths 8–40 with at most 12.5% minority reads and
+5–40 with at most 25%. Neither reverse comparison shows an overall excess. Seb_06 and Seb_07 have no such
+clear source. The strict private-allele screen yielded too few matching sites to identify a source on its own.
+See the publication note for the dosage comparison and its limitations.
+
+### SAMN12623627 (fAngAng1, genome individual): pass with a DNA quality note (DEC13)
 
 **Observation.** het_ratio 1.13 and filtered F -0.039. It has 593 private sites against 92-222 for others, and
 ab_shift 0.061. Its median genotype depth is 8 despite a mean depth of 18 (10x library), and F_MISS is 0.18.
@@ -202,15 +202,24 @@ this animal, so its own rare alleles are REF. Where it alone carries one, every 
 the lone heterozygote. That raises its heterozygote and private-site counts.
 
 **Check** (`investigations/sole_carriers.py`). It is the sole carrier of the REF allele at 275 sites, against a cohort
-median of 2. It is the sole carrier of an ALT allele at only 32 sites (median 92), so there are no extra
-artefactual ALT calls. Further support:
+median of 2. It is the sole carrier of an ALT allele at only 32 sites (median 92), which offers little support for a general excess of
+private ALT calls. Further support:
 - lowest c_hom in the cohort (0.0007);
 - balanced private heterozygotes;
 - pair-only sharing with the hybrids at control level (4, 9, 2), so no American ancestry;
 - ab_shift ordinary for its genotype depth of 8 (8-13x peers 0.03-0.05; Burrishoole adults 0.052).
 
-**Call.** Pass with `DNA quality note` (moderate-high confidence). It is never a default-cohort candidate (genome
-sample, POLICY 38) and is fitted in the PCA. The lone linked-read sample cannot calibrate the protocol's own effect.
+**Frequency sensitivity (DEC13, supersedes DEC6).** The median co-called heterozygosity ratio drops from
+1.129 to 1.061 at 1% minor allele frequency and 1.035 at 20%. The sole-carrier result supports a contribution
+from rare reference alleles. The remaining excess is unresolved. Pass with a DNA quality note. The reference
+individual remains outside the default cohort (POLICY 38) and in the PCA fit.
+
+**Reproduction.** From the repository root run
+`python3 species/anguilla-anguilla/investigations/eel_diagnostics.py OUTPUT_DIRECTORY` with a new directory.
+The script uses the kinship filters on 100,007 nuclear SNPs. At 20% minor allele frequency the three hybrids
+have ratios 0.99–1.01 and the four suspected mixtures 1.105–1.156. In a sensitivity analysis we estimated
+frequencies in the other 49 fish with at least 35 calls per site and compared against those peers.
+The respective ranges are 0.97–0.99 and 1.09–1.12. These comparisons are exploratory.
 
 ### SAMN26366575 (Bur_03) and SAMN26366613 (Val_01): DNA quality notes
 
@@ -252,16 +261,17 @@ sex-linked or sex-associated checks were possible. No panel warnings. The QC VCF
 ## Provenance
 
 - **PRJNA812038.** Places from `geo_loc_name`; coordinates are P2 Table 1's site coordinates, matched by isolate
-  prefix (`paper`). The records' collection dates for Burrishoole glass eels (2005) and Ringhals (2008) look swapped
-  against Table 1 (2008-03-15, 2005-03-14). Noted in `attention` for those ten fish; provenance unaffected.
-- **SAMN12257744 (EU_2), DEC7.**
+  prefix (`paper`). P1 Table S1 supports the record years for Burrishoole glass eels (2005) and Ringhals (2008).
+  The aggregate dates in P2 Table 1 differ. This does not change either locality.
+- **SAMN12257744 (EU_2), DEC14.**
   - *Problem.* The record's lat_lon "24.67 N 62.50 E" with no place field puts the fish in the Arabian Sea, far outside
     the species' range.
   - *Correction.* Reversing the hemisphere gives 24.67 N, 62.50 W, in the Sargasso Sea spawning area named in P4.
   - *Support.* It lies 7 degrees from the same submission's 2014 American eel AM_2 (26.99 N 68.48 W, geo_loc_name "not
     applicable"; D4). No other single-entry error gives a plausible European eel site.
   - *Call.* Correct to Sargasso Sea, 24.6700, -62.5000, `location_basis = judgement`. Moderate-high confidence.
-  - *Open.* P4 Table S1 would confirm. The independent reviewer agreed.
+  - *Source check (DEC14).* P4 Table S1 identifies a Sargasso Sea larva caught in 2014 and repeats 62.50 E.
+    The inferred sign correction remains necessary. The independent reviewer agreed.
 - **SAMN12623627 (fAngAng1).** The draft set its record origin aside because the BioSample description mentions
   captivity. That sentence is about the species' lifespan, so the Elbe River origin (record point on the Elbe north of
   Prague) is restored with basis `record`.
@@ -293,10 +303,10 @@ Fable reviewed Q1-Q6: the Seb four, the hybrids, the genome individual, the data
 - **Agreed:** fail for the Seb four; named hybrid flag with roles unresolved; both data types; `wild` for all;
   EU_2 correction.
 - **Disagreed with the lead's first reading:** the genome individual. Fable proposed the reference-ascertainment
-  explanation, which the sole-carrier check confirmed, so the call became pass with a note (DEC6).
+  explanation, which the sole-carrier check supported, so the call became pass with a note (DEC6).
 - **Raised and recorded:** the Bur_05 stage conflict, and a look at Bur_02-04 (done: note for Bur_03 only).
 
-No outstanding review need beyond obtaining P1's Supporting Information or the Dryad metadata to confirm DEC4 and DEC5.
+The subsequent review of P1 and P4 resolved the identity and stage questions. The source of each mixture remains uncertain.
 
 ## Sign-off
 
@@ -307,13 +317,10 @@ No outstanding review need beyond obtaining P1's Supporting Information or the D
   - ENA run reports and experiment XML (D1, D2), BioProject and companion BioSample records (D3, D4), and the NCBI
     sequence report (D6).
   - Pipeline reviews.json, the QC VCF and the GenomeArk PCA.
-- **Remaining gaps (not obtained):**
-  - P1's published version and its Supporting Information (Table S1, S3, Note S1).
-  - The Dryad per-individual metadata (D5).
-  - P4's Table S1.
-
-  These would confirm the inferred hybrid and contamination identities (DEC4, DEC5) and EU_2's catch site (DEC7). No
-  paper was found for the PRJNA1007610 10x runs or for run SRR5235521.
+- **Update on 2026-12-23.** Tim approved the evidence updates and both publication figures. See DEC11–DEC14
+  and the source checks above. All 49 selections stand.
+- **Remaining gaps.** Dryad metadata (D5) were unavailable. No paper was found for the PRJNA1007610
+  10x runs or for run SRR5235521.
 - **Independent check:** Fable reviewed DEC1-DEC7 (see "Independent review"). It agreed on all but DEC6, where its
   reading (pass with note) was adopted after a confirming check. No outstanding review need.
 - **Counts:**

@@ -1,6 +1,6 @@
 # *Anguilla anguilla* · Review decisions
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **10 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -9,12 +9,12 @@ Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README
 | [DEC2](#dec2) | Data type | What data type are the genome individual's two sheet runs? | settled |
 | [DEC3](#dec3) | Data type | What data type is the Grand-Lieu lake eel's run? | settled |
 | [DEC1](#dec1) | Sample type | What is the sample type of the 58 eels? | settled |
-| [DEC4](#dec4) | QC or identity | Which PRJNA812038 eels are the three American-eel hybrids reported by the source study P2, author version of P1 (two Iceland, one Ireland; one F1, two backcrosses)? | settled |
-| [DEC5](#dec5) | QC or identity | Which Oved Sebou eels are the source study's four contaminated Moroccan fish, and are their genotypes usable? | settled |
-| [DEC6](#dec6) | QC or identity | Is the genome individual's excess heterozygosity a DNA quality concern? | settled |
-| [DEC7](#dec7) | Other | Where was EU_2 collected, given its record point 24.67 N 62.50 E? | settled |
+| [DEC11](#dec11) | QC or identity | Which individuals are the three hybrids and what does the source study report about their ancestry? | settled |
+| [DEC12](#dec12) | QC or identity | Which Oved Sebou eels are the source study's four contaminated Moroccan fish, and are their genotypes usable? | settled |
+| [DEC13](#dec13) | QC or identity | Is the genome individual's excess heterozygosity a DNA quality concern? | settled |
 | [DEC8](#dec8) | Relatedness | What does kinship look like in this cohort and are there relatives? | settled |
 | [DEC10](#dec10) | Other | Which biological populations should be proposed? | settled |
+| [DEC14](#dec14) | Other | Where was EU_2 collected, given its record point 24.67 N 62.50 E? | settled |
 | [DEC9](#dec9) | Metadata | Which paper generated each of the Lake Veere eel's three runs? | settled |
 
 ## DEC2
@@ -62,65 +62,74 @@ European eel cannot be bred in captivity (P5), so no captive-born alternative is
 P2; P3; P4; P5; P8; biosamples.tsv  
 Policy 19, 6
 
-## DEC4
+## DEC11
 
-**Which PRJNA812038 eels are the three American-eel hybrids reported by the source study P2, author version of P1 (two Iceland, one Ireland; one F1, two backcrosses)?**
+**Which individuals are the three hybrids and what does the source study report about their ancestry?**
 
-QC or identity · Settled by an agent · 2026-12-21 · Affects SAMN26366573-SAMN26366589; SAMN26366607-SAMN26366612
+QC or identity · Settled by Tim (human) · 2026-12-23 · Affects SAMN26366573-SAMN26366589; SAMN26366607-SAMN26366612
 
-Sto_02 (SAMN26366608), Sto_03 (SAMN26366609) and Bur_05 (SAMN26366577), by inference: they alone among the 23 Icelandic and Irish eels show excess heterozygosity with ordinary allele balance, and they share a pool of alleles absent from all 54 other eels (272 trio-shared sites against 2-16 for random trios; pair-only 42-114 against 1-9). Note flag: hybrid between Anguilla anguilla and Anguilla rostrata (named: the source study identified both species with diagnostic SNPs); withheld from the default cohort; type stays wild. Individual roles are not assigned. Independent reviewer concurred.
+Sto_03 is an F1 American × European eel hybrid. Sto_02 and Bur_05 are backcrosses towards European eel. All three pass QC, remain wild and are withheld from the default cohort.
 
 **Rationale**  
-Count and sites match P2; distinctive shared private-allele pool and raised heterozygosity on every chromosome; no other candidate shows either; recent crossing (F1 and backcrosses) is withheld under POLICY 48.
+The published sample table confirms all three inferred identities and identifies Bur_05 as a 2010 adult. Shared rare alleles and ordinary allele balance support the assignment.
 
 **Evidence**  
-P2; kinship/samples_stats.tsv; kinship/chromosome_stats.tsv; investigations/group_only_alleles.py; calls.md Hybrids  
+P1 Table S1 and Methods; P2; investigations/group_only_alleles.py; calls.md  
 Policy 10, 28, 48
 
-## DEC5
+<details>
+<summary>Earlier decisions · DEC4</summary>
+
+**DEC4** · 2026-12-21 · agent  
+Sto_02 (SAMN26366608), Sto_03 (SAMN26366609) and Bur_05 (SAMN26366577), by inference: they alone among the 23 Icelandic and Irish eels show excess heterozygosity with ordinary allele balance, and they share a pool of alleles absent from all 54 other eels (272 trio-shared sites against 2-16 for random trios; pair-only 42-114 against 1-9). Note flag: hybrid between Anguilla anguilla and Anguilla rostrata (named: the source study identified both species with diagnostic SNPs); withheld from the default cohort; type stays wild. Individual roles are not assigned. Independent reviewer concurred.
+
+</details>
+
+## DEC12
 
 **Which Oved Sebou eels are the source study's four contaminated Moroccan fish, and are their genotypes usable?**
 
-QC or identity · Settled by an agent · 2026-12-21 · Affects SAMN26366600; SAMN26366601; SAMN26366602; SAMN26366603; SAMN26366604; SAMN26366605; SAMN26366606
+QC or identity · Settled by Tim (human) · 2026-12-23 · Affects SAMN26366600; SAMN26366601; SAMN26366602; SAMN26366603; SAMN26366604; SAMN26366605; SAMN26366606
 
-Seb_03 (SAMN26366602), Seb_05 (SAMN26366604), Seb_06 (SAMN26366605) and Seb_07 (SAMN26366606), by inference; fail by judgement: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study). Seb_01, Seb_02 and Seb_04 are ordinary and pass. Independent reviewer concurred (fail, not concern).
+Seb_03, Seb_05, Seb_06 and Seb_07 fail by judgement. The other three Sebou fish pass. The study excluded these same four for suspected cross-sample contamination.
 
 **Rationale**  
-P2 (author version of P1) documents 3.4-6.0% cross-sample contamination in four of seven Moroccan fish and excluded them; exactly four Seb fish show the highest allele-balance shift, other-allele reads at homozygotes and 4-31% excess heterozygosity on every chromosome, and inflated KING among themselves.
+Note S1 names all four. Excess heterozygosity and allele imbalance span the genome. Minority reads support the proposed directions Seb_04 to Seb_03 and Seb_07 to Seb_05. Exact sources remain uncertain.
 
 **Evidence**  
-P2; kinship/samples_stats.tsv; kinship/qc_comparisons.tsv; kinship/chromosome_stats.tsv; kinship/pairs_stats.tsv; calls.md DNA quality  
+P1 Note S1 pp. 14–16; kinship/samples_stats.tsv; kinship/chromosome_stats.tsv; kinship/pairs_stats.tsv; investigations/eel_diagnostics.py; publication/notes.md  
 Policy 23, 10, 47
 
-## DEC6
+<details>
+<summary>Earlier decisions · DEC5</summary>
+
+**DEC5** · 2026-12-21 · agent  
+Seb_03 (SAMN26366602), Seb_05 (SAMN26366604), Seb_06 (SAMN26366605) and Seb_07 (SAMN26366606), by inference; fail by judgement: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study). Seb_01, Seb_02 and Seb_04 are ordinary and pass. Independent reviewer concurred (fail, not concern).
+
+</details>
+
+## DEC13
 
 **Is the genome individual's excess heterozygosity a DNA quality concern?**
 
-QC or identity · Settled by an agent · 2026-12-21 · Affects SAMN12623627
+QC or identity · Settled by Tim (human) · 2026-12-23 · Affects SAMN12623627
 
-Pass with a DNA quality note, not a concern: the extra heterozygous calls and private sites are mostly sites where it alone carries the reference allele (275 against a cohort median of 2), an expected effect of the reference being assembled from this animal; no sign of a second genome. It is never in the default cohort (genome sample). The lead's first reading was concern; the independent reviewer proposed the reference explanation, which the sole-carrier check confirmed.
+Pass with a DNA quality note. The reference individual remains outside the default cohort. Rare reference alleles explain part of its excess heterozygosity. The residual is unresolved.
 
 **Rationale**  
-Sole-REF excess with ordinary sole-ALT count, lowest c_hom in the cohort, balanced private heterozygotes, no allele sharing with the hybrids.
+The ratio falls from 1.129 to 1.061 at a 1% minor allele frequency threshold and 1.035 at 20%. Private heterozygotes are balanced and c_hom is low.
 
 **Evidence**  
-kinship/samples_stats.tsv; investigations/sole_carriers.py; investigations/group_only_alleles.py; calls.md DNA quality  
+kinship/samples_stats.tsv; investigations/sole_carriers.py; investigations/eel_diagnostics.py; publication/notes.md  
 Policy 23, 47, 38
 
-## DEC7
+<details>
+<summary>Earlier decisions · DEC6</summary>
 
-**Where was EU_2 collected, given its record point 24.67 N 62.50 E?**
+**DEC6** · 2026-12-21 · agent  
+Pass with a DNA quality note, not a concern: the extra heterozygous calls and private sites are mostly sites where it alone carries the reference allele (275 against a cohort median of 2), an expected effect of the reference being assembled from this animal; no sign of a second genome. It is never in the default cohort (genome sample). The lead's first reading was concern; the independent reviewer proposed the reference explanation, which the sole-carrier check confirmed.
 
-Other · Settled by an agent · 2026-12-21 · Affects SAMN12257744
-
-Correct the reversed hemisphere: Sargasso Sea, 24.6700, -62.5000 (location_basis judgement). The recorded point is in the Arabian Sea, far outside the species' range; the corrected point is in the Sargasso spawning area, next to the same submission's 2014 American eel AM_2 (26.99 N 68.48 W). Independent reviewer concurred.
-
-**Rationale**  
-Obvious sign error (SPEC 6.5); companion record of the same submission and year at sea in the same area; P4 Table S1 not obtained.
-
-**Evidence**  
-biosamples.tsv; D4; P4  
-Policy 9
+</details>
 
 ## DEC8
 
@@ -151,6 +160,29 @@ P2 and P3 find no geographic genetic structure ("consistent with the assumption 
 **Evidence**  
 P2; P3; pca/pca.tsv  
 Policy 42
+
+## DEC14
+
+**Where was EU_2 collected, given its record point 24.67 N 62.50 E?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMN12257744
+
+Keep Sargasso Sea, 24.6700, -62.5000 by judgement. The record and Table S1 both give 62.50 E. The west longitude is an inferred correction.
+
+**Rationale**  
+Table S1 explicitly names EU_2 as a larva caught in the Sargasso Sea in 2014. Reversing the hemisphere places it in that sea near the companion AM_2 record.
+
+**Evidence**  
+P4 Table S1; biosamples.tsv; D4; calls.md  
+Policy 9
+
+<details>
+<summary>Earlier decisions · DEC7</summary>
+
+**DEC7** · 2026-12-21 · agent  
+Correct the reversed hemisphere: Sargasso Sea, 24.6700, -62.5000 (location_basis judgement). The recorded point is in the Arabian Sea, far outside the species' range; the corrected point is in the Sargasso spawning area, next to the same submission's 2014 American eel AM_2 (26.99 N 68.48 W). Independent reviewer concurred.
+
+</details>
 
 ## DEC9
 

@@ -1,6 +1,6 @@
 # *Anguilla anguilla* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
 **49 of 58** samples in the default cohort across 1 population. **53 of 58** pass QC.
 
@@ -29,7 +29,7 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
-| [European eel sample for G10K-VGP reference genome](https://www.ncbi.nlm.nih.gov/biosample/SAMN12623627/) (SAMN12623627) | European eel (panmictic) | **Reference animal** | genome individual (mapped assembly animal) | [DEC2](decisions.md#dec2), [DEC6](decisions.md#dec6) |
+| [European eel sample for G10K-VGP reference genome](https://www.ncbi.nlm.nih.gov/biosample/SAMN12623627/) (SAMN12623627) | European eel (panmictic) | **Reference animal** | genome individual (mapped assembly animal) | [DEC2](decisions.md#dec2), [DEC13](decisions.md#dec13) |
 | [Seb_03](https://www.ncbi.nlm.nih.gov/biosample/SAMN26366602/) (SAMN26366602) | European eel (panmictic) | **QC failure** | QC fail: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study) |  |
 | [Seb_05](https://www.ncbi.nlm.nih.gov/biosample/SAMN26366604/) (SAMN26366604) | European eel (panmictic) | **QC failure** | QC fail: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study) |  |
 | [Seb_06](https://www.ncbi.nlm.nih.gov/biosample/SAMN26366605/) (SAMN26366605) | European eel (panmictic) | **QC failure** | QC fail: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study) |  |
@@ -109,7 +109,7 @@ For a stricter subset, also require `dna_quality = pass` in [sample metadata (TS
 DNA quality note: more reads of the other allele at homozygous calls than its peers and slightly more heterozygotes, far milder than the four contaminated Oved Sebou fish and not reported by the source study
 
 **European eel sample for G10K-VGP reference genome** (SAMN12623627) · pass with notes · outside the cohort  
-10x; genome sample; DNA quality note: about 13% more heterozygous calls than its peers and three to five times their private sites, largely sites where it alone carries the reference allele because the reference was assembled from this animal, with no sign of a second genome
+10x; genome sample; DNA quality note: 13% excess heterozygosity falls to 6% when both alleles must reach 1% frequency. Rare reference alleles contribute to the excess. The remaining difference is unexplained.
 
 **Val_01** (SAMN26366613) · pass with notes · in the default cohort  
 DNA quality note: more reads of the other allele at homozygous calls than the other 15-25x samples, with ordinary heterozygosity, not reported by the source study
@@ -134,9 +134,9 @@ No geographic structure in this panmictic species: each axis explains about 2% o
 
 ## Heterozygosity
 
-![The three hybrids (Sto_02, Sto_03, Bur_05) and the four contaminated Oved Sebou fish fall below their depth peers in filtered F (excess heterozygous calls); the genome individual does too, from sites where it alone carries the reference allele.](figures/heterozygosity.png)
+![The three hybrids and the four suspected mixtures have excess heterozygous calls. The reference eel also shows an excess that decreases when rare alleles are removed.](figures/heterozygosity.png)
 
-The three hybrids (Sto_02, Sto_03, Bur_05) and the four contaminated Oved Sebou fish fall below their depth peers in filtered F (excess heterozygous calls); the genome individual does too, from sites where it alone carries the reference allele.
+The three hybrids and the four suspected mixtures have excess heterozygous calls. The reference eel also shows an excess that decreases when rare alleles are removed.
 
 57 of 58 samples have filtered estimates. Pipeline F is available for 57 of them.
 
@@ -158,11 +158,21 @@ No relatives: the highest KING values (0.04-0.07) are among the contaminated Ove
 
 [1596 of 1596 possible pairs (TSV)](kinship.tsv) among 57 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
+## Eel frequency
+
+![Eel frequency](figures/eel-frequency.png)
+
+## Eel review
+
+![Eel review](figures/eel-review.png)
+
 ## Populations
 
 ### European eel (panmictic)
 
 55 samples. One panmictic species: P2 finds "virtually no divergence between the majority of individuals, consistent with the assumption of panmixia" across seven sites from Iceland to Morocco [P2:Results, Genetic variation], and P3 shows "that European eels belong to one panmictic population" across ten sites [P3:Abstract]. The report PCA agrees: no axis explains more than 2.3% of variance and each is driven by single low-depth fish, not by site. Direct study assignment covers the PRJNA812038 and PRJNA668259 fish; the Lake Veere, Elbe, Grand-Lieu, Ringhals (EU_1) and Sargasso (EU_2) eels are included by extrapolation from these species-wide findings. The three American-eel hybrids ([DEC4](decisions.md#dec4)) are left unassigned. Includes failing samples (membership is independent of QC).
+
+[Hybrid ancestry and suspected DNA mixtures in European eel](notes.md)
 
 ## Evidence and history
 
@@ -170,4 +180,4 @@ No relatives: the highest KING values (0.04-0.07) are among the contaminated Ove
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

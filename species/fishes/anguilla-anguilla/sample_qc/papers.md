@@ -1,6 +1,6 @@
 # *Anguilla anguilla* · Source papers
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 Which study generated the reads in each BioProject, as established in the species review. Credit these studies when using the data. Papers that only reuse the data are listed under each project.
 
@@ -44,7 +44,7 @@ Link: `data_availability`
 <details>
 <summary>Evidence linking these samples to the source</summary>
 
-P4's data statement: "The genome sequences of the two American, two European and two F1 hybrid eels are deposited in the NCBI Sequence Read Archive under project number PRJNA554219" [P4:Data availability statement]; the BioProject also links P4 (PMID 31863605) [BP(PRJNA554219)]. P4 "selected two European eels, two American eels and two F1 hybrids" sequenced "2* 100 bp paired-end reads; HiSeq 2500 platform" at "ca. 20×" [P4:Methods 2.3], matching the two European sheet runs [RUN(SAMN12257743):LibraryName="EU_1"] and [RUN(SAMN12257744):LibraryName="EU_2"] on [RUN(SAMN12257743):Model="Illumina HiSeq 2500"] from [RUN(SAMN12257743):CenterName="AARHUS UNIVERSITY"] (about 26 and 23 Gb). The American eels and hybrids (AM_1, AM_2, F1_1, F1_2 [D4]) are not on the sheet.
+P4's data statement: "The genome sequences of the two American, two European and two F1 hybrid eels are deposited in the NCBI Sequence Read Archive under project number PRJNA554219" [P4:Data availability statement]; the BioProject also links P4 (PMID 31863605) [BP(PRJNA554219)]. P4 "selected two European eels, two American eels and two F1 hybrids" sequenced "2* 100 bp paired-end reads; HiSeq 2500 platform" at "ca. 20×" [P4:Methods 2.3], matching the two European sheet runs [RUN(SAMN12257743):LibraryName="EU_1"] and [RUN(SAMN12257744):LibraryName="EU_2"] on [RUN(SAMN12257743):Model="Illumina HiSeq 2500"] from [RUN(SAMN12257743):CenterName="AARHUS UNIVERSITY"] (about 26 and 23 Gb). The American eels and hybrids (AM_1, AM_2, F1_1, F1_2 [D4]) are not on the sheet. Table S1 names both EU samples and distinguishes them from the American eels and hybrids [P4:Table S1].
 
 </details>
 
@@ -127,7 +127,7 @@ Link: `data_availability`
 <details>
 <summary>Evidence linking these samples to the source</summary>
 
-The accepted manuscript of P1 (P2, same title, authors and journal submission) states: "Raw data files for both WGS and WGBS are available at NCBI (The National Center for Biotechnology Information) with accession number PRJNA812038" [P2:Data Accessibility and Benefit Sharing]. P2 analysed 50 European eels by whole-genome sequencing at seven locations (P2 Table 1: N(WGS) per site 5, 6, 5+7, 5, 5, 6+4 and 7) [P2:Table 1]; the 50 sheet samples are the WGS libraries of the 50 fish, named by those site codes, e.g. [RUN(SAMN26366573):LibraryName="Bur_01_WGS"] and [RUN(SAMN26366622):LibraryName="Val_10_WGS"], HiSeq 2500 as described [RUN(SAMN26366573):Model="Illumina HiSeq 2500"], from [RUN(SAMN26366573):CenterName="AARHUS UNIVERSITY"]; per-site sheet counts equal Table 1. The published version (P1) and its Supporting Information were not obtained (Cloudflare); the claim rests on the author version.
+The accepted manuscript of P1 (P2, same title, authors and journal submission) states: "Raw data files for both WGS and WGBS are available at NCBI (The National Center for Biotechnology Information) with accession number PRJNA812038" [P2:Data Accessibility and Benefit Sharing]. P2 analysed 50 European eels by whole-genome sequencing at seven locations (P2 Table 1: N(WGS) per site 5, 6, 5+7, 5, 5, 6+4 and 7) [P2:Table 1]; the 50 sheet samples are the WGS libraries of the 50 fish, named by those site codes, e.g. [RUN(SAMN26366573):LibraryName="Bur_01_WGS"] and [RUN(SAMN26366622):LibraryName="Val_10_WGS"], HiSeq 2500 as described [RUN(SAMN26366573):Model="Illumina HiSeq 2500"], from [RUN(SAMN26366573):CenterName="AARHUS UNIVERSITY"]; per-site sheet counts equal Table 1. The published study confirms the accession [P1:Data Accessibility]. All 50 WGS labels match [P1:Tables S1 and S3]. Read counts in Table S3 are within 0.63% of twice the paired spot counts.
 
 </details>
 

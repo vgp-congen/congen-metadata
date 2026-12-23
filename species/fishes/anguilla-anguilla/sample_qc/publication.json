@@ -5,18 +5,19 @@
   "group": "fishes",
   "assembly": "GCA_013347855.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-m56",
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex-review",
     "released_on": "2026-12-23",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "ee10acf527300a39f4a07f4834fa485c6f67dc54",
     "note": null
   },
   "agents": [
     "v2-b37",
-    "v2-m56"
+    "v2-m56",
+    "codex-review"
   ],
   "counts": {
     "sequenced": 58,
@@ -61,7 +62,7 @@
       "retained": null,
       "decisions": [
         "DEC2",
-        "DEC6"
+        "DEC13"
       ]
     },
     {
@@ -408,7 +409,7 @@
     {
       "name": "heterozygosity",
       "file": "figures/heterozygosity.png",
-      "caption": "The three hybrids (Sto_02, Sto_03, Bur_05) and the four contaminated Oved Sebou fish fall below their depth peers in filtered F (excess heterozygous calls); the genome individual does too, from sites where it alone carries the reference allele.",
+      "caption": "The three hybrids and the four suspected mixtures have excess heterozygous calls. The reference eel also shows an excess that decreases when rare alleles are removed.",
       "options": "compare",
       "color_by": "group",
       "note": "57 of 58 samples have filtered estimates. Pipeline F is available for 57 of them."
@@ -428,6 +429,18 @@
       "options": "",
       "color_by": "",
       "note": "1596 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "eel-frequency",
+      "file": "figures/eel-frequency.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "eel-review",
+      "file": "figures/eel-review.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {
