@@ -1,207 +1,116 @@
 <!-- congen:begin body -->
-# *Podarcis raffonei*
+# *Podarcis raffonei* · Aeolian wall lizard
 
-Population-genomic variant calls for 21 *Podarcis raffonei* samples ([NCBI taxon 65483](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=65483)), produced by snpArcher against `GCA_027172205.1` and published on GenomeArk.
+**Reference assembly**  [GCA_027172205.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027172205.1/) · **rPodRaf1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_027172205.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**21 wild samples** · **17.3×** median depth (9.7–27.9×) · **9,439,207** sites · **18** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | reptiles |
-| Reference assembly | [`GCA_027172205.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_027172205.1/) — rPodRaf1.pri, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 21, all from SRA runs |
-| Pass sample QC | **21** of 21 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **18** of 21 · strict subset 17 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 9,439,207 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Podarcis raffonei |
-| Paired RefSeq/GenBank accession | `GCF_027172205.1` |
-| NCBI taxon | 65483 |
-| Contigs in the VCF | 27 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **18 of 18** default samples. Larger symbols indicate more samples at a site. The PCA uses **18 fitted samples** and 58,537 SNPs. The detailed report includes 2 additional projections.
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| La Canna | Italy | 10 | 8 | 8 |
+| Strombolicchio | Italy | 11 | 10 | 10 |
+| **Total** | | **21** | **18** | **18** |
 
-## Sample QC
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+Ten Strombolicchio and eight La Canna animals fit the axes; LC11 and LC13, the separate partners of LC08 and LC03, are projected and sit on the La Canna cluster, and ST03 is left out (DNA quality concern). PC1 (92%) is the islet split. The small remaining axes lie within Strombolicchio: PC2 sets the chromosome-10 carriers (DB26218, ST02, DB26087, DB26056) against the two ~10x animals ST04 and ST05. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-**18 of 21** samples in the default cohort across 2 populations; **21 of 21** pass QC; **17** in the strict subset (default cohort with `dna_quality = pass`).
+## Sample quality and selection
+
+**21 of 21** pass sample QC. **18** enter the default cohort. 17 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| La Canna | 10 | 10 | 10 | 8 | 8 |
-| Strombolicchio | 11 | 11 | 11 | 10 | 9 |
-| **Total** | 21 | 21 | 21 | 18 | 17 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (3):** 2 relatedness · 1 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [LC11](sample_qc/decisions.md#dec12) | La Canna | relatedness |
+| [LC13](sample_qc/decisions.md#dec12) | La Canna | relatedness |
+| [ST03](sample_qc/README.md#choosing-samples) | Strombolicchio | DNA quality |
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 19 pass · 1 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [210 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [25 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 21 samples that pass QC</summary>
-
-**Mean depth 17.3×** (IQR 15.2–22.4), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 2 | ██████ |
-| 10–15× | 3 | █████████ |
-| 15–20× | 6 | ██████████████████ |
-| 20–30× | 10 | ██████████████████████████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 17.3× | 9.7× `SAMN40540468` – 27.9× `SAMN40540461` |
-| Reads mapped | 99.8% | 99.6% `SAMN40540471` – 99.9% `SAMN40540465` |
-| Properly paired | 97.3% | 96.2% `SAMN40540468` – 99.6% `SAMN40540465` |
-| Missingness F_MISS | 0.072 | 0.031 `SAMN40540461` – 0.109 `SAMN40540469` |
-| Inbreeding coefficient F | 0.762 | 0.667 `SAMN40540468` – 0.960 `SAMN40540464` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_027172205.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 21 of 21 samples (2 of 2 BioProjects).
-
-- **[PRJNA1089471](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1089471)** · 20 samples · Population genomics of the critically endangered Aeolian wall lizard (Podarcis raffonei)
-  - Gabrielli M, Benazzo A, Biello R, Iannucci A, Salvi D, Ficetola GF, Ciofi C, Trucchi E, Bertorelle G (2026) The relationship between genomic variation and genetic load: insights from small island populations. Heredity [doi:10.1038/s41437-026-00835-8](https://doi.org/10.1038/s41437-026-00835-8) · [evidence](sample_qc/papers.md#prjna1089471)
-- **[PRJNA715201](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA715201)** · 1 sample · Wall lizards (genus Podarcis) Genome Sequencing
-  - Yang W, Feiner N, Pinho C, While GM, Kaliontzopoulou A, Harris DJ, Salvi D, Uller T (2021) Extensive introgression and mosaic genomes of Mediterranean endemic lizards. Nature Communications 12:2762 [doi:10.1038/s41467-021-22949-9](https://doi.org/10.1038/s41467-021-22949-9) · [evidence](sample_qc/papers.md#prjna715201)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 21 samples**. The [cohort table](unrelated.tsv) identifies the 18 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/reptiles/podarcis-raffonei
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (18 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (17 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (21 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (21 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 1.4 GiB file
-bcftools view -S default.txt -Oz -o podarcis-raffonei.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 209.2 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 1.4 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 1.1 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 8.2 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.6 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 243.5 GiB | 42 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/vcfs/raw.vcf.gz.tbi) | 1.4 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/callable_sites.bed) | 8.2 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/plink_input.vcf.gz.csi) | 17.3 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 2.1 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 630 B |
-| [`qc/individuals.het`][qc/individuals.het] | 1016 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 886 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 273 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 806 B |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 48.1 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 6.5 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 1.8 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 18
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **243.5 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1
+sample=SAMN18355762
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_027172205.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **20 samples** · [PRJNA1089471](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1089471)
+  - Gabrielli M, Benazzo A, Biello R, Iannucci A, Salvi D, Ficetola GF, Ciofi C, Trucchi E, Bertorelle G (2026) The relationship between genomic variation and genetic load: insights from small island populations. Heredity [doi:10.1038/s41437-026-00835-8](https://doi.org/10.1038/s41437-026-00835-8) · [evidence](sample_qc/papers.md#prjna1089471)
+- **1 sample** · [PRJNA715201](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA715201)
+  - Yang W, Feiner N, Pinho C, While GM, Kaliontzopoulou A, Harris DJ, Salvi D, Uller T (2021) Extensive introgression and mosaic genomes of Mediterranean endemic lizards. Nature Communications 12:2762 [doi:10.1038/s41467-021-22949-9](https://doi.org/10.1038/s41467-021-22949-9) · [evidence](sample_qc/papers.md#prjna715201)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 65483](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=65483) |
+| Reference | rPodRaf1.pri · `GCA_027172205.1` · paired RefSeq `GCF_027172205.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 21 sheet rows · 21 samples · 27 contigs |
+| Depth | Median and range across all 21 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

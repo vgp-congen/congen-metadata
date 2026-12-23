@@ -1,208 +1,108 @@
 <!-- congen:begin body -->
 # *Myotis myotis*
 
-Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 51298](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=51298)), produced by snpArcher against `GCA_014108235.2` and published on GenomeArk.
+**Reference assembly**  [GCA_014108235.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014108235.2/) · **mMyoMyo1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**11 wild samples** · **13.3×** median depth (3.7–41.6×) · **47,765,561** sites · **7** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_014108235.2`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 7 samples are in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+> Only 7 samples are in the default cohort.
 
-## Dataset
+## Sampling and population structure
 
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_014108235.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014108235.2/) — mMyoMyo1.pri, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 11, all from SRA runs |
-| Pass sample QC | **8** of 11 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **7** of 11 · strict subset 7 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 47,765,561 |
+[![PCA](overview.png)](overview.png)
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+No default samples have coordinates. **7** have only a place name. The PCA uses **8 fitted samples** and 46,146 SNPs. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-|  |  |
-|---|---|
-| Assembly organism | Myotis myotis |
-| NCBI taxon | 51298 |
-| Contigs in the VCF | 51 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Moravia (Czech Republic) | Czech Republic | 7 | 7 | 0 |
+| Unassigned | France | 4 | 0 | 0 |
+| **Total** | | **11** | **7** | **0** |
 
-</details>
+**Place names without coordinates** · Czech Republic: Moravia, Simon a Juda Mine (7). [Location notes](sample_qc.tsv)
 
-## Sample QC
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+Eight passing bats fitted. PC1 separates the single French bat (US100, the genome individual) from the seven Czech bats; PC2 and further axes each isolate one Czech bat with near-equal variance, so the Czech hibernation-site sample has no internal structure. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-**7 of 11** samples in the default cohort across 1 population; **8 of 11** pass QC; **7** in the strict subset (default cohort with `dna_quality = pass`).
+## Sample quality and selection
+
+**8 of 11** pass sample QC. **7** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Moravia (Czech Republic) | 7 | 7 | 7 | 7 | 7 |
-| *Unassigned* | 4 | 1 | 1 | 0 | 0 |
-| **Total** | 11 | 8 | 8 | 7 | 7 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (4):** 3 QC failure · 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [45 measured pairs](sample_qc/kinship.tsv) · [15 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 8 samples that pass QC</summary>
-
-**Mean depth 13.8×** (IQR 12.8–22.5), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 10–15× | 5 | ██████████████████████████████ |
-| 15–20× | 1 | ██████ |
-| 20–30× | 0 |  |
-| 30–40× | 0 |  |
-| 40–60× | 2 | ████████████ |
-
-| Pipeline metric | Median | Range |
+| Sample | Population | Reason for exclusion |
 |---|---|---|
-| Mean depth | 13.8× | 12.4× `SAMN38777305` – 41.6× `SAMN38777300` |
-| Reads mapped | 99.3% | 99.0% `SAMN38777304` – 99.7% `SAMN07678038` |
-| Properly paired | 95.9% | 95.6% `SAMN38777303` – 98.1% `SAMN07678038` |
-| Missingness F_MISS | 0.025 | 0.009 `SAMN07678038` – 0.029 `SAMN38777303` |
-| Inbreeding coefficient F | 0.299 | 0.267 `SAMN38777300` – 0.325 `SAMN07678038` |
+| [MMY243_Myotis_myotis](sample_qc/decisions.md#dec4) | Unassigned | QC failure |
+| [MMY4_Myotis_myotis](sample_qc/decisions.md#dec5) | Unassigned | QC failure |
 
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+**Excluded by design** · [SAMN07678038](sample_qc/README.md#choosing-samples) · Reference individual · [SAMN14734277](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
-</details>
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_014108235.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 11 of 11 samples (4 of 4 BioProjects).
-
-- **[PRJNA1051501](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1051501)** · 7 samples · Myotis Phylogenomics
-  - Twort VG, Laine VN, Field KA, Whiting-Fawcett F, Ito F, Reiman M, Bartonicka T, Fritze M, Ilyukha VA, Belkin VV, Khizhkin EA, Reeder DM, Fukui D, Jiang TL, Lilley TM (2024). Signals of positive selection in genomes of palearctic Myotis-bats coexisting with a fungal pathogen. BMC Genomics 25: 828 [doi:10.1186/s12864-024-10722-3](https://doi.org/10.1186/s12864-024-10722-3) · [evidence](sample_qc/papers.md#prjna1051501)
-- **[PRJNA1031993](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031993)** · 2 samples · Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation.
-  - Foley NM, Harris AJ, Bredemeyer KR, Ruedi M, Puechmaille SJ, Teeling EC, Criscitiello MF, Murphy WJ (2024). Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation. Cell Genomics 4(2): 100482 [doi:10.1016/j.xgen.2023.100482](https://doi.org/10.1016/j.xgen.2023.100482) · [evidence](sample_qc/papers.md#prjna1031993)
-- **[PRJNA399444](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399444)** · 1 sample · Myotis myotis isolate:US100 Genome sequencing and assembly
-  - Zoonomia Consortium: Genereux DP, Serres A, Armstrong J, Johnson J, Marinescu VD, Murén E, Juan D, Bejerano G, Casewell NR, Chemnick LG, et al. (2020). A comparative genomics multitool for scientific discovery and conservation. Nature 587(7833): 240-245 [doi:10.1038/s41586-020-2876-6](https://doi.org/10.1038/s41586-020-2876-6) · [evidence](sample_qc/papers.md#prjna399444)
-- **[PRJNA628559](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA628559)** · 1 sample · Myotis myotis isolate:mMyoMyo1 Genome sequencing and assembly
-  - Jebb D, Huang Z, Pippel M, Hughes GM, Lavrichenko K, Devanna P, Winkler S, Jermiin LS, Skirmuntt EC, Katzourakis A, Burkitt-Gray L, Ray DA, Sullivan KAM, Roscito JG, Kirilenko BM, Dávalos LM, Corthals AP, Power ML, Jones G, Ransome RD, Dechmann DKN, Locatelli AG, Puechmaille SJ, Fedrigo O, Jarvis ED, Hiller M, Vernes SC, Myers EW, Teeling EC (2020). Six reference-quality genomes reveal evolution of bat adaptations. Nature 583(7817): 578-584 [doi:10.1038/s41586-020-2486-3](https://doi.org/10.1038/s41586-020-2486-3) · [evidence](sample_qc/papers.md#prjna628559)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 11 samples**. The [cohort table](unrelated.tsv) identifies the 7 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/myotis-myotis
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (7 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (7 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (8 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (8 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 4.5 GiB file
-bcftools view -S default.txt -Oz -o myotis-myotis.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 108.9 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam.bai" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 4.5 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 1.7 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 4.5 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.4 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 217.8 GiB | 22 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz.tbi) | 4.5 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/callable_sites/callable_sites.bed) | 4.5 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/plink_input.vcf.gz.csi) | 11.4 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.2 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 353 B |
-| [`qc/individuals.het`][qc/individuals.het] | 580 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 504 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 143 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 1.7 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 90.7 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 3.6 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 1.3 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 7
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz.tbi
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **7 samples** · [PRJNA1051501](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1051501)
+  - Twort VG, Laine VN, Field KA, Whiting-Fawcett F, Ito F, Reiman M, Bartonicka T, Fritze M, Ilyukha VA, Belkin VV, Khizhkin EA, Reeder DM, Fukui D, Jiang TL, Lilley TM (2024). Signals of positive selection in genomes of palearctic Myotis-bats coexisting with a fungal pathogen. BMC Genomics 25: 828 [doi:10.1186/s12864-024-10722-3](https://doi.org/10.1186/s12864-024-10722-3) · [evidence](sample_qc/papers.md#prjna1051501)
+- **2 samples** · [PRJNA1031993](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031993)
+  - Foley NM, Harris AJ, Bredemeyer KR, Ruedi M, Puechmaille SJ, Teeling EC, Criscitiello MF, Murphy WJ (2024). Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation. Cell Genomics 4(2): 100482 [doi:10.1016/j.xgen.2023.100482](https://doi.org/10.1016/j.xgen.2023.100482) · [evidence](sample_qc/papers.md#prjna1031993)
+- **1 sample** · [PRJNA399444](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399444)
+  - Zoonomia Consortium: Genereux DP, Serres A, Armstrong J, Johnson J, Marinescu VD, Murén E, Juan D, Bejerano G, Casewell NR, Chemnick LG, et al. (2020). A comparative genomics multitool for scientific discovery and conservation. Nature 587(7833): 240-245 [doi:10.1038/s41586-020-2876-6](https://doi.org/10.1038/s41586-020-2876-6) · [evidence](sample_qc/papers.md#prjna399444)
+- **1 sample** · [PRJNA628559](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA628559)
+  - Jebb D, Huang Z, Pippel M, Hughes GM, Lavrichenko K, Devanna P, Winkler S, Jermiin LS, Skirmuntt EC, Katzourakis A, Burkitt-Gray L, Ray DA, Sullivan KAM, Roscito JG, Kirilenko BM, Dávalos LM, Corthals AP, Power ML, Jones G, Ransome RD, Dechmann DKN, Locatelli AG, Puechmaille SJ, Fedrigo O, Jarvis ED, Hiller M, Vernes SC, Myers EW, Teeling EC (2020). Six reference-quality genomes reveal evolution of bat adaptations. Nature 583(7817): 578-584 [doi:10.1038/s41586-020-2486-3](https://doi.org/10.1038/s41586-020-2486-3) · [evidence](sample_qc/papers.md#prjna628559)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 51298](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=51298) |
+| Reference | mMyoMyo1.pri · `GCA_014108235.2` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 11 sheet rows · 11 samples · 51 contigs |
+| Depth | Median and range across all 11 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

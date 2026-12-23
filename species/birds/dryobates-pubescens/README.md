@@ -1,215 +1,104 @@
 <!-- congen:begin body -->
-# *Dryobates pubescens*
+# *Dryobates pubescens* · Downy woodpecker
 
-Population-genomic variant calls for 21 *Dryobates pubescens* samples ([NCBI taxon 118200](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=118200)), produced by snpArcher against `GCA_014839835.1` and published on GenomeArk.
+**Reference assembly**  [GCA_014839835.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014839835.1/) · **bDryPub1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_014839835.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**21 samples** · **19.2×** median depth (8.8–29.3×) · **40,940,451** sites · **20** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | birds |
-| Reference assembly | [`GCA_014839835.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014839835.1/) — bDryPub1.pri, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 21 across 22 sheet rows, all from SRA runs |
-| Pass sample QC | **21** of 21 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **20** of 21 · strict subset 20 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 40,940,451 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Dryobates pubescens |
-| Paired RefSeq/GenBank accession | `GCF_014839835.1` |
-| NCBI taxon | 118200 |
-| Contigs in the VCF | 181 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **8 of 20** default samples. Larger symbols indicate more samples at a site. **11** have only a place name. **1** has no reported location. The PCA uses **21 fitted samples** and 42,477 SNPs. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| East | USA, unknown | 16 | 15 | 4 |
+| Pacific Northwest | USA | 2 | 2 | 2 |
+| Rocky Mountains | USA | 2 | 2 | 2 |
+| Unassigned | USA | 1 | 1 | 0 |
+| **Total** | | **21** | **20** | **8** |
 
-## Sample QC
+**Place names without coordinates** · USA: Maryland, Dorchester County (4) · USA: Maryland, Prince George's County (1) · USA: Maryland, Wicomico County (1) · USA: Montana, Powell County, Marcum Mountain (1) · USA: Virginia, Alleghany County (1) · USA: Virginia, Bath County (1) · USA: Virginia, Smyth County (1) · USA: Virginia, Wise County (1). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**20 of 21** samples in the default cohort across 3 populations; **21 of 21** pass QC; **20** in the strict subset (default cohort with `dna_quality = pass`).
+PC1 separates the western birds (Rocky Mountains, Montana and, less strongly, the Pacific Northwest) from the East and PC2 the Pacific Northwest, matching the clusters of Moreira et al.; PC3 is structure within the East. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**21 of 21** pass sample QC. **20** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| East | 16 | 16 | 16 | 15 | 15 |
-| Rocky Mountains | 2 | 2 | 2 | 2 | 2 |
-| Pacific Northwest | 2 | 2 | 2 | 2 | 2 |
-| *Unassigned* | 1 | 1 | 1 | 1 | 1 |
-| **Total** | 21 | 21 | 21 | 20 | 20 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (1):** 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+**Excluded by design** · [SAMN12629497](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 20 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [210 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [34 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 21 samples that pass QC</summary>
-
-**Mean depth 19.2×** (IQR 10.4–21.5), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 3 | ███████████████ |
-| 10–15× | 6 | ██████████████████████████████ |
-| 15–20× | 6 | ██████████████████████████████ |
-| 20–30× | 6 | ██████████████████████████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 19.2× | 8.8× `SAMN32543631` – 29.3× `SAMN48575285` |
-| Reads mapped | 99.2% | 98.4% `SAMN32543622` – 99.5% `SAMN48575279` |
-| Properly paired | 96.8% | 91.3% `SAMN12629497` – 97.5% `SAMN48575279` |
-| Missingness F_MISS | 0.034 | 0.023 `SAMN48575285` – 0.192 `SAMN12629497` |
-| Inbreeding coefficient F | 0.073 | -0.135 `SAMN12629497` – 0.284 `SAMN32543619` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_014839835.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 20 of 21 samples (4 of 5 BioProjects).
-
-- **[PRJNA1264660](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1264660)** · 10 samples · whole genome resequencing of downy and hairy woodpeckers for comparative analysis
-  - Osipova E, Balakrishnan CN, Spottiswoode CN, Lund J, DaCosta JM, Hauber ME, Warren WC, Sorenson MD, Sackton TB (2026) Comparative population genomics reveals convergent adaptation across independent origins of avian obligate brood parasitism. Nature Ecology & Evolution 10(1):128-139 [doi:10.1038/s41559-025-02919-w](https://doi.org/10.1038/s41559-025-02919-w) · [evidence](sample_qc/papers.md#prjna1264660)
-- **[PRJNA917637](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA917637)** · 8 samples · Population genomics of Dryobates woodpeckers
-  - Moreira LR, Smith BT (2023) Convergent genomic signatures of local adaptation across a continental-scale environmental gradient. Science Advances 9(20):eadd0560 [doi:10.1126/sciadv.add0560](https://doi.org/10.1126/sciadv.add0560) · [evidence](sample_qc/papers.md#prjna917637)
-- **[PRJNA1462765](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1462765)** · 1 sample · Dryobates pubescens (downy woodpecker) genome, bDryPub1, sequence data
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1462765)
-- **[PRJNA212874](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA212874)** · 1 sample · Dryobates pubescens Genome sequencing and assembly
-  - Zhang G, Li C, Li Q, Li B, Larkin DM, Lee C, et al. (2014) Comparative genomics reveals insights into avian genome evolution and adaptation. Science 346(6215):1311-1320 [doi:10.1126/science.1251385](https://doi.org/10.1126/science.1251385) · [evidence](sample_qc/papers.md#prjna212874)
-- **[PRJNA464344](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA464344)** · 1 sample · Piciformes transposable elements
-  - Manthey JD, Moyle RG, Boissinot S (2018) Multiple and independent phases of transposable element amplification in the genomes of Piciformes (woodpeckers and allies). Genome Biology and Evolution 10(6):1445-1456 [doi:10.1093/gbe/evy105](https://doi.org/10.1093/gbe/evy105) · [evidence](sample_qc/papers.md#prjna464344)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 21 samples**. The [cohort table](unrelated.tsv) identifies the 20 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/dryobates-pubescens
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (20 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (20 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (21 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (21 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 6.7 GiB file
-bcftools view -S default.txt -Oz -o dryobates-pubescens.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 186.8 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/bams/$s.bam.bai" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 6.7 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 1.0 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 3.8 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.6 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 202.5 GiB | 42 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/vcfs/raw.vcf.gz.tbi) | 6.7 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/callable_sites/callable_sites.bed) | 3.8 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/plink_input.vcf.gz.csi) | 17.0 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 2.1 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 654 B |
-| [`qc/individuals.het`][qc/individuals.het] | 1.1 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 924 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 273 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 6.4 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 36.9 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 3.0 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 563.2 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 20
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/vcfs/raw.vcf.gz.tbi
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **10 samples** · [PRJNA1264660](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1264660)
+  - Osipova E, Balakrishnan CN, Spottiswoode CN, Lund J, DaCosta JM, Hauber ME, Warren WC, Sorenson MD, Sackton TB (2026) Comparative population genomics reveals convergent adaptation across independent origins of avian obligate brood parasitism. Nature Ecology & Evolution 10(1):128-139 [doi:10.1038/s41559-025-02919-w](https://doi.org/10.1038/s41559-025-02919-w) · [evidence](sample_qc/papers.md#prjna1264660)
+- **8 samples** · [PRJNA917637](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA917637)
+  - Moreira LR, Smith BT (2023) Convergent genomic signatures of local adaptation across a continental-scale environmental gradient. Science Advances 9(20):eadd0560 [doi:10.1126/sciadv.add0560](https://doi.org/10.1126/sciadv.add0560) · [evidence](sample_qc/papers.md#prjna917637)
+- **1 sample** · [PRJNA1462765](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1462765)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1462765)
+- **1 sample** · [PRJNA212874](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA212874)
+  - Zhang G, Li C, Li Q, Li B, Larkin DM, Lee C, et al. (2014) Comparative genomics reveals insights into avian genome evolution and adaptation. Science 346(6215):1311-1320 [doi:10.1126/science.1251385](https://doi.org/10.1126/science.1251385) · [evidence](sample_qc/papers.md#prjna212874)
+- **1 sample** · [PRJNA464344](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA464344)
+  - Manthey JD, Moyle RG, Boissinot S (2018) Multiple and independent phases of transposable element amplification in the genomes of Piciformes (woodpeckers and allies). Genome Biology and Evolution 10(6):1445-1456 [doi:10.1093/gbe/evy105](https://doi.org/10.1093/gbe/evy105) · [evidence](sample_qc/papers.md#prjna464344)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 118200](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=118200) |
+| Reference | bDryPub1.pri · `GCA_014839835.1` · paired RefSeq `GCF_014839835.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 22 sheet rows · 21 samples · 181 contigs |
+| Depth | Median and range across all 21 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

@@ -1,216 +1,139 @@
 <!-- congen:begin body -->
-# *Lycaon pictus*
+# *Lycaon pictus* · African hunting dog
 
-Population-genomic variant calls for 28 *Lycaon pictus* samples ([NCBI taxon 9622](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9622)), produced by snpArcher against `GCA_040955705.1` and published on GenomeArk.
+**Reference assembly**  [GCA_040955705.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040955705.1/) · **LycPic1.final.hap2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_040955705.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**28 samples** · **7.6×** median depth (6.1–48.6×) · **18,879,346** sites · **17** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_040955705.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040955705.1/) — LycPic1.final.hap2, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 28, all from SRA runs |
-| Pass sample QC | **27** of 28 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **17** of 28 · strict subset 14 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 18,879,346 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Lycaon pictus |
-| NCBI taxon | 9622 |
-| Contigs in the VCF | 76 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+No default samples have coordinates. **17** have only a place name. The PCA uses **20 fitted samples** and 41,343 SNPs. The detailed report includes 5 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Free-roaming (FRM), northern South Africa and southern Zimbabwe | South Africa, Zimbabwe | 10 | 8 | 0 |
+| Kruger National Park (KNP) | South Africa | 1 | 1 | 0 |
+| MTP managed metapopulation (South Africa) | South Africa | 10 | 5 | 0 |
+| Unassigned | Kenya, South Africa, Zimbabwe, unknown | 7 | 3 | 0 |
+| **Total** | | **28** | **17** | **0** |
 
-## Sample QC
+**Place names without coordinates** · Kenya: Laikipia County (1) · South Africa (7) · South Africa: Kruger National Park (1) · South Africa: KwaZulu-Natal, Hluhluwe-Imfolozi Park (1) · Zimbabwe: Hwange National Park (1) · Zimbabwe: Savé Valley Conservancy (6). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**17 of 28** samples in the default cohort across 3 populations; **27 of 28** pass QC; **14** in the strict subset (default cohort with `dna_quality = pass`).
+Report PCA of passing animals: PC1 separates the Zimbabwean free-roaming cluster and PC2 the managed metapopulation; PC3 reflects single families. Unassigned animals (grey) are the Hwange sister, the Kruger female, the US centre animal and the two Rennes-collection animals; hollow points are relatives projected onto the fit. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**27 of 28** pass sample QC. **17** enter the default cohort. 14 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| MTP managed metapopulation (South Africa) | 10 | 9 | 9 | 5 | 5 |
-| Free-roaming (FRM), northern South Africa and southern Zimbabwe | 10 | 10 | 10 | 8 | 8 |
-| Kruger National Park (KNP) | 1 | 1 | 1 | 1 | 1 |
-| *Unassigned* | 7 | 7 | 4 | 3 | 0 |
-| **Total** | 28 | 27 | 24 | 17 | 14 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (11)</summary>
 
-**Outside the default cohort (11):** 5 relatedness · 3 sample type · 2 DNA quality · 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [FRM01](sample_qc/README.md#choosing-samples) | Free-roaming (FRM), northern South Africa and southern Zimbabwe | relatedness |
+| [FRM02](sample_qc/README.md#choosing-samples) | Free-roaming (FRM), northern South Africa and southern Zimbabwe | relatedness |
+| [MTP03](sample_qc/README.md#choosing-samples) | MTP managed metapopulation (South Africa) | relatedness |
+| [MTP04](sample_qc/decisions.md#dec7) | MTP managed metapopulation (South Africa) | QC failure |
+| [MTP07](sample_qc/decisions.md#dec6) | MTP managed metapopulation (South Africa) | DNA quality |
+| [MTP08](sample_qc/README.md#choosing-samples) | MTP managed metapopulation (South Africa) | relatedness |
+| [MTP10](sample_qc/README.md#choosing-samples) | MTP managed metapopulation (South Africa) | relatedness |
+| [Eureka](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [LPIC000001](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [LPIC000002](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [Sister 2](sample_qc/README.md#choosing-samples) | Unassigned | DNA quality |
+
+</details>
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 21 pass · 4 pass with notes · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [378 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [31 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 27 samples that pass QC</summary>
-
-**Mean depth 7.6×** (IQR 7.0–9.7), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 20 | ██████████████████████████████ |
-| 10–15× | 2 | ███ |
-| 15–20× | 1 | ██ |
-| 20–30× | 2 | ███ |
-| 30–40× | 1 | ██ |
-| 40–60× | 1 | ██ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 7.6× | 6.1× `SAMN50885746` – 48.6× `SAMN09917439` |
-| Reads mapped | 99.6% | 85.7% `SAMN50885752` – 100.0% `SAMN04312209` |
-| Properly paired | 97.8% | 84.5% `SAMN50885752` – 99.5% `SAMN19522958` |
-| Missingness F_MISS | 0.083 | 0.026 `SAMN19522959` – 0.237 `SAMN04312209` |
-| Inbreeding coefficient F | 0.005 | -0.363 `SAMN09917479` – 0.549 `SAMN04312209` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_040955705.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 26 of 28 samples (4 of 5 BioProjects).
-
-- **[PRJNA1313134](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1313134)** · 20 samples · Genome-wide assessment of African wild dog populations
-  - Tensen L, Wang X, Watermeyer J, du Plessis C (2026). Reduced Genetic Load and Inbreeding in Reintroduced African Wild Dogs Reflect the Benefits of Admixture. Molecular Ecology 35:e70424 [doi:10.1111/mec.70424](https://doi.org/10.1111/mec.70424) · [evidence](sample_qc/papers.md#prjna1313134)
-- **[PRJNA488046](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA488046)** · 3 samples · Lycaon pictus Genome sequencing and assembly
-  - Armstrong EE, Taylor RW, Prost S, Blinston P, van der Meer E, Madzikanda H, Mufute O, Mandisodza-Chikerema R, Stuelpnagel J, Sillero-Zubiri C, Petrov D (2019). Cost-effective assembly of the African wild dog (Lycaon pictus) genome using linked reads. GigaScience 8(2):giy124 [doi:10.1093/gigascience/giy124](https://doi.org/10.1093/gigascience/giy124) · [evidence](sample_qc/papers.md#prjna488046)
-- **[PRJNA304992](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA304992)** · 2 samples · Lycaon pictus Genome sequencing and assembly
-  - Campana MG, Parker LD, Hawkins MTR, Young HS, Helgen KM, Szykman Gunther M, Woodroffe R, Maldonado JE, Fleischer RC (2016). Genome sequence, population history, and pelage genetics of the endangered African wild dog (Lycaon pictus). BMC Genomics 17:1013 [doi:10.1186/s12864-016-3368-9](https://doi.org/10.1186/s12864-016-3368-9) · [evidence](sample_qc/papers.md#prjna304992)
-- **[PRJNA648123](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA648123)** · 2 samples · Phase One Resequencing for 10,000 Dog Genome Consortium
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna648123)
-- **[PRJNA488093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA488093)** · 1 sample · African wild dog (Lycaon pictus) whole genome raw sequence reads.
-  - Chavez DE, Gronau I, Hains T, Kliver S, Koepfli KP, Wayne RK (2019). Comparative genomics provides new insights into the remarkable adaptations of the African wild dog (Lycaon pictus). Scientific Reports 9:8329 [doi:10.1038/s41598-019-44772-5](https://doi.org/10.1038/s41598-019-44772-5) · [evidence](sample_qc/papers.md#prjna488093)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 28 samples**. The [cohort table](unrelated.tsv) identifies the 17 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/lycaon-pictus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (17 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (14 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (27 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (24 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 3.7 GiB file
-bcftools view -S default.txt -Oz -o lycaon-pictus.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 287.3 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 3.7 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.0 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 3.6 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.8 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 485.1 GiB | 56 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz.tbi) | 3.7 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/callable_sites.bed) | 3.6 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/plink_input.vcf.gz.csi) | 19.7 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 2.7 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 859 B |
-| [`qc/individuals.het`][qc/individuals.het] | 1.4 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 1.2 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 364 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 2.4 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 30.8 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 2.8 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 1.2 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 17
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **485.1 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1
+sample=SAMN04312208
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **20 samples** · [PRJNA1313134](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1313134)
+  - Tensen L, Wang X, Watermeyer J, du Plessis C (2026). Reduced Genetic Load and Inbreeding in Reintroduced African Wild Dogs Reflect the Benefits of Admixture. Molecular Ecology 35:e70424 [doi:10.1111/mec.70424](https://doi.org/10.1111/mec.70424) · [evidence](sample_qc/papers.md#prjna1313134)
+- **3 samples** · [PRJNA488046](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA488046)
+  - Armstrong EE, Taylor RW, Prost S, Blinston P, van der Meer E, Madzikanda H, Mufute O, Mandisodza-Chikerema R, Stuelpnagel J, Sillero-Zubiri C, Petrov D (2019). Cost-effective assembly of the African wild dog (Lycaon pictus) genome using linked reads. GigaScience 8(2):giy124 [doi:10.1093/gigascience/giy124](https://doi.org/10.1093/gigascience/giy124) · [evidence](sample_qc/papers.md#prjna488046)
+- **2 samples** · [PRJNA304992](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA304992)
+  - Campana MG, Parker LD, Hawkins MTR, Young HS, Helgen KM, Szykman Gunther M, Woodroffe R, Maldonado JE, Fleischer RC (2016). Genome sequence, population history, and pelage genetics of the endangered African wild dog (Lycaon pictus). BMC Genomics 17:1013 [doi:10.1186/s12864-016-3368-9](https://doi.org/10.1186/s12864-016-3368-9) · [evidence](sample_qc/papers.md#prjna304992)
+- **2 samples** · [PRJNA648123](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA648123)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna648123)
+- **1 sample** · [PRJNA488093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA488093)
+  - Chavez DE, Gronau I, Hains T, Kliver S, Koepfli KP, Wayne RK (2019). Comparative genomics provides new insights into the remarkable adaptations of the African wild dog (Lycaon pictus). Scientific Reports 9:8329 [doi:10.1038/s41598-019-44772-5](https://doi.org/10.1038/s41598-019-44772-5) · [evidence](sample_qc/papers.md#prjna488093)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 9622](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9622) |
+| Reference | LycPic1.final.hap2 · `GCA_040955705.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 28 sheet rows · 28 samples · 76 contigs |
+| Depth | Median and range across all 28 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

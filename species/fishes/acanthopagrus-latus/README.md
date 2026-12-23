@@ -1,212 +1,140 @@
 <!-- congen:begin body -->
-# *Acanthopagrus latus*
+# *Acanthopagrus latus* · Yellowfin seabream
 
-Population-genomic variant calls for 142 *Acanthopagrus latus* samples ([NCBI taxon 8177](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8177)), produced by snpArcher against `GCA_904848185.1` and published on GenomeArk.
+**Reference assembly**  [GCA_904848185.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_904848185.1/) · **fAcaLat1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!TIP]
-> **PASS** · validated 2026-12-03 · `GCA_904848185.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Reviewed** by Tim on 2026-12-23. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**142 samples** · **8.1×** median depth (5.2–45.5×) · **83,057,266** sites · **115** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_904848185.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_904848185.1/) — fAcaLat1.1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 142, all from SRA runs |
-| Pass sample QC | **137** of 142 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **115** of 142 · strict subset 112 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Reviewed** by Tim on 2026-12-23 · [summary](sample_qc/README.md) |
-| Variant sites | 83,057,266 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Acanthopagrus latus |
-| Paired RefSeq/GenBank accession | `GCF_904848185.1` |
-| NCBI taxon | 8177 |
-| Contigs in the VCF | 65 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **54 of 115** default samples. Larger symbols indicate more samples at a site. **61** have only a place name. The PCA uses **116 fitted samples** and 10,944 SNPs. The detailed report includes 18 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| South China coast | China | 123 | 115 | 54 |
+| Unassigned | China, unknown | 19 | 0 | 0 |
+| **Total** | | **142** | **115** | **54** |
 
-## Sample QC
+**Place names without coordinates** · China (21) · China: Fujian, Xiamen–Wuyu coastal area (1) · China: Guangdong, Chaozhou (20) · China: Guangdong, Zhuhai (19). [Location notes](sample_qc.tsv)
 
-**Reviewed by Tim on 2026-12-23** at evidence commit `93530b6`. Prepared by AI review agents on 2026-12-23. [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**115 of 142** samples in the default cohort across 1 population; **137 of 142** pass QC; **112** in the strict subset (default cohort with `dna_quality = pass`).
+## Species notes
+
+Report PCA of passing A. latus: no geographic structure (each axis about 1.1% of variance); outlying points are relative pairs, not populations. The divergent ZH_01 and 17 ZJ_ fish (projected, not fitted) fall near the centre only because projection onto A. latus axes cannot show their divergence. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+[Read the species notes](sample_qc/notes.md)
+
+## Sample quality and selection
+
+**137 of 142** pass sample QC. **115** enter the default cohort. 112 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| South China coast | 123 | 118 | 118 | 115 | 112 |
-| *Unassigned* | 19 | 19 | 1 | 0 | 0 |
-| **Total** | 142 | 137 | 119 | 115 | 112 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (26)</summary>
 
-**Outside the default cohort (27):** 17 sample type · 5 QC failure · 3 DNA quality · 1 reference animal · 1 reviewed exclusion. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [Whole Genome Resequencing of Acanthopagrus latus](sample_qc/decisions.md#dec8) | South China coast | QC failure |
+| [Whole Genome Resequencing of Acanthopagrus latus](sample_qc/decisions.md#dec8) | South China coast | QC failure |
+| [Whole Genome Resequencing of Acanthopagrus latus](sample_qc/decisions.md#dec8) | South China coast | QC failure |
+| [XM3](sample_qc/README.md#choosing-samples) | South China coast | QC failure |
+| [ZH_03](sample_qc/decisions.md#dec13) | South China coast | QC failure |
+| [ZJ3](sample_qc/README.md#choosing-samples) | South China coast | DNA quality |
+| [ZJ4](sample_qc/README.md#choosing-samples) | South China coast | DNA quality |
+| [ZH_01](sample_qc/decisions.md#dec11) | Unassigned | reviewed exclusion |
+| [ZJ_01](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_02](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_03](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_04](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_05](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_06](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_07](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_08](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_09](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_10](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_11](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_12](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_13](sample_qc/decisions.md#dec23) | Unassigned | DNA quality |
+| [ZJ_14](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_15](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_16](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_17](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+| [ZJ_18](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
+
+</details>
+
+**Excluded by design** · [SAMN15589920](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 114 pass · 20 pass with notes · 3 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Notes](sample_qc/notes.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [10,011 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [219 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 137 samples that pass QC</summary>
-
-**Mean depth 8.1×** (IQR 7.6–8.3), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 135 | ██████████████████████████████ |
-| 10–15× | 1 | █ |
-| 15–20× | 0 |  |
-| 20–30× | 0 |  |
-| 30–40× | 0 |  |
-| 40–60× | 1 | █ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 8.1× | 5.2× `SAMN42898516` – 45.5× `SAMN15589920` |
-| Reads mapped | 99.1% | 90.6% `SAMN53911200` – 99.6% `SAMN53911162` |
-| Properly paired | 96.9% | 76.2% `SAMN53911200` – 98.0% `SAMN53911186` |
-| Missingness F_MISS | 0.029 | 0.007 `SAMN15589920` – 0.250 `SAMN53911193` |
-| Inbreeding coefficient F | 0.780 | 0.700 `SAMN53911172` – 0.876 `SAMN53911209` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_904848185.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md).
-
-Source papers are recorded for 142 of 142 samples (5 of 5 BioProjects).
-
-- **[PRJNA1380438](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1380438)** · 80 samples · Structural variation landscape of the Yellowfin seabream pangenome
-  - Hu Y, Wang W, Wang H, Gao Z, Zhu X, Yang Y, Lu J (2026). The pangenome of Acanthopagrus provides genomic variation evidence for genetic diversity. iScience 115539 [doi:10.1016/j.isci.2026.115539](https://doi.org/10.1016/j.isci.2026.115539) · [evidence](sample_qc/papers.md#prjna1380438)
-- **[PRJNA1149977](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1149977)** · 50 samples · Comprehensive whole-genome resequencing reveals genetic diversity and adaptive evolution in Acanthopagrus latus
-  - Li Y, Yang J, Fang Y, Zhang R, Cai Z, Shan B, Miao X, Lin L, Song P, Zhang J (2025). Genomic Insights into the Population Genetics and Adaptive Evolution of Yellow Seabream (Acanthopagrus latus) with Whole-Genome Resequencing. Animals 15(5):745 [doi:10.3390/ani15050745](https://doi.org/10.3390/ani15050745) · [evidence](sample_qc/papers.md#prjna1149977)
-- **[PRJNA1141615](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1141615)** · 10 samples · Whole Genome Resequencing Reveals signatures of Adaptive Evolution in Acanthopagrus latus and Rhabdosargus sarba
-  - Yang J, Cai Z, Fang Y, Shan B, Zhang R, Lin L, Li Y, Zhang J (2024). Whole-Genome Resequencing Reveals Signatures of Adaptive Evolution in Acanthopagrus latus and Rhabdosargus sarba. Animals 14(16):2339 [doi:10.3390/ani14162339](https://doi.org/10.3390/ani14162339) · [evidence](sample_qc/papers.md#prjna1141615)
-- **[PRJNA647536](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647536)** · 1 sample · Acanthopagrus latus isolate:XLZ-2019 Genome sequencing and assembly
-  - Lu J, Gao D, Sims Y, Fang W, Collins J, Torrance J, Lin G, Xie J, Liu J, Howe K (2022). Chromosome-level Genome Assembly of Acanthopagrus latus Provides Insights into Salinity Stress Adaptation of Sparidae. Marine Biotechnology 24:655-660 [doi:10.1007/s10126-022-10119-x](https://doi.org/10.1007/s10126-022-10119-x) · [evidence](sample_qc/papers.md#prjna647536)
-- **[PRJNA688781](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688781)** · 1 sample · Acanthopagrus latus mitochondrion sequencing
-  - Pan C, Gao C, Chen T, Chen X, Yang C, Zeng D, Feng P, Jiang W, Peng M (2021). The complete mitochondrial genome of yellowfin seabream, Acanthopagrus latus (Percoiformes, Sparidae) from Beibu Bay. Mitochondrial DNA Part B 6(4) [doi:10.1080/23802359.2021.1907804](https://doi.org/10.1080/23802359.2021.1907804) · [evidence](sample_qc/papers.md#prjna688781)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 142 samples**. The [cohort table](unrelated.tsv) identifies the 115 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/acanthopagrus-latus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (115 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (112 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (137 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (119 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 42.1 GiB file
-bcftools view -S default.txt -Oz -o acanthopagrus-latus.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 304.4 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/bams/$s.bam.bai" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 42.1 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 671.5 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 943.6 KiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 11.8 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 400.0 GiB | 284 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz.tbi) | 42.1 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/callable_sites.bed) | 0.9 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/plink_input.vcf.gz.csi) | 55.6 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 12.5 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 4.2 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 7.0 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 5.9 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 1.8 KiB |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 2.2 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 14.8 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 934.6 KiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 54.8 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 61 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 115
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz.tbi
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **80 samples** · [PRJNA1380438](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1380438)
+  - Hu Y, Wang W, Wang H, Gao Z, Zhu X, Yang Y, Lu J (2026). The pangenome of Acanthopagrus provides genomic variation evidence for genetic diversity. iScience 115539 [doi:10.1016/j.isci.2026.115539](https://doi.org/10.1016/j.isci.2026.115539) · [evidence](sample_qc/papers.md#prjna1380438)
+- **50 samples** · [PRJNA1149977](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1149977)
+  - Li Y, Yang J, Fang Y, Zhang R, Cai Z, Shan B, Miao X, Lin L, Song P, Zhang J (2025). Genomic Insights into the Population Genetics and Adaptive Evolution of Yellow Seabream (Acanthopagrus latus) with Whole-Genome Resequencing. Animals 15(5):745 [doi:10.3390/ani15050745](https://doi.org/10.3390/ani15050745) · [evidence](sample_qc/papers.md#prjna1149977)
+- **10 samples** · [PRJNA1141615](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1141615)
+  - Yang J, Cai Z, Fang Y, Shan B, Zhang R, Lin L, Li Y, Zhang J (2024). Whole-Genome Resequencing Reveals Signatures of Adaptive Evolution in Acanthopagrus latus and Rhabdosargus sarba. Animals 14(16):2339 [doi:10.3390/ani14162339](https://doi.org/10.3390/ani14162339) · [evidence](sample_qc/papers.md#prjna1141615)
+- **1 sample** · [PRJNA647536](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647536)
+  - Lu J, Gao D, Sims Y, Fang W, Collins J, Torrance J, Lin G, Xie J, Liu J, Howe K (2022). Chromosome-level Genome Assembly of Acanthopagrus latus Provides Insights into Salinity Stress Adaptation of Sparidae. Marine Biotechnology 24:655-660 [doi:10.1007/s10126-022-10119-x](https://doi.org/10.1007/s10126-022-10119-x) · [evidence](sample_qc/papers.md#prjna647536)
+- **1 sample** · [PRJNA688781](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688781)
+  - Pan C, Gao C, Chen T, Chen X, Yang C, Zeng D, Feng P, Jiang W, Peng M (2021). The complete mitochondrial genome of yellowfin seabream, Acanthopagrus latus (Percoiformes, Sparidae) from Beibu Bay. Mitochondrial DNA Part B 6(4) [doi:10.1080/23802359.2021.1907804](https://doi.org/10.1080/23802359.2021.1907804) · [evidence](sample_qc/papers.md#prjna688781)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 8177](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8177) |
+| Reference | fAcaLat1.1 · `GCA_904848185.1` · paired RefSeq `GCF_904848185.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 142 sheet rows · 142 samples · 65 contigs |
+| Depth | Median and range across all 142 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

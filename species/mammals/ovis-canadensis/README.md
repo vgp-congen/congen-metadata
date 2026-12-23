@@ -1,214 +1,138 @@
 <!-- congen:begin body -->
-# *Ovis canadensis*
+# *Ovis canadensis* · Bighorn sheep
 
-Population-genomic variant calls for 17 *Ovis canadensis* samples ([NCBI taxon 37174](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37174)), produced by snpArcher against `GCA_042477335.2` and published on GenomeArk.
+**Reference assembly**  [GCA_042477335.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_042477335.2/) · **ARS-UI_OviCan_v2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**17 samples** · **17.1×** median depth (6.9–25.6×) · **15,114,857** sites · **6** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_042477335.2`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 6 samples are in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+> Only 6 samples are in the default cohort.
 
-## Dataset
+## Sampling and population structure
 
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_042477335.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_042477335.2/) — ARS-UI_OviCan_v2, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 17 across 24 sheet rows, all from SRA runs |
-| Pass sample QC | **11** of 17 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **6** of 17 · strict subset 6 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 15,114,857 |
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+The map shows **6 of 6** default samples. Larger symbols indicate more samples at a site. The PCA uses **11 fitted samples** and 48,465 SNPs. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-|  |  |
-|---|---|
-| Assembly organism | Ovis canadensis |
-| Paired RefSeq/GenBank accession | `GCF_042477335.2` |
-| NCBI taxon | 37174 |
-| Contigs in the VCF | 41 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Desert bighorn | Unknown | 2 | 0 | 0 |
+| Rocky Mountain bighorn | USA, unknown | 15 | 6 | 6 |
+| **Total** | | **17** | **6** | **6** |
 
-</details>
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-## Sample QC
+PC1 separates the two desert bighorns from the Rocky Mountain animals; PC2 separates the ISGC animals and bighorn11 from the other five Chen et al. bighorns, so the default cohort samples more than one herd but mostly one. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+## Sample quality and selection
 
-**6 of 17** samples in the default cohort across 2 populations; **11 of 17** pass QC; **6** in the strict subset (default cohort with `dna_quality = pass`).
+**11 of 17** pass sample QC. **6** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Rocky Mountain bighorn | 15 | 9 | 6 | 6 | 6 |
-| Desert bighorn | 2 | 2 | 0 | 0 | 0 |
-| **Total** | 17 | 11 | 6 | 6 | 6 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (11)</summary>
 
-**Outside the default cohort (11):** 6 QC failure · 5 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [OviCan_1_DISCOVAR](sample_qc/decisions.md#dec7) | Desert bighorn | sample type |
+| [Sample2891](sample_qc/decisions.md#dec8) | Desert bighorn | sample type |
+| [NT](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | QC failure |
+| [OCAN_OCAN1](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | sample type |
+| [OCAN_OCAN2](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | sample type |
+| [OCAN_OCAN3](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | sample type |
+| [SRCR](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | QC failure |
+| [SRGD](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | QC failure |
+| [ST](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | QC failure |
+| [WBN](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | QC failure |
+| [WBO](sample_qc/README.md#choosing-samples) | Rocky Mountain bighorn | QC failure |
+
+</details>
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 7 pass · 4 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [55 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [10 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 11 samples that pass QC</summary>
-
-**Mean depth 17.7×** (IQR 13.9–19.1), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 10–15× | 3 | █████████████ |
-| 15–20× | 7 | ██████████████████████████████ |
-| 20–30× | 1 | ████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 17.7× | 10.3× `SAMN01000748` – 25.6× `SAMN37320017` |
-| Reads mapped | 99.8% | 99.1% `SAMN01000748` – 100.0% `SAMN21500164` |
-| Properly paired | 99.0% | 98.2% `SAMN01000748` – 99.2% `SAMN21500164` |
-| Missingness F_MISS | 0.063 | 0.041 `SAMN37320017` – 0.122 `SAMN01000747` |
-| Inbreeding coefficient F | 0.259 | 0.168 `SAMN21500166` – 0.476 `SAMN37320017` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_042477335.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 13 of 17 samples (3 of 5 BioProjects).
-
-- **[PRJNA277231](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA277231)** · 6 samples · Ovis canadensis Genome sequencing
-  - Kardos M, Luikart G, Bunch R, Dewey S, Edwards W, McWilliam S, Stephenson J, Allendorf FW, Hogg JT, Kijas J (2015) Whole-genome resequencing uncovers molecular signatures of natural and sexual selection in wild bighorn sheep. Molecular Ecology 24:5616-5632 [doi:10.1111/mec.13415](https://doi.org/10.1111/mec.13415) · [evidence](sample_qc/papers.md#prjna277231)
-- **[PRJNA764308](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA764308)** · 6 samples · Ovis aries, Ovis ammon, Ovis canadensis, Ovis vignei, Ovis musimon, Ovis nivicola, Ovis dalli, Ovis orientalis Clean sequence reads
-  - Chen ZH, Xu YX, Xie XL, Wang DF, Aguilar-Gómez D, Liu GJ, et al., Coltman DW, Lenstra JA, Nielsen R, Li MH (2021) Whole-genome sequence analysis unveils different origins of European and Asiatic mouflon and domestication-related genes in sheep. Communications Biology 4:1307 [doi:10.1038/s42003-021-02817-4](https://doi.org/10.1038/s42003-021-02817-4) · [evidence](sample_qc/papers.md#prjna764308)
-- **[PRJNA160933](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA160933)** · 3 samples · Ovis aries diversity study
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna160933)
-- **[PRJNA399410](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399410)** · 1 sample · Ovis canadensis isolate:BS48 Genome sequencing and assembly
-  - Zoonomia Consortium (Genereux DP, Serres A, Armstrong J, et al.) (2020) A comparative genomics multitool for scientific discovery and conservation. Nature 587:240-245 [doi:10.1038/s41586-020-2876-6](https://doi.org/10.1038/s41586-020-2876-6) · [evidence](sample_qc/papers.md#prjna399410)
-- **[PRJNA512907](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA512907)** · 1 sample · DNA Zoo
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna512907)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 17 samples**. The [cohort table](unrelated.tsv) identifies the 6 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/ovis-canadensis
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (6 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (6 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (11 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (6 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 2.1 GiB file
-bcftools view -S default.txt -Oz -o ovis-canadensis.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 161.3 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 2.1 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.2 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 9.8 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 533.0 GiB | 34 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/vcfs/raw.vcf.gz.tbi) | 2.1 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/callable_sites.bed) | 9.8 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/plink_input.vcf.gz.csi) | 14.8 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.7 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 534 B |
-| [`qc/individuals.het`][qc/individuals.het] | 870 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 741 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 221 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 1.2 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 134.8 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 7.6 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 7.2 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 6
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **533.0 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2
+sample=SAMN21500164
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_042477335.2/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **6 samples** · [PRJNA277231](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA277231)
+  - Kardos M, Luikart G, Bunch R, Dewey S, Edwards W, McWilliam S, Stephenson J, Allendorf FW, Hogg JT, Kijas J (2015) Whole-genome resequencing uncovers molecular signatures of natural and sexual selection in wild bighorn sheep. Molecular Ecology 24:5616-5632 [doi:10.1111/mec.13415](https://doi.org/10.1111/mec.13415) · [evidence](sample_qc/papers.md#prjna277231)
+- **6 samples** · [PRJNA764308](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA764308)
+  - Chen ZH, Xu YX, Xie XL, Wang DF, Aguilar-Gómez D, Liu GJ, et al., Coltman DW, Lenstra JA, Nielsen R, Li MH (2021) Whole-genome sequence analysis unveils different origins of European and Asiatic mouflon and domestication-related genes in sheep. Communications Biology 4:1307 [doi:10.1038/s42003-021-02817-4](https://doi.org/10.1038/s42003-021-02817-4) · [evidence](sample_qc/papers.md#prjna764308)
+- **3 samples** · [PRJNA160933](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA160933)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna160933)
+- **1 sample** · [PRJNA399410](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399410)
+  - Zoonomia Consortium (Genereux DP, Serres A, Armstrong J, et al.) (2020) A comparative genomics multitool for scientific discovery and conservation. Nature 587:240-245 [doi:10.1038/s41586-020-2876-6](https://doi.org/10.1038/s41586-020-2876-6) · [evidence](sample_qc/papers.md#prjna399410)
+- **1 sample** · [PRJNA512907](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA512907)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna512907)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 37174](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37174) |
+| Reference | ARS-UI_OviCan_v2 · `GCA_042477335.2` · paired RefSeq `GCF_042477335.2` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 24 sheet rows · 17 samples · 41 contigs |
+| Depth | Median and range across all 17 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

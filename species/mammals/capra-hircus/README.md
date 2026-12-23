@@ -1,218 +1,140 @@
 <!-- congen:begin body -->
-# *Capra hircus*
+# *Capra hircus* · Goat
 
-Population-genomic variant calls for 17 *Capra hircus* samples ([NCBI taxon 9925](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9925)), produced by snpArcher against `GCA_041735815.1` and published on GenomeArk.
+**Reference assembly**  [GCA_041735815.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041735815.1/) · **T2T-goat2.0** · Complete Genome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!CAUTION]
-> **PASS** · validated 2026-12-03 · `GCA_041735815.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · no sample is in the default cohort (16 of 17 pass QC). See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**17 samples** · **14.5×** median depth (7.9–27.3×) · **37,066,910** sites · **16** pass individual QC
 
-## Dataset
-
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_041735815.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041735815.1/) — T2T-goat2.0, Complete Genome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 17, all from SRA runs |
-| Pass sample QC | **16** of 17 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **0** of 17 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 37,066,910 |
-
-<details>
-<summary>Assembly and pipeline detail</summary>
-
-|  |  |
-|---|---|
-| Assembly organism | Capra hircus |
-| NCBI taxon | 9925 |
-| Contigs in the VCF | 31 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
-
-</details>
-
-## Sample QC
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+> **No default wild cohort.** All 17 samples are classified as **bred line**.
 
-> [!CAUTION]
-> **No sample is in the default cohort.** 16 samples pass QC, but none is wild or possibly wild.
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**16 of 17** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+## Sampling and genetic structure
 
-**Outside the default cohort (17):** 15 sample type · 1 DNA quality · 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+[![Genetic structure by assigned population. Open symbols indicate projections.](genetic-structure.png)](genetic-structure.png)
+
+15 fitted, 0 projected, 2 not in the PCA. 58,788 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores](sample_qc/pca/pca.tsv) · [Sample roles](sample_qc/pca/pca_cohort.tsv)
+
+Genetic structure of the passing goats by study group; all are bred-line domestic animals, so the usable wild set is empty and the PCA only describes breed structure.
+
+No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes location notes for 17 samples.
+
+## Sample quality and selection
+
+DNA quality among samples passing QC · **15** pass · **1** pass with concern
+
+**1 sample failed QC.** [Sample-level reasons](sample_qc/README.md#choosing-samples)
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 15 pass · 1 pass with concern.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-**Kinship** · [136 measured pairs](sample_qc/kinship.tsv) · [21 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 16 samples that pass QC</summary>
-
-**Mean depth 14.6×** (IQR 9.4–16.9), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 5 | ██████████████████████████████ |
-| 10–15× | 5 | ██████████████████████████████ |
-| 15–20× | 3 | ██████████████████ |
-| 20–30× | 3 | ██████████████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 14.6× | 7.9× `SAMN39410416` – 27.3× `SAMN33620009` |
-| Reads mapped | 99.9% | 99.5% `SAMN33620009` – 100.0% `SAMN40876990` |
-| Properly paired | 98.1% | 63.2% `SAMEA6619284` – 99.2% `SAMEA5555809` |
-| Missingness F_MISS | 0.039 | 0.028 `SAMN10743927` – 0.207 `SAMEA6619284` |
-| Inbreeding coefficient F | 0.215 | 0.102 `SAMN33620009` – 0.753 `SAMEA12598460` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_041735815.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 17 of 17 samples (15 of 15 BioProjects).
-
-- **[PRJEB31857](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB31857)** · 2 samples · This dataset includes a total of 266 whole genome sequencing data from goats (AGIN-USDA). It has been uploaded for the VarGoats Consortium (http://www.goatgenome.org/vargoats.html). To use this dataset please contact: Emily.Clark@roslin.ed.ac.uk or gwenola.tosser@inra.fr or Ben.Rosen@ARS.USDA.GOV or vargoats@inra.fr
-  - Denoyelle L, Talouarn E, Bardou P, Colli L, Alberti A, Danchin C, et al., VarGoats Consortium (2021). VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity. Genetics Selection Evolution 53:86 [doi:10.1186/s12711-021-00659-6](https://doi.org/10.1186/s12711-021-00659-6) · [evidence](sample_qc/papers.md#prjeb31857)
-- **[PRJNA310684](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA310684)** · 2 samples · Genetic analysis of inherited coat color and morphological traits in Swiss goat breeds
-  - Henkel J, Saif R, Jagannathan V, Schmocker C, Zeindler F, Bangerter E, et al., Leeb T (2019). Selection signatures in goats reveal copy number variants underlying breed-defining coat color phenotypes. PLoS Genetics 15(12):e1008536 [doi:10.1371/journal.pgen.1008536](https://doi.org/10.1371/journal.pgen.1008536) · [evidence](sample_qc/papers.md#prjna310684)
-- **[PRJEB37122](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB37122)** · 1 sample · This dataset includes a total of 337 whole genome sequencing data from goats generated at Genoscope (Evry, France). It has been uploaded for the VarGoats Consortium (http://www.goatgenome.org/vargoats.html). To use this dataset please contact: gwenola.tosser@inra.fr or vargoats@inrae.fr
-  - Denoyelle L, Talouarn E, Bardou P, Colli L, Alberti A, Danchin C, et al., VarGoats Consortium (2021). VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity. Genetics Selection Evolution 53:86 [doi:10.1186/s12711-021-00659-6](https://doi.org/10.1186/s12711-021-00659-6) · [evidence](sample_qc/papers.md#prjeb37122)
-- **[PRJEB37208](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB37208)** · 1 sample · This dataset includes a total of 20 whole genome sequencing data from goats (AGIN-USDA). It has been uploaded for the VarGoats Consortium (http://www.goatgenome.org/vargoats.html). To use this dataset please contact: Emily.Clark@roslin.ed.ac.uk or gwenola.tosser@inrae.fr or Ben.Rosen@ARS.USDA.GOV or vargoats@inrae.fr
-  - Denoyelle L, Talouarn E, Bardou P, Colli L, Alberti A, Danchin C, et al., VarGoats Consortium (2021). VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity. Genetics Selection Evolution 53:86 [doi:10.1186/s12711-021-00659-6](https://doi.org/10.1186/s12711-021-00659-6) · [evidence](sample_qc/papers.md#prjeb37208)
-- **[PRJEB50463](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB50463)** · 1 sample · This dataset includes a total of 60 whole genome sequencing data from goats generated at Genoscope (Evry, France). It has been uploaded for the VarGoats Consortium (http://www.goatgenome.org/vargoats.html). To use this dataset please contact: gwenola.tosser@inrae.fr or vargoats@inrae.fr
-  - VarGoats Consortium, Nijman IJ, Rosen BD, Bardou P, Faraut T, et al. (2022). Geographical contrasts of Y-chromosomal haplogroups from wild and domestic goats reveal ancient migrations and recent introgressions. Molecular Ecology 31(16):4364-4380 [doi:10.1111/mec.16579](https://doi.org/10.1111/mec.16579) · [evidence](sample_qc/papers.md#prjeb50463)
-- **[PRJEB86514](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB86514)** · 1 sample · GENOMIC DIVERSITY AND SELECTION SIGNATURE OF INDIAN NATIVE GOAT BREEDS
-  - Sukhija N, Kanaka KK, Ganguly I, Dixit S, Singh S, Goli RC, Rathi P, Nandini PB, Koloi S (2025). Cataloging copy number variation regions and allied diversity in goat breeds spanning pan India. Mammalian Genome 36(2):523-540 [doi:10.1007/s00335-025-10122-2](https://doi.org/10.1007/s00335-025-10122-2) · [evidence](sample_qc/papers.md#prjeb86514)
-- **[PRJNA1062089](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1062089)** · 1 sample · A goat graph-based pangenome reveals structural variations involved in domestication and adaptation
-  - Bian P, Li J, Zhou S, Wang X, Gong M, Guo X, et al., Jiang Y, Wang X (2024). A graph-based goat pangenome reveals structural variations involved in domestication and adaptation. Molecular Biology and Evolution 41(12):msae251 [doi:10.1093/molbev/msae251](https://doi.org/10.1093/molbev/msae251) · [evidence](sample_qc/papers.md#prjna1062089)
-- **[PRJNA1063878](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1063878)** · 1 sample · Whole-genome sequencing revealed genetic diversity, population structure ad admixture of Ethiopian indigenous goats
-  - Sheriff O, Ahbara AM, Haile A, Alemayehu K, Han JL, Mwacharo JM (2024). Whole-genome resequencing reveals genomic variation and dynamics in Ethiopian indigenous goats. Frontiers in Genetics 15:1353026 [doi:10.3389/fgene.2024.1353026](https://doi.org/10.3389/fgene.2024.1353026) · [evidence](sample_qc/papers.md#prjna1063878)
-- **[PRJNA1077730](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1077730)** · 1 sample · Whole-genome Resequencing of Goats
-  - Zhang F, Liu Q, Gong P, Wang Y, Shi C, Zhu L, Zhao J, Yao W, Luo J (2024). Genome-wide association study provided insights into the polled phenotype and polled intersex syndrome (PIS) in goats. BMC Genomics 25:661 [doi:10.1186/s12864-024-10568-9](https://doi.org/10.1186/s12864-024-10568-9) · [evidence](sample_qc/papers.md#prjna1077730)
-- **[PRJNA504493](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA504493)** · 1 sample · Yunling black goat, Nubian goat Raw sequence reads
-  - Cao Y, Xu H, Li R, Gao S, Chen N, Luo J, Jiang Y (2019). Genetic basis of phenotypic differences between Chinese Yunling black goats and Nubian goats revealed by allele-specific expression in their F1 hybrids. Frontiers in Genetics 10:145 [doi:10.3389/fgene.2019.00145](https://doi.org/10.3389/fgene.2019.00145) · [evidence](sample_qc/papers.md#prjna504493)
-- **[PRJNA611688](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA611688)** · 1 sample · Capra hircus breed:Yunshang black Raw sequence reads
-  - Tao L, He XY, Jiang YT, Lan R, Li M, Li ZM, Yang WF, Hong QH, Chu MX (2020). Combined approaches to reveal genes associated with litter size in Yunshang black goats. Animal Genetics 51(6):924-934 [doi:10.1111/age.12999](https://doi.org/10.1111/age.12999) · [evidence](sample_qc/papers.md#prjna611688)
-- **[PRJNA671542](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA671542)** · 1 sample · Capra hircus Raw sequence reads
-  - Yang BG, Yuan Y, Zhou DK, Ma YH, Mahrous KF, Wang SZ, He YM, Duan XH, Zhang WY, E G (2021). Genome-wide selection signal analysis of Australian Boer goat reveals artificial selection imprinting on candidate genes related to muscle development. Animal Genetics 52(4):550-555 [doi:10.1111/age.13092](https://doi.org/10.1111/age.13092) · [evidence](sample_qc/papers.md#prjna671542)
-- **[PRJNA699447](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA699447)** · 1 sample · Genomic raw sequence reads of Huai Goat and Yudong goat
-  - Yao Z, Zhang S, Wang X, Guo Y, Xin X, Zhang Z, Xu Z, Wang E, Jiang Y, Huang Y (2023). Genetic diversity and signatures of selection in BoHuai goat revealed by whole-genome sequencing. BMC Genomics 24:116 [doi:10.1186/s12864-023-09204-9](https://doi.org/10.1186/s12864-023-09204-9) · [evidence](sample_qc/papers.md#prjna699447)
-- **[PRJNA801057](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA801057)** · 1 sample · Whole genome sequencing data from Iraq and Pakistan goats
-  - Asadollahpour Nanaei H, Cai Y, Alshawi A, Wen J, Hussain T, Fu WW, Xu NY, Essa A, Lenstra JA, Wang X, Jiang Y (2023). Genomic analysis of indigenous goats in Southwest Asia reveals evidence of ancient adaptive introgression related to desert climate. Zoological Research 44(1):20-29 [doi:10.24272/j.issn.2095-8137.2022.242](https://doi.org/10.24272/j.issn.2095-8137.2022.242) · [evidence](sample_qc/papers.md#prjna801057)
-- **[PRJNA941958](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA941958)** · 1 sample · Capra hircus Raw sequence reads
-  - Wu H, Yi Q, Ma W, Yan L, Guan S, Wang L, Yang G, Tan X, Ji P, Liu G (2023). Genome-wide analysis for the melatonin trait associated genes and SNPs in dairy goat (Capra hircus) as the molecular breeding markers. Frontiers in Genetics 14:1118367 [doi:10.3389/fgene.2023.1118367](https://doi.org/10.3389/fgene.2023.1118367) · [evidence](sample_qc/papers.md#prjna941958)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 17 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 16 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/capra-hircus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# every sample that passes QC (16 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# the VCF with only the samples in one list; reads the whole 5.1 GiB file
-bcftools view -S pass.txt -Oz -o capra-hircus.pass.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz
-
-# alignments for every sample that passes QC, 361.5 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/bams/$s.bam.csi" ./bams/
-done < pass.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 5.1 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.4 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 8.6 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 374.7 GiB | 34 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz.tbi) | 5.1 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/callable_sites.bed) | 8.6 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/plink_input.vcf.gz.csi) | 14.6 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the samples passing QC</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.7 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 534 B |
-| [`qc/individuals.het`][qc/individuals.het] | 883 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 757 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 224 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 808 B |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 132.2 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 7.6 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 3.8 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `sample_qc.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+wc -l pass.txt   # expected 16
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **374.7 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1
+sample=SAMEA12598460
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+<details>
+<summary><strong>Studies and source matches for 15 BioProjects</strong></summary>
+
+- **2 samples** · [PRJEB31857](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB31857)
+  - Denoyelle L, Talouarn E, Bardou P, Colli L, Alberti A, Danchin C, et al., VarGoats Consortium (2021). VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity. Genetics Selection Evolution 53:86 [doi:10.1186/s12711-021-00659-6](https://doi.org/10.1186/s12711-021-00659-6) · [evidence](sample_qc/papers.md#prjeb31857)
+- **2 samples** · [PRJNA310684](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA310684)
+  - Henkel J, Saif R, Jagannathan V, Schmocker C, Zeindler F, Bangerter E, et al., Leeb T (2019). Selection signatures in goats reveal copy number variants underlying breed-defining coat color phenotypes. PLoS Genetics 15(12):e1008536 [doi:10.1371/journal.pgen.1008536](https://doi.org/10.1371/journal.pgen.1008536) · [evidence](sample_qc/papers.md#prjna310684)
+- **1 sample** · [PRJEB37122](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB37122)
+  - Denoyelle L, Talouarn E, Bardou P, Colli L, Alberti A, Danchin C, et al., VarGoats Consortium (2021). VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity. Genetics Selection Evolution 53:86 [doi:10.1186/s12711-021-00659-6](https://doi.org/10.1186/s12711-021-00659-6) · [evidence](sample_qc/papers.md#prjeb37122)
+- **1 sample** · [PRJEB37208](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB37208)
+  - Denoyelle L, Talouarn E, Bardou P, Colli L, Alberti A, Danchin C, et al., VarGoats Consortium (2021). VarGoats project: a dataset of 1159 whole-genome sequences to dissect Capra hircus global diversity. Genetics Selection Evolution 53:86 [doi:10.1186/s12711-021-00659-6](https://doi.org/10.1186/s12711-021-00659-6) · [evidence](sample_qc/papers.md#prjeb37208)
+- **1 sample** · [PRJEB50463](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB50463)
+  - VarGoats Consortium, Nijman IJ, Rosen BD, Bardou P, Faraut T, et al. (2022). Geographical contrasts of Y-chromosomal haplogroups from wild and domestic goats reveal ancient migrations and recent introgressions. Molecular Ecology 31(16):4364-4380 [doi:10.1111/mec.16579](https://doi.org/10.1111/mec.16579) · [evidence](sample_qc/papers.md#prjeb50463)
+- **1 sample** · [PRJEB86514](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB86514)
+  - Sukhija N, Kanaka KK, Ganguly I, Dixit S, Singh S, Goli RC, Rathi P, Nandini PB, Koloi S (2025). Cataloging copy number variation regions and allied diversity in goat breeds spanning pan India. Mammalian Genome 36(2):523-540 [doi:10.1007/s00335-025-10122-2](https://doi.org/10.1007/s00335-025-10122-2) · [evidence](sample_qc/papers.md#prjeb86514)
+- **1 sample** · [PRJNA1062089](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1062089)
+  - Bian P, Li J, Zhou S, Wang X, Gong M, Guo X, et al., Jiang Y, Wang X (2024). A graph-based goat pangenome reveals structural variations involved in domestication and adaptation. Molecular Biology and Evolution 41(12):msae251 [doi:10.1093/molbev/msae251](https://doi.org/10.1093/molbev/msae251) · [evidence](sample_qc/papers.md#prjna1062089)
+- **1 sample** · [PRJNA1063878](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1063878)
+  - Sheriff O, Ahbara AM, Haile A, Alemayehu K, Han JL, Mwacharo JM (2024). Whole-genome resequencing reveals genomic variation and dynamics in Ethiopian indigenous goats. Frontiers in Genetics 15:1353026 [doi:10.3389/fgene.2024.1353026](https://doi.org/10.3389/fgene.2024.1353026) · [evidence](sample_qc/papers.md#prjna1063878)
+- **1 sample** · [PRJNA1077730](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1077730)
+  - Zhang F, Liu Q, Gong P, Wang Y, Shi C, Zhu L, Zhao J, Yao W, Luo J (2024). Genome-wide association study provided insights into the polled phenotype and polled intersex syndrome (PIS) in goats. BMC Genomics 25:661 [doi:10.1186/s12864-024-10568-9](https://doi.org/10.1186/s12864-024-10568-9) · [evidence](sample_qc/papers.md#prjna1077730)
+- **1 sample** · [PRJNA504493](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA504493)
+  - Cao Y, Xu H, Li R, Gao S, Chen N, Luo J, Jiang Y (2019). Genetic basis of phenotypic differences between Chinese Yunling black goats and Nubian goats revealed by allele-specific expression in their F1 hybrids. Frontiers in Genetics 10:145 [doi:10.3389/fgene.2019.00145](https://doi.org/10.3389/fgene.2019.00145) · [evidence](sample_qc/papers.md#prjna504493)
+- **1 sample** · [PRJNA611688](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA611688)
+  - Tao L, He XY, Jiang YT, Lan R, Li M, Li ZM, Yang WF, Hong QH, Chu MX (2020). Combined approaches to reveal genes associated with litter size in Yunshang black goats. Animal Genetics 51(6):924-934 [doi:10.1111/age.12999](https://doi.org/10.1111/age.12999) · [evidence](sample_qc/papers.md#prjna611688)
+- **1 sample** · [PRJNA671542](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA671542)
+  - Yang BG, Yuan Y, Zhou DK, Ma YH, Mahrous KF, Wang SZ, He YM, Duan XH, Zhang WY, E G (2021). Genome-wide selection signal analysis of Australian Boer goat reveals artificial selection imprinting on candidate genes related to muscle development. Animal Genetics 52(4):550-555 [doi:10.1111/age.13092](https://doi.org/10.1111/age.13092) · [evidence](sample_qc/papers.md#prjna671542)
+- **1 sample** · [PRJNA699447](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA699447)
+  - Yao Z, Zhang S, Wang X, Guo Y, Xin X, Zhang Z, Xu Z, Wang E, Jiang Y, Huang Y (2023). Genetic diversity and signatures of selection in BoHuai goat revealed by whole-genome sequencing. BMC Genomics 24:116 [doi:10.1186/s12864-023-09204-9](https://doi.org/10.1186/s12864-023-09204-9) · [evidence](sample_qc/papers.md#prjna699447)
+- **1 sample** · [PRJNA801057](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA801057)
+  - Asadollahpour Nanaei H, Cai Y, Alshawi A, Wen J, Hussain T, Fu WW, Xu NY, Essa A, Lenstra JA, Wang X, Jiang Y (2023). Genomic analysis of indigenous goats in Southwest Asia reveals evidence of ancient adaptive introgression related to desert climate. Zoological Research 44(1):20-29 [doi:10.24272/j.issn.2095-8137.2022.242](https://doi.org/10.24272/j.issn.2095-8137.2022.242) · [evidence](sample_qc/papers.md#prjna801057)
+- **1 sample** · [PRJNA941958](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA941958)
+  - Wu H, Yi Q, Ma W, Yan L, Guan S, Wang L, Yang G, Tan X, Ji P, Liu G (2023). Genome-wide analysis for the melatonin trait associated genes and SNPs in dairy goat (Capra hircus) as the molecular breeding markers. Frontiers in Genetics 14:1118367 [doi:10.3389/fgene.2023.1118367](https://doi.org/10.3389/fgene.2023.1118367) · [evidence](sample_qc/papers.md#prjna941958)
+
+</details>
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 9925](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9925) |
+| Reference | T2T-goat2.0 · `GCA_041735815.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 17 sheet rows · 17 samples · 31 contigs |
+| Depth | Median and range across all 17 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

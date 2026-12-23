@@ -1,214 +1,165 @@
 <!-- congen:begin body -->
-# *Coregonus lavaretus*
+# *Coregonus lavaretus* · Common whitefish
 
-Population-genomic variant calls for 61 *Coregonus lavaretus* samples ([NCBI taxon 59291](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=59291)), produced by snpArcher against `GCA_964263955.1` and published on GenomeArk.
+**Reference assembly**  [GCA_964263955.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964263955.1/) · **fCorLav1.hap1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_964263955.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**61 wild samples** · **18.2×** median depth (2.9–22.7×) · **282,029,782** sites · **29** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_964263955.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964263955.1/) — fCorLav1.hap1.1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 61, all from SRA runs |
-| Pass sample QC | **31** of 61 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **29** of 61 · strict subset 28 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 282,029,782 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Coregonus lavaretus |
-| Paired RefSeq/GenBank accession | `GCF_964263955.1` |
-| NCBI taxon | 59291 |
-| Contigs in the VCF | 11150 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+No default samples have coordinates. **27** have only a place name. **2** have no reported location. The PCA uses **29 fitted samples** and 6,024 SNPs.
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Achterwasser | Germany | 5 | 2 | 0 |
+| Lake Flynder | Denmark | 5 | 5 | 0 |
+| Lake Glenstrup | Denmark | 5 | 5 | 0 |
+| Lake Muddus | Unknown | 2 | 2 | 0 |
+| Lake Nors | Denmark | 5 | 5 | 0 |
+| Nissum and Ringkoebing fjords | Denmark | 10 | 10 | 0 |
+| Unassigned | Norway, Switzerland | 29 | 0 | 0 |
+| **Total** | | **61** | **29** | **0** |
 
-## Sample QC
+**Place names without coordinates** · Denmark: Lake Flynder (5) · Denmark: Lake Glenstrup (5) · Denmark: Lake Nors (5) · Denmark: Nissum Fjord (5) · Denmark: Ringkoebing Fjord (5) · Germany: Achterwasser (2). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**29 of 61** samples in the default cohort across 6 populations; **31 of 61** pass QC; **28** in the strict subset (default cohort with `dna_quality = pass`).
+Each lake or lagoon is its own cluster: Lake Muddus on PC1, Lake Glenstrup on PC2, Lake Flynder on PC3 and Achterwasser on PC4, while Nissum and Ringkoebing fjord fish overlap as one population. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**31 of 61** pass sample QC. **29** enter the default cohort. 28 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Lake Muddus | 2 | 2 | 2 | 2 | 2 |
-| Lake Glenstrup | 5 | 5 | 5 | 5 | 5 |
-| Lake Flynder | 5 | 5 | 5 | 5 | 5 |
-| Lake Nors | 5 | 5 | 5 | 5 | 5 |
-| Nissum and Ringkoebing fjords | 10 | 10 | 10 | 10 | 10 |
-| Achterwasser | 5 | 4 | 4 | 2 | 1 |
-| *Unassigned* | 29 | 0 | 0 | 0 | 0 |
-| **Total** | 61 | 31 | 31 | 29 | 28 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (32)</summary>
 
-**Outside the default cohort (32):** 30 QC failure · 2 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [R33WGS](sample_qc/README.md#choosing-samples) | Achterwasser | DNA quality |
+| [R3WGS](sample_qc/README.md#choosing-samples) | Achterwasser | QC failure |
+| [R45WGS](sample_qc/README.md#choosing-samples) | Achterwasser | DNA quality |
+| [wgbs_LF107](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF108p](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF109](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF111](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF112](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF113](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF115](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF116](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF33](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF34](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF35](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF37](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF38](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_LF41](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z1](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z11](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z12](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z13](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z15](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z19](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z23](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z27](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z29](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z3](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z30](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z31](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z34](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z35](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [wgbs_Z37](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+
+</details>
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 28 pass · 1 pass with notes · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [496 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [42 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 31 samples that pass QC</summary>
-
-**Mean depth 18.8×** (IQR 18.7–18.9), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 15–20× | 30 | ██████████████████████████████ |
-| 20–30× | 1 | █ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 18.8× | 18.1× `SAMN38331722` – 22.7× `SAMEA13927290` |
-| Reads mapped | 99.4% | 99.0% `SAMN38331744` – 99.5% `SAMN38331679` |
-| Properly paired | 94.1% | 91.6% `SAMEA13927291` – 95.8% `SAMN38331679` |
-| Missingness F_MISS | 0.064 | 0.051 `SAMEA13927290` – 0.070 `SAMN38331637` |
-| Inbreeding coefficient F | 0.870 | 0.846 `SAMN38331678` – 0.892 `SAMN38331635` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_964263955.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 61 of 61 samples (3 of 3 BioProjects).
-
-- **[PRJNA1043102](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1043102)** · 30 samples · Conservation status of whitefish populations (Coregonus spp.) in Denmark
-  - Tengstedt ANB, Liu S, Jacobsen MW, Gundlund C, Møller PR, Berg S, Bekkevold D, Hansen MM (2025) Genomic insights on conservation priorities for North Sea houting and European lake whitefish (Coregonus spp.). Molecular Ecology 34: e17367 [doi:10.1111/mec.17367](https://doi.org/10.1111/mec.17367) · [evidence](sample_qc/papers.md#prjna1043102)
-- **[PRJNA559821](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA559821)** · 29 samples · Whitefish_epigenetics
-  - Venney CJ, Mérot C, Normandeau E, Rougeux C, Laporte M, Bernatchez L (2024) Epigenetic and genetic differentiation between Coregonus species pairs. Genome Biology and Evolution 16(2): evae013 [doi:10.1093/gbe/evae013](https://doi.org/10.1093/gbe/evae013) · [evidence](sample_qc/papers.md#prjna559821)
-- **[PRJEB47792](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB47792)** · 2 samples · whole-genome re-sequencing of the Alpine whitefish radiation
-  - De-Kayne R, Selz OM, Marques DA, Frei D, Seehausen O, Feulner PGD (2022) Genomic architecture of adaptive radiation and hybridization in Alpine whitefish. Nature Communications 13: 4479 [doi:10.1038/s41467-022-32181-8](https://doi.org/10.1038/s41467-022-32181-8) · [evidence](sample_qc/papers.md#prjeb47792)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 61 samples**. The [cohort table](unrelated.tsv) identifies the 29 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/coregonus-lavaretus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (29 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (28 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (31 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (31 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 89.2 GiB file
-bcftools view -S default.txt -Oz -o coregonus-lavaretus.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 1227.9 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 59.0 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.5 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 89.2 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 2.5 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 39.2 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 9.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 1938.1 GiB | 122 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/filtered.vcf.gz.tbi) | 89.2 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/raw.vcf.gz.tbi) | 59.0 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/callable_sites.bed) | 39.2 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/plink_input.vcf.gz.csi) | 32.8 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 5.7 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 1.9 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 3.1 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 2.7 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 795 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 446.0 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 635.5 KiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 38.9 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 13.8 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **89.2 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 29
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1
+bcftools view -S default.txt -Oz -o coregonus-lavaretus.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index coregonus-lavaretus.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **1,938.1 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1
+sample=SAMEA13927290
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964263955.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **30 samples** · [PRJNA1043102](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1043102)
+  - Tengstedt ANB, Liu S, Jacobsen MW, Gundlund C, Møller PR, Berg S, Bekkevold D, Hansen MM (2025) Genomic insights on conservation priorities for North Sea houting and European lake whitefish (Coregonus spp.). Molecular Ecology 34: e17367 [doi:10.1111/mec.17367](https://doi.org/10.1111/mec.17367) · [evidence](sample_qc/papers.md#prjna1043102)
+- **29 samples** · [PRJNA559821](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA559821)
+  - Venney CJ, Mérot C, Normandeau E, Rougeux C, Laporte M, Bernatchez L (2024) Epigenetic and genetic differentiation between Coregonus species pairs. Genome Biology and Evolution 16(2): evae013 [doi:10.1093/gbe/evae013](https://doi.org/10.1093/gbe/evae013) · [evidence](sample_qc/papers.md#prjna559821)
+- **2 samples** · [PRJEB47792](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB47792)
+  - De-Kayne R, Selz OM, Marques DA, Frei D, Seehausen O, Feulner PGD (2022) Genomic architecture of adaptive radiation and hybridization in Alpine whitefish. Nature Communications 13: 4479 [doi:10.1038/s41467-022-32181-8](https://doi.org/10.1038/s41467-022-32181-8) · [evidence](sample_qc/papers.md#prjeb47792)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 59291](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=59291) |
+| Reference | fCorLav1.hap1.1 · `GCA_964263955.1` · paired RefSeq `GCF_964263955.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 61 sheet rows · 61 samples · 11150 contigs |
+| Depth | Median and range across all 61 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

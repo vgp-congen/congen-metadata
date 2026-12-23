@@ -1,209 +1,125 @@
 <!-- congen:begin body -->
-# *Amblyraja radiata*
+# *Amblyraja radiata* · Thorny skate
 
-Population-genomic variant calls for 50 *Amblyraja radiata* samples ([NCBI taxon 386614](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=386614)), produced by snpArcher against `GCA_010909765.2` and published on GenomeArk.
+**Reference assembly**  [GCA_010909765.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_010909765.2/) · **sAmbRad1.1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_010909765.2`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**50 wild samples** · **23.4×** median depth (16.5–48.6×) · **195,960,383** sites · **47** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_010909765.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_010909765.2/) — sAmbRad1.1.pri, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 50 across 55 sheet rows, all from SRA runs |
-| Pass sample QC | **49** of 50 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **47** of 50 · strict subset 47 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 195,960,383 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Amblyraja radiata |
-| Paired RefSeq/GenBank accession | `GCF_010909765.2` |
-| NCBI taxon | 386614 |
-| Contigs in the VCF | 958 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.24 |
+The map shows **44 of 47** default samples. Larger symbols indicate more samples at a site. **3** have only a place name. The PCA uses **47 fitted samples** and 31,898 SNPs.
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Northeast Atlantic | Greenland, Iceland, Norway | 28 | 27 | 26 |
+| Northwest Atlantic | Canada, USA | 22 | 20 | 18 |
+| **Total** | | **50** | **47** | **44** |
 
-## Sample QC
+**Place names without coordinates** · Norway: Western Norway (1) · USA: Gulf of Maine (2). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**47 of 50** samples in the default cohort across 2 populations; **49 of 50** pass QC; **47** in the strict subset (default cohort with `dna_quality = pass`).
+PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. PC2 splits Northwest Atlantic samples, possibly by the chromosome 2 supergene (untested). [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**49 of 50** pass sample QC. **47** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Northeast Atlantic | 28 | 27 | 27 | 27 | 27 |
-| Northwest Atlantic | 22 | 22 | 22 | 20 | 20 |
-| **Total** | 50 | 49 | 49 | 47 | 47 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [GN17945](sample_qc/decisions.md#dec5) | Northeast Atlantic | QC failure |
+| [GN19413](sample_qc/decisions.md#dec6) | Northwest Atlantic | DNA quality |
 
-**Outside the default cohort (3):** 2 DNA quality · 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+**Excluded by design** · [SAMN09948523](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 47 pass · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [1,225 measured pairs](sample_qc/kinship.tsv) · [53 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 49 samples that pass QC</summary>
-
-**Mean depth 23.2×** (IQR 21.7–25.6), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 15–20× | 7 | ██████ |
-| 20–30× | 38 | ██████████████████████████████ |
-| 30–40× | 2 | ██ |
-| 40–60× | 2 | ██ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 23.2× | 16.5× `SAMN09948523` – 48.6× `SAMN44979993` |
-| Reads mapped | 99.5% | 97.7% `SAMN09948523` – 99.6% `SAMN44979977` |
-| Properly paired | 91.0% | 74.7% `SAMN09948523` – 94.4% `SAMN44979972` |
-| Missingness F_MISS | 0.058 | 0.042 `SAMN44979967` – 0.213 `SAMN09948523` |
-| Inbreeding coefficient F | 0.095 | 0.027 `SAMN44979980` – 0.220 `SAMN09948523` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_010909765.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 50 of 50 samples (2 of 2 BioProjects).
-
-- **[PRJNA1189519](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1189519)** · 49 samples · Whole Genome data of the thorny skate (Amblyraja radiata) and the arctic skate (Amblyraja hyperborea)
-  - Lesturgie P, Denton JSS, Yang L, Corrigan S, Kneebone J, Laso-Jadart R, Lynghammar A, Fedrigo O, Mona S, Naylor GJP (2025). Short-term evolutionary implications of an introgressed size-determining supergene in a vulnerable population. Nature Communications 16:1096 [doi:10.1038/s41467-025-56126-z](https://doi.org/10.1038/s41467-025-56126-z) · [evidence](sample_qc/papers.md#prjna1189519)
-- **[PRJNA1008113](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008113)** · 1 sample · Amblyraja radiata (thorny skate) genome, sAmbRad1, sequence data.
-  - Rhie A, McCarthy SA, Fedrigo O, Damas J, Formenti G, Koren S et al. (2021). Towards complete and error-free genome assemblies of all vertebrate species. Nature 592:737-746 [doi:10.1038/s41586-021-03451-0](https://doi.org/10.1038/s41586-021-03451-0) · [evidence](sample_qc/papers.md#prjna1008113)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 50 samples**. The [cohort table](unrelated.tsv) identifies the 47 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/amblyraja-radiata
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (47 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (47 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (49 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (49 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 83.9 GiB file
-bcftools view -S default.txt -Oz -o amblyraja-radiata.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 1582.4 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 59.4 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.2 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 83.9 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 2.2 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 25.8 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 9.2 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 1701.9 GiB | 100 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/filtered.vcf.gz.tbi) | 83.9 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/raw.vcf.gz.tbi) | 59.4 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/callable_sites.bed) | 25.8 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/plink_input.vcf.gz.csi) | 32.5 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 4.8 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 1.5 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 2.6 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 2.2 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 650 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 36.7 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 63.1 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 21.8 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 6.1 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 63 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **83.9 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 47
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2
+bcftools view -S default.txt -Oz -o amblyraja-radiata.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index amblyraja-radiata.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **1,701.9 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2
+sample=SAMN44979945
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **49 samples** · [PRJNA1189519](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1189519)
+  - Lesturgie P, Denton JSS, Yang L, Corrigan S, Kneebone J, Laso-Jadart R, Lynghammar A, Fedrigo O, Mona S, Naylor GJP (2025). Short-term evolutionary implications of an introgressed size-determining supergene in a vulnerable population. Nature Communications 16:1096 [doi:10.1038/s41467-025-56126-z](https://doi.org/10.1038/s41467-025-56126-z) · [evidence](sample_qc/papers.md#prjna1189519)
+- **1 sample** · [PRJNA1008113](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008113)
+  - Rhie A, McCarthy SA, Fedrigo O, Damas J, Formenti G, Koren S et al. (2021). Towards complete and error-free genome assemblies of all vertebrate species. Nature 592:737-746 [doi:10.1038/s41586-021-03451-0](https://doi.org/10.1038/s41586-021-03451-0) · [evidence](sample_qc/papers.md#prjna1008113)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 386614](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=386614) |
+| Reference | sAmbRad1.1.pri · `GCA_010909765.2` · paired RefSeq `GCF_010909765.2` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 55 sheet rows · 50 samples · 958 contigs |
+| Depth | Median and range across all 50 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

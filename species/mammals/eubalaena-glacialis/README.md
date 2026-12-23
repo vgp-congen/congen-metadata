@@ -1,218 +1,135 @@
 <!-- congen:begin body -->
-# *Eubalaena glacialis*
+# *Eubalaena glacialis* · North Atlantic right whale
 
-Population-genomic variant calls for 15 *Eubalaena glacialis* samples ([NCBI taxon 27606](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27606)), produced by snpArcher against `GCA_028564815.2` and published on GenomeArk.
+**Reference assembly**  [GCA_028564815.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028564815.2/) · **mEubGla1.1.hap2.+ XY** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**15 samples** · **32.2×** median depth (9.9–64.4×) · **13,909,137** sites · **9** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_028564815.2`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 9 samples are in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+> Only 9 samples are in the default cohort.
 
-## Dataset
+## Sampling and population structure
 
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_028564815.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028564815.2/) — mEubGla1.1.hap2.+ XY, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 15 across 18 sheet rows, all from SRA runs |
-| Pass sample QC | **14** of 15 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **9** of 15 · strict subset 8 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 13,909,137 |
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+The map shows **8 of 9** default samples. Larger symbols indicate more samples at a site. **1** has only a place name. The PCA uses **10 fitted samples** and 24,329 SNPs. The detailed report includes 3 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-|  |  |
-|---|---|
-| Assembly organism | Eubalaena glacialis |
-| Paired RefSeq/GenBank accession | `GCF_028564815.1` |
-| NCBI taxon | 27606 |
-| Contigs in the VCF | 788 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Unassigned | Unknown | 1 | 0 | 0 |
+| Western North Atlantic right whale | Atlantic Ocean, Canada, USA | 14 | 9 | 8 |
+| **Total** | | **15** | **9** | **8** |
 
-</details>
+**Place names without coordinates** · Atlantic Ocean (1). [Location notes](sample_qc.tsv)
 
-## Sample QC
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+Report PCA of passing right whales: each axis is driven by single individuals or families, not by feeding or calving area. The divergent cell culture is projected (hollow) near the centre because the fitted SNPs are right whale polymorphisms; its divergence shows in the heterozygosity panel. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-**9 of 15** samples in the default cohort across 1 population; **14 of 15** pass QC; **8** in the strict subset (default cohort with `dna_quality = pass`).
+## Sample quality and selection
+
+**14 of 15** pass sample QC. **9** enter the default cohort. 8 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Western North Atlantic right whale | 14 | 13 | 13 | 9 | 8 |
-| *Unassigned* | 1 | 1 | 1 | 0 | 0 |
-| **Total** | 15 | 14 | 14 | 9 | 8 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [Egl013-3qa](sample_qc/decisions.md#dec3) | Western North Atlantic right whale | DNA quality |
+| [Egl140-1](sample_qc/decisions.md#dec9) | Western North Atlantic right whale | relatedness |
+| [Egl276-1](sample_qc/README.md#choosing-samples) | Western North Atlantic right whale | relatedness |
+| [Egl336_1b](sample_qc/README.md#choosing-samples) | Western North Atlantic right whale | QC failure |
+| [Egl_F68](sample_qc/README.md#choosing-samples) | Unassigned | ancestry |
 
-**Outside the default cohort (6):** 2 relatedness · 1 DNA quality · 1 QC failure · 1 ancestry · 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+**Excluded by design** · [SAMN14122067](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 11 pass · 2 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [105 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [13 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 14 samples that pass QC</summary>
-
-**Mean depth 31.8×** (IQR 26.6–39.4), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 1 | ██████ |
-| 10–15× | 0 |  |
-| 15–20× | 1 | ██████ |
-| 20–30× | 4 | ████████████████████████ |
-| 30–40× | 5 | ██████████████████████████████ |
-| 40–60× | 2 | ████████████ |
-| 60–100× | 1 | ██████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 31.8× | 9.9× `SAMN07201758` – 64.4× `SAMN32366531` |
-| Reads mapped | 99.9% | 99.7% `SAMN07201758` – 100.0% `SAMN32366537` |
-| Properly paired | 98.3% | 90.1% `SAMN07201758` – 99.1% `SAMN32366532` |
-| Missingness F_MISS | 0.030 | 0.015 `SAMN14122067` – 0.064 `SAMN07201758` |
-| Inbreeding coefficient F | 0.443 | -1.531 `SAMN07201758` – 0.546 `SAMN14122067` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028564815.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 14 of 15 samples (3 of 4 BioProjects).
-
-- **[PRJNA914998](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA914998)** · 12 samples · A comparison of genomic diversity and demographic history of right whales
-  - Crossman CA, Fontaine MC, Frasier TR (2024) A comparison of genomic diversity and demographic history of the North Atlantic and Southwest Atlantic southern right whales. Molecular Ecology 33(20): e17099 (published online 2023-08-14) [doi:10.1111/mec.17099](https://doi.org/10.1111/mec.17099) · [evidence](sample_qc/papers.md#prjna914998)
-- **[PRJNA1018098](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1018098)** · 1 sample · Highly amplified KRTAP hair genes have been repurposed as 'baleen genes' in filter-feeding mysticete whales
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1018098)
-- **[PRJNA389516](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA389516)** · 1 sample · Baleen whale resequencing
-  - Árnason U, Lammers F, Kumar V, Nilsson MA, Janke A (2018) Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4): eaap9873 [doi:10.1126/sciadv.aap9873](https://doi.org/10.1126/sciadv.aap9873) · [evidence](sample_qc/papers.md#prjna389516)
-- **[PRJNA512907](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA512907)** · 1 sample · DNA Zoo
-  - DNA Zoo dataset description (README.json) for Eubalaena_glacialis: sample Sample2475, WGS library DNA550 and Hi-C library HIC10785, specimen notes and draft assembly reference text [link](https://dnazoo.s3.wasabisys.com/Eubalaena_glacialis/README.json) · [evidence](sample_qc/papers.md#prjna512907)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 15 samples**. The [cohort table](unrelated.tsv) identifies the 9 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/eubalaena-glacialis
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (9 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (8 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (14 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (14 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 2.1 GiB file
-bcftools view -S default.txt -Oz -o eubalaena-glacialis.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 325.0 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 1.6 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.0 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 2.1 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 2.0 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 18.3 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 495.4 GiB | 30 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/filtered.vcf.gz.tbi) | 2.1 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/raw.vcf.gz.tbi) | 1.6 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/callable_sites.bed) | 18.3 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/plink_input.vcf.gz.csi) | 12.6 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.5 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 470 B |
-| [`qc/individuals.het`][qc/individuals.het] | 779 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 661 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 195 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 30.4 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 113.2 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 6.5 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 11.0 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 63 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **2.1 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 9
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2
+bcftools view -S default.txt -Oz -o eubalaena-glacialis.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index eubalaena-glacialis.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **495.4 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2
+sample=SAMN32366527
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028564815.2/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **12 samples** · [PRJNA914998](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA914998)
+  - Crossman CA, Fontaine MC, Frasier TR (2024) A comparison of genomic diversity and demographic history of the North Atlantic and Southwest Atlantic southern right whales. Molecular Ecology 33(20): e17099 (published online 2023-08-14) [doi:10.1111/mec.17099](https://doi.org/10.1111/mec.17099) · [evidence](sample_qc/papers.md#prjna914998)
+- **1 sample** · [PRJNA1018098](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1018098)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1018098)
+- **1 sample** · [PRJNA389516](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA389516)
+  - Árnason U, Lammers F, Kumar V, Nilsson MA, Janke A (2018) Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4): eaap9873 [doi:10.1126/sciadv.aap9873](https://doi.org/10.1126/sciadv.aap9873) · [evidence](sample_qc/papers.md#prjna389516)
+- **1 sample** · [PRJNA512907](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA512907)
+  - DNA Zoo dataset description (README.json) for Eubalaena_glacialis: sample Sample2475, WGS library DNA550 and Hi-C library HIC10785, specimen notes and draft assembly reference text [link](https://dnazoo.s3.wasabisys.com/Eubalaena_glacialis/README.json) · [evidence](sample_qc/papers.md#prjna512907)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 27606](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27606) |
+| Reference | mEubGla1.1.hap2.+ XY · `GCA_028564815.2` · paired RefSeq `GCF_028564815.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 18 sheet rows · 15 samples · 788 contigs |
+| Depth | Median and range across all 15 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

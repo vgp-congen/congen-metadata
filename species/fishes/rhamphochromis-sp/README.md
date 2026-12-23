@@ -1,201 +1,96 @@
 <!-- congen:begin body -->
 # *Rhamphochromis sp*
 
-Population-genomic variant calls for 11 *Rhamphochromis sp* samples ([NCBI taxon 454631](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=454631)), produced by snpArcher against `GCA_963969265.1` and published on GenomeArk.
+**Reference assembly**  [GCA_963969265.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963969265.1/) · **fRhaChi2.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_963969265.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**11 samples** · **15.5×** median depth (8.7–16.0×) · **7,247,354** sites · **10** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_963969265.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963969265.1/) — fRhaChi2.1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 11, all from SRA runs |
-| Pass sample QC | **11** of 11 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **10** of 11 · strict subset 10 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 7,247,354 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Rhamphochromis sp. 'chilingali' |
-| Paired RefSeq/GenBank accession | `GCF_963969265.1` |
-| NCBI taxon | 454631 |
-| Contigs in the VCF | 82 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **10 of 10** default samples. Larger symbols indicate more samples at a site. The PCA uses **11 fitted samples** and 49,342 SNPs. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Lake Chilingali | Malawi | 10 | 10 | 10 |
+| Unassigned | Malawi | 1 | 0 | 0 |
+| **Total** | | **11** | **10** | **10** |
 
-## Sample QC
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+Ten wild Lake Chilingali fish (2004 and 2009) and the one aquarium-strain fish (pink): look for whether the captive fish or either sequencing batch sits apart from the wild cluster. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-**10 of 11** samples in the default cohort across 1 population; **11 of 11** pass QC; **10** in the strict subset (default cohort with `dna_quality = pass`).
+## Sample quality and selection
+
+**11 of 11** pass sample QC. **10** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Lake Chilingali | 10 | 10 | 10 | 10 | 10 |
-| *Unassigned* | 1 | 1 | 0 | 0 | 0 |
-| **Total** | 11 | 11 | 10 | 10 | 10 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (1):** 1 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [55 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [15 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 11 samples that pass QC</summary>
-
-**Mean depth 15.5×** (IQR 15.0–15.7), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 2 | ████████ |
-| 10–15× | 1 | ████ |
-| 15–20× | 8 | ██████████████████████████████ |
-
-| Pipeline metric | Median | Range |
+| Sample | Population | Reason for exclusion |
 |---|---|---|
-| Mean depth | 15.5× | 8.7× `SAMN47584601` – 16.0× `SAMEA117806297` |
-| Reads mapped | 99.6% | 99.5% `SAMEA117806296` – 99.6% `SAMEA117806297` |
-| Properly paired | 97.1% | 96.8% `SAMN47584600` – 97.3% `SAMN47584601` |
-| Missingness F_MISS | 0.060 | 0.058 `SAMEA117806290` – 0.093 `SAMN47584601` |
-| Inbreeding coefficient F | 0.016 | -0.014 `SAMEA117806291` – 0.118 `SAMN47584601` |
+| [ERS23795918](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
 
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963969265.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 11 of 11 samples (2 of 2 BioProjects).
-
-- **[PRJEB21343](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB21343)** · 9 samples · Whole_genome_sequences_of_Lake_Malawi_haplochromine_cichlid_fish
-  - Blumer LM, Burskaia V, Artiushin I, Saha J, ... Turner GF, Durbin R, Svardal H. 2025. Introgression dynamics of sex-linked chromosomal inversions shape the Malawi cichlid radiation. Science 388(6752):eadr9961. [doi:10.1126/science.adr9961](https://doi.org/10.1126/science.adr9961) · [evidence](sample_qc/papers.md#prjeb21343)
-- **[PRJNA1241418](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1241418)** · 2 samples · Population sequencing of multiple species of the genus Rhamphochromis Raw sequence reads
-  - Yang L, Scott H, Ngatunga BP, Shechonge AH, Turner GF, Genner MJ. 2026. Dynamic body size evolution during speciation of predatory cichlid fishes in the Lake Malawi superradiation. Genome Research 36(5):949. [doi:10.1101/gr.281193.125](https://doi.org/10.1101/gr.281193.125) · [evidence](sample_qc/papers.md#prjna1241418)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 11 samples**. The [cohort table](unrelated.tsv) identifies the 10 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/rhamphochromis-sp
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (10 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (10 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (11 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (10 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 828.4 MiB file
-bcftools view -S default.txt -Oz -o rhamphochromis-sp.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 61.4 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/bams/$s.bam.bai" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 828.4 MiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 701.7 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 6.2 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.4 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 68.4 GiB | 22 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/vcfs/raw.vcf.gz.tbi) | 828.4 MiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/callable_sites/callable_sites.bed) | 6.2 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/plink_input.vcf.gz.csi) | 11.3 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.2 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 358 B |
-| [`qc/individuals.het`][qc/individuals.het] | 567 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 505 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 161 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 2.8 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 7.5 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 6.0 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 1.8 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 10
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963969265.1/vcfs/raw.vcf.gz.tbi
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **9 samples** · [PRJEB21343](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB21343)
+  - Blumer LM, Burskaia V, Artiushin I, Saha J, ... Turner GF, Durbin R, Svardal H. 2025. Introgression dynamics of sex-linked chromosomal inversions shape the Malawi cichlid radiation. Science 388(6752):eadr9961. [doi:10.1126/science.adr9961](https://doi.org/10.1126/science.adr9961) · [evidence](sample_qc/papers.md#prjeb21343)
+- **2 samples** · [PRJNA1241418](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1241418)
+  - Yang L, Scott H, Ngatunga BP, Shechonge AH, Turner GF, Genner MJ. 2026. Dynamic body size evolution during speciation of predatory cichlid fishes in the Lake Malawi superradiation. Genome Research 36(5):949. [doi:10.1101/gr.281193.125](https://doi.org/10.1101/gr.281193.125) · [evidence](sample_qc/papers.md#prjna1241418)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 454631](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=454631) |
+| Reference | fRhaChi2.1 · `GCA_963969265.1` · paired RefSeq `GCF_963969265.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 11 sheet rows · 11 samples · 82 contigs |
+| Depth | Median and range across all 11 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

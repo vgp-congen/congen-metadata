@@ -1,217 +1,163 @@
 <!-- congen:begin body -->
-# *Grus americana*
+# *Grus americana* · Whooping crane
 
-Population-genomic variant calls for 57 *Grus americana* samples ([NCBI taxon 9117](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9117)), produced by snpArcher against `GCA_028858705.1` and published on GenomeArk.
+**Reference assembly**  [GCA_028858705.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028858705.1/) · **bGruAme1.mat** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_028858705.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**57 samples** · **15.2×** median depth (6.9–66.2×) · **61,390,344** sites · **25** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | birds |
-| Reference assembly | [`GCA_028858705.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028858705.1/) — bGruAme1.mat, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 57 across 102 sheet rows, all from SRA runs |
-| Pass sample QC | **39** of 57 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **25** of 57 · strict subset 25 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 61,390,344 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Grus americana |
-| Paired RefSeq/GenBank accession | `GCF_028858705.1` |
-| NCBI taxon | 9117 |
-| Contigs in the VCF | 930 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+No default samples have coordinates. **25** have only a place name. The PCA uses **32 fitted samples** and 7,968 SNPs. The detailed report includes 6 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| historical (pre-bottleneck, 1867–1893) | USA | 16 | 0 | 0 |
+| modern (post-bottleneck) | Canada, USA, unknown | 41 | 25 | 0 |
+| **Total** | | **57** | **25** | **0** |
 
-## Sample QC
+**Place names without coordinates** · Canada: Northwest Territories, Wood Buffalo National Park (4) · Canada: Northwest Territories, Wood Buffalo National Park, Klewi basin (2) · Canada: Northwest Territories, Wood Buffalo National Park, Nyarling basin (1) · Canada: Northwest Territories, Wood Buffalo National Park, Sass basin (1) · USA: Texas, Aransas National Wildlife Refuge (13) · USA: Wisconsin, Necedah National Wildlife Refuge (4). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**25 of 57** samples in the default cohort across 2 populations; **39 of 57** pass QC; **25** in the strict subset (default cohort with `dna_quality = pass`).
+Genetic structure of the passing modern birds: wild AWBP, wild-egg founders, captive-bred and EMP birds intermix and no axis explains more than 6% of variance, so the modern birds form one population; parent–offspring and sibling sets are projected (hollow). [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**39 of 57** pass sample QC. **25** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| modern (post-bottleneck) | 41 | 39 | 29 | 25 | 25 |
-| historical (pre-bottleneck, 1867–1893) | 16 | 0 | 0 | 0 | 0 |
-| **Total** | 57 | 39 | 29 | 25 | 25 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (29)</summary>
 
-**Outside the default cohort (32):** 18 QC failure · 10 sample type · 2 reference animal · 1 DNA quality · 1 relatedness. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [Grus27863](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [Grus29585](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [Grus71441](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [Grus71442](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-110714](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-205536](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-220028](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-301262](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-301263](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-35730](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-42510](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-42511](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-4456](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-46872](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-46873](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [MCZ-72973](sample_qc/README.md#choosing-samples) | historical (pre-bottleneck, 1867–1893) | QC failure |
+| [B10K-DU-012-65](sample_qc/decisions.md#dec6) | modern (post-bottleneck) | sample type |
+| [EB18_S91](sample_qc/decisions.md#dec14) | modern (post-bottleneck) | relatedness |
+| [EB24_S96](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB26_S98](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB27_S99](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB28_S100](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | QC failure |
+| [EB29_S101](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB31_S103](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | DNA quality |
+| [EB33_S105](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB34_S106](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB37_S108](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB42_S113](sample_qc/README.md#choosing-samples) | modern (post-bottleneck) | sample type |
+| [EB7_S118](sample_qc/decisions.md#dec12) | modern (post-bottleneck) | QC failure |
+
+</details>
+
+**Excluded by design** · [SAMN32775697](sample_qc/README.md#choosing-samples) · Reference individual · [SAMN32775744](sample_qc/README.md#choosing-samples) · Parent of the reference individual · [SAMN32775745](sample_qc/README.md#choosing-samples) · Parent of the reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 37 pass · 1 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [1,596 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [73 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 39 samples that pass QC</summary>
-
-**Mean depth 15.8×** (IQR 14.7–18.4), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 10–15× | 12 | ████████████████ |
-| 15–20× | 22 | ██████████████████████████████ |
-| 20–30× | 2 | ███ |
-| 30–40× | 0 |  |
-| 40–60× | 0 |  |
-| 60–100× | 3 | ████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 15.8× | 10.2× `SAMEA116096724` – 66.2× `SAMN32775697` |
-| Reads mapped | 99.8% | 99.4% `SAMN32775697` – 99.9% `SAMEA116096723` |
-| Properly paired | 97.1% | 90.1% `SAMN12253918` – 98.4% `SAMN32775745` |
-| Missingness F_MISS | 0.030 | 0.009 `SAMN32775745` – 0.318 `SAMN32775697` |
-| Inbreeding coefficient F | 0.449 | 0.341 `SAMN32775697` – 0.676 `SAMN12253918` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028858705.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 57 of 57 samples (5 of 5 BioProjects).
-
-- **[PRJEB80530](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB80530)** · 53 samples · Persistent genomic erosion in whooping cranes despite demographic recovery
-  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjeb80530)
-- **[PRJNA1008089](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008089)** · 1 sample · Grus americana (whooping crane) genome, bGruAme1, sequence data.
-  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1008089)
-- **[PRJNA1219299](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1219299)** · 1 sample · Grus americana (whooping crane) genome, bGruAme2, sequence data
-  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1219299)
-- **[PRJNA1219300](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1219300)** · 1 sample · Grus americana (whooping crane) genome, bGruAme3, sequence data
-  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1219300)
-- **[PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)** · 1 sample · Bird 10,000 Genomes (B10K) Project - Family phase
-  - Feng S, Stiller J, Deng Y, Armstrong J, Fang Q, Reeve AH, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587:252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 57 samples**. The [cohort table](unrelated.tsv) identifies the 25 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/grus-americana
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (25 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (25 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (39 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (29 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 24.3 GiB file
-bcftools view -S default.txt -Oz -o grus-americana.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 191.4 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 16.0 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 1.1 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 24.3 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 1.1 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 1.8 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 9.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 640.4 GiB | 114 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/filtered.vcf.gz.tbi) | 24.3 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/raw.vcf.gz.tbi) | 16.0 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/callable_sites.bed) | 1.8 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/plink_input.vcf.gz.csi) | 31.4 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 5.4 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 1.8 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 2.9 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 2.5 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 847 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 30.6 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 168 B |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 1.8 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 565.3 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **24.3 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 25
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1
+bcftools view -S default.txt -Oz -o grus-americana.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index grus-americana.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **640.4 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1
+sample=SAMEA116096693
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **53 samples** · [PRJEB80530](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB80530)
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjeb80530)
+- **1 sample** · [PRJNA1008089](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008089)
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1008089)
+- **1 sample** · [PRJNA1219299](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1219299)
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1219299)
+- **1 sample** · [PRJNA1219300](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1219300)
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1219300)
+- **1 sample** · [PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)
+  - Feng S, Stiller J, Deng Y, Armstrong J, Fang Q, Reeve AH, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587:252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 9117](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9117) |
+| Reference | bGruAme1.mat · `GCA_028858705.1` · paired RefSeq `GCF_028858705.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 102 sheet rows · 57 samples · 930 contigs |
+| Depth | Median and range across all 57 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

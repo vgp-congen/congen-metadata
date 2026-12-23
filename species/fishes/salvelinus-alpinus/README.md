@@ -1,220 +1,202 @@
 <!-- congen:begin body -->
-# *Salvelinus alpinus*
+# *Salvelinus alpinus* · Arctic char
 
-Population-genomic variant calls for 148 *Salvelinus alpinus* samples ([NCBI taxon 8036](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8036)), produced by snpArcher against `GCA_054100595.1` and published on GenomeArk.
+**Reference assembly**  [GCA_054100595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054100595.1/) · **fSalAlp3.hap1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_054100595.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**148 samples** · **12.0×** median depth (7.2–29.1×) · **323,575,561** sites · **90** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_054100595.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054100595.1/) — fSalAlp3.hap1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 148 across 169 sheet rows, all from SRA runs |
-| Pass sample QC | **126** of 148 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **90** of 148 · strict subset 90 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 323,575,561 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Salvelinus alpinus |
-| NCBI taxon | 8036 |
-| Contigs in the VCF | 1443 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **79 of 90** default samples. Larger symbols indicate more samples at a site. **11** have only a place name. The PCA uses **126 fitted samples** and 4,925 SNPs. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Canadian Arctic North | Canada | 28 | 27 | 27 |
+| Canadian Arctic South | Canada | 30 | 30 | 30 |
+| Icy Waters Tree River strain | Canada | 2 | 0 | 0 |
+| Lilla Bävervattnet | Sweden | 10 | 10 | 10 |
+| Lilla Stensjön | Sweden | 7 | 7 | 7 |
+| Loch Dughaill benthic | United Kingdom | 7 | 7 | 0 |
+| Loch Dughaill pelagic | United Kingdom | 4 | 4 | 0 |
+| Sigerfjord farm stock | Unknown | 15 | 0 | 0 |
+| Swedish breeding programme (Arctic Superior) | Sweden | 39 | 0 | 0 |
+| Unassigned | Unknown | 1 | 0 | 0 |
+| Ånnsjön | Sweden | 5 | 5 | 5 |
+| **Total** | | **148** | **90** | **79** |
 
-## Sample QC
+**Place names without coordinates** · United Kingdom: Scotland, Loch Dughaill (11). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**90 of 148** samples in the default cohort across 10 populations; **126 of 148** pass QC; **90** in the strict subset (default cohort with `dna_quality = pass`).
+PC1 (40%) separates the Canadian Arctic-lineage fish from all European fish, with the admixed southern Canadian sites between the northern sites and Europe; PC2 separates the Swedish lakes from Loch Dughaill, PC3 the Swedish breeding programme, PC4 the Icy Waters strain and the Nunavik (TJL) fish. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**126 of 148** pass sample QC. **90** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Ånnsjön | 5 | 5 | 5 | 5 | 5 |
-| Lilla Stensjön | 7 | 7 | 7 | 7 | 7 |
-| Lilla Bävervattnet | 10 | 10 | 10 | 10 | 10 |
-| Loch Dughaill benthic | 7 | 7 | 7 | 7 | 7 |
-| Loch Dughaill pelagic | 4 | 4 | 4 | 4 | 4 |
-| Canadian Arctic North | 28 | 27 | 27 | 27 | 27 |
-| Canadian Arctic South | 30 | 30 | 30 | 30 | 30 |
-| Swedish breeding programme (Arctic Superior) | 39 | 18 | 0 | 0 | 0 |
-| Sigerfjord farm stock | 15 | 15 | 0 | 0 | 0 |
-| Icy Waters Tree River strain | 2 | 2 | 0 | 0 | 0 |
-| *Unassigned* | 1 | 1 | 0 | 0 | 0 |
-| **Total** | 148 | 126 | 90 | 90 | 90 |
-
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (58):** 36 sample type · 22 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [8,001 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [140 pairs reviewed individually](sample_qc/pairs.tsv)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
 <details>
-<summary>Pipeline QC for the 126 samples that pass QC</summary>
+<summary>Other exclusions (58)</summary>
 
-**Mean depth 12.0×** (IQR 10.3–14.2), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 28 | ████████████ |
-| 10–15× | 72 | ██████████████████████████████ |
-| 15–20× | 13 | █████ |
-| 20–30× | 13 | █████ |
-
-| Pipeline metric | Median | Range |
+| Sample | Population | Reason for exclusion |
 |---|---|---|
-| Mean depth | 12.0× | 7.2× `SAMN47767024` – 29.1× `SAMN29827591` |
-| Reads mapped | 99.2% | 96.3% `SAMEA113579305` – 99.4% `SAMN26135496` |
-| Properly paired | 92.8% | 86.4% `SAMN29827608` – 95.5% `SAMN47767084` |
-| Missingness F_MISS | 0.094 | 0.055 `SAMN33866679` – 0.130 `SAMN47767028` |
-| Inbreeding coefficient F | 0.798 | 0.573 `SAMN10792177` – 0.861 `SAMEA113579315` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+| [lcWGS data for Salvelinus alpinus (depth = 6X)](sample_qc/decisions.md#dec20) | Canadian Arctic North | QC failure |
+| [J10A](sample_qc/README.md#choosing-samples) | Icy Waters Tree River strain | sample type |
+| [J10B](sample_qc/README.md#choosing-samples) | Icy Waters Tree River strain | sample type |
+| [N-f-22](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-38](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-41](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-42](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-48](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-56](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-67](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-75](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-f-79](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-m-105](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-m-118](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-m-125](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-m-126](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-m-22](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [N-m-54](sample_qc/README.md#choosing-samples) | Sigerfjord farm stock | sample type |
+| [13-f-174](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [13-f-221](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [13-f-234](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [13-f-240](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [13-f-242](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [13-m-94](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [17-f-2243](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [17-f-4038](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [17-m-1327](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [17-m-2234](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [17-m-2959](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [AC-2017-s-374](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-390](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-391](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-395](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-396](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-397](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-403](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-405](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-416](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [AC-2017-s-417](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [ac-21-l-324](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [ac-21-l-336](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [ac-21-l-366](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [ac-21-n-228](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [ac-21-n-257](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [ac-21-n-269](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [ac-21-n-281](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | sample type |
+| [s-2020-293](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-309](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-320](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-322](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-326](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-336](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-337](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-339](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-348](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-353](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [s-2020-368](sample_qc/README.md#choosing-samples) | Swedish breeding programme (Arctic Superior) | QC failure |
+| [J18A](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
 
 </details>
 
-## References
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_054100595.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 137 of 148 samples (6 of 7 BioProjects).
-
-- **[PRJNA1031558](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031558)** · 58 samples · low-coverage Whole Genome Sequencing of Salvelinus alpinus
-  - Dallaire X, Normandeau E, Brazier T, Harris L, et al. 2025. Leveraging whole genomes, mitochondrial DNA and haploblocks to decipher complex demographic histories: an example from a broadly admixed Arctic fish. Molecular Ecology 34:e17772 [doi:10.1111/mec.17772](https://doi.org/10.1111/mec.17772) · [evidence](sample_qc/papers.md#prjna1031558)
-- **[PRJNA860083](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA860083)** · 26 samples · Signatures of selection in Nordic Arctic charr using WGS
-  - Pappas F, Kurta K, Vanhala T, Jeuthe H, et al. 2023. Whole-genome re-sequencing provides key genomic insights in farmed Arctic charr (Salvelinus alpinus) populations of anadromous and landlocked origin from Scandinavia. Evolutionary Applications 16:797–813 [doi:10.1111/eva.13537](https://doi.org/10.1111/eva.13537) · [evidence](sample_qc/papers.md#prjna860083)
-- **[PRJEB62707](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB62707)** · 22 samples · Conservation genomics of Arctic charr
-  - Saha A, Kurland S, Kutschera VE, Díez-del-Molino D, et al. 2024. Monitoring genome-wide diversity over contemporary time with new indicators applied to Arctic charr populations. Conservation Genetics 25:513–531 [doi:10.1007/s10592-023-01586-3](https://doi.org/10.1007/s10592-023-01586-3) · [evidence](sample_qc/papers.md#prjeb62707)
-- **[PRJNA803600](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA803600)** · 21 samples · Genome-wide methylation in Arctic charr
-  - Pappas F, Johnsson M, Andersson G, Debes PV, et al. 2025. Sperm DNA methylation landscape and its links to male fertility in a non-model teleost using EM-seq. Heredity 134:293–305 [doi:10.1038/s41437-025-00756-y](https://doi.org/10.1038/s41437-025-00756-y) · [evidence](sample_qc/papers.md#prjna803600)
-- **[PRJNA808978](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA808978)** · 11 samples · Population Genomics of Arctic Charr
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna808978)
-- **[PRJNA946925](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA946925)** · 7 samples · Salvelinus alpinus breed:Arctic Superior Raw sequence reads
-  - Kurta K, Jeuthe H, Naboulsi R, de Koning DJ, et al. 2023. Seasonal and age-related changes in sperm quality of farmed arctic charr (Salvelinus alpinus). BMC Genomics 24:519 [doi:10.1186/s12864-023-09614-9](https://doi.org/10.1186/s12864-023-09614-9) · [evidence](sample_qc/papers.md#prjna946925)
-- **[PRJNA516628](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA516628)** · 3 samples · Whole genome resequencing of Nauyuk Lake and Tree River hybrids.
-  - Christensen KA, Rondeau EB, Minkley DR, Leong JS, et al. 2018. The Arctic charr (Salvelinus alpinus) genome and transcriptome assembly. PLoS ONE 13:e0204076 (retracted 2021, see P10) [doi:10.1371/journal.pone.0204076](https://doi.org/10.1371/journal.pone.0204076) · [evidence](sample_qc/papers.md#prjna516628)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 148 samples**. The [cohort table](unrelated.tsv) identifies the 90 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/salvelinus-alpinus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (90 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (90 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (126 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (90 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 143.4 GiB file
-bcftools view -S default.txt -Oz -o salvelinus-alpinus.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 1224.9 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 143.4 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.2 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 20.3 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 11.4 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 2849.8 GiB | 296 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/vcfs/raw.vcf.gz.tbi) | 143.4 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/callable_sites.bed) | 20.3 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/plink_input.vcf.gz.csi) | 61.3 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 13.8 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 4.5 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 7.8 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 6.4 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 1.9 KiB |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 56.2 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 3.0 KiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 20.3 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 6.3 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 90
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **2,849.8 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1
+sample=SAMEA113579292
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_054100595.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+<details>
+<summary><strong>Studies and source matches for 7 BioProjects</strong></summary>
+
+- **58 samples** · [PRJNA1031558](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031558)
+  - Dallaire X, Normandeau E, Brazier T, Harris L, et al. 2025. Leveraging whole genomes, mitochondrial DNA and haploblocks to decipher complex demographic histories: an example from a broadly admixed Arctic fish. Molecular Ecology 34:e17772 [doi:10.1111/mec.17772](https://doi.org/10.1111/mec.17772) · [evidence](sample_qc/papers.md#prjna1031558)
+- **26 samples** · [PRJNA860083](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA860083)
+  - Pappas F, Kurta K, Vanhala T, Jeuthe H, et al. 2023. Whole-genome re-sequencing provides key genomic insights in farmed Arctic charr (Salvelinus alpinus) populations of anadromous and landlocked origin from Scandinavia. Evolutionary Applications 16:797–813 [doi:10.1111/eva.13537](https://doi.org/10.1111/eva.13537) · [evidence](sample_qc/papers.md#prjna860083)
+- **22 samples** · [PRJEB62707](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB62707)
+  - Saha A, Kurland S, Kutschera VE, Díez-del-Molino D, et al. 2024. Monitoring genome-wide diversity over contemporary time with new indicators applied to Arctic charr populations. Conservation Genetics 25:513–531 [doi:10.1007/s10592-023-01586-3](https://doi.org/10.1007/s10592-023-01586-3) · [evidence](sample_qc/papers.md#prjeb62707)
+- **21 samples** · [PRJNA803600](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA803600)
+  - Pappas F, Johnsson M, Andersson G, Debes PV, et al. 2025. Sperm DNA methylation landscape and its links to male fertility in a non-model teleost using EM-seq. Heredity 134:293–305 [doi:10.1038/s41437-025-00756-y](https://doi.org/10.1038/s41437-025-00756-y) · [evidence](sample_qc/papers.md#prjna803600)
+- **11 samples** · [PRJNA808978](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA808978)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna808978)
+- **7 samples** · [PRJNA946925](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA946925)
+  - Kurta K, Jeuthe H, Naboulsi R, de Koning DJ, et al. 2023. Seasonal and age-related changes in sperm quality of farmed arctic charr (Salvelinus alpinus). BMC Genomics 24:519 [doi:10.1186/s12864-023-09614-9](https://doi.org/10.1186/s12864-023-09614-9) · [evidence](sample_qc/papers.md#prjna946925)
+- **3 samples** · [PRJNA516628](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA516628)
+  - Christensen KA, Rondeau EB, Minkley DR, Leong JS, et al. 2018. The Arctic charr (Salvelinus alpinus) genome and transcriptome assembly. PLoS ONE 13:e0204076 (retracted 2021, see P10) [doi:10.1371/journal.pone.0204076](https://doi.org/10.1371/journal.pone.0204076) · [evidence](sample_qc/papers.md#prjna516628)
+
+</details>
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 8036](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8036) |
+| Reference | fSalAlp3.hap1 · `GCA_054100595.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 169 sheet rows · 148 samples · 1443 contigs |
+| Depth | Median and range across all 148 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

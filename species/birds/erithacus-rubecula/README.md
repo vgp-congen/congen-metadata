@@ -1,214 +1,129 @@
 <!-- congen:begin body -->
-# *Erithacus rubecula*
+# *Erithacus rubecula* · European robin
 
-Population-genomic variant calls for 65 *Erithacus rubecula* samples ([NCBI taxon 37610](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37610)), produced by snpArcher against `GCA_903797595.2` and published on GenomeArk.
+**Reference assembly**  [GCA_903797595.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_903797595.2/) · **bEriRub2.2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_903797595.2`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**65 wild samples** · **31.2×** median depth (7.3–77.4×) · **44,238,724** sites · **61** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | birds |
-| Reference assembly | [`GCA_903797595.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_903797595.2/) — bEriRub2.2, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 65 across 259 sheet rows, all from SRA runs |
-| Pass sample QC | **64** of 65 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **61** of 65 · strict subset 61 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 44,238,724 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Erithacus rubecula |
-| Paired RefSeq/GenBank accession | `GCF_903797595.1` |
-| NCBI taxon | 37610 |
-| Contigs in the VCF | 1119 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **1 of 61** default samples. Larger symbols indicate more samples at a site. **60** have only a place name. The PCA uses **61 fitted samples** and 46,204 SNPs. The detailed report includes 3 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Continental migrants | Germany, Spain | 39 | 37 | 1 |
+| Continental residents (southern Spain and Ceuta) | Spain | 25 | 24 | 0 |
+| Unassigned | United Kingdom | 1 | 0 | 0 |
+| **Total** | | **65** | **61** | **1** |
 
-## Sample QC
+**Place names without coordinates** · Spain: Alava, Aberasturi. Vitoria (VI) (1) · Spain: Alava, Argómaniz (3) · Spain: Alava, Collado de Guevara (3) · Spain: Alava, Guevara Rio. Vitoria (VI) (4) · Spain: Ceuta (3) · Spain: Covadonga (2) · Spain: Guadarrama, La Herrería (7) · Spain: Guadarrama, Navacerrada (Golondrina) (2) · Spain: Guadarrama, Rascafría Puente (1) · Spain: Llames (2) · Spain: Mirador del Fito (2) · Spain: Ponferrada, Molinaseca (LE) (3) · Spain: Sierra Ojén, Quejigar S.C. Tiradero (QSC) (2) · Spain: Sierra Ojén, San Carlos Carretera (SCC) (2) · Spain: Sierra Ojén, San Carlos Tiradero (SCT) (18) · Spain: Sierra de la Demanda, Valmala (BU) (5). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**61 of 65** samples in the default cohort across 2 populations; **64 of 65** pass QC; **61** in the strict subset (default cohort with `dna_quality = pass`).
+Genetic structure of the passing birds: migrant and resident populations separate on the first axis; relatives left out of the default cohort are projected (hollow). [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**64 of 65** pass sample QC. **61** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Continental migrants | 39 | 39 | 39 | 37 | 37 |
-| Continental residents (southern Spain and Ceuta) | 25 | 25 | 25 | 24 | 24 |
-| *Unassigned* | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 65 | 64 | 64 | 61 | 61 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [N790315](sample_qc/decisions.md#dec11) | Continental migrants | relatedness |
+| [PN1886](sample_qc/README.md#choosing-samples) | Continental migrants | relatedness |
+| [N328798](sample_qc/decisions.md#dec10) | Continental residents (southern Spain and Ceuta) | relatedness |
 
-**Outside the default cohort (4):** 3 relatedness · 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+**Excluded by design** · [SAMEA4760689](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 63 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [2,080 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [88 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 64 samples that pass QC</summary>
-
-**Mean depth 30.8×** (IQR 27.1–36.0), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 1 | █ |
-| 10–15× | 0 |  |
-| 15–20× | 1 | █ |
-| 20–30× | 28 | ██████████████████████████████ |
-| 30–40× | 22 | ████████████████████████ |
-| 40–60× | 12 | █████████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 30.8× | 7.3× `SAMEA115094667` – 55.9× `SAMN12253986` |
-| Reads mapped | 98.9% | 98.4% `SAMN12253986` – 99.1% `SAMEA115094640` |
-| Properly paired | 96.9% | 94.9% `SAMN12253986` – 97.4% `SAMEA115094616` |
-| Missingness F_MISS | 0.051 | 0.038 `SAMEA115094663` – 0.094 `SAMEA115094667` |
-| Inbreeding coefficient F | 0.001 | -0.056 `SAMEA115094622` – 0.182 `SAMEA115094667` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_903797595.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 65 of 65 samples (3 of 3 BioProjects).
-
-- **[PRJEB71790](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB71790)** · 63 samples · Population genomics of Spanish European robins
-  - Langebrake C, Langebrake G, Pérez-Tris J, Illera JC, Liedvogel M (2026) From migrants to residents: Genomic insights into adaptive strategies in European robins (Erithacus rubecula). bioRxiv preprint, posted 2026-07-01, v1 [doi:10.64898/2026.06.26.734870](https://doi.org/10.64898/2026.06.26.734870) · [evidence](sample_qc/papers.md#prjeb71790)
-- **[PRJEB22206](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB22206)** · 1 sample · 25_Genomes_for_25_Years_of_Genomics
-  - Dunn JC, Liedvogel M, Smith M, et al. (2021) The genome sequence of the European robin, Erithacus rubecula Linnaeus 1758. Wellcome Open Research 6:172 (version 1) [doi:10.12688/wellcomeopenres.16988.1](https://doi.org/10.12688/wellcomeopenres.16988.1) · [evidence](sample_qc/papers.md#prjeb22206)
-- **[PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)** · 1 sample · Bird 10,000 Genomes (B10K) Project - Family phase
-  - Feng S, Stiller J, Deng Y, et al. (2020) Dense sampling of bird diversity increases power of comparative genomics. Nature 587:252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 65 samples**. The [cohort table](unrelated.tsv) identifies the 61 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/erithacus-rubecula
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (61 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (61 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (64 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (64 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 26.2 GiB file
-bcftools view -S default.txt -Oz -o erithacus-rubecula.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 994.8 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 19.1 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 960.6 KiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 26.2 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 959.7 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 3.2 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 9.6 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 1085.5 GiB | 130 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/filtered.vcf.gz.tbi) | 26.2 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/raw.vcf.gz.tbi) | 19.1 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/callable_sites.bed) | 3.2 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/plink_input.vcf.gz.csi) | 46.6 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 6.3 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 2.0 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 3.4 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 2.8 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 971 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 43.3 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 64.5 KiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 3.2 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 281.8 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 63 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **26.2 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 61
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2
+bcftools view -S default.txt -Oz -o erithacus-rubecula.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index erithacus-rubecula.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **1,085.5 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2
+sample=SAMEA115094610
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_903797595.2/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **63 samples** · [PRJEB71790](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB71790)
+  - Langebrake C, Langebrake G, Pérez-Tris J, Illera JC, Liedvogel M (2026) From migrants to residents: Genomic insights into adaptive strategies in European robins (Erithacus rubecula). bioRxiv preprint, posted 2026-07-01, v1 [doi:10.64898/2026.06.26.734870](https://doi.org/10.64898/2026.06.26.734870) · [evidence](sample_qc/papers.md#prjeb71790)
+- **1 sample** · [PRJEB22206](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB22206)
+  - Dunn JC, Liedvogel M, Smith M, et al. (2021) The genome sequence of the European robin, Erithacus rubecula Linnaeus 1758. Wellcome Open Research 6:172 (version 1) [doi:10.12688/wellcomeopenres.16988.1](https://doi.org/10.12688/wellcomeopenres.16988.1) · [evidence](sample_qc/papers.md#prjeb22206)
+- **1 sample** · [PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)
+  - Feng S, Stiller J, Deng Y, et al. (2020) Dense sampling of bird diversity increases power of comparative genomics. Nature 587:252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 37610](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37610) |
+| Reference | bEriRub2.2 · `GCA_903797595.2` · paired RefSeq `GCF_903797595.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 259 sheet rows · 65 samples · 1119 contigs |
+| Depth | Median and range across all 65 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

@@ -1,244 +1,187 @@
 <!-- congen:begin body -->
-# *Ovis aries*
+# *Ovis aries* · Sheep
 
-Population-genomic variant calls for 26 *Ovis aries* samples ([NCBI taxon 9940](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9940)), produced by snpArcher against `GCA_040805955.1` and published on GenomeArk.
+**Reference assembly**  [GCA_040805955.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040805955.1/) · **T2T-sheep1.0** · Complete Genome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**26 samples** · **14.1×** median depth (4.0–40.7×) · **121,265,678** sites · **3** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_040805955.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 3 samples are in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+> Only 3 samples are in the default cohort.
 
-## Dataset
+## Sampling and population structure
 
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_040805955.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040805955.1/) — T2T-sheep1.0, Complete Genome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 26 across 31 sheet rows, all from SRA runs |
-| Pass sample QC | **23** of 26 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **3** of 26 · strict subset 3 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 121,265,678 |
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+The map shows **3 of 3** default samples. Larger symbols indicate more samples at a site. The PCA uses **23 fitted samples** and 28,368 SNPs. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-|  |  |
-|---|---|
-| Assembly organism | Ovis aries |
-| NCBI taxon | 9940 |
-| Contigs in the VCF | 28 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Domestic sheep | Unknown | 22 | 0 | 0 |
+| European mouflon (Säppi) | Finland | 3 | 3 | 3 |
+| Unassigned | Unknown | 1 | 0 | 0 |
+| **Total** | | **26** | **3** | **3** |
 
-</details>
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-## Sample QC
+The three Säppi mouflon form their own cluster apart from the domestic breeds; X-471 (Tibetan sheep from an argali hybrid programme) sits with the domestic sheep. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+## Sample quality and selection
 
-**3 of 26** samples in the default cohort across 2 populations; **23 of 26** pass QC; **3** in the strict subset (default cohort with `dna_quality = pass`).
+**23 of 26** pass sample QC. **3** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| European mouflon (Säppi) | 3 | 3 | 3 | 3 | 3 |
-| Domestic sheep | 22 | 20 | 0 | 0 | 0 |
-| *Unassigned* | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 26 | 23 | 3 | 3 | 3 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (23)</summary>
 
-**Outside the default cohort (23):** 20 sample type · 3 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [96_clean](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [AUBORM000000000020](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [CMCAMU000000000016](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [D](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [D](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [Dmilk11C](sample_qc/decisions.md#dec5) | Domestic sheep | QC failure |
+| [ETARBU000000000100](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [EXS001](sample_qc/decisions.md#dec11) | Domestic sheep | sample type |
+| [H36](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [H54](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [KH35A](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [NZCMPM100016647605](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [NZCPWM100017160543](sample_qc/README.md#choosing-samples) | Domestic sheep | QC failure |
+| [OAR0496](sample_qc/decisions.md#dec17) | Domestic sheep | sample type |
+| [OAR342](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [SFK1](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [TH-5](sample_qc/decisions.md#dec6) | Domestic sheep | sample type |
+| [WZMQ_10](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [X-471](sample_qc/decisions.md#dec7) | Domestic sheep | sample type |
+| [YNS_54](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [YNS_88](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [s63](sample_qc/README.md#choosing-samples) | Domestic sheep | sample type |
+| [Ovis musimon](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+
+</details>
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 22 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [300 measured pairs](sample_qc/kinship.tsv) · [25 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 23 samples that pass QC</summary>
-
-**Mean depth 14.2×** (IQR 10.6–19.0), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 6 | ██████████████████████████ |
-| 10–15× | 7 | ██████████████████████████████ |
-| 15–20× | 6 | ██████████████████████████ |
-| 20–30× | 3 | █████████████ |
-| 30–40× | 0 |  |
-| 40–60× | 1 | ████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 14.2× | 8.7× `SAMN25524982` – 40.7× `SAMN11022721` |
-| Reads mapped | 99.9% | 98.8% `SAMN21500177` – 100.0% `SAMN44773879` |
-| Properly paired | 98.5% | 91.3% `SAMN44414226` – 99.2% `SAMN25524982` |
-| Missingness F_MISS | 0.018 | 0.010 `SAMEA112775188` – 0.029 `SAMN27647613` |
-| Inbreeding coefficient F | 0.428 | 0.347 `SAMEA112775188` – 0.751 `SAMN21500177` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_040805955.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 13 of 26 samples (9 of 16 BioProjects).
-
-- **[PRJEB30931](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB30931)** · 3 samples · This is a data repository for sheep genomes that have been re-sequenced for various congenital traits
-  - Jacinto J, Letko A, Gentile A, Otter A, Floyd T, Collins R et al. 2025. Exploring skeletal disorders in cattle and sheep: a WGS-based framework for diagnosis and classification. Genetics Selection Evolution 57:51 [doi:10.1186/s12711-025-01002-z](https://doi.org/10.1186/s12711-025-01002-z) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb30931-1)
-  - *no publication found* · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb30931-2)
-  - *no publication found* · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb30931-3)
-- **[PRJNA764308](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA764308)** · 3 samples · Ovis aries, Ovis ammon, Ovis canadensis, Ovis vignei, Ovis musimon, Ovis nivicola, Ovis dalli, Ovis orientalis Clean sequence reads
-  - Chen ZH, Xu YX, Xie XL, Wang DF, Aguilar-Gómez D, Liu GJ et al. 2021. Whole-genome sequence analysis unveils different origins of European and Asiatic mouflon and domestication-related genes in sheep. Communications Biology 4:1307 [doi:10.1038/s42003-021-02817-4](https://doi.org/10.1038/s42003-021-02817-4) · [evidence](sample_qc/papers.md#prjna764308)
-- **[PRJNA1159114](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1159114)** · 2 samples · Whole genome resequencing data from sheep
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1159114)
-- **[PRJNA1177205](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1177205)** · 2 samples · Ovis aries Raw sequence reads
-  - Fang C, Druet T, Cao H, Liu W, Chen Q, Farnir F. 2025. Whole genome sequences of 297 Duolang sheep for litter size. Scientific Data 12:1086 [doi:10.1038/s41597-025-05448-0](https://doi.org/10.1038/s41597-025-05448-0) · [evidence](sample_qc/papers.md#prjna1177205)
-- **[PRJNA509694](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA509694)** · 2 samples · Ovis aries Genome sequencing
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna509694)
-- **[PRJNA523711](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA523711)** · 2 samples · African sheep whole genome sequences (SheepGenomeDB)
-  - Wiener P, Friedrich J, Marr MM, Simo G, Tanya VN, Ballingall KT et al. 2025. Genomic analysis of hair sheep from West/Central Africa reveals unique genetic diversity and ancestral links to breed formation in the Caribbean. Molecular Ecology 34:e17796 [doi:10.1111/mec.17796](https://doi.org/10.1111/mec.17796) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna523711-1)
-  - Wiener P, Robert C, Ahbara A, Salavati M, Abebe A, Kebede A et al. 2021. Whole-genome sequence data suggest environmental adaptation of Ethiopian sheep populations. Genome Biology and Evolution 13:evab014 [doi:10.1093/gbe/evab014](https://doi.org/10.1093/gbe/evab014) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna523711-2)
-- **[PRJNA647051](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647051)** · 2 samples · Ovis aries Genome sequencing
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna647051)
-- **[PRJNA802268](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA802268)** · 2 samples · High-Depth Resequencing of 150 Yunnan sheep
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna802268)
-- **[PRJEB56589](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB56589)** · 1 sample · Whole-Genome Bisulfite Sequencing analysis of milk samples from Assaf ewes
-  - Fonseca PAS, Suárez-Vega A, Esteban-Blanco C, Pelayo R, Marina H, Gutiérrez-Gil B et al. 2023. Epigenetic regulation of functional candidate genes for milk production traits in dairy sheep subjected to protein restriction in the prepubertal stage. BMC Genomics 24:511 [doi:10.1186/s12864-023-09611-y](https://doi.org/10.1186/s12864-023-09611-y) · [evidence](sample_qc/papers.md#prjeb56589)
-- **[PRJNA1186817](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1186817)** · 1 sample · whole genome sequencing
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1186817)
-- **[PRJNA1250171](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1250171)** · 1 sample · Tianhua mutton sheep genome
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1250171)
-- **[PRJNA325682](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA325682)** · 1 sample · SheepCRC whole genome sequencing
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna325682)
-- **[PRJNA385882](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA385882)** · 1 sample · Ovis aries musimon Raw sequence reads
-  - Su R, Qiao X, Gao Y, Li X, Jiang W, Chen W et al. 2020. Draft genome of the European mouflon (Ovis orientalis musimon). Frontiers in Genetics 11:533611 [doi:10.3389/fgene.2020.533611](https://doi.org/10.3389/fgene.2020.533611) · [evidence](sample_qc/papers.md#prjna385882)
-- **[PRJNA784366](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA784366)** · 1 sample · High-quality reference genome assemblies of Suffolk sheep
-  - Li R, Gong M, Zhang X, Wang F, Liu Z, Zhang L et al. 2023. A sheep pangenome reveals the spectrum of structural variations and their effects on tail phenotypes. Genome Research 33:463-477 [doi:10.1101/gr.277372.122](https://doi.org/10.1101/gr.277372.122) · [evidence](sample_qc/papers.md#prjna784366)
-- **[PRJNA827983](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA827983)** · 1 sample · Ovis aries Raw sequence reads
-  - Liu T, Guo W, Zhang T, Zhang Y, Yang L, Xie J et al. 2022. Analysis of differences between different sheep breeds based on whole-genome resequencing technology. Research Square preprint rs.3.rs-1732438/v1 [doi:10.21203/rs.3.rs-1732438/v1](https://doi.org/10.21203/rs.3.rs-1732438/v1) · [evidence](sample_qc/papers.md#prjna827983)
-- **[PRJNA835294](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835294)** · 1 sample · Raw illumina sequence reads for hybrids of Marco Polo sheep and Tibetan sheep
-  - Li X, He SG, Li WR, Luo LY, Yan Z, Mo DX et al. 2022. Genomic analyses of wild argali, domestic sheep, and their hybrids provide insights into chromosome evolution, phenotypic variation, and germplasm innovation. Genome Research 32:1669-1684 [doi:10.1101/gr.276769.122](https://doi.org/10.1101/gr.276769.122) · [evidence](sample_qc/papers.md#prjna835294)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 26 samples**. The [cohort table](unrelated.tsv) identifies the 3 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/ovis-aries
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (3 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (3 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (23 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (3 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 24.1 GiB file
-bcftools view -S default.txt -Oz -o ovis-aries.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 78.9 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 17.0 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.6 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 24.1 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 2.6 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 7.6 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.7 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 661.4 GiB | 52 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/filtered.vcf.gz.tbi) | 24.1 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/raw.vcf.gz.tbi) | 17.0 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/callable_sites.bed) | 7.6 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/plink_input.vcf.gz.csi) | 18.3 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 2.6 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 832 B |
-| [`qc/individuals.het`][qc/individuals.het] | 1.4 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 1.1 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 342 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 733 B |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 1.8 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 7.6 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 3.8 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **24.1 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 3
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1
+bcftools view -S default.txt -Oz -o ovis-aries.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index ovis-aries.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **661.4 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1
+sample=SAMN21500175
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040805955.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+<details>
+<summary><strong>Studies and source matches for 16 BioProjects</strong></summary>
+
+- **3 samples** · [PRJEB30931](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB30931)
+  - Jacinto J, Letko A, Gentile A, Otter A, Floyd T, Collins R et al. 2025. Exploring skeletal disorders in cattle and sheep: a WGS-based framework for diagnosis and classification. Genetics Selection Evolution 57:51 [doi:10.1186/s12711-025-01002-z](https://doi.org/10.1186/s12711-025-01002-z) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb30931-1)
+  - *no publication found* · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb30931-2)
+  - *no publication found* · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb30931-3)
+- **3 samples** · [PRJNA764308](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA764308)
+  - Chen ZH, Xu YX, Xie XL, Wang DF, Aguilar-Gómez D, Liu GJ et al. 2021. Whole-genome sequence analysis unveils different origins of European and Asiatic mouflon and domestication-related genes in sheep. Communications Biology 4:1307 [doi:10.1038/s42003-021-02817-4](https://doi.org/10.1038/s42003-021-02817-4) · [evidence](sample_qc/papers.md#prjna764308)
+- **2 samples** · [PRJNA1159114](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1159114)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1159114)
+- **2 samples** · [PRJNA1177205](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1177205)
+  - Fang C, Druet T, Cao H, Liu W, Chen Q, Farnir F. 2025. Whole genome sequences of 297 Duolang sheep for litter size. Scientific Data 12:1086 [doi:10.1038/s41597-025-05448-0](https://doi.org/10.1038/s41597-025-05448-0) · [evidence](sample_qc/papers.md#prjna1177205)
+- **2 samples** · [PRJNA509694](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA509694)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna509694)
+- **2 samples** · [PRJNA523711](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA523711)
+  - Wiener P, Friedrich J, Marr MM, Simo G, Tanya VN, Ballingall KT et al. 2025. Genomic analysis of hair sheep from West/Central Africa reveals unique genetic diversity and ancestral links to breed formation in the Caribbean. Molecular Ecology 34:e17796 [doi:10.1111/mec.17796](https://doi.org/10.1111/mec.17796) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna523711-1)
+  - Wiener P, Robert C, Ahbara A, Salavati M, Abebe A, Kebede A et al. 2021. Whole-genome sequence data suggest environmental adaptation of Ethiopian sheep populations. Genome Biology and Evolution 13:evab014 [doi:10.1093/gbe/evab014](https://doi.org/10.1093/gbe/evab014) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna523711-2)
+- **2 samples** · [PRJNA647051](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA647051)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna647051)
+- **2 samples** · [PRJNA802268](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA802268)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna802268)
+- **1 sample** · [PRJEB56589](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB56589)
+  - Fonseca PAS, Suárez-Vega A, Esteban-Blanco C, Pelayo R, Marina H, Gutiérrez-Gil B et al. 2023. Epigenetic regulation of functional candidate genes for milk production traits in dairy sheep subjected to protein restriction in the prepubertal stage. BMC Genomics 24:511 [doi:10.1186/s12864-023-09611-y](https://doi.org/10.1186/s12864-023-09611-y) · [evidence](sample_qc/papers.md#prjeb56589)
+- **1 sample** · [PRJNA1186817](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1186817)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1186817)
+- **1 sample** · [PRJNA1250171](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1250171)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1250171)
+- **1 sample** · [PRJNA325682](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA325682)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna325682)
+- **1 sample** · [PRJNA385882](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA385882)
+  - Su R, Qiao X, Gao Y, Li X, Jiang W, Chen W et al. 2020. Draft genome of the European mouflon (Ovis orientalis musimon). Frontiers in Genetics 11:533611 [doi:10.3389/fgene.2020.533611](https://doi.org/10.3389/fgene.2020.533611) · [evidence](sample_qc/papers.md#prjna385882)
+- **1 sample** · [PRJNA784366](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA784366)
+  - Li R, Gong M, Zhang X, Wang F, Liu Z, Zhang L et al. 2023. A sheep pangenome reveals the spectrum of structural variations and their effects on tail phenotypes. Genome Research 33:463-477 [doi:10.1101/gr.277372.122](https://doi.org/10.1101/gr.277372.122) · [evidence](sample_qc/papers.md#prjna784366)
+- **1 sample** · [PRJNA827983](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA827983)
+  - Liu T, Guo W, Zhang T, Zhang Y, Yang L, Xie J et al. 2022. Analysis of differences between different sheep breeds based on whole-genome resequencing technology. Research Square preprint rs.3.rs-1732438/v1 [doi:10.21203/rs.3.rs-1732438/v1](https://doi.org/10.21203/rs.3.rs-1732438/v1) · [evidence](sample_qc/papers.md#prjna827983)
+- **1 sample** · [PRJNA835294](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835294)
+  - Li X, He SG, Li WR, Luo LY, Yan Z, Mo DX et al. 2022. Genomic analyses of wild argali, domestic sheep, and their hybrids provide insights into chromosome evolution, phenotypic variation, and germplasm innovation. Genome Research 32:1669-1684 [doi:10.1101/gr.276769.122](https://doi.org/10.1101/gr.276769.122) · [evidence](sample_qc/papers.md#prjna835294)
+
+</details>
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 9940](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9940) |
+| Reference | T2T-sheep1.0 · `GCA_040805955.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 31 sheet rows · 26 samples · 28 contigs |
+| Depth | Median and range across all 26 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

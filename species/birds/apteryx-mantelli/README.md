@@ -1,208 +1,102 @@
 <!-- congen:begin body -->
-# *Apteryx mantelli*
+# *Apteryx mantelli* · North Island brown kiwi
 
-Population-genomic variant calls for 19 *Apteryx mantelli* samples ([NCBI taxon 2696672](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2696672)), produced by snpArcher against `GCA_036417845.1` and published on GenomeArk.
+**Reference assembly**  [GCA_036417845.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036417845.1/) · **bAptMan1.hap1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_036417845.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**19 samples** · **10.5×** median depth (8.4–18.4×) · **31,253,369** sites · **16** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | birds |
-| Reference assembly | [`GCA_036417845.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036417845.1/) — bAptMan1.hap1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 19, all from SRA runs |
-| Pass sample QC | **16** of 19 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **16** of 19 · strict subset 14 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 31,253,369 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Apteryx mantelli |
-| Paired RefSeq/GenBank accession | `GCF_036417845.1` |
-| NCBI taxon | 2696672 |
-| Contigs in the VCF | 409 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **15 of 16** default samples. Larger symbols indicate more samples at a site. **1** has only a place name. The PCA uses **16 fitted samples** and 30,981 SNPs.
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Coromandel | New Zealand | 3 | 3 | 3 |
+| Eastern | New Zealand | 5 | 5 | 5 |
+| Northland | New Zealand | 6 | 3 | 2 |
+| Taranaki | New Zealand | 5 | 5 | 5 |
+| **Total** | | **19** | **16** | **15** |
 
-## Sample QC
+**Place names without coordinates** · New Zealand: North Island, far North (1). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**16 of 19** samples in the default cohort across 4 populations; **16 of 19** pass QC; **14** in the strict subset (default cohort with `dna_quality = pass`).
+The four lineages form separate clusters: PC1 sets Eastern apart, PC2 Taranaki and PC3 Northland, and the Le Duc animal (240 bp) falls with the Northland birds. KW16 sits slightly toward the centre of the Taranaki cluster. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**16 of 19** pass sample QC. **16** enter the default cohort. 14 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Northland | 6 | 3 | 3 | 3 | 2 |
-| Coromandel | 3 | 3 | 3 | 3 | 3 |
-| Eastern | 5 | 5 | 5 | 5 | 5 |
-| Taranaki | 5 | 5 | 5 | 5 | 4 |
-| **Total** | 19 | 16 | 16 | 16 | 14 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (3):** 3 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [420 bp](sample_qc/README.md#choosing-samples) | Northland | QC failure |
+| [KW04](sample_qc/README.md#choosing-samples) | Northland | QC failure |
+| [KW05](sample_qc/README.md#choosing-samples) | Northland | QC failure |
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 14 pass · 2 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [171 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [16 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 16 samples that pass QC</summary>
-
-**Mean depth 11.4×** (IQR 10.3–12.4), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 3 | ████████ |
-| 10–15× | 12 | ██████████████████████████████ |
-| 15–20× | 1 | ██ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 11.4× | 8.4× `SAMN20169426` – 18.4× `SAMEA2554516` |
-| Reads mapped | 99.7% | 94.3% `SAMN20169443` – 99.8% `SAMN20169433` |
-| Properly paired | 97.7% | 92.3% `SAMN20169443` – 98.4% `SAMN20169432` |
-| Missingness F_MISS | 0.060 | 0.050 `SAMN20169434` – 0.102 `SAMEA2554516` |
-| Inbreeding coefficient F | 0.157 | -0.065 `SAMN20169439` – 0.405 `SAMN20169426` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_036417845.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 19 of 19 samples (2 of 2 BioProjects).
-
-- **[PRJNA745563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA745563)** · 17 samples · Whole-genome sequencing of kiwi (Apteryx)
-  - Bemmels JB, Mikkelsen EK, Haddrath O, Colbourne RM, Robertson HA, Weir JT (2021). Demographic decline and lineage-specific adaptations characterize New Zealand kiwi. Proceedings of the Royal Society B 288(1965):20212362 [doi:10.1098/rspb.2021.2362](https://doi.org/10.1098/rspb.2021.2362) · [evidence](sample_qc/papers.md#prjna745563)
-- **[PRJEB6383](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB6383)** · 2 samples · The genome sequence of the North island brown kiwi, Apteryx mantelli
-  - Le Duc D, Renaud G, Krishnan A, Almen MS, Huynen L, Prohaska SJ, Ongyerth M, Bitarello BD, Schioth HB, Hofreiter M, Stadler PF, Prufer K, Lambert D, Kelso J, Schoneberg T (2015). Kiwi genome provides insights into evolution of a nocturnal lifestyle. Genome Biology 16:147 [doi:10.1186/s13059-015-0711-4](https://doi.org/10.1186/s13059-015-0711-4) · [evidence](sample_qc/papers.md#prjeb6383)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 19 samples**. The [cohort table](unrelated.tsv) identifies the 16 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/apteryx-mantelli
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (16 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (14 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (16 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (16 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 4.0 GiB file
-bcftools view -S default.txt -Oz -o apteryx-mantelli.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 157.0 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/bams/$s.bam.bai" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 4.0 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 1.2 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 9.4 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.6 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 193.4 GiB | 38 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/vcfs/raw.vcf.gz.tbi) | 4.0 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/callable_sites/callable_sites.bed) | 9.4 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/plink_input.vcf.gz.csi) | 14.4 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.9 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 592 B |
-| [`qc/individuals.het`][qc/individuals.het] | 984 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 839 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 247 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 15.3 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 33.4 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 4.8 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 1.9 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 16
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417845.1/vcfs/raw.vcf.gz.tbi
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **17 samples** · [PRJNA745563](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA745563)
+  - Bemmels JB, Mikkelsen EK, Haddrath O, Colbourne RM, Robertson HA, Weir JT (2021). Demographic decline and lineage-specific adaptations characterize New Zealand kiwi. Proceedings of the Royal Society B 288(1965):20212362 [doi:10.1098/rspb.2021.2362](https://doi.org/10.1098/rspb.2021.2362) · [evidence](sample_qc/papers.md#prjna745563)
+- **2 samples** · [PRJEB6383](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB6383)
+  - Le Duc D, Renaud G, Krishnan A, Almen MS, Huynen L, Prohaska SJ, Ongyerth M, Bitarello BD, Schioth HB, Hofreiter M, Stadler PF, Prufer K, Lambert D, Kelso J, Schoneberg T (2015). Kiwi genome provides insights into evolution of a nocturnal lifestyle. Genome Biology 16:147 [doi:10.1186/s13059-015-0711-4](https://doi.org/10.1186/s13059-015-0711-4) · [evidence](sample_qc/papers.md#prjeb6383)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 2696672](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2696672) |
+| Reference | bAptMan1.hap1 · `GCA_036417845.1` · paired RefSeq `GCF_036417845.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 19 sheet rows · 19 samples · 409 contigs |
+| Depth | Median and range across all 19 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

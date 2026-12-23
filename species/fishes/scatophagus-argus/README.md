@@ -1,216 +1,135 @@
 <!-- congen:begin body -->
 # *Scatophagus argus*
 
-Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon 75038](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=75038)), produced by snpArcher against `GCA_020382885.1` and published on GenomeArk.
+**Reference assembly**  [GCA_020382885.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020382885.1/) · **fScaArg1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**12 samples** · **90.4×** median depth (11.0–119.3×) · **24,443,300** sites · **1** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_020382885.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 1 sample is in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+> Only 1 sample is in the default cohort.
 
-## Dataset
+## Sampling and population structure
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_020382885.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020382885.1/) — fScaArg1.pri, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 12, all from SRA runs |
-| Pass sample QC | **10** of 12 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **1** of 12 · strict subset 0 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 24,443,300 |
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+The map shows **1 of 1** default samples. Larger symbols indicate more samples at a site. The PCA uses **6 fitted samples** and 26,869 SNPs. The detailed report includes 4 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-|  |  |
-|---|---|
-| Assembly organism | Scatophagus argus |
-| Paired RefSeq/GenBank accession | `GCF_020382885.2` |
-| NCBI taxon | 75038 |
-| Contigs in the VCF | 48 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| South China | China, unknown | 10 | 1 | 1 |
+| Unassigned | Unknown | 2 | 0 | 0 |
+| **Total** | | **12** | **1** | **1** |
 
-</details>
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-## Sample QC
+Six unrelated QC-passing South China fish fit the axes and their eigenvalues are nearly equal (PC1-PC4 20-21% each), so no shared structure appears: PC1 only sets the shallow wild Beibu Bay fish apart from the farm fish; full siblings and the divergent Singapore reference are projected, the reference near the centre because these axes are fitted within the cluster. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+## Sample quality and selection
 
-**1 of 12** samples in the default cohort across 1 population; **10 of 12** pass QC; **0** in the strict subset (default cohort with `dna_quality = pass`).
+**10 of 12** pass sample QC. **1** enters the default cohort. 0 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| South China | 10 | 9 | 1 | 1 | 0 |
-| *Unassigned* | 2 | 1 | 0 | 0 | 0 |
-| **Total** | 12 | 10 | 1 | 1 | 0 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [Scatophagus argus muscle for genome seqeuncing and Hic](sample_qc/README.md#choosing-samples) | South China | QC failure |
+| [WGS of Scatophagus argus:adult female_1 blood Illumina](sample_qc/decisions.md#dec9) | South China | sample type |
+| [WGS of Scatophagus argus:adult female_2 blood Illumina](sample_qc/decisions.md#dec9) | South China | sample type |
+| [WGS of Scatophagus argus:adult female_3 blood Illumina](sample_qc/decisions.md#dec9) | South China | sample type |
+| [WGS of Scatophagus argus:adult male_1 blood Illumina](sample_qc/README.md#choosing-samples) | South China | sample type |
+| [WGS of Scatophagus argus:adult male_2 blood Illumina](sample_qc/decisions.md#dec9) | South China | sample type |
+| [WGS of Scatophagus argus:adult male_3 blood Illumina](sample_qc/decisions.md#dec9) | South China | sample type |
+| [female Scatophagus argus](sample_qc/decisions.md#dec10) | South China | sample type |
+| [male Scatophagus argus](sample_qc/README.md#choosing-samples) | South China | sample type |
+| [Scatophagus argus](sample_qc/decisions.md#dec14) | Unassigned | QC failure |
 
-**Outside the default cohort (11):** 9 sample type · 2 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+**Excluded by design** · [SAMN12623616](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 9 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [55 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [15 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 10 samples that pass QC</summary>
-
-**Mean depth 100.2×** (IQR 76.1–104.5), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 10–15× | 1 | ██████ |
-| 15–20× | 0 |  |
-| 20–30× | 1 | ██████ |
-| 30–40× | 0 |  |
-| 40–60× | 0 |  |
-| 60–100× | 3 | ██████████████████ |
-| 100×+ | 5 | ██████████████████████████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 100.2× | 11.0× `SAMN17189441` – 119.3× `SAMN16361240` |
-| Reads mapped | 99.3% | 98.1% `SAMN12623616` – 99.3% `SAMN16287476` |
-| Properly paired | 95.1% | 88.9% `SAMN12623616` – 96.5% `SAMN12541486` |
-| Missingness F_MISS | 0.021 | 0.020 `SAMN16361240` – 0.184 `SAMN12623616` |
-| Inbreeding coefficient F | 0.367 | -0.027 `SAMN12623616` – 0.377 `SAMN17189441` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020382885.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 4 of 12 samples (3 of 5 BioProjects).
-
-- **[PRJNA637812](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA637812)** · 7 samples · Scatophagus argus Genome sequencing
-  - Huang Y, Mustapha UF, Huang Y, Tian C, Yang W, Chen H, Deng S, Zhu C, Jiang D, Li G (2021). A Chromosome-Level Genome Assembly of the Spotted Scat (Scatophagus argus). Genome Biology and Evolution 13(6):evab092 [doi:10.1093/gbe/evab092](https://doi.org/10.1093/gbe/evab092) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna637812-1)
-  - *no publication found* · 6 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna637812-2)
-- **[PRJNA559409](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA559409)** · 2 samples · Genome survey sequencing of Scatophagus argus
-  - Huang Y, Jiang D, Li M, Mustapha UF, Tian C, Chen H, Huang Y, Deng S, Wu T, Zhu C, Li G (2019). Genome Survey of Male and Female Spotted Scat (Scatophagus argus). Animals 9(12):1117 [doi:10.3390/ani9121117](https://doi.org/10.3390/ani9121117) · [evidence](sample_qc/papers.md#prjna559409)
-- **[PRJNA1008551](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008551)** · 1 sample · Scatophagus argus (Spotted scat) genome, fScaArg1, sequence data.
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1008551)
-- **[PRJNA688809](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688809)** · 1 sample · Scatophagus argus mitochondrion seqrencing
-  - Pan C, Gao C, Chen T, Yang C, Zeng D, Feng P, Jiang W, Chen X, Peng M (2021). The complete mitochondrial genome of Scatophagus argus (Perciformes, Scatophagidae) from Beibu Bay and phylogenetic analysis. Mitochondrial DNA Part B 6(9):2544-2545 [doi:10.1080/23802359.2021.1959445](https://doi.org/10.1080/23802359.2021.1959445) · [evidence](sample_qc/papers.md#prjna688809)
-- **[PRJNA936574](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA936574)** · 1 sample · Scatophagus argus
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna936574)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 12 samples**. The [cohort table](unrelated.tsv) identifies the 1 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/scatophagus-argus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (1 sample)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# every sample that passes QC (10 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (1 sample)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 3.0 GiB file
-bcftools view -S default.txt -Oz -o scatophagus-argus.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 3.2 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 3.0 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 478.2 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 836.7 KiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.4 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 226.1 GiB | 24 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz.tbi) | 3.0 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/callable_sites.bed) | 0.8 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/plink_input.vcf.gz.csi) | 13.1 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.3 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 382 B |
-| [`qc/individuals.het`][qc/individuals.het] | 631 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 539 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 156 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 1.5 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 535.0 KiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 824.9 KiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 76.1 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 64 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 1
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **226.1 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1
+sample=SAMN17189441
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **7 samples** · [PRJNA637812](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA637812)
+  - Huang Y, Mustapha UF, Huang Y, Tian C, Yang W, Chen H, Deng S, Zhu C, Jiang D, Li G (2021). A Chromosome-Level Genome Assembly of the Spotted Scat (Scatophagus argus). Genome Biology and Evolution 13(6):evab092 [doi:10.1093/gbe/evab092](https://doi.org/10.1093/gbe/evab092) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna637812-1)
+  - *no publication found* · 6 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna637812-2)
+- **2 samples** · [PRJNA559409](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA559409)
+  - Huang Y, Jiang D, Li M, Mustapha UF, Tian C, Chen H, Huang Y, Deng S, Wu T, Zhu C, Li G (2019). Genome Survey of Male and Female Spotted Scat (Scatophagus argus). Animals 9(12):1117 [doi:10.3390/ani9121117](https://doi.org/10.3390/ani9121117) · [evidence](sample_qc/papers.md#prjna559409)
+- **1 sample** · [PRJNA1008551](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008551)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1008551)
+- **1 sample** · [PRJNA688809](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688809)
+  - Pan C, Gao C, Chen T, Yang C, Zeng D, Feng P, Jiang W, Chen X, Peng M (2021). The complete mitochondrial genome of Scatophagus argus (Perciformes, Scatophagidae) from Beibu Bay and phylogenetic analysis. Mitochondrial DNA Part B 6(9):2544-2545 [doi:10.1080/23802359.2021.1959445](https://doi.org/10.1080/23802359.2021.1959445) · [evidence](sample_qc/papers.md#prjna688809)
+- **1 sample** · [PRJNA936574](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA936574)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna936574)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 75038](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=75038) |
+| Reference | fScaArg1.pri · `GCA_020382885.1` · paired RefSeq `GCF_020382885.2` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 12 sheet rows · 12 samples · 48 contigs |
+| Depth | Median and range across all 12 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

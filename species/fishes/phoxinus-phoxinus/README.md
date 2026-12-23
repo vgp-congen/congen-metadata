@@ -1,203 +1,147 @@
 <!-- congen:begin body -->
-# *Phoxinus phoxinus*
+# *Phoxinus phoxinus* · Eurasian minnow
 
-Population-genomic variant calls for 54 *Phoxinus phoxinus* samples ([NCBI taxon 58324](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=58324)), produced by snpArcher against `GCA_949152265.1` and published on GenomeArk.
+**Reference assembly**  [GCA_949152265.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949152265.1/) · **fPhoPho1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_949152265.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**54 wild samples** · **13.8×** median depth (8.5–25.7×) · **78,582,517** sites · **26** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_949152265.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949152265.1/) — fPhoPho1.1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 54, all from SRA runs |
-| Pass sample QC | **42** of 54 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **26** of 54 · strict subset 26 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 78,582,517 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Phoxinus phoxinus |
-| Paired RefSeq/GenBank accession | `GCF_949152265.1` |
-| NCBI taxon | 58324 |
-| Contigs in the VCF | 125 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **26 of 26** default samples. Larger symbols indicate more samples at a site. The PCA uses **26 fitted samples** and 33,325 SNPs. The detailed report includes 16 additional projections.
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Meuse (upper Meuse, France) | France | 6 | 6 | 6 |
+| Rhenish Massif streams lineage (PRJNA1166076) | Germany | 28 | 0 | 0 |
+| Sieg system (Rhine) | Germany | 20 | 20 | 20 |
+| **Total** | | **54** | **26** | **26** |
 
-## Sample QC
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+Axes fitted on the 26 PRJNA1288365 P. phoxinus: PC1 separates the Meuse fish from the Sieg-system fish; the 16 genetically divergent PRJNA1166076 fish are projected (hollow) and carry little information on these within-P. phoxinus axes. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-**26 of 54** samples in the default cohort across 3 populations; **42 of 54** pass QC; **26** in the strict subset (default cohort with `dna_quality = pass`).
+## Sample quality and selection
+
+**42 of 54** pass sample QC. **26** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Sieg system (Rhine) | 20 | 20 | 20 | 20 | 20 |
-| Meuse (upper Meuse, France) | 6 | 6 | 6 | 6 | 6 |
-| Rhenish Massif streams lineage (PRJNA1166076) | 28 | 16 | 16 | 0 | 0 |
-| **Total** | 54 | 42 | 42 | 26 | 26 |
-
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (28):** 16 ancestry · 12 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [1,431 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [54 pairs reviewed individually](sample_qc/pairs.tsv)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
 <details>
-<summary>Pipeline QC for the 42 samples that pass QC</summary>
+<summary>Other exclusions (28)</summary>
 
-**Mean depth 13.2×** (IQR 11.5–16.9), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 4 | █████ |
-| 10–15× | 22 | ██████████████████████████████ |
-| 15–20× | 10 | ██████████████ |
-| 20–30× | 6 | ████████ |
-
-| Pipeline metric | Median | Range |
+| Sample | Population | Reason for exclusion |
 |---|---|---|
-| Mean depth | 13.2× | 8.5× `SAMN49844457` – 25.7× `SAMN49844477` |
-| Reads mapped | 99.3% | 98.8% `SAMN43956816` – 99.5% `SAMN49844464` |
-| Properly paired | 89.7% | 88.0% `SAMN43956800` – 92.2% `SAMN49844458` |
-| Missingness F_MISS | 0.107 | 0.080 `SAMN49844477` – 0.120 `SAMN49844457` |
-| Inbreeding coefficient F | 0.205 | 0.079 `SAMN43956813` – 0.289 `SAMN49844457` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+| [AN02_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN02_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN05_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN07_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN09_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN09_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN10_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN10_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN11_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN11_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN14_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN17_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN17_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN18_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN18_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN23_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN23_gill](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN23_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN24_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN24_gill](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN25_gill](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN25_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN29_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN30_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN32_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
+| [AN32_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN33_fin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | QC failure |
+| [AN33_skin](sample_qc/README.md#choosing-samples) | Rhenish Massif streams lineage (PRJNA1166076) | ancestry |
 
 </details>
 
-## References
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_949152265.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 54 of 54 samples (2 of 2 BioProjects).
-
-- **[PRJNA1166076](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1166076)** · 28 samples · Comparison of whole genome sequencing performance from fish skin swabs and fin clips
-  - Macphee A, Oriowo TO, Sternberg N, Stange M (2025). Comparison of whole genome sequencing performance from fish swabs and fin clips. BMC Research Notes 18:15 (PMC11734550) [doi:10.1186/s13104-024-07075-1](https://doi.org/10.1186/s13104-024-07075-1) · [evidence](sample_qc/papers.md#prjna1166076)
-- **[PRJNA1288365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1288365)** · 26 samples · Different sex determination systems in two closely related Eurasian minnow (Phoxinus) species
-  - Oriowo TO, Smith SH, Thorman J, Sternberg N, Böhne A, Stange M (2026). Different sex determination systems in two closely related Eurasian minnow (Phoxinus) species. Heredity 135(4):259-270 (PMC13102953) [doi:10.1038/s41437-026-00827-8](https://doi.org/10.1038/s41437-026-00827-8) · [evidence](sample_qc/papers.md#prjna1288365)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 54 samples**. The [cohort table](unrelated.tsv) identifies the 26 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/phoxinus-phoxinus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (26 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (26 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (42 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (42 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 25.3 GiB file
-bcftools view -S default.txt -Oz -o phoxinus-phoxinus.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 179.6 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 25.3 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 945.1 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 7.9 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 9.3 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 363.3 GiB | 108 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/vcfs/raw.vcf.gz.tbi) | 25.3 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/callable_sites.bed) | 7.9 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/plink_input.vcf.gz.csi) | 33.3 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 5.0 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 1.6 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 2.7 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 2.2 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 702 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 4.5 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 23.3 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 7.6 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 1.4 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 26
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **363.3 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1
+sample=SAMN49844448
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949152265.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **28 samples** · [PRJNA1166076](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1166076)
+  - Macphee A, Oriowo TO, Sternberg N, Stange M (2025). Comparison of whole genome sequencing performance from fish swabs and fin clips. BMC Research Notes 18:15 (PMC11734550) [doi:10.1186/s13104-024-07075-1](https://doi.org/10.1186/s13104-024-07075-1) · [evidence](sample_qc/papers.md#prjna1166076)
+- **26 samples** · [PRJNA1288365](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1288365)
+  - Oriowo TO, Smith SH, Thorman J, Sternberg N, Böhne A, Stange M (2026). Different sex determination systems in two closely related Eurasian minnow (Phoxinus) species. Heredity 135(4):259-270 (PMC13102953) [doi:10.1038/s41437-026-00827-8](https://doi.org/10.1038/s41437-026-00827-8) · [evidence](sample_qc/papers.md#prjna1288365)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 58324](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=58324) |
+| Reference | fPhoPho1.1 · `GCA_949152265.1` · paired RefSeq `GCF_949152265.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 54 sheet rows · 54 samples · 125 contigs |
+| Depth | Median and range across all 54 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

@@ -1,219 +1,137 @@
 <!-- congen:begin body -->
-# *Mustela erminea*
+# *Mustela erminea* · Ermine
 
-Population-genomic variant calls for 13 *Mustela erminea* samples ([NCBI taxon 36723](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36723)), produced by snpArcher against `GCA_009829155.1` and published on GenomeArk.
+**Reference assembly**  [GCA_009829155.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009829155.1/) · **mMusErm1.Pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**13 wild samples** · **16.6×** median depth (8.9–62.4×) · **58,586,370** sites · **3** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_009829155.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 3 samples are in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
-
-## Dataset
-
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_009829155.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009829155.1/) — mMusErm1.Pri, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 13 across 14 sheet rows, all from SRA runs |
-| Pass sample QC | **6** of 13 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **3** of 13 · strict subset 3 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 58,586,370 |
-
-<details>
-<summary>Assembly and pipeline detail</summary>
-
-|  |  |
-|---|---|
-| Assembly organism | Mustela erminea |
-| Paired RefSeq/GenBank accession | `GCF_009829155.1` |
-| NCBI taxon | 36723 |
-| Contigs in the VCF | 94 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
-
-</details>
-
-## Sample QC
-
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
-
-**3 of 13** samples in the default cohort across 4 populations; **6 of 13** pass QC; **3** in the strict subset (default cohort with `dna_quality = pass`).
-
-The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
-
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Asian M. erminea (Beringian lineage) | 3 | 3 | 3 | 3 | 3 |
-| East lineage (M. richardsonii under DEC1) | 5 | 0 | 0 | 0 | 0 |
-| West lineage (M. richardsonii under DEC1) | 1 | 0 | 0 | 0 | 0 |
-| North Pacific Coast island lineage (M. haidarum under DEC1) | 1 | 0 | 0 | 0 | 0 |
-| *Unassigned* | 3 | 3 | 3 | 0 | 0 |
-| **Total** | 13 | 6 | 6 | 3 | 3 |
-
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (10):** 7 QC failure · 2 ancestry · 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+> Only 3 samples are in the default cohort.
 
 > [!WARNING]
 > **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
 >
 > - [DEC1](sample_qc/decisions.md#dec1) · Should this review follow the split of Mustela erminea sensu lato into M. erminea, M. richardsonii and M. haidarum, failing the North American samples identified as the latter two as other species? *interim: yes. BC, REV, VT, ANN, KUP and NM fail as other species: Mustela richardsonii and POW as other species: Mustela haidarum (direct identification by voucher-matched GenBank records and P2, NCBI Taxonomy names, genome-wide separation from the Eurasian M. erminea); SYT and YTAK, admixed between the East and Beringian lineages, pass QC with the named hybrid flag (DEC2) and stay out of the default cohort. If the dataset is meant as M. erminea sensu lato, all nine would pass with lineage notes and the default cohort would be rebuilt.* (9 samples)
 
+## Sampling and population structure
+
+[![Sampling locations](overview.png)](overview.png)
+
+The map shows **1 of 3** default samples. Larger symbols indicate more samples at a site. **2** have only a place name.
+
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Asian M. erminea (Beringian lineage) | Mongolia, Russia | 3 | 3 | 1 |
+| East lineage (M. richardsonii under DEC1) | Canada, USA | 5 | 0 | 0 |
+| North Pacific Coast island lineage (M. haidarum under DEC1) | USA | 1 | 0 | 0 |
+| Unassigned | Canada, New Zealand | 3 | 0 | 0 |
+| West lineage (M. richardsonii under DEC1) | USA | 1 | 0 | 0 |
+| **Total** | | **13** | **3** | **1** |
+
+**Place names without coordinates** · Russia: Republic of Sakha (1) · Russia: Republic of Sakha, Khandyga (1). [Location notes](sample_qc.tsv)
+
+[Population assignments and evidence](populations.tsv)
+
+## Sample quality and selection
+
+**6 of 13** pass sample QC. **3** enter the default cohort. The strict DNA filter retains the same samples.
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [MSB148962](sample_qc/README.md#choosing-samples) | East lineage (M. richardsonii under DEC1) | QC failure |
+| [MSB149365](sample_qc/README.md#choosing-samples) | East lineage (M. richardsonii under DEC1) | QC failure |
+| [MSB152905](sample_qc/README.md#choosing-samples) | East lineage (M. richardsonii under DEC1) | QC failure |
+| [MSB199855](sample_qc/decisions.md#dec7) | East lineage (M. richardsonii under DEC1) | QC failure |
+| [MSB43333](sample_qc/README.md#choosing-samples) | East lineage (M. richardsonii under DEC1) | QC failure |
+| [MSB221783](sample_qc/README.md#choosing-samples) | North Pacific Coast island lineage (M. haidarum under DEC1) | QC failure |
+| [MSB144524](sample_qc/README.md#choosing-samples) | West lineage (M. richardsonii under DEC1) | QC failure |
+| [MSB145234](sample_qc/README.md#choosing-samples) | Unassigned | ancestry |
+| [MSB215111](sample_qc/README.md#choosing-samples) | Unassigned | ancestry |
+
+**Excluded by design** · [SAMN12611999](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
+
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 5 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [15 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [13 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 6 samples that pass QC</summary>
-
-**Mean depth 18.8×** (IQR 15.3–25.8), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 10–15× | 2 | ██████████████████████████████ |
-| 15–20× | 1 | ███████████████ |
-| 20–30× | 2 | ██████████████████████████████ |
-| 30–40× | 1 | ███████████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 18.8× | 11.0× `SAMN08874302` – 30.1× `SAMN43185091` |
-| Reads mapped | 99.6% | 99.3% `SAMN12611999` – 99.7% `SAMN43185091` |
-| Properly paired | 96.8% | 91.3% `SAMN12611999` – 97.4% `SAMN43185092` |
-| Missingness F_MISS | 0.023 | 0.007 `SAMN43185091` – 0.230 `SAMN12611999` |
-| Inbreeding coefficient F | 0.369 | 0.111 `SAMN08874298` – 0.437 `SAMN08874303` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_009829155.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 12 of 13 samples (2 of 3 BioProjects).
-
-- **[PRJNA448954](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA448954)** · 10 samples · Whole-genome analysis of Mustela erminea finds that pulsed hybridization impacts evolution at high-latitudes
-  - Colella JP, Lan T, Schuster SC, Talbot SL, Cook JA, Lindqvist C (2018). Whole-genome analysis of Mustela erminea finds that pulsed hybridization impacts evolution at high-latitudes. Communications Biology 1:51 [doi:10.1038/s42003-018-0058-y](https://doi.org/10.1038/s42003-018-0058-y) · [evidence](sample_qc/papers.md#prjna448954)
-- **[PRJNA1146985](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1146985)** · 2 samples · Sequencing and genome assembly of multiple Mustela species
-  - Totikov A, Tomarovsky A, Perelman P, et al. (2026). Comparative Genomics and Phylogenomics of the Mustelinae Lineage (Mustelidae, Carnivora). Genome Biology and Evolution 18(3):evag014 [doi:10.1093/gbe/evag014](https://doi.org/10.1093/gbe/evag014) · [evidence](sample_qc/papers.md#prjna1146985)
-- **[PRJNA1008644](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008644)** · 1 sample · Mustela erminea (Stoat) genome, mMusErm1, sequence data
-  - *unpublished: the BioProject describes the data as unpublished, and no paper was found* · [evidence](sample_qc/papers.md#prjna1008644)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 13 samples**. The [cohort table](unrelated.tsv) identifies the 3 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/mustela-erminea
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (3 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (3 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (6 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (6 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 7.1 GiB file
-bcftools view -S default.txt -Oz -o mustela-erminea.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 82.6 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 7.1 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.1 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 4.2 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 513.3 GiB | 26 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/vcfs/raw.vcf.gz.tbi) | 7.1 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/callable_sites.bed) | 4.2 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/plink_input.vcf.gz.csi) | 12.4 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.4 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 413 B |
-| [`qc/individuals.het`][qc/individuals.het] | 679 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 590 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 169 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 2.9 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 110.8 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 3.1 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 1.1 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 63 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 3
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **513.3 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1
+sample=SAMN08874303
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009829155.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **10 samples** · [PRJNA448954](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA448954)
+  - Colella JP, Lan T, Schuster SC, Talbot SL, Cook JA, Lindqvist C (2018). Whole-genome analysis of Mustela erminea finds that pulsed hybridization impacts evolution at high-latitudes. Communications Biology 1:51 [doi:10.1038/s42003-018-0058-y](https://doi.org/10.1038/s42003-018-0058-y) · [evidence](sample_qc/papers.md#prjna448954)
+- **2 samples** · [PRJNA1146985](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1146985)
+  - Totikov A, Tomarovsky A, Perelman P, et al. (2026). Comparative Genomics and Phylogenomics of the Mustelinae Lineage (Mustelidae, Carnivora). Genome Biology and Evolution 18(3):evag014 [doi:10.1093/gbe/evag014](https://doi.org/10.1093/gbe/evag014) · [evidence](sample_qc/papers.md#prjna1146985)
+- **1 sample** · [PRJNA1008644](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008644)
+  - *unpublished: the BioProject describes the data as unpublished, and no paper was found* · [evidence](sample_qc/papers.md#prjna1008644)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 36723](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36723) |
+| Reference | mMusErm1.Pri · `GCA_009829155.1` · paired RefSeq `GCF_009829155.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 14 sheet rows · 13 samples · 94 contigs |
+| Depth | Median and range across all 13 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

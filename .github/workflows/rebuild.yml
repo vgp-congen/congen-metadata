@@ -77,7 +77,7 @@ jobs:
           key: congen-cache-${{ github.run_id }}
           restore-keys: congen-cache-
 
-      # Pinned, not tracked. A renderer change reshapes all 79 documents
+      # Pinned, not tracked. A renderer change reshapes all species documents
       # at once, and that should arrive as a deliberate bump to this line
       # with a reviewable diff, not overnight.
       #
@@ -89,11 +89,11 @@ jobs:
       #
       # congen-metadata-tools is public, so no credential is needed. If it
       # ever goes private again, replace the URL with
-      #   git+https://x-access-token:${{ secrets.TOOLS_TOKEN }}@github.com/vgp-congen/congen-metadata-tools@v0.7.0
+      #   git+https://x-access-token:${{ secrets.TOOLS_TOKEN }}@github.com/vgp-congen/congen-metadata-tools@v0.8.0
       # and add a fine-grained PAT with read access to that repo as the
       # TOOLS_TOKEN secret.
       - name: Install congen-metadata-tools
-        run: pip install 'congen-metadata-tools @ git+https://github.com/vgp-congen/congen-metadata-tools@v0.7.0'
+        run: pip install 'congen-metadata-tools @ git+https://github.com/vgp-congen/congen-metadata-tools@v0.8.0'
 
       # A stale pin fails silently by reverting: it re-renders every
       # document with an older version and deletes whatever the newer one
@@ -168,6 +168,10 @@ jobs:
           else
             congen readme --refresh --all
           fi
+
+      # Keep a reviewable snapshot. Only new taxon IDs need a request.
+      - name: Update NCBI Taxonomy names
+        run: python -m congen.tools.readme.taxonomy
 
       # 3. Render. Offline and deterministic.
       - name: Render

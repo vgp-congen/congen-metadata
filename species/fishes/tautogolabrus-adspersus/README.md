@@ -1,204 +1,122 @@
 <!-- congen:begin body -->
-# *Tautogolabrus adspersus*
+# *Tautogolabrus adspersus* · Cunner
 
-Population-genomic variant calls for 150 *Tautogolabrus adspersus* samples ([NCBI taxon 34787](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34787)), produced by snpArcher against `GCA_020745685.1` and published on GenomeArk.
+**Reference assembly**  [GCA_020745685.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020745685.1/) · **fTauAds1.pri.cur** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_020745685.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**150 wild samples** · **11.3×** median depth (1.0–24.7×) · **23,646,774** sites · **126** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_020745685.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020745685.1/) — fTauAds1.pri.cur, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 150, all from SRA runs |
-| Pass sample QC | **128** of 150 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **126** of 150 · strict subset 124 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 23,646,774 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Tautogolabrus adspersus |
-| NCBI taxon | 34787 |
-| Contigs in the VCF | 64 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **126 of 126** default samples. Larger symbols indicate more samples at a site. The PCA uses **126 fitted samples** and 37,868 SNPs.
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Atlantic Canada | Canada | 133 | 126 | 126 |
+| New Jersey (Tuckerton) | USA | 17 | 0 | 0 |
+| **Total** | | **150** | **126** | **126** |
 
-## Sample QC
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+PC1 (1.3%) orders the Atlantic Canada fish from Nova Scotia and New Brunswick through western and northeastern to southeastern Newfoundland, the regional pattern the study reported; PC2 is driven by one fish (GBA2019_9). Tuckerton larvae and failed fish are not shown. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-**126 of 150** samples in the default cohort across 2 populations; **128 of 150** pass QC; **124** in the strict subset (default cohort with `dna_quality = pass`).
+## Sample quality and selection
+
+**128 of 150** pass sample QC. **126** enter the default cohort. 124 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Atlantic Canada | 133 | 128 | 128 | 126 | 124 |
-| New Jersey (Tuckerton) | 17 | 0 | 0 | 0 | 0 |
-| **Total** | 150 | 128 | 128 | 126 | 124 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (24)</summary>
 
-**Outside the default cohort (24):** 22 QC failure · 2 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [ALD2019-28](sample_qc/README.md#choosing-samples) | Atlantic Canada | QC failure |
+| [ARN2019_14](sample_qc/README.md#choosing-samples) | Atlantic Canada | QC failure |
+| [ARN2019_18](sample_qc/README.md#choosing-samples) | Atlantic Canada | QC failure |
+| [BTN2019_43](sample_qc/README.md#choosing-samples) | Atlantic Canada | QC failure |
+| [RKHM2019_14](sample_qc/README.md#choosing-samples) | Atlantic Canada | QC failure |
+| [RKHM2019_21](sample_qc/README.md#choosing-samples) | Atlantic Canada | DNA quality |
+| [WHI2019_24](sample_qc/README.md#choosing-samples) | Atlantic Canada | DNA quality |
+| [NS.1725.004.UDP0101_i7---UDP0101_i5.TUK2012-1-512-2](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0106_i7---UDP0106_i5.TUK2012-2-412-6](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0107_i7---UDP0107_i5.TUK2012-2-58-82](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0110_i7---UDP0110_i5.TUK2012-2-812-2](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0112_i7---UDP0112_i5.TUK2012-2-1011-2](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0113_i7---UDP0113_i5.TUK2012-2-1128-1](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0119_i7---UDP0119_i5.TUK2012-2-1710-3](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0120_i7---UDP0120_i5.TUK2012-2-1811-9](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0123_i7---UDP0123_i5.TUK2012-2-218-34](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0127_i7---UDP0127_i5.TUK2012-2-2511-6](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0137_i7---UDP0137_i5.TUK2012-2-3518-6](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0138_i7---UDP0138_i5.TUK2012-2-3611-6](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0141_i7---UDP0141_i5.TUK2012-2-395-89](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0142_i7---UDP0142_i5.TUK2012-2-4017-0](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0144_i7---UDP0144_i5.TUK2012-2-4212-1](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0146_i7---UDP0146_i5.TTUK2012-3-216-1](sample_qc/decisions.md#dec4) | New Jersey (Tuckerton) | QC failure |
+| [NS.1725.004.UDP0148_i7---UDP0148_i5.TUK2012-3-414-3](sample_qc/README.md#choosing-samples) | New Jersey (Tuckerton) | QC failure |
+
+</details>
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 124 pass · 2 pass with notes · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [9,816 measured pairs](sample_qc/kinship.tsv) of 11,175 possible; an unmeasured pair is not evidence of unrelatedness · [169 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 128 samples that pass QC</summary>
-
-**Mean depth 11.9×** (IQR 9.7–14.8), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 37 | ██████████████████ |
-| 10–15× | 61 | ██████████████████████████████ |
-| 15–20× | 20 | ██████████ |
-| 20–30× | 10 | █████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 11.9× | 7.2× `SAMN35437899` – 24.7× `SAMN35437787` |
-| Reads mapped | 99.4% | 88.2% `SAMN35437924` – 99.8% `SAMN35437661` |
-| Properly paired | 97.5% | 86.6% `SAMN35437924` – 98.4% `SAMN35437661` |
-| Missingness F_MISS | 0.079 | 0.055 `SAMN35437787` – 0.105 `SAMN35437899` |
-| Inbreeding coefficient F | 0.113 | 0.056 `SAMN35437303` – 0.216 `SAMN35437623` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020745685.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 150 of 150 samples (1 of 1 BioProjects).
-
-- **[PRJNA982083](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA982083)** · 150 samples · Whole genome sequencing reveals fine-scale environment associated divergence near the range limits of a temperate reef fish.
-  - Nugent CM, Kess T, Brachmann MK, Langille BL, Duffy SJ, Lehnert SJ, Wringe BF, Bentzen P, Bradbury IR (2023) Whole-genome sequencing reveals fine-scale environment-associated divergence near the range limits of a temperate reef fish. Molecular Ecology 32(17):4742-4762 [doi:10.1111/mec.17063](https://doi.org/10.1111/mec.17063) · [evidence](sample_qc/papers.md#prjna982083)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 150 samples**. The [cohort table](unrelated.tsv) identifies the 126 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/tautogolabrus-adspersus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (126 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (124 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (128 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (128 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 15.9 GiB file
-bcftools view -S default.txt -Oz -o tautogolabrus-adspersus.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 510.9 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/bams/$s.bam.bai" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 15.9 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 662.0 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 2.4 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 11.8 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 650.0 GiB | 300 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/vcfs/raw.vcf.gz.tbi) | 15.9 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/callable_sites/callable_sites.bed) | 2.4 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/plink_input.vcf.gz.csi) | 76.5 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 13.3 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 4.4 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 7.3 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 6.2 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 1.9 KiB |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 2.1 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 0 B |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 2.4 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 328.3 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 61 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 126
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745685.1/vcfs/raw.vcf.gz.tbi
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **150 samples** · [PRJNA982083](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA982083)
+  - Nugent CM, Kess T, Brachmann MK, Langille BL, Duffy SJ, Lehnert SJ, Wringe BF, Bentzen P, Bradbury IR (2023) Whole-genome sequencing reveals fine-scale environment-associated divergence near the range limits of a temperate reef fish. Molecular Ecology 32(17):4742-4762 [doi:10.1111/mec.17063](https://doi.org/10.1111/mec.17063) · [evidence](sample_qc/papers.md#prjna982083)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 34787](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34787) |
+| Reference | fTauAds1.pri.cur · `GCA_020745685.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 150 sheet rows · 150 samples · 64 contigs |
+| Depth | Median and range across all 150 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

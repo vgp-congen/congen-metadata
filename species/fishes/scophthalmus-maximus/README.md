@@ -1,201 +1,109 @@
 <!-- congen:begin body -->
-# *Scophthalmus maximus*
+# *Scophthalmus maximus* · Turbot
 
-Population-genomic variant calls for 15 *Scophthalmus maximus* samples ([NCBI taxon 52904](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52904)), produced by snpArcher against `GCA_963854745.1` and published on GenomeArk.
+**Reference assembly**  [GCA_963854745.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963854745.1/) · **fScoMax1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!CAUTION]
-> **PASS** · validated 2026-12-03 · `GCA_963854745.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · no sample is in the default cohort (13 of 15 pass QC). See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**15 samples** · **15.4×** median depth (12.2–139.8×) · **6,239,765** sites · **13** pass individual QC
 
-## Dataset
-
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_963854745.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963854745.1/) — fScoMax1.1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 15 across 23 sheet rows, all from SRA runs |
-| Pass sample QC | **13** of 15 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **0** of 15 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 6,239,765 |
-
-<details>
-<summary>Assembly and pipeline detail</summary>
-
-|  |  |
-|---|---|
-| Assembly organism | Scophthalmus maximus |
-| NCBI taxon | 52904 |
-| Contigs in the VCF | 108 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
-
-</details>
-
-## Sample QC
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+> **No default wild cohort.** No passing sample is classified as wild or possibly wild.
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+## Sampling and genetic structure
+
+[![Genetic structure by assigned population. Open symbols indicate projections.](genetic-structure.png)](genetic-structure.png)
+
+8 fitted, 5 projected, 2 not in the PCA. 50,064 SNPs on the nuclear panel. Percentages show variance in the fit. [PCA scores](sample_qc/pca/pca.tsv) · [Sample roles](sample_qc/pca/pca_cohort.tsv)
+
+Genetic structure: the Spanish breeding-programme fish cluster apart from the Chinese institute fish and the 2016 genome fish; projected points are one of each sibling pair and the homozygous super-female.
+
+No sample has coordinates for a map. 11 samples have a recorded place name. The [sample table](sample_qc.tsv) includes location notes for 15 samples.
+
+| Population | Sequenced | Pass QC |
+|---|---:|---:|
+| Spanish breeding stock | 10 | 10 |
+| Unassigned | 5 | 3 |
+| **Total** | **15** | **13** |
+
+[Population assignments and evidence](populations.tsv) · [Sampling and provenance notes](sample_qc.tsv)
+
+## Sample quality and selection
+
+| Sample type | Sequenced | Pass QC |
+|---|---:|---:|
+| bred line | 11 | 10 |
+| bred line (possible) | 3 | 2 |
+| unknown | 1 | 1 |
+
+DNA quality among samples passing QC · **13** pass
+
+**2 samples failed QC.** [Sample-level reasons](sample_qc/README.md#choosing-samples)
 
 > [!CAUTION]
-> **No sample is in the default cohort.** 13 samples pass QC, but none is wild or possibly wild.
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-**13 of 15** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Spanish breeding stock | 10 | 10 | 0 | 0 | 0 |
-| *Unassigned* | 5 | 3 | 0 | 0 | 0 |
-| **Total** | 15 | 13 | 0 | 0 | 0 |
-
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (15):** 13 sample type · 2 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [91 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [16 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 13 samples that pass QC</summary>
-
-**Mean depth 14.7×** (IQR 13.8–15.7), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 10–15× | 7 | ██████████████████████████████ |
-| 15–20× | 4 | █████████████████ |
-| 20–30× | 0 |  |
-| 30–40× | 1 | ████ |
-| 40–60× | 0 |  |
-| 60–100× | 1 | ████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 14.7× | 12.2× `SAMN15907225` – 75.6× `SAMN24443466` |
-| Reads mapped | 99.4% | 95.0% `SAMN11618026` – 99.4% `SAMN15907216` |
-| Properly paired | 95.3% | 84.6% `SAMN11618026` – 97.0% `SAMN24443466` |
-| Missingness F_MISS | 0.063 | 0.037 `SAMN24443466` – 0.079 `SAMEA3673148` |
-| Inbreeding coefficient F | 0.013 | -0.004 `SAMN15907219` – 0.927 `SAMN24443466` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963854745.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 15 of 15 samples (4 of 4 BioProjects).
-
-- **[PRJNA649485](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA649485)** · 11 samples · Chromosome differentiaion between Z and W potentially involved in sex determination in turbot
-  - Martínez P, Robledo D, Taboada X, Blanco A, Moser M, Maroso F, Hermida M, Gómez-Tato A, Álvarez-Blázquez B, Cabaleiro S, Piferrer F, Bouza C, Lien S, Viñas AM 2021. A genome-wide association study, supported by a new chromosome-level genome assembly, suggests sox2 as a main driver of the undifferentiatiated ZZ/ZW sex determination of turbot (Scophthalmus maximus). Genomics 113(4):1705-1718 [doi:10.1016/j.ygeno.2021.04.007](https://doi.org/10.1016/j.ygeno.2021.04.007) · [evidence](sample_qc/papers.md#prjna649485)
-- **[PRJNA542243](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA542243)** · 2 samples · Draft genomes of female and male turbot (Scophthalmus maximus)
-  - Xu X-W, Shao C-W, Xu H, Zhou Q, You F, Wang N, Li W-L, Li M, Chen S-L 2020. Draft genomes of female and male turbot Scophthalmus maximus. Scientific Data 7:90 [doi:10.1038/s41597-020-0426-6](https://doi.org/10.1038/s41597-020-0426-6) · [evidence](sample_qc/papers.md#prjna542243)
-- **[PRJEB11743](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB11743)** · 1 sample · WHOLE GENOME SEQUENCING OF TURBOT: A FISH ADAPTED TO DEMERSAL LIFE
-  - Figueras A, Robledo D, Corvelo A, Hermida M, Pereiro P, Rubiolo JA, et al. (31 authors, last Martínez P) 2016. Whole genome sequencing of turbot (Scophthalmus maximus; Pleuronectiformes): a fish adapted to demersal life. DNA Research 23(3):181-192 [doi:10.1093/dnares/dsw007](https://doi.org/10.1093/dnares/dsw007) · [evidence](sample_qc/papers.md#prjeb11743)
-- **[PRJNA792617](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA792617)** · 1 sample · Identification of stress-related genes by co-expression network analysis based on the improved turbot genome
-  - Xu X-W, Zheng W, Meng Z, Xu W, Liu Y, Chen S 2022. Identification of stress-related genes by co-expression network analysis based on the improved turbot genome. Scientific Data 9:374 [doi:10.1038/s41597-022-01458-4](https://doi.org/10.1038/s41597-022-01458-4) · [evidence](sample_qc/papers.md#prjna792617)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 15 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 13 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/scophthalmus-maximus
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# every sample that passes QC (13 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# the VCF with only the samples in one list; reads the whole 983.7 MiB file
-bcftools view -S pass.txt -Oz -o scophthalmus-maximus.pass.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/vcfs/raw.vcf.gz
-
-# alignments for every sample that passes QC, 77.0 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/bams/$s.bam.bai" ./bams/
-done < pass.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 983.7 MiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 402.2 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 752.9 KiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 121.3 GiB | 30 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/vcfs/raw.vcf.gz.tbi) | 983.7 MiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/callable_sites/callable_sites.bed) | 0.7 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/plink_input.vcf.gz.csi) | 15.3 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the samples passing QC</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.5 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 456 B |
-| [`qc/individuals.het`][qc/individuals.het] | 739 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 644 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 195 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 3.8 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 674.5 KiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 656.2 KiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 138.2 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 63 B |
+Run from this species directory with `sample_qc.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+wc -l pass.txt   # expected 13
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/vcfs/raw.vcf.gz.tbi
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **11 samples** · [PRJNA649485](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA649485)
+  - Martínez P, Robledo D, Taboada X, Blanco A, Moser M, Maroso F, Hermida M, Gómez-Tato A, Álvarez-Blázquez B, Cabaleiro S, Piferrer F, Bouza C, Lien S, Viñas AM 2021. A genome-wide association study, supported by a new chromosome-level genome assembly, suggests sox2 as a main driver of the undifferentiatiated ZZ/ZW sex determination of turbot (Scophthalmus maximus). Genomics 113(4):1705-1718 [doi:10.1016/j.ygeno.2021.04.007](https://doi.org/10.1016/j.ygeno.2021.04.007) · [evidence](sample_qc/papers.md#prjna649485)
+- **2 samples** · [PRJNA542243](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA542243)
+  - Xu X-W, Shao C-W, Xu H, Zhou Q, You F, Wang N, Li W-L, Li M, Chen S-L 2020. Draft genomes of female and male turbot Scophthalmus maximus. Scientific Data 7:90 [doi:10.1038/s41597-020-0426-6](https://doi.org/10.1038/s41597-020-0426-6) · [evidence](sample_qc/papers.md#prjna542243)
+- **1 sample** · [PRJEB11743](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB11743)
+  - Figueras A, Robledo D, Corvelo A, Hermida M, Pereiro P, Rubiolo JA, et al. (31 authors, last Martínez P) 2016. Whole genome sequencing of turbot (Scophthalmus maximus; Pleuronectiformes): a fish adapted to demersal life. DNA Research 23(3):181-192 [doi:10.1093/dnares/dsw007](https://doi.org/10.1093/dnares/dsw007) · [evidence](sample_qc/papers.md#prjeb11743)
+- **1 sample** · [PRJNA792617](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA792617)
+  - Xu X-W, Zheng W, Meng Z, Xu W, Liu Y, Chen S 2022. Identification of stress-related genes by co-expression network analysis based on the improved turbot genome. Scientific Data 9:374 [doi:10.1038/s41597-022-01458-4](https://doi.org/10.1038/s41597-022-01458-4) · [evidence](sample_qc/papers.md#prjna792617)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 52904](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52904) |
+| Reference | fScoMax1.1 · `GCA_963854745.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 23 sheet rows · 15 samples · 108 contigs |
+| Depth | Median and range across all 15 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

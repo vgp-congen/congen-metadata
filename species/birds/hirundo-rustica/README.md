@@ -1,219 +1,146 @@
 <!-- congen:begin body -->
-# *Hirundo rustica*
+# *Hirundo rustica* · Barn swallow
 
-Population-genomic variant calls for 149 *Hirundo rustica* samples ([NCBI taxon 43150](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43150)), produced by snpArcher against `GCA_015227805.3` and published on GenomeArk.
+**Reference assembly**  [GCA_015227805.3](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_015227805.3/) · **bHirRus1.pri.v3** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_015227805.3`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**149 wild samples** · **10.9×** median depth (1.1–29.8×) · **117,188,679** sites · **136** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | birds |
-| Reference assembly | [`GCA_015227805.3`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_015227805.3/) — bHirRus1.pri.v3, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 149 across 152 sheet rows, all from SRA runs |
-| Pass sample QC | **144** of 149 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **136** of 149 · strict subset 135 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 117,188,679 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![Sampling locations and PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Hirundo rustica |
-| Paired RefSeq/GenBank accession | `GCF_015227805.2` |
-| NCBI taxon | 43150 |
-| Contigs in the VCF | 617 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
+The map shows **122 of 136** default samples. Larger symbols indicate more samples at a site. **8** have only a place name. **6** have no reported location. The PCA uses **137 fitted samples** and 21,453 SNPs. The detailed report includes 3 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| erythrogaster | USA, unknown | 11 | 10 | 4 |
+| gutturalis | China | 12 | 12 | 12 |
+| rustica | Italy, Russia | 21 | 16 | 16 |
+| rustica x gutturalis hybrid zone | China | 44 | 40 | 40 |
+| rustica x tytleri hybrid zone | Russia | 41 | 39 | 39 |
+| savignii | Egypt, unknown | 7 | 7 | 0 |
+| transitiva | Israel | 1 | 1 | 0 |
+| tytleri | Russia | 11 | 10 | 10 |
+| tytleri x gutturalis hybrid zone | Mongolia | 1 | 1 | 1 |
+| **Total** | | **149** | **136** | **122** |
 
-## Sample QC
+**Place names without coordinates** · Egypt (3) · Israel (1) · USA (4). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**136 of 149** samples in the default cohort across 9 populations; **144 of 149** pass QC; **135** in the strict subset (default cohort with `dna_quality = pass`).
+PC1 runs from Xi'an gutturalis to western Siberian rustica with hybrid-zone birds between; PC2-PC3 set tytleri, erythrogaster and savignii apart from the Asian bulk. Axes explain little (2.2% and 1.3%): structure is weak. Hollow points are relatives left out of the fit. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**144 of 149** pass sample QC. **136** enter the default cohort. 135 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| rustica | 21 | 19 | 19 | 16 | 16 |
-| tytleri | 11 | 11 | 11 | 10 | 10 |
-| gutturalis | 12 | 12 | 12 | 12 | 12 |
-| erythrogaster | 11 | 11 | 11 | 10 | 9 |
-| savignii | 7 | 7 | 7 | 7 | 7 |
-| transitiva | 1 | 1 | 1 | 1 | 1 |
-| rustica x tytleri hybrid zone | 41 | 41 | 41 | 39 | 39 |
-| rustica x gutturalis hybrid zone | 44 | 41 | 41 | 40 | 40 |
-| tytleri x gutturalis hybrid zone | 1 | 1 | 1 | 1 | 1 |
-| **Total** | 149 | 144 | 144 | 136 | 135 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (12)</summary>
 
-**Outside the default cohort (13):** 5 QC failure · 4 DNA quality · 3 relatedness · 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [WGS sample UWBM87932; replicate 1](sample_qc/decisions.md#dec12) | erythrogaster | relatedness |
+| [WGS sample VN96113; replicate 1](sample_qc/README.md#choosing-samples) | rustica | DNA quality |
+| [WGS sample VN96116; replicate 1](sample_qc/decisions.md#dec10) | rustica | QC failure |
+| [WGS sample VN96118; replicate 1](sample_qc/decisions.md#dec10) | rustica | QC failure |
+| [WGS sample VN96126; replicate 1](sample_qc/README.md#choosing-samples) | rustica | DNA quality |
+| [2093_WGS](sample_qc/decisions.md#dec15) | rustica x gutturalis hybrid zone | QC failure |
+| [2099_WGS](sample_qc/decisions.md#dec15) | rustica x gutturalis hybrid zone | QC failure |
+| [2105_WGS](sample_qc/README.md#choosing-samples) | rustica x gutturalis hybrid zone | QC failure |
+| [WGS sample 2069; replicate 1](sample_qc/decisions.md#dec12) | rustica x gutturalis hybrid zone | relatedness |
+| [WGS sample VN96034; replicate 1](sample_qc/decisions.md#dec12) | rustica x tytleri hybrid zone | relatedness |
+| [WGS sample VN96151; replicate 1](sample_qc/README.md#choosing-samples) | rustica x tytleri hybrid zone | DNA quality |
+| [WGS sample NB041; replicate 1](sample_qc/README.md#choosing-samples) | tytleri | DNA quality |
+
+</details>
+
+**Excluded by design** · [SAMN14675488](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 139 pass · 1 pass with notes · 4 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [10,878 measured pairs](sample_qc/kinship.tsv) of 11,026 possible; an unmeasured pair is not evidence of unrelatedness · [plot](sample_qc/figures/relatedness.png) · [228 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 144 samples that pass QC</summary>
-
-**Mean depth 11.0×** (IQR 9.6–13.3), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 47 | ███████████████████ |
-| 10–15× | 75 | ██████████████████████████████ |
-| 15–20× | 14 | ██████ |
-| 20–30× | 8 | ███ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 11.0× | 5.7× `SAMN43946472` – 29.8× `SAMN43946423` |
-| Reads mapped | 98.8% | 96.8% `SAMN12253817` – 99.3% `SAMN43946459` |
-| Properly paired | 97.1% | 89.0% `SAMN14675488` – 98.2% `SAMN43946452` |
-| Missingness F_MISS | 0.099 | 0.033 `SAMN12253817` – 0.246 `SAMN43946472` |
-| Inbreeding coefficient F | 0.163 | -0.104 `SAMN14675488` – 0.315 `SAMN43946472` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_015227805.3`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 149 of 149 samples (4 of 4 BioProjects).
-
-- **[PRJNA323498](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA323498)** · 147 samples · Hirundo rustica Genome sequencing and assembly
-  - Schield DR, Scordato ESC, Smith CCR, et al. (2021). Sex-linked genetic diversity and differentiation in a globally distributed avian species complex. Molecular Ecology 30: 2313-2332 [doi:10.1111/mec.15885](https://doi.org/10.1111/mec.15885) · 2 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna323498-1)
-  - Schield DR, Carter JK, Scordato ESC, Levin II, et al. (2024). Sexual selection promotes reproductive isolation in barn swallows. Science 386: eadj8766 [doi:10.1126/science.adj8766](https://doi.org/10.1126/science.adj8766) · 145 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna323498-2)
-- **[PRJNA1008106](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008106)** · 1 sample · Hirundo rustica (Barn swallow) genome, bHirRus1, sequence data.
-  - Secomandi S, Gallo GR, Sozzoni M, Iannucci A, Galati E, Abueg L, Balacco J, et al. (2023). A chromosome-level reference genome and pangenome for barn swallow population genomics. Cell Reports 42: 111992 [doi:10.1016/j.celrep.2023.111992](https://doi.org/10.1016/j.celrep.2023.111992) · [evidence](sample_qc/papers.md#prjna1008106)
-- **[PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)** · 1 sample · Bird 10,000 Genomes (B10K) Project - Family phase
-  - Feng S, Stiller J, Deng Y, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587: 252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
-- **[PRJNA688938](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688938)** · 1 sample · G10K_VGP_Genome_Sequencing
-  - Secomandi S, Gallo GR, Sozzoni M, Iannucci A, Galati E, Abueg L, Balacco J, et al. (2023). A chromosome-level reference genome and pangenome for barn swallow population genomics. Cell Reports 42: 111992 [doi:10.1016/j.celrep.2023.111992](https://doi.org/10.1016/j.celrep.2023.111992) · [evidence](sample_qc/papers.md#prjna688938)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 149 samples**. The [cohort table](unrelated.tsv) identifies the 136 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/hirundo-rustica
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (136 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (135 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (144 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (144 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 69.1 GiB file
-bcftools view -S default.txt -Oz -o hirundo-rustica.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/vcfs/raw.vcf.gz
-
-# alignments for the default cohort, 879.1 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 69.1 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 1004.8 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 2.0 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 12.3 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 973.4 GiB | 298 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/vcfs/raw.vcf.gz.tbi) | 69.1 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/callable_sites.bed) | 2.0 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/plink_input.vcf.gz.csi) | 67.9 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the default cohort</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 13.6 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 4.5 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 7.3 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 6.3 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 1.9 KiB |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 23.5 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 0 B |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 2.0 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 201.5 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 136
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **973.4 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3
+sample=SAMN12253817
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_015227805.3/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **147 samples** · [PRJNA323498](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA323498)
+  - Schield DR, Scordato ESC, Smith CCR, et al. (2021). Sex-linked genetic diversity and differentiation in a globally distributed avian species complex. Molecular Ecology 30: 2313-2332 [doi:10.1111/mec.15885](https://doi.org/10.1111/mec.15885) · 2 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna323498-1)
+  - Schield DR, Carter JK, Scordato ESC, Levin II, et al. (2024). Sexual selection promotes reproductive isolation in barn swallows. Science 386: eadj8766 [doi:10.1126/science.adj8766](https://doi.org/10.1126/science.adj8766) · 145 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna323498-2)
+- **1 sample** · [PRJNA1008106](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008106)
+  - Secomandi S, Gallo GR, Sozzoni M, Iannucci A, Galati E, Abueg L, Balacco J, et al. (2023). A chromosome-level reference genome and pangenome for barn swallow population genomics. Cell Reports 42: 111992 [doi:10.1016/j.celrep.2023.111992](https://doi.org/10.1016/j.celrep.2023.111992) · [evidence](sample_qc/papers.md#prjna1008106)
+- **1 sample** · [PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)
+  - Feng S, Stiller J, Deng Y, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587: 252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
+- **1 sample** · [PRJNA688938](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688938)
+  - Secomandi S, Gallo GR, Sozzoni M, Iannucci A, Galati E, Abueg L, Balacco J, et al. (2023). A chromosome-level reference genome and pangenome for barn swallow population genomics. Cell Reports 42: 111992 [doi:10.1016/j.celrep.2023.111992](https://doi.org/10.1016/j.celrep.2023.111992) · [evidence](sample_qc/papers.md#prjna688938)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 43150](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43150) |
+| Reference | bHirRus1.pri.v3 · `GCA_015227805.3` · paired RefSeq `GCF_015227805.2` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 152 sheet rows · 149 samples · 617 contigs |
+| Depth | Median and range across all 149 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

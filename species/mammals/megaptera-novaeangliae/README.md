@@ -1,210 +1,145 @@
 <!-- congen:begin body -->
-# *Megaptera novaeangliae*
+# *Megaptera novaeangliae* · Humpback whale
 
-Population-genomic variant calls for 16 *Megaptera novaeangliae* samples ([NCBI taxon 9773](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9773)), produced by snpArcher against `GCA_041834305.1` and published on GenomeArk.
+**Reference assembly**  [GCA_041834305.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041834305.1/) · **ASM4183430v1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**16 samples** · **12.8×** median depth (7.2–36.4×) · **277,458,713** sites · **3** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_041834305.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 3 samples are in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+> Only 3 samples are in the default cohort.
 
-## Dataset
+## Sampling and population structure
 
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_041834305.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041834305.1/) — ASM4183430v1, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 16 across 57 sheet rows, all from SRA runs |
-| Pass sample QC | **3** of 16 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **3** of 16 · strict subset 3 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 277,458,713 |
+No default samples have coordinates. **1** has only a place name. **2** have no reported location.
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| North Atlantic | Gulf of Maine, North Atlantic Ocean | 2 | 1 | 0 |
+| Southern Ocean | Southern Ocean | 12 | 0 | 0 |
+| Unassigned | Unknown | 2 | 2 | 0 |
+| **Total** | | **16** | **3** | **0** |
 
-|  |  |
-|---|---|
-| Assembly organism | Megaptera novaeangliae |
-| NCBI taxon | 9773 |
-| Contigs in the VCF | 1355 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.24 |
+**Place names without coordinates** · North Atlantic Ocean (1). [Location notes](sample_qc.tsv)
 
-</details>
+[Population assignments and evidence](populations.tsv)
 
-## Sample QC
+## Sample quality and selection
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
-
-**3 of 16** samples in the default cohort across 2 populations; **3 of 16** pass QC; **3** in the strict subset (default cohort with `dna_quality = pass`).
+**3 of 16** pass sample QC. **3** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| North Atlantic | 2 | 1 | 1 | 1 | 1 |
-| Southern Ocean | 12 | 0 | 0 | 0 | 0 |
-| *Unassigned* | 2 | 2 | 2 | 2 | 2 |
-| **Total** | 16 | 3 | 3 | 3 | 3 |
-
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (13):** 13 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [105 measured pairs](sample_qc/kinship.tsv) · [22 pairs reviewed individually](sample_qc/pairs.tsv)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
 <details>
-<summary>Pipeline QC for the 3 samples that pass QC</summary>
+<summary>Other exclusions (13)</summary>
 
-**Mean depth 30.1×** (IQR 25.2–33.2), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 20–30× | 1 | ███████████████ |
-| 30–40× | 2 | ██████████████████████████████ |
-
-| Pipeline metric | Median | Range |
+| Sample | Population | Reason for exclusion |
 |---|---|---|
-| Mean depth | 30.1× | 20.3× `SAMN07201759` – 36.4× `SAMN25565065` |
-| Reads mapped | 99.8% | 98.8% `SAMN07201759` – 99.8% `SAMN37420686` |
-| Properly paired | 98.5% | 93.8% `SAMN07201759` – 98.5% `SAMN37420686` |
-| Missingness F_MISS | 0.011 | 0.011 `SAMN37420686` – 0.023 `SAMN07201759` |
-| Inbreeding coefficient F | 0.897 | 0.894 `SAMN07201759` – 0.898 `SAMN37420686` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+| [Salt](sample_qc/README.md#choosing-samples) | North Atlantic | QC failure |
+| [SG07](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG15](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG26](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG36](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG37](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG38](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG39](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG42](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG44](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG45](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG51](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
+| [SG54](sample_qc/decisions.md#dec2) | Southern Ocean | QC failure |
 
 </details>
 
-## References
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_041834305.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 14 of 16 samples (3 of 5 BioProjects).
-
-- **[PRJNA1250286](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1250286)** · 12 samples · Humpack whale demography
-  - Furni F, Bérubé M, Suárez-Menéndez M, Secchi ER, Reeves RR, Robbins J, Speller CF, Palsbøll PJ (2025). Humpback whale genomes reflect the increased efficiency of commercial whaling. Science Advances 11(51): eady7091. [doi:10.1126/sciadv.ady7091](https://doi.org/10.1126/sciadv.ady7091) · [evidence](sample_qc/papers.md#prjna1250286)
-- **[PRJNA1018098](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1018098)** · 1 sample · Highly amplified KRTAP hair genes have been repurposed as 'baleen genes' in filter-feeding mysticete whales
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1018098)
-- **[PRJNA389516](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA389516)** · 1 sample · Baleen whale resequencing
-  - Árnason Ú, Lammers F, Kumar V, Nilsson MA, Janke A (2018). Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4): eaap9873. [doi:10.1126/sciadv.aap9873](https://doi.org/10.1126/sciadv.aap9873) · [evidence](sample_qc/papers.md#prjna389516)
-- **[PRJNA509641](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA509641)** · 1 sample · Megaptera novaeangliae isolate:ASU/GRON-1 Genome sequencing and assembly
-  - Tollis M, Robbins J, Webb AE, Kuderna LFK, Caulin AF, Garcia JD, Bèrubè M, Pourmand N, Marques-Bonet T, O'Connell MJ, Palsbøll PJ, Maley CC (2019). Return to the Sea, Get Huge, Beat Cancer: An Analysis of Cetacean Genomes Including an Assembly for the Humpback Whale (Megaptera novaeangliae). Molecular Biology and Evolution 36(8): 1746-1763. [doi:10.1093/molbev/msz099](https://doi.org/10.1093/molbev/msz099) · [evidence](sample_qc/papers.md#prjna509641)
-- **[PRJNA512907](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA512907)** · 1 sample · DNA Zoo
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna512907)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 16 samples**. The [cohort table](unrelated.tsv) identifies the 3 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/megaptera-novaeangliae
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (3 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (3 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (3 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (3 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 38.8 GiB file
-bcftools view -S default.txt -Oz -o megaptera-novaeangliae.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 132.9 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 26.7 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.6 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 38.8 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 2.6 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 8.6 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 425.4 GiB | 32 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/filtered.vcf.gz.tbi) | 38.8 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/raw.vcf.gz.tbi) | 26.7 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/callable_sites.bed) | 8.6 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/plink_input.vcf.gz.csi) | 11.8 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.6 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 520 B |
-| [`qc/individuals.het`][qc/individuals.het] | 887 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 741 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 208 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 52.9 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 3.3 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 5.8 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 17.0 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **38.8 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 3
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1
+bcftools view -S default.txt -Oz -o megaptera-novaeangliae.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index megaptera-novaeangliae.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **425.4 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1
+sample=SAMN07201759
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041834305.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **12 samples** · [PRJNA1250286](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1250286)
+  - Furni F, Bérubé M, Suárez-Menéndez M, Secchi ER, Reeves RR, Robbins J, Speller CF, Palsbøll PJ (2025). Humpback whale genomes reflect the increased efficiency of commercial whaling. Science Advances 11(51): eady7091. [doi:10.1126/sciadv.ady7091](https://doi.org/10.1126/sciadv.ady7091) · [evidence](sample_qc/papers.md#prjna1250286)
+- **1 sample** · [PRJNA1018098](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1018098)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1018098)
+- **1 sample** · [PRJNA389516](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA389516)
+  - Árnason Ú, Lammers F, Kumar V, Nilsson MA, Janke A (2018). Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4): eaap9873. [doi:10.1126/sciadv.aap9873](https://doi.org/10.1126/sciadv.aap9873) · [evidence](sample_qc/papers.md#prjna389516)
+- **1 sample** · [PRJNA509641](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA509641)
+  - Tollis M, Robbins J, Webb AE, Kuderna LFK, Caulin AF, Garcia JD, Bèrubè M, Pourmand N, Marques-Bonet T, O'Connell MJ, Palsbøll PJ, Maley CC (2019). Return to the Sea, Get Huge, Beat Cancer: An Analysis of Cetacean Genomes Including an Assembly for the Humpback Whale (Megaptera novaeangliae). Molecular Biology and Evolution 36(8): 1746-1763. [doi:10.1093/molbev/msz099](https://doi.org/10.1093/molbev/msz099) · [evidence](sample_qc/papers.md#prjna509641)
+- **1 sample** · [PRJNA512907](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA512907)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna512907)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 9773](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9773) |
+| Reference | ASM4183430v1 · `GCA_041834305.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 57 sheet rows · 16 samples · 1355 contigs |
+| Depth | Median and range across all 16 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

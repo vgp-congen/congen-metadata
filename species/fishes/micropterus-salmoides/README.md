@@ -1,209 +1,138 @@
 <!-- congen:begin body -->
-# *Micropterus salmoides*
+# *Micropterus salmoides* · Largemouth bass
 
-Population-genomic variant calls for 150 *Micropterus salmoides* samples ([NCBI taxon 27706](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27706)), produced by snpArcher against `GCA_019677235.1` and published on GenomeArk.
+**Reference assembly**  [GCA_019677235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_019677235.1/) · **HNU_Msal_1.0** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!CAUTION]
-> **PASS** · validated 2026-12-03 · `GCA_019677235.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · no sample is in the default cohort (124 of 150 pass QC). See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**150 samples** · **9.4×** median depth (8.5–34.1×) · **13,284,715** sites · **124** pass individual QC
 
-## Dataset
-
-|  |  |
-|---|---|
-| Clade | fishes |
-| Reference assembly | [`GCA_019677235.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_019677235.1/) — HNU_Msal_1.0, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 150, all from SRA runs |
-| Pass sample QC | **124** of 150 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **0** of 150 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 13,284,715 |
-
-<details>
-<summary>Assembly and pipeline detail</summary>
-
-|  |  |
-|---|---|
-| Assembly organism | Micropterus salmoides |
-| NCBI taxon | 27706 |
-| Contigs in the VCF | 202 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
-
-</details>
-
-## Sample QC
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+> **No default wild cohort.** No passing sample is classified as wild or possibly wild.
 
-> [!CAUTION]
-> **No sample is in the default cohort.** 124 samples pass QC, but none is wild or possibly wild.
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**124 of 150** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+## Sampling and genetic structure
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Taiwan-route lineage (TWL, TL, LM, LM-D) | 69 | 62 | 0 | 0 | 0 |
-| Guangdong-Zhejiang selected lineage (JDF, YL, NB, ZL1f4) | 64 | 46 | 0 | 0 | 0 |
-| Recent US-introduced stocks (WL, AL, PL) | 16 | 16 | 0 | 0 | 0 |
-| *Unassigned* | 1 | 0 | 0 | 0 | 0 |
-| **Total** | 150 | 124 | 0 | 0 | 0 |
+[![Genetic structure by assigned population. Open symbols indicate projections.](genetic-structure.png)](genetic-structure.png)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+115 fitted, 5 projected, 30 not in the PCA. 30,879 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores](sample_qc/pca/pca.tsv) · [Sample roles](sample_qc/pca/pca_cohort.tsv)
 
-**Outside the default cohort (150):** 120 sample type · 26 QC failure · 4 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+Report PCA of the QC-passing fish (all bred lines): PC1 separates the Taiwan-route farmed lineage (TWL, TL and the Fujian fish) from the Guangdong-Zhejiang selected lines, and PC2 sets apart the recently imported US stocks (WL, AL, PL); hollow points are projected first-degree relatives.
+
+No sample has coordinates for a map. 5 samples have a recorded place name. The [sample table](sample_qc.tsv) includes location notes for 150 samples.
+
+| Population | Sequenced | Pass QC |
+|---|---:|---:|
+| Guangdong-Zhejiang selected lineage (JDF, YL, NB, ZL1f4) | 64 | 46 |
+| Recent US-introduced stocks (WL, AL, PL) | 16 | 16 |
+| Taiwan-route lineage (TWL, TL, LM, LM-D) | 69 | 62 |
+| Unassigned | 1 | 0 |
+| **Total** | **150** | **124** |
+
+[Population assignments and evidence](populations.tsv) · [Sampling and provenance notes](sample_qc.tsv)
+
+## Sample quality and selection
+
+| Sample type | Sequenced | Pass QC |
+|---|---:|---:|
+| bred line | 129 | 104 |
+| bred line (possible) | 21 | 20 |
+
+DNA quality among samples passing QC · **110** pass · **10** pass with notes · **4** pass with concern
+
+**26 samples failed QC.** These include 24 duplicate records. [Sample-level reasons](sample_qc/README.md#choosing-samples)
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 110 pass · 10 pass with notes · 4 pass with concern.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-**Kinship** · [11,026 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [166 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 124 samples that pass QC</summary>
-
-**Mean depth 9.4×** (IQR 9.1–9.7), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 105 | ██████████████████████████████ |
-| 10–15× | 19 | █████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 9.4× | 8.5× `SAMN37286773` – 11.9× `SAMN39584303` |
-| Reads mapped | 99.4% | 98.7% `SAMN37286821` – 99.8% `SAMN29573070` |
-| Properly paired | 97.5% | 93.2% `SAMN29761947` – 98.2% `SAMN39584307` |
-| Missingness F_MISS | 0.118 | 0.101 `SAMN20310227` – 0.150 `SAMN29573068` |
-| Inbreeding coefficient F | 0.168 | -0.256 `SAMN40411484` – 0.416 `SAMN39584293` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_019677235.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 132 of 150 samples (5 of 6 BioProjects).
-
-- **[PRJNA856472](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA856472)** · 64 samples · Micropterus salmoides Raw sequence reads
-  - Sun CF, Zhang XH, Dong JJ, You XX, Tian YY, Gao FY, Zhang HT, Shi Q, Ye X (2023) Whole-genome resequencing reveals recent signatures of selection in five populations of largemouth bass (Micropterus salmoides). Zoological Research 44(1):78-89 [doi:10.24272/j.issn.2095-8137.2022.274](https://doi.org/10.24272/j.issn.2095-8137.2022.274) · [evidence](sample_qc/papers.md#prjna856472)
-- **[PRJNA1012887](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1012887)** · 51 samples · Micropterus salmoides breed:JDF Genome sequencing and assembly
-  - Zhang X, Dong J, Ruan Z, Gao F, Zhou W, You X, Chen J, Shi Q, Ye X, Sun C (2025) Identification and characterization of a male-specific region in largemouth bass (Micropterus salmoides) by whole-genome sequencing, resequencing and genomics comparison. Frontiers in Marine Science 12:1586534 [doi:10.3389/fmars.2025.1586534](https://doi.org/10.3389/fmars.2025.1586534) · [evidence](sample_qc/papers.md#prjna1012887)
-- **[PRJNA748185](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA748185)** · 20 samples · largemouth bass genome sequencing
-  - Han W, Qi M, Ye K, He Q, Yekefenhazi D, Xu D, Han F, Li W (2024) Genome-wide association study for growth traits with 1066 individuals in largemouth bass (Micropterus salmoides). Frontiers in Molecular Biosciences 11:1443522 [doi:10.3389/fmolb.2024.1443522](https://doi.org/10.3389/fmolb.2024.1443522) · 3 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna748185-1)
-  - *no publication found* · 17 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna748185-2)
-- **[PRJNA1086802](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1086802)** · 11 samples · Largemouth Black Bass Raw sequence reads
-  - Liu K, Meng Q, Shi W, Xie N (2025) Genetic Diversity and Structure of Largemouth Black Bass in Aquaculture Using Whole-genome SSR and SNP Markers. Turkish Journal of Fisheries and Aquatic Sciences 26(2):TRJFAS27297 [doi:10.4194/TRJFAS27297](https://doi.org/10.4194/TRJFAS27297) · [evidence](sample_qc/papers.md#prjna1086802)
-- **[PRJNA858961](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA858961)** · 3 samples · Whole-genome resequencing of Largemouth bass
-  - Du J, Li S, Shao J, Song H, Jiang P, Lei C, Bai J, Han L (2022) Genetic diversity analysis and development of molecular markers for the identification of largemouth bass (Micropterus salmoides L.) based on whole-genome re-sequencing. Frontiers in Genetics 13:936610 [doi:10.3389/fgene.2022.936610](https://doi.org/10.3389/fgene.2022.936610) · [evidence](sample_qc/papers.md#prjna858961)
-- **[PRJNA785747](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA785747)** · 1 sample · Largemouth bass pool sequencing
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna785747)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 150 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 124 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/micropterus-salmoides
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# every sample that passes QC (124 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# the VCF with only the samples in one list; reads the whole 7.9 GiB file
-bcftools view -S pass.txt -Oz -o micropterus-salmoides.pass.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/vcfs/raw.vcf.gz
-
-# alignments for every sample that passes QC, 434.2 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/bams/$s.bam.csi" ./bams/
-done < pass.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 7.9 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 823.1 KiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 5.6 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 12.3 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 530.3 GiB | 300 objects — alignments and indexes |
-
-This run did not produce `filtered.vcf.gz`.
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/vcfs/raw.vcf.gz.tbi) | 7.9 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/callable_sites.bed) | 5.6 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/plink_input.vcf.gz.csi) | 66.9 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>List the samples passing QC</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 13.2 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 4.4 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 7.1 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 6.0 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 1.9 KiB |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 7.5 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 22.0 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 5.2 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 729.1 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 61 B |
+Run from this species directory with `sample_qc.tsv` available locally.
+
+```bash
+awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+wc -l pass.txt   # expected 124
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/qc_report.tsv
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **530.3 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1
+sample=SAMN20310102
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_019677235.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+<details>
+<summary><strong>Studies and source matches for 6 BioProjects</strong></summary>
+
+- **64 samples** · [PRJNA856472](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA856472)
+  - Sun CF, Zhang XH, Dong JJ, You XX, Tian YY, Gao FY, Zhang HT, Shi Q, Ye X (2023) Whole-genome resequencing reveals recent signatures of selection in five populations of largemouth bass (Micropterus salmoides). Zoological Research 44(1):78-89 [doi:10.24272/j.issn.2095-8137.2022.274](https://doi.org/10.24272/j.issn.2095-8137.2022.274) · [evidence](sample_qc/papers.md#prjna856472)
+- **51 samples** · [PRJNA1012887](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1012887)
+  - Zhang X, Dong J, Ruan Z, Gao F, Zhou W, You X, Chen J, Shi Q, Ye X, Sun C (2025) Identification and characterization of a male-specific region in largemouth bass (Micropterus salmoides) by whole-genome sequencing, resequencing and genomics comparison. Frontiers in Marine Science 12:1586534 [doi:10.3389/fmars.2025.1586534](https://doi.org/10.3389/fmars.2025.1586534) · [evidence](sample_qc/papers.md#prjna1012887)
+- **20 samples** · [PRJNA748185](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA748185)
+  - Han W, Qi M, Ye K, He Q, Yekefenhazi D, Xu D, Han F, Li W (2024) Genome-wide association study for growth traits with 1066 individuals in largemouth bass (Micropterus salmoides). Frontiers in Molecular Biosciences 11:1443522 [doi:10.3389/fmolb.2024.1443522](https://doi.org/10.3389/fmolb.2024.1443522) · 3 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna748185-1)
+  - *no publication found* · 17 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna748185-2)
+- **11 samples** · [PRJNA1086802](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1086802)
+  - Liu K, Meng Q, Shi W, Xie N (2025) Genetic Diversity and Structure of Largemouth Black Bass in Aquaculture Using Whole-genome SSR and SNP Markers. Turkish Journal of Fisheries and Aquatic Sciences 26(2):TRJFAS27297 [doi:10.4194/TRJFAS27297](https://doi.org/10.4194/TRJFAS27297) · [evidence](sample_qc/papers.md#prjna1086802)
+- **3 samples** · [PRJNA858961](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA858961)
+  - Du J, Li S, Shao J, Song H, Jiang P, Lei C, Bai J, Han L (2022) Genetic diversity analysis and development of molecular markers for the identification of largemouth bass (Micropterus salmoides L.) based on whole-genome re-sequencing. Frontiers in Genetics 13:936610 [doi:10.3389/fgene.2022.936610](https://doi.org/10.3389/fgene.2022.936610) · [evidence](sample_qc/papers.md#prjna858961)
+- **1 sample** · [PRJNA785747](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA785747)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna785747)
+
+</details>
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 27706](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27706) |
+| Reference | HNU_Msal_1.0 · `GCA_019677235.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 150 sheet rows · 150 samples · 202 contigs |
+| Depth | Median and range across all 150 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

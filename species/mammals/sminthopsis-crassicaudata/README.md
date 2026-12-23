@@ -1,189 +1,113 @@
 <!-- congen:begin body -->
-# *Sminthopsis crassicaudata*
+# *Sminthopsis crassicaudata* · Fat-tailed dunnart
 
-Population-genomic variant calls for 13 *Sminthopsis crassicaudata* samples ([NCBI taxon 9301](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9301)), produced by snpArcher against `GCA_048593235.1` and published on GenomeArk.
+**Reference assembly**  [GCA_048593235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048593235.1/) · **ASM4859323v1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!CAUTION]
-> **PASS** · validated 2026-12-03 · `GCA_048593235.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · no sample is in the default cohort (1 of 13 pass QC). See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**13 samples** · **11.9×** median depth (8.2–49.5×) · **620,289,024** sites · **1** passes individual QC
 
-## Dataset
-
-|  |  |
-|---|---|
-| Clade | mammals |
-| Reference assembly | [`GCA_048593235.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048593235.1/) — ASM4859323v1, Chromosome |
-| Variant caller | — |
-| Samples | 13 across 48 sheet rows, all from SRA runs |
-| Pass sample QC | **1** of 13 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **0** of 13 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 620,289,024 |
-
-<details>
-<summary>Assembly and pipeline detail</summary>
-
-|  |  |
-|---|---|
-| Assembly organism | Sminthopsis crassicaudata |
-| Paired RefSeq/GenBank accession | `GCF_048593235.1` |
-| NCBI taxon | 9301 |
-| Contigs in the VCF | 7 |
-| Other tools recorded in the VCF header | bcftools 1.24, gatk 4.6.2.0 |
-
-</details>
-
-## Sample QC
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+> **No default wild cohort.** No passing sample is classified as wild or possibly wild.
 
-> [!CAUTION]
-> **No sample is in the default cohort.** 1 sample passes QC, but none is wild or possibly wild.
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**1 of 13** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+## Sample composition
 
-**Outside the default cohort (13):** 12 QC failure · 1 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes location notes for 13 samples.
+
+## Sample quality and selection
+
+| Sample type | Sequenced | Pass QC |
+|---|---:|---:|
+| captive | 13 | 1 |
+
+DNA quality among samples passing QC · **1** pass with notes
+
+**12 samples failed QC.** [Sample-level reasons](sample_qc/README.md#choosing-samples)
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 1 pass with notes.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-**Kinship** · [0 measured pairs](sample_qc/kinship.tsv)
-
-<details>
-<summary>Pipeline QC for the 1 sample that pass QC</summary>
-
-**Mean depth 49.5×**, over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 40–60× | 1 | ██████████████████████████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 49.5× | `SAMN26430055` |
-| Reads mapped | 98.7% | `SAMN26430055` |
-| Properly paired | 94.5% | `SAMN26430055` |
-| Missingness F_MISS | 0.007 | `SAMN26430055` |
-| Inbreeding coefficient F | 0.946 | `SAMN26430055` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_048593235.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 13 of 13 samples (2 of 2 BioProjects).
-
-- **[PRJEB102787](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB102787)** · 12 samples · Enzymatic methyl-seq of embryonic development in the fat-tailed dunnart (Sminthopsis crassicaudata)
-  - Angeloni A, Hammond JM, Peters TJ, Reis ALM, Kemp L, Amos TG, Gamaarachchi H, Humphries S, Wilmott LA, Pal S, Masamsetti VP, Weatherstone M, Ip CK, Pazaky K, Steel A, Lyons R, Walters ED, Liu N, Tam P, Polo JM, Waters PD, Clark SJ, Richards LJ, Smith AD, Lee HJ, Deveson IW, Griffith OW, Skvortsova K (2026). DNA methylation reprogramming in marsupial embryos is restricted to the extraembryonic lineage. Nature Communications 17:7538 [doi:10.1038/s41467-026-73847-x](https://doi.org/10.1038/s41467-026-73847-x) · [evidence](sample_qc/papers.md#prjeb102787)
-- **[PRJNA812859](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA812859)** · 1 sample · Genome sequencing of the fat-tailed dunnart (Sminthopsis crassicaudata)
-  - Feigin C, Frankenberg S, Pask A (2022). A chromosome-scale hybrid genome assembly of the extinct Tasmanian tiger (Thylacinus cynocephalus). Genome Biology and Evolution 14(4):evac048 [doi:10.1093/gbe/evac048](https://doi.org/10.1093/gbe/evac048) · [evidence](sample_qc/papers.md#prjna812859)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 13 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 1 passing samples. This selection can include relatives and individuals with ancestry flags.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/sminthopsis-crassicaudata
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# every sample that passes QC (1 sample)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# the VCF with only the samples in one list; reads the whole 50.7 GiB file
-bcftools view -S pass.txt -Oz -o sminthopsis-crassicaudata.pass.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/filtered.vcf.gz
-
-# alignments for every sample that passes QC, 87.3 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/bams/$s.bam.csi" ./bams/
-done < pass.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 50.5 GiB | unfiltered joint-genotyped calls |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 50.7 GiB | filtered calls |
-| [`filtered.vcf.gz.csi`][vcfs/filtered.vcf.gz.csi] | 2.4 MiB | index for the above (long-contig CSI) |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 13.1 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.5 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 563.5 GiB | 26 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/filtered.vcf.gz) | 50.7 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/raw.vcf.gz) | 50.5 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/callable_sites.bed) | 13.1 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/plink_input.vcf.gz.csi) | 13.5 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the samples passing QC across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 1.4 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 449 B |
-| [`qc/individuals.het`][qc/individuals.het] | 743 B |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 640 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 193 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 210 B |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 151.7 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 9.6 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 4.4 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `sample_qc.tsv` available locally. This reads the entire **50.7 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+wc -l pass.txt   # expected 1
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1
+bcftools view -S pass.txt -Oz -o sminthopsis-crassicaudata.pass.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index sminthopsis-crassicaudata.pass.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.csi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/filtered.vcf.gz.csi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/raw.vcf.gz
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **563.5 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1
+sample=SAMN26430055
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **12 samples** · [PRJEB102787](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB102787)
+  - Angeloni A, Hammond JM, Peters TJ, Reis ALM, Kemp L, Amos TG, Gamaarachchi H, Humphries S, Wilmott LA, Pal S, Masamsetti VP, Weatherstone M, Ip CK, Pazaky K, Steel A, Lyons R, Walters ED, Liu N, Tam P, Polo JM, Waters PD, Clark SJ, Richards LJ, Smith AD, Lee HJ, Deveson IW, Griffith OW, Skvortsova K (2026). DNA methylation reprogramming in marsupial embryos is restricted to the extraembryonic lineage. Nature Communications 17:7538 [doi:10.1038/s41467-026-73847-x](https://doi.org/10.1038/s41467-026-73847-x) · [evidence](sample_qc/papers.md#prjeb102787)
+- **1 sample** · [PRJNA812859](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA812859)
+  - Feigin C, Frankenberg S, Pask A (2022). A chromosome-scale hybrid genome assembly of the extinct Tasmanian tiger (Thylacinus cynocephalus). Genome Biology and Evolution 14(4):evac048 [doi:10.1093/gbe/evac048](https://doi.org/10.1093/gbe/evac048) · [evidence](sample_qc/papers.md#prjna812859)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 9301](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9301) |
+| Reference | ASM4859323v1 · `GCA_048593235.1` · paired RefSeq `GCF_048593235.1` |
+| Pipeline | snpArcher ·  · ploidy None · heterozygosity prior None |
+| Dataset | 48 sheet rows · 13 samples · 7 contigs |
+| Depth | Median and range across all 13 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

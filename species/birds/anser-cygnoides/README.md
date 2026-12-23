@@ -1,253 +1,466 @@
 <!-- congen:begin body -->
-# *Anser cygnoides*
+# *Anser cygnoides* · Swan goose
 
-Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 8845](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8845)), produced by snpArcher against `GCA_040182565.1` and published on GenomeArk.
+**Reference assembly**  [GCA_040182565.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040182565.1/) · **Taihu_goose_T2T_genome** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
+
+**302 samples** · **10.7×** median depth (6.7–82.1×) · **154,075,645** sites · **7** in the default cohort
+
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
-> **PASS** · validated 2026-12-03 · `GCA_040182565.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · only 7 samples are in the default cohort. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+> Only 7 samples are in the default cohort.
 
-## Dataset
+## Sampling and population structure
 
-|  |  |
-|---|---|
-| Clade | birds |
-| Reference assembly | [`GCA_040182565.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040182565.1/) — Taihu_goose_T2T_genome, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 302 across 331 sheet rows, all from SRA runs |
-| Pass sample QC | **222** of 302 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **7** of 302 · strict subset 7 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 154,075,645 |
+[![PCA](overview.png)](overview.png)
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+No default samples have coordinates. **7** have no reported location. The PCA uses **213 fitted samples** and 17,449 SNPs. The detailed report includes 8 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-|  |  |
-|---|---|
-| Assembly organism | Anser cygnoides |
-| Paired RefSeq/GenBank accession | `GCF_040182565.1` |
-| NCBI taxon | 8845 |
-| Contigs in the VCF | 74 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.24 |
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Chinese domestic geese | Unknown | 211 | 0 | 0 |
+| Swan goose (undomesticated) | Unknown | 10 | 7 | 0 |
+| Unassigned | Unknown | 81 | 0 | 0 |
+| **Total** | | **302** | **7** | **0** |
 
-</details>
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-## Sample QC
+Domestic breeds spread along a north-south axis (PC1) and breed clusters (PC2); the ten undomesticated swan geese (highlighted) separate on PC4. Landes geese are excluded as another species; the two greylag hybrids are projected. [Full PCA and interpretation](sample_qc/README.md#population-structure)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+## Sample quality and selection
 
-**7 of 302** samples in the default cohort across 2 populations; **222 of 302** pass QC; **7** in the strict subset (default cohort with `dna_quality = pass`).
+**222 of 302** pass sample QC. **7** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Swan goose (undomesticated) | 10 | 10 | 9 | 7 | 7 |
-| Chinese domestic geese | 211 | 210 | 0 | 0 | 0 |
-| *Unassigned* | 81 | 2 | 0 | 0 | 0 |
-| **Total** | 302 | 222 | 9 | 7 | 7 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+<details>
+<summary>Other exclusions (295)</summary>
 
-**Outside the default cohort (295):** 212 sample type · 80 QC failure · 2 relatedness · 1 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+| Sample | Population | Reason for exclusion |
+|---|---|---|
+| [ASM202101V1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [BGI_Goose](sample_qc/decisions.md#dec13) | Chinese domestic geese | DNA quality |
+| [CB02](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [CB03](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [CB04](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [CB05](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [CB06](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [CL2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [DA1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [DZ1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [DZ2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [DZ3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC01](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC02](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC03](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC04](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC05](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC06](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC07](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC09](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC31](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC35](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC36](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC38](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC39](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC40](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC42](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC43](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC46](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC48](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC49](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [FC8](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GE2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF06](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF09](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF13](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF15](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF18](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF19](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF20](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF21](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF27](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF38](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF39](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF40](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF41](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF46](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF47](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF48](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [GF49](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_GE_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_GE_2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_GE_3](sample_qc/decisions.md#dec12) | Chinese domestic geese | QC failure |
+| [G_GE_4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_GE_5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_HY_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_HY_2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_HY_3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_HY_4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_HY_5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_HY_6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WX_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WX_2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WX_3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WZ_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WZ_2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WZ_3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WZ_4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WZ_5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_WZ_6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZD_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZD_2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZD_3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZD_4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZD_5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZD_6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZE_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZE_2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZE_3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZE_4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZE_5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [G_ZE_6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY01](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY02](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY03](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY04](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY05](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY06](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY07](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY08](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY09](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY10](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY11](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY12](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY13](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY14](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY15](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY16](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY17](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY18](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY19](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY20](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY21](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY22](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY23](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY24](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY25](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY26](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY27](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY28](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY29](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY30](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_B1](sample_qc/decisions.md#dec10) | Chinese domestic geese | sample type |
+| [HY_B2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_B3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_B4](sample_qc/decisions.md#dec10) | Chinese domestic geese | sample type |
+| [HY_B5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_B6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_B7](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_B8](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_Y1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_Y2](sample_qc/decisions.md#dec10) | Chinese domestic geese | sample type |
+| [HY_Y3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_Y4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_Y5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_Y6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_Y7](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HY_Y8](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ10](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ7](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ8](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [HZ9](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LH04](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LH05](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LH09](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LH1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LH2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LH3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX05](sample_qc/decisions.md#dec11) | Chinese domestic geese | sample type |
+| [LX09](sample_qc/decisions.md#dec11) | Chinese domestic geese | sample type |
+| [LX1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX13](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX14](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX16](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX17](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX21](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX22](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX28](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX29](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX36](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX37](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX45](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX46](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX47](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX48](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX49](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [LX50](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG7](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG8](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [MG9](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST01](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST01](sample_qc/decisions.md#dec10) | Chinese domestic geese | sample type |
+| [ST02](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST03](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST04](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST05](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST06](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST6](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ST7](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [TH1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [TH2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [TH3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [WZ1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [YK1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [YK2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [YK3](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ05](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ07](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ08](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ09](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ10](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ12](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ13](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ14](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ15](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [ZJ16](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [lion-head goose](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
+| [Anser cygnoides](sample_qc/decisions.md#dec6) | Swan goose (undomesticated) | sample type |
+| [SG1](sample_qc/README.md#choosing-samples) | Swan goose (undomesticated) | relatedness |
+| [SG3](sample_qc/README.md#choosing-samples) | Swan goose (undomesticated) | relatedness |
+| [95-108taihugoose](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_13_6](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_13_8](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_17_3](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_17_5](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_17_7](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_20_1](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_20_2](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_20_4](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_9_4](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_9_5](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [A_9_6](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [CB01](sample_qc/decisions.md#dec3) | Unassigned | sample type |
+| [Goose assembly](sample_qc/decisions.md#dec3) | Unassigned | sample type |
+| [HLTG_B0181](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B0244](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B0362](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B2913](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B3150](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B3206](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B3260](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B3269](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B3484](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B4639](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B4739](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5000](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5008](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5014](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5015](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5016](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5039](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5042](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5051](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5074](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5092new](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HLTG_B5110new](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [HY1](sample_qc/decisions.md#dec10) | Unassigned | QC failure |
+| [HY2](sample_qc/decisions.md#dec10) | Unassigned | QC failure |
+| [HY3](sample_qc/decisions.md#dec10) | Unassigned | QC failure |
+| [LD-H-LVR-1](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD-H-LVR-10](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD-H-LVR-2](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD-H-LVR-4](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD-H-LVR-5](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD-H-LVR-6-LD-H-TG-13](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD-H-LVR-8-LD-H-TG-14](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD-H-LVR-9](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD01](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD02](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD03](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD04](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD05](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LD06](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [LX06](sample_qc/decisions.md#dec11) | Unassigned | QC failure |
+| [LX10](sample_qc/decisions.md#dec11) | Unassigned | QC failure |
+| [Male biological replicate 1](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [Male biological replicate 2](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [Male biological replicate 3](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [ST1](sample_qc/decisions.md#dec10) | Unassigned | QC failure |
+| [WB1](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WB2](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WB3](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WB4](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WB5](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WW1](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WW2](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WW3](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WW4](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [WW5](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+| [chongqing](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
+
+</details>
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
->
-> DNA quality among samples that pass QC: 219 pass · 2 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
 
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [26,106 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [280 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 222 samples that pass QC</summary>
-
-**Mean depth 10.5×** (IQR 8.7–22.6), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 5–10× | 100 | ██████████████████████████████ |
-| 10–15× | 58 | █████████████████ |
-| 15–20× | 2 | █ |
-| 20–30× | 48 | ██████████████ |
-| 30–40× | 12 | ████ |
-| 40–60× | 1 | █ |
-| 60–100× | 1 | █ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 10.5× | 6.7× `SAMN36175415` – 82.1× `SAMN19666339` |
-| Reads mapped | 99.7% | 97.8% `SAMN36175367` – 99.8% `SAMN36175393` |
-| Properly paired | 98.3% | 96.5% `SAMN36175367` – 98.9% `SAMN18744282` |
-| Missingness F_MISS | 0.032 | 0.013 `SAMN19666339` – 0.056 `SAMN18744268` |
-| Inbreeding coefficient F | 0.472 | 0.265 `SAMN26533440` – 0.742 `SAMN16814070` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_040182565.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 230 of 302 samples (15 of 21 BioProjects).
-
-- **[PRJNA678815](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA678815)** · 60 samples · Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese
-  - Ouyang J, Zheng S, Huang M, et al. (2022) Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese. Communications Biology 5:1191 [doi:10.1038/s42003-022-04125-x](https://doi.org/10.1038/s42003-022-04125-x) · [evidence](sample_qc/papers.md#prjna678815)
-- **[PRJNA989585](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA989585)** · 53 samples · Whole genome resequencing of Chinese local geese
-  - Wen J, Yu J, Zhang L, et al. (2023) Genomic analysis reveals candidate genes underlying sex-linked eyelid coloboma, feather color traits, and climatic adaptation in Huoyan geese. Animals 13(23):3608 [doi:10.3390/ani13233608](https://doi.org/10.3390/ani13233608) · [evidence](sample_qc/papers.md#prjna989585)
-- **[PRJNA813978](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA813978)** · 37 samples · Whole-genome resequencing of 37 wild and domestic goose individuals
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna813978)
-- **[PRJNA722049](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA722049)** · 26 samples · Selective signature associated with coat colour in swan and greylag geese
-  - Yang Y, Wang H, Li G, Liu Y, Wang C, Qiu S, Wang X, Yao J, Zhu L, He D (2022) Using comparative genomics to detect mutations regulating plumage variations in graylag (A. anser) and swan geese (A. cygnoides). Gene 834:146612 [doi:10.1016/j.gene.2022.146612](https://doi.org/10.1016/j.gene.2022.146612) · [evidence](sample_qc/papers.md#prjna722049)
-- **[PRJNA835242](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835242)** · 23 samples · Anser cygnoides strain:Chinese local goose | breed:Sichuan White Goose Raw sequence reads
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna835242)
-- **[PRJNA575503](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA575503)** · 22 samples · Resequencing of 24 overfed Landes geese
-  - Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279 [doi:10.1038/s41598-020-71210-8](https://doi.org/10.1038/s41598-020-71210-8) · [evidence](sample_qc/papers.md#prjna575503)
-- **[PRJNA662026](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA662026)** · 18 samples · Whole Genome Sequencing of Chinese goose
-  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna662026)
-- **[PRJNA671609](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA671609)** · 18 samples · The whole genome re-sequencing data of Lion head geese, Sichuan white geese and Landes geese
-  - Deng Y, Hu S, Luo C, et al. (2021) Integrative analysis of histomorphology, transcriptome and whole genome resequencing identified DIO2 gene as a crucial gene for the protuberant knob located on forehead in geese. BMC Genomics 22:487 [doi:10.1186/s12864-021-07822-9](https://doi.org/10.1186/s12864-021-07822-9) · [evidence](sample_qc/papers.md#prjna671609)
-- **[PRJNA835238](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835238)** · 12 samples · Anser cygnoides strain:Chinese local goose | breed:Sichuan White Goose Raw sequence reads
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna835238)
-- **[PRJNA1103430](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1103430)** · 10 samples · Anser cygnoides breed:Zhijin white goose Raw sequence reads
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna1103430)
-- **[PRJNA1152750](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1152750)** · 10 samples · Pooling sequencing among WugangTong goose breed
-  - Yang Y, Wang H, Liu Y, et al. (2024) A novel codominant plumage color pattern of white breast patches in WugangTong geese was controlled by EDNRB2. Poultry Science 103:104324 [doi:10.1016/j.psj.2024.104324](https://doi.org/10.1016/j.psj.2024.104324) · [evidence](sample_qc/papers.md#prjna1152750)
-- **[PRJNA575114](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA575114)** · 8 samples · IIB/RAD sequencing of overfed Landes Geese
-  - Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279 [doi:10.1038/s41598-020-71210-8](https://doi.org/10.1038/s41598-020-71210-8) · [evidence](sample_qc/papers.md#prjna575114)
-- **[PRJNA767757](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA767757)** · 4 samples · Whole Genome Sequencing of goose
-  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna767757)
-- **[PRJNA817006](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA817006)** · 4 samples · Whole Genome Sequencing of goose
-  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna817006)
-- **[PRJNA868424](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA868424)** · 3 samples · Transcriptome atlas of 34 goose tissues
-  - Huang M, Sun J, Wang J, et al. (2025) Goose multi-omics database: a comprehensive multi-omics database for goose genomics. Poultry Science 104(3):104842 [doi:10.1016/j.psj.2025.104842](https://doi.org/10.1016/j.psj.2025.104842) · [evidence](sample_qc/papers.md#prjna868424)
-- **[PRJNA183603](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA183603)** · 1 sample · Anser cygnoides breed:Zhedong Genome sequencing and assembly
-  - Lu L, Chen Y, Wang Z, et al. (2015) The goose genome sequence leads to insights into the evolution of waterfowl and susceptibility to fatty liver. Genome Biology 16:89 [doi:10.1186/s13059-015-0652-y](https://doi.org/10.1186/s13059-015-0652-y) · [evidence](sample_qc/papers.md#prjna183603)
-- **[PRJNA313495](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA313495)** · 1 sample · Anas platyrhynchos Raw sequence reads
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna313495)
-- **[PRJNA554206](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA554206)** · 1 sample · one wild goose genome re-sequencing
-  - Gao G, Zhao X, Li Q, et al. (2016) Genome and metagenome analyses reveal adaptive evolution of the host and interaction with the gut microbiota in the goose. Scientific Reports 6:32961 [doi:10.1038/srep32961](https://doi.org/10.1038/srep32961) · [evidence](sample_qc/papers.md#prjna554206)
-- **[PRJNA589208](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA589208)** · 1 sample · Anser cygnoides isolate:Tianfu Genome sequencing and assembly
-  - Li Y, Gao G, Lin Y, et al. (2020) Pacific Biosciences assembly with Hi-C mapping generates an improved, chromosome-level goose genome. GigaScience 9(10):giaa114 [doi:10.1093/gigascience/giaa114](https://doi.org/10.1093/gigascience/giaa114) · [evidence](sample_qc/papers.md#prjna589208)
-- **[PRJNA656093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA656093)** · 1 sample · The genome sequencing of Lion-head Goose
-  - *no publication found* · [evidence](sample_qc/papers.md#prjna656093)
-- **[PRJNA736831](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA736831)** · 1 sample · Anser cygnoides isolate:ASM202101V1 | breed:Lion-head goose Genome sequencing and assembly
-  - Zhao Q, Lin Z, Chen J, et al. (2023) Chromosome-level genome assembly of goose provides insight into the adaptation and growth of local goose breeds. GigaScience 12:giad003 [doi:10.1093/gigascience/giad003](https://doi.org/10.1093/gigascience/giad003) · [evidence](sample_qc/papers.md#prjna736831)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 302 samples**. The [cohort table](unrelated.tsv) identifies the 7 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-cygnoides
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (7 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (7 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (222 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (9 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 249.4 GiB file
-bcftools view -S default.txt -Oz -o anser-cygnoides.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 96.7 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 152.7 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 1.1 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 249.4 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 1.1 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 1.9 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 20.9 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 2590.9 GiB | 604 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/filtered.vcf.gz.tbi) | 249.4 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/raw.vcf.gz.tbi) | 152.7 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/callable_sites.bed) | 1.9 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/plink_input.vcf.gz.csi) | 133.4 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 27.0 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 9.1 KiB |
-| [`qc/individuals.het`][qc/individuals.het] | 15.6 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 12.7 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 3.8 KiB |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 2.3 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 0 B |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 1.9 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 810.7 MiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **249.4 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 7
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1
+bcftools view -S default.txt -Oz -o anser-cygnoides.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index anser-cygnoides.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **2,590.9 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1
+sample=SAMN21928434
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+<details>
+<summary><strong>Studies and source matches for 21 BioProjects</strong></summary>
+
+- **60 samples** · [PRJNA678815](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA678815)
+  - Ouyang J, Zheng S, Huang M, et al. (2022) Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese. Communications Biology 5:1191 [doi:10.1038/s42003-022-04125-x](https://doi.org/10.1038/s42003-022-04125-x) · [evidence](sample_qc/papers.md#prjna678815)
+- **53 samples** · [PRJNA989585](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA989585)
+  - Wen J, Yu J, Zhang L, et al. (2023) Genomic analysis reveals candidate genes underlying sex-linked eyelid coloboma, feather color traits, and climatic adaptation in Huoyan geese. Animals 13(23):3608 [doi:10.3390/ani13233608](https://doi.org/10.3390/ani13233608) · [evidence](sample_qc/papers.md#prjna989585)
+- **37 samples** · [PRJNA813978](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA813978)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna813978)
+- **26 samples** · [PRJNA722049](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA722049)
+  - Yang Y, Wang H, Li G, Liu Y, Wang C, Qiu S, Wang X, Yao J, Zhu L, He D (2022) Using comparative genomics to detect mutations regulating plumage variations in graylag (A. anser) and swan geese (A. cygnoides). Gene 834:146612 [doi:10.1016/j.gene.2022.146612](https://doi.org/10.1016/j.gene.2022.146612) · [evidence](sample_qc/papers.md#prjna722049)
+- **23 samples** · [PRJNA835242](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835242)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna835242)
+- **22 samples** · [PRJNA575503](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA575503)
+  - Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279 [doi:10.1038/s41598-020-71210-8](https://doi.org/10.1038/s41598-020-71210-8) · [evidence](sample_qc/papers.md#prjna575503)
+- **18 samples** · [PRJNA662026](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA662026)
+  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna662026)
+- **18 samples** · [PRJNA671609](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA671609)
+  - Deng Y, Hu S, Luo C, et al. (2021) Integrative analysis of histomorphology, transcriptome and whole genome resequencing identified DIO2 gene as a crucial gene for the protuberant knob located on forehead in geese. BMC Genomics 22:487 [doi:10.1186/s12864-021-07822-9](https://doi.org/10.1186/s12864-021-07822-9) · [evidence](sample_qc/papers.md#prjna671609)
+- **12 samples** · [PRJNA835238](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835238)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna835238)
+- **10 samples** · [PRJNA1103430](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1103430)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1103430)
+- **10 samples** · [PRJNA1152750](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1152750)
+  - Yang Y, Wang H, Liu Y, et al. (2024) A novel codominant plumage color pattern of white breast patches in WugangTong geese was controlled by EDNRB2. Poultry Science 103:104324 [doi:10.1016/j.psj.2024.104324](https://doi.org/10.1016/j.psj.2024.104324) · [evidence](sample_qc/papers.md#prjna1152750)
+- **8 samples** · [PRJNA575114](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA575114)
+  - Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279 [doi:10.1038/s41598-020-71210-8](https://doi.org/10.1038/s41598-020-71210-8) · [evidence](sample_qc/papers.md#prjna575114)
+- **4 samples** · [PRJNA767757](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA767757)
+  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna767757)
+- **4 samples** · [PRJNA817006](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA817006)
+  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna817006)
+- **3 samples** · [PRJNA868424](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA868424)
+  - Huang M, Sun J, Wang J, et al. (2025) Goose multi-omics database: a comprehensive multi-omics database for goose genomics. Poultry Science 104(3):104842 [doi:10.1016/j.psj.2025.104842](https://doi.org/10.1016/j.psj.2025.104842) · [evidence](sample_qc/papers.md#prjna868424)
+- **1 sample** · [PRJNA183603](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA183603)
+  - Lu L, Chen Y, Wang Z, et al. (2015) The goose genome sequence leads to insights into the evolution of waterfowl and susceptibility to fatty liver. Genome Biology 16:89 [doi:10.1186/s13059-015-0652-y](https://doi.org/10.1186/s13059-015-0652-y) · [evidence](sample_qc/papers.md#prjna183603)
+- **1 sample** · [PRJNA313495](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA313495)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna313495)
+- **1 sample** · [PRJNA554206](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA554206)
+  - Gao G, Zhao X, Li Q, et al. (2016) Genome and metagenome analyses reveal adaptive evolution of the host and interaction with the gut microbiota in the goose. Scientific Reports 6:32961 [doi:10.1038/srep32961](https://doi.org/10.1038/srep32961) · [evidence](sample_qc/papers.md#prjna554206)
+- **1 sample** · [PRJNA589208](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA589208)
+  - Li Y, Gao G, Lin Y, et al. (2020) Pacific Biosciences assembly with Hi-C mapping generates an improved, chromosome-level goose genome. GigaScience 9(10):giaa114 [doi:10.1093/gigascience/giaa114](https://doi.org/10.1093/gigascience/giaa114) · [evidence](sample_qc/papers.md#prjna589208)
+- **1 sample** · [PRJNA656093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA656093)
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna656093)
+- **1 sample** · [PRJNA736831](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA736831)
+  - Zhao Q, Lin Z, Chen J, et al. (2023) Chromosome-level genome assembly of goose provides insight into the adaptation and growth of local goose breeds. GigaScience 12:giad003 [doi:10.1093/gigascience/giad003](https://doi.org/10.1093/gigascience/giad003) · [evidence](sample_qc/papers.md#prjna736831)
+
+</details>
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 8845](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8845) |
+| Reference | Taihu_goose_T2T_genome · `GCA_040182565.1` · paired RefSeq `GCF_040182565.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 331 sheet rows · 302 samples · 74 contigs |
+| Depth | Median and range across all 302 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

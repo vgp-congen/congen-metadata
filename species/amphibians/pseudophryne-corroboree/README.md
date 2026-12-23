@@ -1,198 +1,120 @@
 <!-- congen:begin body -->
-# *Pseudophryne corroboree*
+# *Pseudophryne corroboree* · Corroboree frog
 
-Population-genomic variant calls for 20 *Pseudophryne corroboree* samples ([NCBI taxon 495146](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=495146)), produced by snpArcher against `GCA_028390025.1` and published on GenomeArk.
+**Reference assembly**  [GCA_028390025.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028390025.1/) · **aPseCor3.hap2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!IMPORTANT]
-> **PASS** · validated 2026-12-03 · `GCA_028390025.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**20 wild samples** · **13.3×** median depth (11.5–27.1×) · **67,810,043** sites · **19** in the default cohort
 
-## Dataset
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-|  |  |
-|---|---|
-| Clade | amphibians |
-| Reference assembly | [`GCA_028390025.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028390025.1/) — aPseCor3.hap2, Chromosome |
-| Variant caller | — |
-| Samples | 20, all from SRA runs |
-| Pass sample QC | **20** of 20 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **19** of 20 · strict subset 19 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 67,810,043 |
+## Sampling and population structure
 
-<details>
-<summary>Assembly and pipeline detail</summary>
+[![PCA](overview.png)](overview.png)
 
-|  |  |
-|---|---|
-| Assembly organism | Pseudophryne corroboree |
-| Paired RefSeq/GenBank accession | `GCF_028390025.1` |
-| NCBI taxon | 495146 |
-| Contigs in the VCF | 3127 |
-| Other tools recorded in the VCF header | bcftools 1.24, gatk 4.6.2.0 |
+No default samples have coordinates. **19** have only a place name. The PCA uses **19 fitted samples** and 54,269 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
 
-</details>
+| Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
+|---|---|---:|---:|---:|
+| Manjar | Australia | 4 | 4 | 0 |
+| Non-Manjar founders | Australia | 16 | 15 | 0 |
+| **Total** | | **20** | **19** | **0** |
 
-## Sample QC
+**Place names without coordinates** · Australia: New South Wales (2) · Australia: New South Wales, Dargals Saddle (2) · Australia: New South Wales, Far Dargals (1) · Australia: New South Wales, Hell Hole (2) · Australia: New South Wales, Jugumba FT (1) · Australia: New South Wales, Manjar (4) · Australia: New South Wales, Ogilivies Quarry (2) · Australia: New South Wales, Snakey Plain (2) · Australia: New South Wales, Upper Cool Plains (1) · Australia: New South Wales, Upper Jugumba (1) · Australia: New South Wales, Upper Ogilvies (1). [Location notes](sample_qc.tsv)
 
-> [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
 
-**19 of 20** samples in the default cohort across 2 populations; **20 of 20** pass QC; **19** in the strict subset (default cohort with `dna_quality = pass`).
+PC1 (16%) separates the four Manjar founders and PC2 (8%) sets apart the Upper Cool Plains siblings, 09UO05 and 12HH32 within the non-Manjar founders; the hollow marker is a full sibling projected after fitting. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+
+## Sample quality and selection
+
+**20 of 20** pass sample QC. **19** enter the default cohort. The strict DNA filter retains the same samples.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
-|---|---:|---:|---:|---:|---:|
-| Manjar | 4 | 4 | 4 | 4 | 4 |
-| Non-Manjar founders | 16 | 16 | 16 | 15 | 15 |
-| **Total** | 20 | 20 | 20 | 19 | 19 |
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
-
-**Outside the default cohort (1):** 1 relatedness. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [190 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [20 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 20 samples that pass QC</summary>
-
-**Mean depth 13.3×** (IQR 12.5–14.3), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 10–15× | 17 | ██████████████████████████████ |
-| 15–20× | 2 | ████ |
-| 20–30× | 1 | ██ |
-
-| Pipeline metric | Median | Range |
+| Sample | Population | Reason for exclusion |
 |---|---|---|
-| Mean depth | 13.3× | 11.5× `SAMN40463426` – 27.1× `SAMN40463429` |
-| Reads mapped | 99.8% | 99.6% `SAMN40463432` – 99.8% `SAMN40463435` |
-| Properly paired | 97.4% | 96.6% `SAMN40463432` – 97.6% `SAMN40463426` |
-| Missingness F_MISS | 0.130 | 0.087 `SAMN40463429` – 0.141 `SAMN40463417` |
-| Inbreeding coefficient F | 0.165 | -0.076 `SAMN40463421` – 0.281 `SAMN40463420` |
+| [08UCPB11](sample_qc/decisions.md#dec10) | Non-Manjar founders | relatedness |
 
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028390025.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 20 of 20 samples (1 of 1 BioProjects).
-
-- **[PRJNA1088171](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1088171)** · 20 samples · Pseudophryne corroboree whole genome sequencing
-  - Davidson MJ, Zenger KR, Keogh JS, Berger L, Skerratt LF, Kosch TA. 2026. Design and Application of a Genome-Wide SNP Array to Improve Conservation Outcomes in the Critically Endangered Southern Corroboree Frog. Molecular Ecology Resources 26(3): e70080 (PMC12981369, PMID 41818040). Cited with its Supplemental Information (Figure S1, Tables S1-S7) [doi:10.1111/1755-0998.70080](https://doi.org/10.1111/1755-0998.70080) · [evidence](sample_qc/papers.md#prjna1088171)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 20 samples**. The [cohort table](unrelated.tsv) identifies the 19 default samples by `sample_id`.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/amphibians/pseudophryne-corroboree
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# the default cohort (19 samples)
-awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
-
-# the strict subset: default cohort with dna_quality = pass (19 samples)
-awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
-
-# every sample that passes QC (20 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# wild or possibly wild samples that pass QC (20 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
-
-# the VCF with only the samples in one list; reads the whole 10.0 GiB file
-bcftools view -S default.txt -Oz -o pseudophryne-corroboree.default.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/filtered.vcf.gz
-
-# alignments for the default cohort, 944.6 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/bams/$s.bam.csi" ./bams/
-done < default.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 10.0 GiB | unfiltered joint-genotyped calls |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 10.0 GiB | filtered calls |
-| [`filtered.vcf.gz.csi`][vcfs/filtered.vcf.gz.csi] | 5.5 MiB | index for the above (long-contig CSI) |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 265.5 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.6 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 991.1 GiB | 40 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/filtered.vcf.gz) | 10.0 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/raw.vcf.gz) | 10.0 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/callable_sites.bed) | 265.5 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/plink_input.vcf.gz.csi) | 17.9 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 2.0 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 621 B |
-| [`qc/individuals.het`][qc/individuals.het] | 1.0 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 865 B |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 260 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 124.0 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 426.2 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 132.4 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 80.7 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 62 B |
+Run from this species directory with `unrelated.tsv` available locally. This reads the entire **10.0 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+wc -l default.txt   # expected 19
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1
+bcftools view -S default.txt -Oz -o pseudophryne-corroboree.default.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index pseudophryne-corroboree.default.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.csi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/filtered.vcf.gz.csi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/raw.vcf.gz
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **991.1 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1
+sample=SAMN40463416
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **20 samples** · [PRJNA1088171](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1088171)
+  - Davidson MJ, Zenger KR, Keogh JS, Berger L, Skerratt LF, Kosch TA. 2026. Design and Application of a Genome-Wide SNP Array to Improve Conservation Outcomes in the Critically Endangered Southern Corroboree Frog. Molecular Ecology Resources 26(3): e70080 (PMC12981369, PMID 41818040). Cited with its Supplemental Information (Figure S1, Tables S1-S7) [doi:10.1111/1755-0998.70080](https://doi.org/10.1111/1755-0998.70080) · [evidence](sample_qc/papers.md#prjna1088171)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 495146](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=495146) |
+| Reference | aPseCor3.hap2 · `GCA_028390025.1` · paired RefSeq `GCF_028390025.1` |
+| Pipeline | snpArcher ·  · ploidy None · heterozygosity prior None |
+| Dataset | 20 sheet rows · 20 samples · 3127 contigs |
+| Depth | Median and range across all 20 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->

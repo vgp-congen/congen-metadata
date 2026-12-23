@@ -1,194 +1,118 @@
 <!-- congen:begin body -->
 # *Eublepharis macularius*
 
-Population-genomic variant calls for 26 *Eublepharis macularius* samples ([NCBI taxon 481883](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=481883)), produced by snpArcher against `GCA_028583425.1` and published on GenomeArk.
+**Reference assembly**  [GCA_028583425.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028583425.1/) · **MPM_Emac_v1.0** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-> [!CAUTION]
-> **PASS** · validated 2026-12-03 · `GCA_028583425.1`
->
-> Metadata agrees with the data published on GenomeArk.
->
-> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
->
-> **Sample QC** · no sample is in the default cohort (6 of 26 pass QC). See [Sample QC](#sample-qc).
->
-> Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
+**26 samples** · **22.1×** median depth (0.7–43.6×) · **33,627,754** sites · **6** pass individual QC
 
-## Dataset
-
-|  |  |
-|---|---|
-| Clade | reptiles |
-| Reference assembly | [`GCA_028583425.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028583425.1/) — MPM_Emac_v1.0, Chromosome |
-| Variant caller | gatk 4.6.2.0 |
-| Samples | 26 across 29 sheet rows, all from SRA runs |
-| Pass sample QC | **6** of 26 · [`sample_qc.tsv`](sample_qc.tsv) |
-| Default cohort | **0** of 26 · [`unrelated.tsv`](unrelated.tsv) |
-| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
-| Variant sites | 33,627,754 |
-
-<details>
-<summary>Assembly and pipeline detail</summary>
-
-|  |  |
-|---|---|
-| Assembly organism | Eublepharis macularius |
-| Paired RefSeq/GenBank accession | `GCF_028583425.1` |
-| NCBI taxon | 481883 |
-| Contigs in the VCF | 75 |
-| Ploidy / heterozygosity prior | 2 / 0.005 |
-| Other tools recorded in the VCF header | bcftools 1.23.1 |
-
-</details>
-
-## Sample QC
+[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
-> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
->
-> [Provenance](sample_qc/provenance.json)
+> **No default wild cohort.** No passing sample is classified as wild or possibly wild.
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+## Sample composition
+
+No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes location notes for 26 samples.
+
+## Sample quality and selection
+
+| Sample type | Sequenced | Pass QC |
+|---|---:|---:|
+| bred line | 25 | 5 |
+| bred line (possible) | 1 | 1 |
+
+DNA quality among samples passing QC · **6** pass
+
+**20 samples failed QC.** [Sample-level reasons](sample_qc/README.md#choosing-samples)
 
 > [!CAUTION]
-> **No sample is in the default cohort.** 6 samples pass QC, but none is wild or possibly wild.
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-**6 of 26** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
 
-**Outside the default cohort (26):** 20 QC failure · 6 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
-
-[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
-
-**Kinship** · [28 measured pairs](sample_qc/kinship.tsv) · [8 pairs reviewed individually](sample_qc/pairs.tsv)
-
-<details>
-<summary>Pipeline QC for the 6 samples that pass QC</summary>
-
-**Mean depth 22.1×** (IQR 20.0–23.9), over mapped reads.
-
-| Mean depth | Samples |  |
-|---|---:|---|
-| 15–20× | 2 | ████████████████████ |
-| 20–30× | 3 | ██████████████████████████████ |
-| 30–40× | 0 |  |
-| 40–60× | 1 | ██████████ |
-
-| Pipeline metric | Median | Range |
-|---|---|---|
-| Mean depth | 22.1× | 15.7× `SAMN46889295` – 42.3× `SAMN19217404` |
-| Reads mapped | 99.7% | 99.7% `SAMN46889285` – 99.8% `SAMN46889295` |
-| Properly paired | 97.4% | 97.0% `SAMN46889295` – 98.3% `SAMN19217404` |
-| Missingness F_MISS | 0.034 | 0.028 `SAMN19217404` – 0.042 `SAMN05601430` |
-| Inbreeding coefficient F | 0.126 | 0.090 `SAMN46889291` – 0.181 `SAMN05601430` |
-
-[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
-
-</details>
-
-## References
-
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028583425.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
-
-The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
-
-Source papers are recorded for 26 of 26 samples (4 of 4 BioProjects).
-
-- **[PRJNA1225496](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1225496)** · 14 samples · Homozygous and Heterozygous Hypomelanistic leopard gecko blood DNA-Seq
-  - Beaudier P, Ullate-Agote A, Tzika AC. 2026. Candidate genes underlying hypomelanistic morphs in squamate reptiles. Genetics 232:iyaf236 [doi:10.1093/genetics/iyaf236](https://doi.org/10.1093/genetics/iyaf236) · [evidence](sample_qc/papers.md#prjna1225496)
-- **[PRJNA730084](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA730084)** · 7 samples · Genome sequencing to identify Lemon Frost mutation in Leopard Geckos
-  - Guo L, Bloom J, Sykes S, Huang E, Kashif Z, Pham E, Ho K, Alcaraz A, Xiao XG, Duarte-Vogel S, Kruglyak L. 2021. Genetics of white color and iridophoroma in “Lemon Frost” leopard geckos. PLoS Genetics 17:e1009580 [doi:10.1371/journal.pgen.1009580](https://doi.org/10.1371/journal.pgen.1009580) · [evidence](sample_qc/papers.md#prjna730084)
-- **[PRJNA983248](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA983248)** · 4 samples · Whole genome sequencing for Mack Super Snow leopard gecko mapping
-  - Ullate-Agote A, Tzika AC. 2024. The dynamic behavior of chromatophores marks the transition from bands to spots in leopard geckos. PNAS 121:e2400486121 [doi:10.1073/pnas.2400486121](https://doi.org/10.1073/pnas.2400486121) · [evidence](sample_qc/papers.md#prjna983248)
-- **[PRJNA339626](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA339626)** · 1 sample · Eublepharis macularius Genome sequencing and assembly
-  - Xiong Z, Li F, Li Q, Zhou L, Gamble T, Zheng J, Kui L, Li C, Li S, Yang H, Zhang G. 2016. Draft genome of the leopard gecko, Eublepharis macularius. GigaScience 5:47 [doi:10.1186/s13742-016-0151-4](https://doi.org/10.1186/s13742-016-0151-4) · [evidence](sample_qc/papers.md#prjna339626)
-
-Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
+The VCFs contain **all 26 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 6 passing samples. This selection can include relatives and individuals with ancestry flags.
 
-**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
-
-```bash
-base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/reptiles/eublepharis-macularius
-curl -sLO "$base/sample_qc.tsv"
-curl -sLO "$base/unrelated.tsv"
-
-# every sample that passes QC (6 samples)
-awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
-
-# the VCF with only the samples in one list; reads the whole 9.4 GiB file
-bcftools view -S pass.txt -Oz -o eublepharis-macularius.pass.vcf.gz \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/filtered.vcf.gz
-
-# alignments for every sample that passes QC, 171.9 GiB
-mkdir -p bams
-while read -r s; do
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/bams/$s.bam" ./bams/
-  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/bams/$s.bam.csi" ./bams/
-done < pass.txt
-```
-
-|  | Size |  |
+| File | Size | Contents |
 |---|---:|---|
-| [`raw.vcf.gz`][vcfs/raw.vcf.gz] | 7.3 GiB | unfiltered joint-genotyped calls |
-| [`raw.vcf.gz.tbi`][vcfs/raw.vcf.gz.tbi] | 2.0 MiB | index for the above |
-| [`filtered.vcf.gz`][vcfs/filtered.vcf.gz] | 9.4 GiB | filtered calls |
-| [`filtered.vcf.gz.tbi`][vcfs/filtered.vcf.gz.tbi] | 2.0 MiB | index for the above |
-| [`callable_sites.bed`][callable_sites/callable_sites.bed] | 9.8 MiB | the callable-sites mask |
-| [`qc_dashboard.html`][qc/qc_dashboard.html] | 8.7 MiB | the snpArcher QC report — opens in a browser |
-| `bams/` | 673.7 GiB | 52 objects — alignments and indexes |
-
-```bash
-# one region of the VCF, without downloading the whole thing
-bcftools view -r <chr>:<start>-<end> \
-  https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/raw.vcf.gz
-
-# the alignments — check the size above first
-aws s3 sync --no-sign-request \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/bams/ ./bams/
-
-# the masks and QC tables, without the zarr stores
-aws s3 sync --no-sign-request --exclude '*.zarr/*' \
-  s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/ ./callable_sites/
-```
-
-> [!WARNING]
-> `callable_sites/` also holds `callable_loci.zarr/`, `depths/`, `depths.zarr/` and `genmap_index/` — zarr stores of thousands of small objects each.
->
-> Nothing here lists or sizes them, so the sizes above are a lower bound, and a recursive `sync` without the `--exclude` above will pull all of them.
+| [Filtered VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/filtered.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/filtered.vcf.gz.tbi) | 9.4 GiB | Joint variant calls after site filtering |
+| [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/raw.vcf.gz.tbi) | 7.3 GiB | Joint calls before site filtering |
+| [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/callable_sites.bed) | 9.8 MiB | BED mask |
+| [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/plink_input.vcf.gz.csi) | 24.8 MiB | Thinned panel for sample QC |
+| [Sample metadata and QC](sample_qc.tsv) | TSV | Locations, QC and selection |
 
 <details>
-<summary>The other 10 published files</summary>
+<summary><strong>Extract the samples passing QC across the whole genome with bcftools</strong></summary>
 
-|  | Size |
-|---|---:|
-| [`qc/qc_report.tsv`][qc/qc_report.tsv] | 2.6 KiB |
-| [`qc/individuals.idepth`][qc/individuals.idepth] | 801 B |
-| [`qc/individuals.het`][qc/individuals.het] | 1.3 KiB |
-| [`qc/individuals.imiss`][qc/individuals.imiss] | 1.1 KiB |
-| [`qc/individuals.samps.txt`][qc/individuals.samps.txt] | 338 B |
-| [`qc/contig_map.tsv`][qc/contig_map.tsv] | 2.6 KiB |
-| [`callable_sites/coverage.bed`][callable_sites/coverage.bed] | 3.0 MiB |
-| [`callable_sites/mappability.bed`][callable_sites/mappability.bed] | 9.7 MiB |
-| [`callable_sites/mappability.bedgraph`][callable_sites/mappability.bedgraph] | 2.6 GiB |
-| [`callable_sites/coverage_thresholds.tsv`][callable_sites/coverage_thresholds.tsv] | 63 B |
+Run from this species directory with `sample_qc.tsv` available locally. This reads the entire **9.4 GiB** filtered VCF and keeps every chromosome.
+
+```bash
+awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+wc -l pass.txt   # expected 6
+
+base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1
+bcftools view -S pass.txt -Oz -o eublepharis-macularius.pass.vcf.gz \
+  "$base/vcfs/filtered.vcf.gz"
+bcftools index eublepharis-macularius.pass.vcf.gz
+```
 
 </details>
 
-[callable_sites/callable_sites.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/callable_sites.bed
-[callable_sites/coverage.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/coverage.bed
-[callable_sites/coverage_thresholds.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/coverage_thresholds.tsv
-[callable_sites/mappability.bed]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/mappability.bed
-[callable_sites/mappability.bedgraph]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/mappability.bedgraph
-[qc/contig_map.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/contig_map.tsv
-[qc/individuals.het]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/individuals.het
-[qc/individuals.idepth]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/individuals.idepth
-[qc/individuals.imiss]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/individuals.imiss
-[qc/individuals.samps.txt]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/individuals.samps.txt
-[qc/qc_dashboard.html]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/qc_dashboard.html
-[qc/qc_report.tsv]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/qc_report.tsv
-[vcfs/filtered.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/filtered.vcf.gz
-[vcfs/filtered.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/filtered.vcf.gz.tbi
-[vcfs/raw.vcf.gz]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/raw.vcf.gz
-[vcfs/raw.vcf.gz.tbi]: https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/vcfs/raw.vcf.gz.tbi
+<details>
+<summary><strong>Download alignments and other files from GenomeArk</strong></summary>
+
+Alignments and indexes total **673.7 GiB**. To download one sample, set `sample` to its BioSample accession.
+
+```bash
+prefix=s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1
+sample=SAMN05601430
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
+aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
+```
+
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028583425.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+
+A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
+
+</details>
+
+## Data sources and citations
+
+The VGP Conservation Genomics project called variants from public reads and published them on GenomeArk. Please cite the studies that generated the reads you use.
+
+- **14 samples** · [PRJNA1225496](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1225496)
+  - Beaudier P, Ullate-Agote A, Tzika AC. 2026. Candidate genes underlying hypomelanistic morphs in squamate reptiles. Genetics 232:iyaf236 [doi:10.1093/genetics/iyaf236](https://doi.org/10.1093/genetics/iyaf236) · [evidence](sample_qc/papers.md#prjna1225496)
+- **7 samples** · [PRJNA730084](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA730084)
+  - Guo L, Bloom J, Sykes S, Huang E, Kashif Z, Pham E, Ho K, Alcaraz A, Xiao XG, Duarte-Vogel S, Kruglyak L. 2021. Genetics of white color and iridophoroma in “Lemon Frost” leopard geckos. PLoS Genetics 17:e1009580 [doi:10.1371/journal.pgen.1009580](https://doi.org/10.1371/journal.pgen.1009580) · [evidence](sample_qc/papers.md#prjna730084)
+- **4 samples** · [PRJNA983248](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA983248)
+  - Ullate-Agote A, Tzika AC. 2024. The dynamic behavior of chromatophores marks the transition from bands to spots in leopard geckos. PNAS 121:e2400486121 [doi:10.1073/pnas.2400486121](https://doi.org/10.1073/pnas.2400486121) · [evidence](sample_qc/papers.md#prjna983248)
+- **1 sample** · [PRJNA339626](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA339626)
+  - Xiong Z, Li F, Li Q, Zhou L, Gamble T, Zheng J, Kui L, Li C, Li S, Yang H, Zhang G. 2016. Draft genome of the leopard gecko, Eublepharis macularius. GigaScience 5:47 [doi:10.1186/s13742-016-0151-4](https://doi.org/10.1186/s13742-016-0151-4) · [evidence](sample_qc/papers.md#prjna339626)
+
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+
+Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
+
+## Technical details and validation
+
+GenomeArk validation · passed on 2026-12-03. This checks consistency between metadata and published files. [Validation report](VALIDATION.md) · [Checks performed](../../../CHECKS.md)
+
+<details>
+<summary>Assembly, pipeline and review records</summary>
+
+| Item | Details |
+|---|---|
+| Taxonomy | [NCBI Taxonomy 481883](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=481883) |
+| Reference | MPM_Emac_v1.0 · `GCA_028583425.1` · paired RefSeq `GCF_028583425.1` |
+| Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
+| Dataset | 29 sheet rows · 26 samples · 75 contigs |
+| Depth | Median and range across all 26 samples of per-sample mean mapped read depth |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+
+</details>
 <!-- congen:end body -->
