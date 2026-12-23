@@ -2,7 +2,7 @@
 #
 # The point of this workflow is that a collaborator who edits metadata
 # never has to install anything or run anything. Push a corrected
-# README.txt, a new species, or a reviewed citation, and the generated
+# README.txt, a new species, or a sample QC export, and the generated
 # files follow a couple of minutes later as a separate commit.
 #
 # Generated files are deliberately absent from the `paths:` filter
@@ -22,16 +22,14 @@ on:
       - 'species/*/*/config.yaml'
       - 'species/*/*/sample_sheet.csv'
       - 'species/*/*/README.txt'
-      # Sample QC, committed one species at a time; the README reports it.
+      # Sample QC packages, exported from the species review; the README
+      # reports them.
       - 'species/*/*/sample_qc.tsv'
+      - 'species/*/*/unrelated.tsv'
+      - 'species/*/*/populations.tsv'
       - 'species/*/*/sample_qc/**'
       - 'references/vgp_reference_genomes.csv'
       - 'references/tool_citations.yaml'
-      # A citation review. This is the one source file the workflow also
-      # writes (--collect removes filed blocks), so it would retrigger
-      # once, find nothing left to file, write nothing, and stop. The
-      # actor guard below makes that explicit rather than incidental.
-      - 'references/citations-review.md'
       - '.github/workflows/rebuild.yml'
 
   # The push-button. Use this after an upload to GenomeArk: nothing in
@@ -70,11 +68,8 @@ jobs:
         with:
           python-version: "3.13"
 
-      # A runner starts empty, so without this every rebuild re-asks
-      # Europe PMC about the same 115 BioProjects that have no candidate
-      # — a minute of somebody else's service, for nothing. It is also
-      # what makes the 30-day search TTL mean anything: a cache that
-      # never survives a run expires on every run.
+      # A runner starts empty, so without this every rebuild re-fetches
+      # the same GenomeArk listings and NCBI records.
       - name: Restore caches
         uses: actions/cache@v4
         with:
@@ -94,11 +89,11 @@ jobs:
       #
       # congen-metadata-tools is public, so no credential is needed. If it
       # ever goes private again, replace the URL with
-      #   git+https://x-access-token:${{ secrets.TOOLS_TOKEN }}@github.com/vgp-congen/congen-metadata-tools@v0.6.2
+      #   git+https://x-access-token:${{ secrets.TOOLS_TOKEN }}@github.com/vgp-congen/congen-metadata-tools@v0.7.0
       # and add a fine-grained PAT with read access to that repo as the
       # TOOLS_TOKEN secret.
       - name: Install congen-metadata-tools
-        run: pip install 'congen-metadata-tools @ git+https://github.com/vgp-congen/congen-metadata-tools@v0.6.2'
+        run: pip install 'congen-metadata-tools @ git+https://github.com/vgp-congen/congen-metadata-tools@v0.7.0'
 
       # A stale pin fails silently by reverting: it re-renders every
       # document with an older version and deletes whatever the newer one
@@ -128,17 +123,12 @@ jobs:
           congen --version
           congen list-tools
 
-      # 1. File any citation review that just landed. Offline. Must come
-      #    first: it settles decisions that the README will quote.
-      - name: File reviewed citations
-        run: congen citations --collect || true
-
-      # 2. Revalidate. --check-sra is MANDATORY, not an optimisation.
+      # 1. Revalidate. --check-sra is MANDATORY, not an optimisation.
       #    Tier 5 (E001-E003) only runs behind it, and the readme gate
       #    requires each gating check to have *run*, not merely to have
       #    stayed quiet. Without this flag every record is rewritten with
-      #    tier 5 skipped and all 17 citation-blocked species silently
-      #    promote to "fully cited" with unverified citations. Automation
+      #    tier 5 skipped and every citation-blocked species silently
+      #    promotes to "fully cited" with unverified BioProjects. Automation
       #    is exactly where a missing flag is forgotten permanently.
       - name: Validate
         # `validate` exits 1 when any error finding exists. That is a fact
@@ -163,7 +153,7 @@ jobs:
                  "regenerating anyway so the documents report them"
           fi
 
-      # 3. Re-harvest GenomeArk, NCBI and the QC tables. Exits non-zero
+      # 2. Re-harvest GenomeArk, NCBI and the QC tables. Exits non-zero
       #    if any fetch failed, and leaves the previous good records in
       #    place — so an outage commits nothing rather than recording
       #    that a species has no QC tables.
@@ -179,22 +169,7 @@ jobs:
             congen readme --refresh --all
           fi
 
-      # 4. Pull newly-seen BioProjects into the review queue. Must come
-      #    after the harvest, because a new species' contributing
-      #    BioProjects only become visible once dataset.json records which
-      #    runs came from where.
-      #
-      #    Nothing else adds to the queue, so without this step a new
-      #    species is counted by `--report` but never gets a block for
-      #    anyone to review. It is also what lets a BioProject filed as
-      #    NO PUBLICATION FOUND come back when a paper finally appears.
-      #
-      #    Cheap after the first run: a BioProject that is confirmed, or
-      #    already queued with candidates, is skipped entirely.
-      - name: Look up new BioProjects
-        run: congen citations --propose
-
-      # 5. Render. Offline and deterministic.
+      # 3. Render. Offline and deterministic.
       - name: Render
         run: congen readme --all
 
@@ -209,7 +184,6 @@ jobs:
       - name: Summarise
         run: |
           congen readme --gate-report
-          congen citations --report
 
       - name: Commit
         run: |
