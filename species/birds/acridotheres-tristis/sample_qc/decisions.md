@@ -1,6 +1,6 @@
 # *Acridotheres tristis* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **12 current decisions** · 0 open · [Full history](decisions.tsv) · [Working record](calls.md)
 
@@ -13,11 +13,11 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC2](#dec2) | Other | Are the genotypes of J800 usable for ordinary population genomics? | settled |
 | [DEC3](#dec3) | Other | Are the genotypes of J749 usable for ordinary population genomics? | settled |
 | [DEC4](#dec4) | Other | Are the genotypes of J753 usable for ordinary population genomics? | settled |
-| [DEC5](#dec5) | Other | Does J799's allele-balance link to J800 affect its use? | settled |
-| [DEC11](#dec11) | Other | Which biological populations can be assigned? | settled |
 | [DEC12](#dec12) | Other | What default cohort does the evidence support? | settled |
-| [DEC8](#dec8) | Metadata | What is J772's origin, given the source study could not confirm it? | settled |
+| [DEC13](#dec13) | Other | Does J799's allele-balance link to J800 affect its use? | settled |
+| [DEC14](#dec14) | Other | Which biological populations can be assigned? | settled |
 | [DEC10](#dec10) | Metadata | Which paper produced the PRJNA1054049 runs? | settled |
+| [DEC15](#dec15) | Metadata | What is J772's origin, given the source study could not confirm it? | settled |
 
 ## DEC6
 
@@ -124,36 +124,6 @@ signal confined to raw allele-balance tails; filtered genotypes ordinary; indepe
 kinship/samples_stats.tsv; kinship/het_hist.tsv; kinship/qc_comparisons.tsv; P2:Table S1.2; calls.md (DNA quality)  
 Policy 23, 39
 
-## DEC5
-
-**Does J799's allele-balance link to J800 affect its use?**
-
-Other · Settled by an agent · 2026-12-21 · Affects SAMN43980059
-
-Pass with a DNA quality note: its heterozygote allele balance shifts toward J800's genotypes (shift 0.044, the largest excess over a sample median in the cohort), suggesting a trace of cross-contamination; its own heterozygosity, allele-balance histogram and other diagnostics are ordinary. Stays in the default cohort.
-
-**Rationale**  
-single-partner shift without genotype-level abnormality
-
-**Evidence**  
-kinship/samples_stats.tsv; kinship/pairs_stats.tsv; calls.md (DNA quality)  
-Policy 23, 39
-
-## DEC11
-
-**Which biological populations can be assigned?**
-
-Other · Settled by an agent · 2026-12-21 · Affects species
-
-Five: India native (IND: Other; Tamil Nadu, Madhya Pradesh, Maharashtra 1983), the Maharashtra A lineage (Maharashtra subpopulation A with its introductions Melbourne, Fiji and Napier), New Zealand Other (Leigh, Great Barrier Island), Cairns, and South Africa. CM_2 (Assam), AcTrisAU (Newcastle) and J772 (unknown Australian origin) are left unassigned.
-
-**Rationale**  
-published clusters and differentiation (P3, P6) with the report PCA
-
-**Evidence**  
-P3:Results; P6:Results; pca/pca.tsv; populations.tsv; calls.md (Populations)  
-Policy 42
-
 ## DEC12
 
 **What default cohort does the evidence support?**
@@ -169,20 +139,51 @@ no separate links among candidates; family check
 unrelated.tsv; pairs.tsv; calls.md (Default cohort)  
 Policy 14, 41
 
-## DEC8
+## DEC13
 
-**What is J772's origin, given the source study could not confirm it?**
+**Does J799's allele-balance link to J800 affect its use?**
 
-Metadata · Settled by an agent · 2026-12-21 · Affects SAMN43980035
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMN43980059
 
-Wild (paper: an Australian Museum culled bird of the 2014-2015 control-programme series); location Australia only, coordinates empty (judgement), because the record's Cairns place and point are contradicted by the authors' own tables and the bird does not cluster with Cairns. No other-species, divergent or hybrid flag: its distinctness and high homozygosity stay within population structure. Eligible for the default cohort; no population assigned.
+Keep J799 in the default cohort with a DNA quality note. Record its shift against J800 without inferring that J800 contributed DNA to J799.
 
 **Rationale**  
-keep only detail shared by all accounts; independent reviewer agreed
+Only 2 of 897 informative sites in J799 match J800 at low levels, within the Fiji background. The reverse comparison gives 191 of 905 across 27 autosomes. J799 has ordinary heterozygosity.
 
 **Evidence**  
-P2:Table S1.2; P3:Table S1.2; P6:2.1; kinship/samples_stats.tsv; calls.md (Provenance)  
-Policy 9, 19, 27
+kinship/samples_stats.tsv; kinship/pairs_stats.tsv; investigations/fiji_alleles.py; calls.md (DNA quality)  
+Policy 23, 39
+
+<details>
+<summary>Earlier decisions · DEC5</summary>
+
+**DEC5** · 2026-12-21 · agent  
+Pass with a DNA quality note: its heterozygote allele balance shifts toward J800's genotypes (shift 0.044, the largest excess over a sample median in the cohort), suggesting a trace of cross-contamination; its own heterozygosity, allele-balance histogram and other diagnostics are ordinary. Stays in the default cohort.
+
+</details>
+
+## DEC14
+
+**Which biological populations can be assigned?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects species
+
+Assign all 84 birds to five broad groups. Native India includes CM_2 and all Indian birds except Maharashtra A. The Maharashtra A lineage includes Melbourne, Fiji, Napier, AcTrisAU and J772. Keep Cairns, New Zealand Other (Leigh and Great Barrier Island) and South Africa separate.
+
+**Rationale**  
+Broad PCA affinity and Indian isolation by distance. Against the same 16 birds, Hudson FST is 0.034 for Napier and 0.066 for Cairns. Separate founder histories matter for recent demography.
+
+**Evidence**  
+P2:Fig. 1; P3:Results and Fig. 4; P4:Methods; P6:Discussion; pca/pca.tsv; investigations/population_fst.py; populations.tsv; calls.md (Populations)  
+Policy 42
+
+<details>
+<summary>Earlier decisions · DEC11</summary>
+
+**DEC11** · 2026-12-21 · agent  
+Five: India native (IND: Other; Tamil Nadu, Madhya Pradesh, Maharashtra 1983), the Maharashtra A lineage (Maharashtra subpopulation A with its introductions Melbourne, Fiji and Napier), New Zealand Other (Leigh, Great Barrier Island), Cairns, and South Africa. CM_2 (Assam), AcTrisAU (Newcastle) and J772 (unknown Australian origin) are left unassigned.
+
+</details>
 
 ## DEC10
 
@@ -198,3 +199,26 @@ data statements and sample tables of both papers
 **Evidence**  
 P1; P2; bioprojects.tsv  
 Policy 2
+
+## DEC15
+
+**What is J772's origin, given the source study could not confirm it?**
+
+Metadata · Settled by Tim (human) · 2026-12-23 · Affects SAMN43980035
+
+J772 is wild. Keep Australia only and leave coordinates empty. Assign J772 to the broad Maharashtra A lineage ([DEC14](#dec14)). Its exact capture location remains unknown. No taxon or divergence flag. Retain in the default cohort.
+
+**Rationale**  
+The source tables dispute the Cairns label and J772 falls outside the Cairns cluster. Its proximity to AcTrisAU supports a broad grouping only.
+
+**Evidence**  
+P2:Table S1.2; P3:Table S1.2; P6:2.1; pca/pca.tsv; kinship/samples_stats.tsv; calls.md (Provenance and Populations); [DEC14](#dec14)  
+Policy 9, 19, 27, 42
+
+<details>
+<summary>Earlier decisions · DEC8</summary>
+
+**DEC8** · 2026-12-21 · agent  
+Wild (paper: an Australian Museum culled bird of the 2014-2015 control-programme series); location Australia only, coordinates empty (judgement), because the record's Cairns place and point are contradicted by the authors' own tables and the bird does not cluster with Cairns. No other-species, divergent or hybrid flag: its distinctness and high homozygosity stay within population structure. Eligible for the default cohort; no population assigned.
+
+</details>

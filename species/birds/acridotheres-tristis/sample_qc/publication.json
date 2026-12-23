@@ -5,17 +5,20 @@
   "group": "birds",
   "assembly": "GCA_027559615.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b24",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex-release",
+    "released_on": "2026-12-23",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "6a1c2e2169505c84f96505c706cb469401306c0d",
     "note": null
   },
   "agents": [
-    "v2-b24"
+    "v2-b24",
+    "codex-fiji",
+    "codex-pop",
+    "codex-release"
   ],
   "counts": {
     "sequenced": 84,
@@ -33,22 +36,22 @@
   },
   "populations": [
     {
-      "name": "India native (IND: Other)",
-      "assigned": 20,
-      "evidence": "Native-range birds from Tamil Nadu, Madhya Pradesh and Maharashtra (1983), which P3 groups as \"IND: Other\" [P3:Table S1.2 metadata_all_samples, M0298] and finds weakly differentiated (pairwise FST comparable to within-cluster values) [P3:Results]. In the report PCA they form one cluster (PC2 0.11-0.16, PC3 0.11-0.17) with Tamil Nadu slightly offset. Internal structure by site is small. Excludes the 1975 Maharashtra subpopulation A, which P3 separated by clustering.",
-      "pass_qc": 20,
-      "wild_pass": 20,
-      "selected": 19,
-      "strict": 18
+      "name": "Native India (excluding Maharashtra A)",
+      "assigned": 21,
+      "evidence": "P3 grouped Tamil Nadu, Madhya Pradesh and the 1983 Maharashtra birds as “IND: Other” and found isolation by distance across native India after excluding Maharashtra A [P3:Results]. Tamil Nadu shows some internal structure. We include CM_2 from Assam [P4:Methods] by judgement. Its position extends the Indian PCA cluster toward the other groups. With no northeastern peers, geographic structure and admixture cannot be distinguished. The six Maharashtra A birds from 1975 cluster separately.",
+      "pass_qc": 21,
+      "wild_pass": 21,
+      "selected": 20,
+      "strict": 19
     },
     {
-      "name": "Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier)",
-      "assigned": 30,
-      "evidence": "P3: \"Maharashtra subpopulation A, Melbourne, Napier, and Fiji (Fig. 4, cluster 2C) show very low genetic differentiation (pairwise- F ST < 0.05)\", with Maharashtra subpopulation A the likely native source of these introductions [P3:Results] [P2:Introduction]. The report PCA places all four collections together (PC1 -0.07 to -0.04, PC3 -0.11 to -0.02). Each introduced population went through its own founding event (Melbourne 1862-1872, Fiji 1890-1900, Napier from Melbourne) [P5:Table I] [P2:Figure 1], so allele frequencies differ somewhat between collections; analysts testing invasion history may want to split by collection.",
-      "pass_qc": 29,
-      "wild_pass": 29,
-      "selected": 29,
-      "strict": 28
+      "name": "Maharashtra A lineage",
+      "assigned": 32,
+      "evidence": "P3 cluster 2C includes Maharashtra A, Melbourne, Fiji and Napier [P3:Fig. 4]. We include AcTrisAU and J772 by PCA affinity. Newcastle lies in a Sydney-derived group [P6:Results], and J772’s exact origin is unknown. Neither assignment identifies a founding source. Against Maharashtra A and Melbourne plus these two birds, Hudson FST is 0.025 for Fiji and 0.034 for Napier (DEC14). These collections have separate founder histories [P2:Fig. 1]. Analyse them separately when estimating recent effective population size.",
+      "pass_qc": 31,
+      "wild_pass": 31,
+      "selected": 31,
+      "strict": 30
     },
     {
       "name": "New Zealand Other (Leigh, Great Barrier Island)",
@@ -62,7 +65,7 @@
     {
       "name": "Cairns",
       "assigned": 7,
-      "evidence": "Ewart et al. place Cairns in the Melbourne-derived cluster but with pairwise FST 0.071 from Melbourne [P6:Discussion]; in the report PCA the Cairns birds form their own group on PC3 and PC4 (PC4 0.30-0.33 against at most 0.13 for every other bird), so they are kept apart from the Maharashtra A lineage. Includes both copies of the J774/J775 genome; excludes J772, whose origin is unconfirmed and which does not cluster with Cairns.",
+      "evidence": "Cairns has Melbourne-related ancestry but separates on PC3 and PC4. Hudson FST against the same 16 birds used for Napier is 0.066, about twice the Napier estimate (DEC14). P6 reports FST of 0.071 against Melbourne [P6:Discussion]. Both J774 and J775 belong here, with J774 retained as the single representative. J772 falls outside this cluster.",
       "pass_qc": 6,
       "wild_pass": 6,
       "selected": 6,
@@ -76,15 +79,6 @@
       "wild_pass": 8,
       "selected": 8,
       "strict": 8
-    },
-    {
-      "name": null,
-      "assigned": 3,
-      "evidence": "",
-      "pass_qc": 3,
-      "wild_pass": 3,
-      "selected": 3,
-      "strict": 3
     }
   ],
   "excluded": [
@@ -100,25 +94,25 @@
       ]
     },
     {
-      "sample_id": "SAMN43980028",
-      "label": "J749",
-      "population": "India native (IND: Other)",
-      "category": "DNA quality",
-      "reason": "flag: DNA quality concern (allele-balance tails and excess heterozygosity suggesting low-level mixed DNA). Check a read-based contamination estimate on the BAM against Maharashtra peers",
-      "retained": null,
-      "decisions": [
-        "DEC3"
-      ]
-    },
-    {
       "sample_id": "SAMN43980060",
       "label": "J800",
-      "population": "Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier)",
+      "population": "Maharashtra A lineage",
       "category": "QC failure",
       "reason": "QC fail: mixed DNA (widespread allele-balance distortion with excess heterozygosity)",
       "retained": null,
       "decisions": [
         "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN43980028",
+      "label": "J749",
+      "population": "Native India (excluding Maharashtra A)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance tails and excess heterozygosity suggesting low-level mixed DNA). Check a read-based contamination estimate on the BAM against Maharashtra peers",
+      "retained": null,
+      "decisions": [
+        "DEC3"
       ]
     }
   ],
@@ -369,15 +363,15 @@
     {
       "name": "map",
       "file": "figures/map.png",
-      "caption": "Native birds come from three Indian sites (Shil, Maharashtra, sampled in 1975 and 1983) and Assam; the introduced birds from Fiji, South Africa, eastern Australia and three New Zealand sites. Johannesburg birds were collected on the zoo grounds; J772 has no mapped origin.",
+      "caption": "The two Maharashtra collections share an approximate point near Mumbai. The 1975 birds belong to Maharashtra A and the 1983 birds to Native India, along with CM_2 in Assam. J772 has no confirmed locality within Australia.",
       "options": "",
       "color_by": "population",
-      "note": "3 of 84 samples have no coordinates and are not shown (Cairns 2, unassigned 1). Marker size shows the number of samples at a site."
+      "note": "3 of 84 samples have no coordinates and are not shown (Cairns 2, Maharashtra A lineage 1). Marker size shows the number of samples at a site."
     },
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "South Africa alone defines PC1; New Zealand Other separates on PC2 and Cairns on PC3-PC4; the Maharashtra subpopulation A birds sit with Melbourne, Fiji and Napier, the invasion lineage they founded.",
+      "caption": "South Africa separates on PC1, Leigh and Great Barrier Island on PC2, and Cairns on PC3 and PC4. Napier stays in the broad Maharashtra A lineage with Melbourne, Fiji, AcTrisAU and J772. Separate founding histories matter for demographic analyses.",
       "options": "1-2 3-4",
       "color_by": "population",
       "note": "81 fitted, 0 projected, 3 not in the PCA. 42,524 SNPs on the autosomal panel. Percentages show variance in the fit."
@@ -404,7 +398,13 @@
       "caption": "One same-genome pair (J774/J775, one copy dropped) and six second-degree or weaker ties, recorded without cost; no first-degree pairs. J800 rows are inflated by mixed DNA.",
       "options": "",
       "color_by": "",
-      "note": "3486 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+      "note": "3486 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "fiji-alleles",
+      "file": "figures/fiji-alleles.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

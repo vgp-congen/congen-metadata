@@ -1,11 +1,11 @@
 # Judgement calls: Acridotheres tristis (common myna)
 
 Fresh review under SPEC 0.2, 2026-12-21, by v2-b24 (baseline d429668). Sample labels are the study IDs (J numbers);
-accessions are given where a call names a sample. Decisions are in `decisions.tsv` (DEC1-DEC12).
+accessions are given where a call names a sample. Decisions are in `decisions.tsv` (DEC1–DEC15, including superseded decisions).
 
 An independent reviewer (Fable model, read-only) was given the evidence and the rules for six consequential questions
-(A-F below) before seeing these calls. Its readings are recorded under each topic; it agreed with every call made here,
-and one point where it was more cautious is noted.
+(A-F below) before seeing these calls. Its readings are recorded under each topic; it agreed with the initial calls on those questions,
+and one point where it was more cautious is noted. DEC13–DEC15 record later human review.
 
 ## Sources and collections
 
@@ -36,7 +36,7 @@ for captive: only the word "Zoo". No source mentions captive mynas, and a zoo ke
 is implausible. Call: `wild`, `type_basis = paper`, with the zoo explained in `location_notes`. Confident. Reviewer:
 `wild` (about 85%), no credible captive alternative; the zoo is the collecting place.
 
-**J772 (SAMN43980035; DEC8; reviewer question E).** Type `wild` (paper): Australian Museum 11626 belongs to the
+**J772 (SAMN43980035; DEC15, updating DEC8; reviewer question E).** Type `wild` (paper): Australian Museum 11626 belongs to the
 2014-2015 series of culled, trapped birds from control programmes (P6 2.1); the open question is where it was trapped,
 not whether it was wild. Reviewer agreed (about 80%).
 
@@ -62,7 +62,8 @@ Reviewer: `WGS: 10x`, criterion 3 not met, no DNA-quality concern (about 85%).
 All other runs are NovaSeq or NextSeq whole-genome shotgun libraries of single birds (P1, P2, P4); no pooling anywhere.
 No sample meets a numerical criterion. CM_2 has two counted flags (REV1 admixture, REV2 low depth) and no fail, so
 criterion 3 is not met; REV1's admixture flag is published as `flag: possibly admixed between populations` (it is the
-only north-east Indian bird and sits between the sampled groups).
+only north-east Indian bird and sits between the sampled groups). This records the reviewer’s concern.
+Geographic structure could explain the same observation (DEC14).
 
 ## DNA quality
 
@@ -109,10 +110,32 @@ not reach the filtered genotypes, so it stays in the cohort with a note. Reviewe
 to concern if downstream analyses flag J753's weak ties as relatives. I considered treating J749 and J753 alike because
 the raw signal has the same size; the difference in filtered heterozygosity decided it.
 
-**J799 (SAMN43980059): pass with a DNA quality note (DEC5).** Its allele balance shifts toward J800's genotypes (0.044
-against a median 0.015; the largest excess over a bird's median in the cohort), consistent with a trace of J800 in J799
-(they are consecutive specimens, FIJI_928 and FIJI_929). Its own heterozygosity, histogram (unimodal) and other
-measures are ordinary. Stays in the cohort.
+**J799 (SAMN43980059): pass with a DNA quality note (DEC13, revising DEC5).** The shift against J800 is
+0.044 against a median of 0.015, the largest excess over a bird's median in the cohort. J799's heterozygosity
+and allele-balance histogram are ordinary for Fiji. The test below found no corroboration for DNA from J800
+in J799. A very small contribution could escape detection. J799 stays in the default cohort.
+
+### Fiji allele-depth check (DEC2, DEC13)
+
+If J800 contains DNA from J799 or a genetically similar bird, alleles carried by J799 and absent from
+the other six Fiji birds should often appear among J800's low-frequency reads. Test both directions.
+Run `python3 species/acridotheres-tristis/investigations/fiji_alleles.py` from the repository root.
+Add `--plot` with matplotlib to regenerate the publication figure. The script uses FORMAT/AD at biallelic
+SNPs on the 37 primary autosomes in the archived thinned QC VCF, independent of genotype calls. Depth here
+is the sum of the two allele depths. Test REF and ALT symmetrically.
+
+- Require 15–35 reads in the focal bird and ≥30% support for the allele at 10–45 reads in the comparison
+  bird. Require zero supporting reads in all six remaining birds, including at least five with 10–45 reads.
+  A missing AD supplies no supporting reads and cannot count toward the five. A low-level match requires
+  ≥2 reads and ≤20% support in the focal bird.
+- J800 (SAMN43980060) matches J799 at 191/905 sites (21.1%) across 27 autosomes. Its other six rates
+  are 0.1–1.0%. J799 matches J800 at 2/897 (0.2%), within the range of its other six comparisons.
+- Relaxing the background rule to ≥4 of the six birds with 10–45 reads and ≤5% support, with no
+  constraint on the others, gives 621/3,347 (18.6%) and 19/3,238 (0.6%) respectively.
+
+The strong asymmetry supports mixed DNA in J800. Matching fractions describe selected sites and cannot
+quantify mixture, establish an exact contributor or identify when mixing occurred. This uses the same
+QC VCF as the allele-balance screen. No alignment or library-level check was performed.
 
 ## Identity
 
@@ -144,14 +167,14 @@ used). Notes:
 - CM_2: point converted from the paper's degrees-minutes-seconds; record date 2020-10-01 differs from the paper's
   September 2019 (`attention`).
 
-**J772 (SAMN43980035; DEC8; reviewer question E).** The record says Cairns with a point and `ecotype` "Cairns?"; P2
+**J772 (SAMN43980035; DEC15, updating DEC8; reviewer question E).** The record says Cairns with a point and `ecotype` "Cairns?"; P2
 Table S1.2 gives no point and "Origin of sample was unclear and does not cluster with samples from Cairns in a PCA.
 Sample was ommited in Ewart et al. (2019)"; P3 gives "Australia (unknown)". The authors' own tables contradict the
 record's place, so only the shared country is kept: `Australia`, no coordinates, `location_basis = judgement`. Genetic
 position does not supply a place: it is far from the Cairns birds (median KING -0.265 to them) and closest to AcTrisAU
 (Newcastle) and the Maharashtra A lineage. Its high homozygosity (filtered F 0.245) is uneven across chromosomes with
 ordinary allele balance, so it reads as an inbred source population, not a DNA problem; 31 private sites and a 97.5%
-mapping rate give no sign of another taxon (POLICY 27). Eligible for the default cohort; no population assigned.
+mapping rate give no sign of another taxon (POLICY 27). J772 remains eligible and joins the broad Maharashtra A lineage (DEC14–DEC15). Its capture site remains unresolved.
 
 ## Kinship calibration (DEC1)
 
@@ -185,7 +208,7 @@ J788/J792 and 0.77 for J790/J791, the lowest in that group, and 0.85-1.5 for the
   SAMN43980025, SAMN43980026, SAMN43980027, SAMN43980028, SAMN43980034, SAMN43980035, SAMN43980039, SAMN43980040,
   SAMN43980041, SAMN43980042, SAMN43980043, SAMN43980044, SAMN43980045, SAMN43980054, SAMN43980055, SAMN43980056,
   SAMN43980057, SAMN43980058 (all `unrelated or distant`, low confidence, `not needed` since J800 fails) and
-  SAMN43980059 with SAMN43980060 (`uncertain`, leaning artefact: the mixture involves J799's DNA, so a genuine tie
+  SAMN43980059 with SAMN43980060 (`uncertain`, leaning artefact: a contribution from J799 or a similar bird is plausible, so a genuine tie
   cannot be separated from it).
 
 No whole-row shift besides J800 (strong) and J749, J753 (mild). Every bird has 83 scorable partners; no insufficient-
@@ -193,31 +216,55 @@ kinship flag. Heredity reported a first-degree trio among Leigh DArT birds; our 
 0.019, so the trio is not among them. The default cohort is pruned for close relatives; some members are related at
 second degree or weaker.
 
-## Populations (DEC11)
+## Populations (DEC14, replacing DEC11)
 
-Following the broadest defensible grouping (POLICY 42), with the report PCA (42,524 sites; PC1 7.8%, PC2 4.4%, PC3
-3.6%, PC4 2.5% of variance) and the published structure:
+Tim approved five broad populations under POLICY 42. The report PCA fits 81 birds at 42,524 autosomal
+SNPs. Population assignments cover all 84 sequenced birds independently of QC. The first count below
+is the number assigned and the second is the number in the default cohort.
 
-- India native (20): Tamil Nadu, Madhya Pradesh and Maharashtra 1983, P3's "IND: Other"; one PCA cluster with Tamil
-  Nadu slightly offset.
-- Maharashtra A lineage (30): Maharashtra subpopulation A with Melbourne, Fiji and Napier, P3's cluster 2C (pairwise
-  FST < 0.05); together in the PCA. Each introduction had its own founding event, noted for analysts who may split them.
-- New Zealand Other (16): Leigh and Great Barrier Island, P3's "NZ: Other", separate from Napier; together on PC2.
-- Cairns (7): Melbourne-derived per P6 but differentiated (FST 0.071) and on its own PCA axis (PC3-PC4).
-- South Africa (8): highly differentiated founder population; alone on PC1.
-- Unassigned: CM_2 (single north-east Indian bird, between the native cluster and the rest), AcTrisAU (Newcastle, in
-  P6's Sydney-derived cluster, which no other sheet bird represents) and J772 (origin unknown).
+- **Native India excluding Maharashtra A (21 / 20).** P3 groups Tamil Nadu, Madhya Pradesh and the
+  1983 Maharashtra collection as “IND: Other”. Tamil Nadu is offset on the PCA. In the wider native
+  sample P3 reports isolation by distance after excluding Maharashtra A. We extend the group to
+  CM_2 (SAMN27737813, Assam, P4) by judgement. It lies near the Indian cluster on PC1 and toward
+  the other groups on PC2 and PC3. No northeastern peers are available to test the admixture flag.
+  The six 1975 Maharashtra birds cluster separately despite the shared approximate map point.
+- **Maharashtra A lineage (32 / 31).** P3 groups Maharashtra A, Melbourne, Fiji and Napier in
+  cluster 2C (Fig. 4) and distinguishes their populations in its popdef2 analysis. We add AcTrisAU
+  (SAMN32935147) and J772 (SAMN43980035) by their positions near this group across the first four
+  PCs. Neither assignment establishes a particular introduction route. Newcastle, the source of
+  AcTrisAU, falls within the Sydney-derived group in P6. J772 has no reliable locality within Australia.
+  Fiji and Napier show internal structure and separate founding histories (P2 Fig. 1). For recent
+  effective population size, consider collections separately and check that sample sizes are adequate.
+- **New Zealand Other (16 / 16).** Leigh and Great Barrier Island group together on PC2, apart
+  from Napier, as in P3. Weak differentiation and several relatives on Great Barrier Island warrant
+  attention in finer-scale work.
+- **Cairns (7 / 6).** Cairns separates on PC3 and PC4 despite shared ancestry with Melbourne.
+  P6 reports FST of 0.071 against Melbourne. J774 and J775 are assigned here, with one copy selected.
+- **South Africa (8 / 8).** This distinct founder population separates on PC1 and has high
+  homozygosity (filtered F 0.21–0.38, P3 and P5).
 
-These splits follow collections the source study itself separated; they are not family groups (kinship ties within
-them are second degree or weaker) or one sequencing block (four of the five groups mix both release blocks).
+### Napier and Cairns
+
+Run `python3 species/acridotheres-tristis/investigations/population_fst.py` from the repository root.
+Use standard filtered autosomal genotypes at 64,365 QC SNPs called in at least 90% of the 78 selected
+birds with site groups. This fixed screen predates the three additional assignments. For each pair
+require calls in at least 75% of each group and at least two individuals per group. Hudson FST is
+the ratio of summed sample-corrected squared frequency differences to summed between-group diversity.
+
+Against Maharashtra A and Melbourne plus AcTrisAU and J772 (16 birds), FST is 0.025 for Fiji,
+0.034 for Napier, 0.056 for New Zealand Other and 0.066 for Cairns. Dropping one autosome at a time
+gives 0.032–0.035 for Napier and 0.064–0.067 for Cairns. Using Maharashtra A and Melbourne alone gives
+0.033 and 0.066. Restricting those comparisons to the 2024 release gives 0.039 and 0.064.
+Release dates are only a proxy for sequencing batch. No first-degree ties remain in the selected set.
+These descriptive estimates from small collections support keeping Napier with the broad lineage
+and separating Cairns, alongside the published structure and the PCA.
 
 ## Default cohort (DEC12)
 
 Candidates: 81 = 84 sequenced - 2 QC failures (J800 mixed DNA; J775 duplicate) - 1 DNA quality concern (J749). No
 first-degree pairs among candidates, so all 81 are selected. Six weaker ties are recorded; the largest family-like
 cluster is three to four weak ties around J741 on Great Barrier Island, not a heavily over-sampled family, so no
-thinning. Native India is represented by 19 birds plus CM_2, Maharashtra subpopulation A by 6, and every introduced
-collection by 7-8.
+thinning. The five population counts above sum to 81 selected birds.
 
 ## Gaps
 
@@ -227,6 +274,14 @@ collection by 7-8.
 - P2's Wiley Supporting Information was read only through the authors' GitHub copy of Table S1.2; figures S2.2B
   (J800's inbreeding outlier) not seen.
 - No read-level check was made for J749 (the concern's next check) or J800 (decision already clear).
+
+## Human review
+
+2026-12-23. Tim requested the Fiji allele-depth analysis and publication figure and a narrower
+interpretation of J799's signal (DEC13). QC statuses and cohort membership are unchanged.
+
+2026-12-23. Tim approved the assignments in DEC14 and DEC15. All three previously unassigned birds
+now have broad population labels. No collection locality, QC status or default cohort membership changed.
 
 ## Sign-off
 

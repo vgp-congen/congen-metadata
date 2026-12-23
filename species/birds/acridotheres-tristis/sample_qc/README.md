@@ -1,6 +1,6 @@
 # *Acridotheres tristis* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance](provenance.json)
 
 **81 of 84** samples in the default cohort across 5 populations. **82 of 84** pass QC.
 
@@ -22,20 +22,19 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 | Population | Assigned | Pass QC | Wild passing | Default cohort | Strict |
 | --- | --- | --- | --- | --- | --- |
-| India native (IND: Other) | 20 | 20 | 20 | 19 | 18 |
-| Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | 30 | 29 | 29 | 29 | 28 |
+| Native India (excluding Maharashtra A) | 21 | 21 | 21 | 20 | 19 |
+| Maharashtra A lineage | 32 | 31 | 31 | 31 | 30 |
 | New Zealand Other (Leigh, Great Barrier Island) | 16 | 16 | 16 | 16 | 16 |
 | Cairns | 7 | 6 | 6 | 6 | 6 |
 | South Africa | 8 | 8 | 8 | 8 | 8 |
-| *Unassigned* | 3 | 3 | 3 | 3 | 3 |
 
 For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
 | [J775](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980037/) (SAMN43980037) | Cairns | **QC failure** | duplicate of SAMN43980036 | [DEC6](decisions.md#dec6) |
-| [J749](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980028/) (SAMN43980028) | India native (IND: Other) | **DNA quality** | flag: DNA quality concern (allele-balance tails and excess heterozygosity suggesting low-level mixed DNA). Check a read-based contamination estimate on the BAM against Maharashtra peers | [DEC3](decisions.md#dec3) |
-| [J800](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980060/) (SAMN43980060) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | **QC failure** | QC fail: mixed DNA (widespread allele-balance distortion with excess heterozygosity) | [DEC2](decisions.md#dec2) |
+| [J800](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980060/) (SAMN43980060) | Maharashtra A lineage | **QC failure** | QC fail: mixed DNA (widespread allele-balance distortion with excess heterozygosity) | [DEC2](decisions.md#dec2) |
+| [J749](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980028/) (SAMN43980028) | Native India (excluding Maharashtra A) | **DNA quality** | flag: DNA quality concern (allele-balance tails and excess heterozygosity suggesting low-level mixed DNA). Check a read-based contamination estimate on the BAM against Maharashtra peers | [DEC3](decisions.md#dec3) |
 
 <details>
 <summary>Samples in the default cohort (81)</summary>
@@ -48,54 +47,57 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 | [J773](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881513/) (SAMN38881513) | Cairns | pass |
 | [J774](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980036/) (SAMN43980036) | Cairns | pass |
 | [J776](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980038/) (SAMN43980038) | Cairns | pass |
-| [J748](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881510/) (SAMN38881510) | India native (IND: Other) | pass |
-| [J750](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980029/) (SAMN43980029) | India native (IND: Other) | pass |
-| [J751](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980030/) (SAMN43980030) | India native (IND: Other) | pass |
-| [J752](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980031/) (SAMN43980031) | India native (IND: Other) | pass |
-| [J753](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881494/) (SAMN38881494) | India native (IND: Other) | pass with notes |
-| [J754](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881495/) (SAMN38881495) | India native (IND: Other) | pass |
-| [J755](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881496/) (SAMN38881496) | India native (IND: Other) | pass |
-| [J756](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881497/) (SAMN38881497) | India native (IND: Other) | pass |
-| [J757](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881498/) (SAMN38881498) | India native (IND: Other) | pass |
-| [J758](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881499/) (SAMN38881499) | India native (IND: Other) | pass |
-| [J759](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881500/) (SAMN38881500) | India native (IND: Other) | pass |
-| [J760](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881501/) (SAMN38881501) | India native (IND: Other) | pass |
-| [J761](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881502/) (SAMN38881502) | India native (IND: Other) | pass |
-| [J762](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881503/) (SAMN38881503) | India native (IND: Other) | pass |
-| [J763](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881504/) (SAMN38881504) | India native (IND: Other) | pass |
-| [J764](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881505/) (SAMN38881505) | India native (IND: Other) | pass |
-| [J766](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881506/) (SAMN38881506) | India native (IND: Other) | pass |
-| [J767](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881507/) (SAMN38881507) | India native (IND: Other) | pass |
-| [J768](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881508/) (SAMN38881508) | India native (IND: Other) | pass |
-| [J726](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980009/) (SAMN43980009) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J727](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980010/) (SAMN43980010) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J728](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980011/) (SAMN43980011) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J729](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980012/) (SAMN43980012) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J730](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980013/) (SAMN43980013) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J731](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881522/) (SAMN38881522) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J732](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980014/) (SAMN43980014) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J733](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980015/) (SAMN43980015) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J742](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980023/) (SAMN43980023) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J743](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980024/) (SAMN43980024) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J744](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980025/) (SAMN43980025) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J745](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881509/) (SAMN38881509) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J746](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980026/) (SAMN43980026) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J747](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980027/) (SAMN43980027) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J777](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980039/) (SAMN43980039) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J778](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980040/) (SAMN43980040) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J779](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980041/) (SAMN43980041) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J780](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980042/) (SAMN43980042) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J781](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980043/) (SAMN43980043) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J782](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980044/) (SAMN43980044) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J783](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881512/) (SAMN38881512) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J784](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980045/) (SAMN43980045) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J793](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980054/) (SAMN43980054) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J794](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980055/) (SAMN43980055) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J795](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980056/) (SAMN43980056) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J796](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980057/) (SAMN43980057) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J797](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881511/) (SAMN38881511) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J798](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980058/) (SAMN43980058) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass |
-| [J799](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980059/) (SAMN43980059) | Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier) | pass with notes |
+| [AcTrisAU](https://www.ncbi.nlm.nih.gov/biosample/SAMN32935147/) (SAMN32935147) | Maharashtra A lineage | pass |
+| [J726](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980009/) (SAMN43980009) | Maharashtra A lineage | pass |
+| [J727](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980010/) (SAMN43980010) | Maharashtra A lineage | pass |
+| [J728](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980011/) (SAMN43980011) | Maharashtra A lineage | pass |
+| [J729](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980012/) (SAMN43980012) | Maharashtra A lineage | pass |
+| [J730](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980013/) (SAMN43980013) | Maharashtra A lineage | pass |
+| [J731](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881522/) (SAMN38881522) | Maharashtra A lineage | pass |
+| [J732](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980014/) (SAMN43980014) | Maharashtra A lineage | pass |
+| [J733](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980015/) (SAMN43980015) | Maharashtra A lineage | pass |
+| [J742](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980023/) (SAMN43980023) | Maharashtra A lineage | pass |
+| [J743](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980024/) (SAMN43980024) | Maharashtra A lineage | pass |
+| [J744](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980025/) (SAMN43980025) | Maharashtra A lineage | pass |
+| [J745](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881509/) (SAMN38881509) | Maharashtra A lineage | pass |
+| [J746](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980026/) (SAMN43980026) | Maharashtra A lineage | pass |
+| [J747](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980027/) (SAMN43980027) | Maharashtra A lineage | pass |
+| [J772](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980035/) (SAMN43980035) | Maharashtra A lineage | pass |
+| [J777](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980039/) (SAMN43980039) | Maharashtra A lineage | pass |
+| [J778](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980040/) (SAMN43980040) | Maharashtra A lineage | pass |
+| [J779](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980041/) (SAMN43980041) | Maharashtra A lineage | pass |
+| [J780](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980042/) (SAMN43980042) | Maharashtra A lineage | pass |
+| [J781](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980043/) (SAMN43980043) | Maharashtra A lineage | pass |
+| [J782](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980044/) (SAMN43980044) | Maharashtra A lineage | pass |
+| [J783](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881512/) (SAMN38881512) | Maharashtra A lineage | pass |
+| [J784](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980045/) (SAMN43980045) | Maharashtra A lineage | pass |
+| [J793](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980054/) (SAMN43980054) | Maharashtra A lineage | pass |
+| [J794](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980055/) (SAMN43980055) | Maharashtra A lineage | pass |
+| [J795](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980056/) (SAMN43980056) | Maharashtra A lineage | pass |
+| [J796](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980057/) (SAMN43980057) | Maharashtra A lineage | pass |
+| [J797](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881511/) (SAMN38881511) | Maharashtra A lineage | pass |
+| [J798](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980058/) (SAMN43980058) | Maharashtra A lineage | pass |
+| [J799](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980059/) (SAMN43980059) | Maharashtra A lineage | pass with notes |
+| [CM_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN27737813/) (SAMN27737813) | Native India (excluding Maharashtra A) | pass |
+| [J748](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881510/) (SAMN38881510) | Native India (excluding Maharashtra A) | pass |
+| [J750](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980029/) (SAMN43980029) | Native India (excluding Maharashtra A) | pass |
+| [J751](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980030/) (SAMN43980030) | Native India (excluding Maharashtra A) | pass |
+| [J752](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980031/) (SAMN43980031) | Native India (excluding Maharashtra A) | pass |
+| [J753](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881494/) (SAMN38881494) | Native India (excluding Maharashtra A) | pass with notes |
+| [J754](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881495/) (SAMN38881495) | Native India (excluding Maharashtra A) | pass |
+| [J755](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881496/) (SAMN38881496) | Native India (excluding Maharashtra A) | pass |
+| [J756](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881497/) (SAMN38881497) | Native India (excluding Maharashtra A) | pass |
+| [J757](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881498/) (SAMN38881498) | Native India (excluding Maharashtra A) | pass |
+| [J758](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881499/) (SAMN38881499) | Native India (excluding Maharashtra A) | pass |
+| [J759](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881500/) (SAMN38881500) | Native India (excluding Maharashtra A) | pass |
+| [J760](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881501/) (SAMN38881501) | Native India (excluding Maharashtra A) | pass |
+| [J761](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881502/) (SAMN38881502) | Native India (excluding Maharashtra A) | pass |
+| [J762](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881503/) (SAMN38881503) | Native India (excluding Maharashtra A) | pass |
+| [J763](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881504/) (SAMN38881504) | Native India (excluding Maharashtra A) | pass |
+| [J764](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881505/) (SAMN38881505) | Native India (excluding Maharashtra A) | pass |
+| [J766](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881506/) (SAMN38881506) | Native India (excluding Maharashtra A) | pass |
+| [J767](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881507/) (SAMN38881507) | Native India (excluding Maharashtra A) | pass |
+| [J768](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881508/) (SAMN38881508) | Native India (excluding Maharashtra A) | pass |
 | [J718](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881514/) (SAMN38881514) | New Zealand Other (Leigh, Great Barrier Island) | pass |
 | [J719](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881515/) (SAMN38881515) | New Zealand Other (Leigh, Great Barrier Island) | pass |
 | [J720](https://www.ncbi.nlm.nih.gov/biosample/SAMN38881516/) (SAMN38881516) | New Zealand Other (Leigh, Great Barrier Island) | pass |
@@ -120,9 +122,6 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 | [J790](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980051/) (SAMN43980051) | South Africa | pass |
 | [J791](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980052/) (SAMN43980052) | South Africa | pass |
 | [J792](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980053/) (SAMN43980053) | South Africa | pass |
-| [AcTrisAU](https://www.ncbi.nlm.nih.gov/biosample/SAMN32935147/) (SAMN32935147) | — | pass |
-| [CM_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN27737813/) (SAMN27737813) | — | pass |
-| [J772](https://www.ncbi.nlm.nih.gov/biosample/SAMN43980035/) (SAMN43980035) | — | pass |
 
 </details>
 
@@ -142,21 +141,21 @@ flag: DNA quality concern (allele-balance tails and excess heterozygosity sugges
 DNA quality note: a small second mode of heterozygote allele balance near 10-15% ALT from a low-input library suggests a trace of mixed DNA, while heterozygosity after standard genotype filters is only slightly above its peers
 
 **J799** (SAMN43980059) · pass with notes · in the default cohort  
-introduced population (Fiji); DNA quality note: heterozygote allele balance shifts toward the genotypes of J800 (failed, mixed DNA), suggesting a trace of cross-contamination, while heterozygosity and the allele-balance histogram are ordinary
+introduced population (Fiji); DNA quality note: allele balance shifts in comparison with J800 (mixed DNA). J799 has ordinary heterozygosity and no excess of low-level matches to alleles specific to J800 among the Fiji birds
 
 ## Sampling locations
 
-![Native birds come from three Indian sites (Shil, Maharashtra, sampled in 1975 and 1983) and Assam; the introduced birds from Fiji, South Africa, eastern Australia and three New Zealand sites. Johannesburg birds were collected on the zoo grounds; J772 has no mapped origin.](figures/map.png)
+![The two Maharashtra collections share an approximate point near Mumbai. The 1975 birds belong to Maharashtra A and the 1983 birds to Native India, along with CM_2 in Assam. J772 has no confirmed locality within Australia.](figures/map.png)
 
-Native birds come from three Indian sites (Shil, Maharashtra, sampled in 1975 and 1983) and Assam; the introduced birds from Fiji, South Africa, eastern Australia and three New Zealand sites. Johannesburg birds were collected on the zoo grounds; J772 has no mapped origin.
+The two Maharashtra collections share an approximate point near Mumbai. The 1975 birds belong to Maharashtra A and the 1983 birds to Native India, along with CM_2 in Assam. J772 has no confirmed locality within Australia.
 
-3 of 84 samples have no coordinates and are not shown (Cairns 2, unassigned 1). Marker size shows the number of samples at a site.
+3 of 84 samples have no coordinates and are not shown (Cairns 2, Maharashtra A lineage 1). Marker size shows the number of samples at a site.
 
 ## Population structure
 
-![South Africa alone defines PC1; New Zealand Other separates on PC2 and Cairns on PC3-PC4; the Maharashtra subpopulation A birds sit with Melbourne, Fiji and Napier, the invasion lineage they founded.](figures/pca.png)
+![South Africa separates on PC1, Leigh and Great Barrier Island on PC2, and Cairns on PC3 and PC4. Napier stays in the broad Maharashtra A lineage with Melbourne, Fiji, AcTrisAU and J772. Separate founding histories matter for demographic analyses.](figures/pca.png)
 
-South Africa alone defines PC1; New Zealand Other separates on PC2 and Cairns on PC3-PC4; the Maharashtra subpopulation A birds sit with Melbourne, Fiji and Napier, the invasion lineage they founded.
+South Africa separates on PC1, Leigh and Great Barrier Island on PC2, and Cairns on PC3 and PC4. Napier stays in the broad Maharashtra A lineage with Melbourne, Fiji, AcTrisAU and J772. Separate founding histories matter for demographic analyses.
 
 81 fitted, 0 projected, 3 not in the PCA. 42,524 SNPs on the autosomal panel. Percentages show variance in the fit.
 
@@ -184,19 +183,23 @@ Every bird passes both numerical criteria; the two failures are a mixed-DNA samp
 
 One same-genome pair (J774/J775, one copy dropped) and six second-degree or weaker ties, recorded without cost; no first-degree pairs. J800 rows are inflated by mixed DNA.
 
-3486 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately.
+3486 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species.
 
 [3486 of 3486 possible pairs](kinship.tsv) among 84 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
 
+## Fiji alleles
+
+![Fiji alleles](figures/fiji-alleles.png)
+
 ## Populations
 
-### India native (IND: Other)
+### Native India (excluding Maharashtra A)
 
-20 samples. Native-range birds from Tamil Nadu, Madhya Pradesh and Maharashtra (1983), which P3 groups as "IND: Other" [P3:Table S1.2 metadata_all_samples, M0298] and finds weakly differentiated (pairwise FST comparable to within-cluster values) [P3:Results]. In the report PCA they form one cluster (PC2 0.11-0.16, PC3 0.11-0.17) with Tamil Nadu slightly offset. Internal structure by site is small. Excludes the 1975 Maharashtra subpopulation A, which P3 separated by clustering.
+21 samples. P3 grouped Tamil Nadu, Madhya Pradesh and the 1983 Maharashtra birds as “IND: Other” and found isolation by distance across native India after excluding Maharashtra A [P3:Results]. Tamil Nadu shows some internal structure. We include CM_2 from Assam [P4:Methods] by judgement. Its position extends the Indian PCA cluster toward the other groups. With no northeastern peers, geographic structure and admixture cannot be distinguished. The six Maharashtra A birds from 1975 cluster separately.
 
-### Maharashtra A lineage (Maharashtra subpopulation A, Melbourne, Fiji, Napier)
+### Maharashtra A lineage
 
-30 samples. P3: "Maharashtra subpopulation A, Melbourne, Napier, and Fiji (Fig. 4, cluster 2C) show very low genetic differentiation (pairwise- F ST &lt; 0.05)", with Maharashtra subpopulation A the likely native source of these introductions [P3:Results] [P2:Introduction]. The report PCA places all four collections together (PC1 -0.07 to -0.04, PC3 -0.11 to -0.02). Each introduced population went through its own founding event (Melbourne 1862-1872, Fiji 1890-1900, Napier from Melbourne) [P5:Table I] [P2:Figure 1], so allele frequencies differ somewhat between collections; analysts testing invasion history may want to split by collection.
+32 samples. P3 cluster 2C includes Maharashtra A, Melbourne, Fiji and Napier [P3:Fig. 4]. We include AcTrisAU and J772 by PCA affinity. Newcastle lies in a Sydney-derived group [P6:Results], and J772’s exact origin is unknown. Neither assignment identifies a founding source. Against Maharashtra A and Melbourne plus these two birds, Hudson FST is 0.025 for Fiji and 0.034 for Napier ([DEC14](decisions.md#dec14)). These collections have separate founder histories [P2:Fig. 1]. Analyse them separately when estimating recent effective population size.
 
 ### New Zealand Other (Leigh, Great Barrier Island)
 
@@ -204,11 +207,13 @@ One same-genome pair (J774/J775, one copy dropped) and six second-degree or weak
 
 ### Cairns
 
-7 samples. Ewart et al. place Cairns in the Melbourne-derived cluster but with pairwise FST 0.071 from Melbourne [P6:Discussion]; in the report PCA the Cairns birds form their own group on PC3 and PC4 (PC4 0.30-0.33 against at most 0.13 for every other bird), so they are kept apart from the Maharashtra A lineage. Includes both copies of the J774/J775 genome; excludes J772, whose origin is unconfirmed and which does not cluster with Cairns.
+7 samples. Cairns has Melbourne-related ancestry but separates on PC3 and PC4. Hudson FST against the same 16 birds used for Napier is 0.066, about twice the Napier estimate ([DEC14](decisions.md#dec14)). P6 reports FST of 0.071 against Melbourne [P6:Discussion]. Both J774 and J775 belong here, with J774 retained as the single representative. J772 falls outside this cluster.
 
 ### South Africa
 
 8 samples. An introduction founded from an unsampled Indian source, highly differentiated from all other populations (P3: high pairwise FST with Hawaii and lower with IND: Other) [P3:Results] [P2:Figure 1]; it alone defines PC1 of the report PCA (0.28-0.33). Strong founder-effect homozygosity (filtered F 0.21-0.38) [P5:Abstract].
+
+[Additional notes](notes.md)
 
 ## Evidence and history
 
@@ -216,4 +221,4 @@ One same-genome pair (J774/J775, one copy dropped) and six second-degree or weak
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded.

@@ -3,25 +3,28 @@
   "species": "acridotheres-tristis",
   "assembly": "GCA_027559615.1",
   "evidence_repository": "sample-evidence-v2",
-  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "evidence_commit": "09e63062d9b49f6bb6bf3f5d4816561215215ce7",
   "uncommitted_changes": false,
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b24",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex-release",
+    "released_on": "2026-12-23",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "6a1c2e2169505c84f96505c706cb469401306c0d",
     "note": null
   },
   "agents": [
-    "v2-b24"
+    "v2-b24",
+    "codex-fiji",
+    "codex-pop",
+    "codex-release"
   ],
   "exporter": {
     "version": "0.1.0",
-    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
-    "modified": false
+    "commit": "09e63062d9b49f6bb6bf3f5d4816561215215ce7",
+    "modified": true
   },
   "files": [
     "populations.tsv",
@@ -30,12 +33,14 @@
     "sample_qc/calls.md",
     "sample_qc/decisions.md",
     "sample_qc/decisions.tsv",
+    "sample_qc/figures/fiji-alleles.png",
     "sample_qc/figures/heterozygosity.png",
     "sample_qc/figures/map.png",
     "sample_qc/figures/pca.png",
     "sample_qc/figures/qc.png",
     "sample_qc/figures/relatedness.png",
     "sample_qc/kinship.tsv",
+    "sample_qc/notes.md",
     "sample_qc/pairs.tsv",
     "sample_qc/papers.md",
     "sample_qc/pca/pca.tsv",
