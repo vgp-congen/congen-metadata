@@ -29,6 +29,11 @@ Question: which paper generated the nine Roman goose runs?
   uses it as a test set (reuse). No other paper from the institute fits.
 - Call: P8, `sample_match`. Confidence moderate-high (four independent details agree; the missing full text
   is the gap). The type call (bred line) does not depend on it: it rests on the BioSample breed field.
+- Update 2026-12-23 (f-18, DEC13 supersedes DEC7): P8 was obtained and read. Its data statement deposits the
+  Roman (RM), Hortobagy, Magang, Lionhead and Zi reads in PRJNA722049 and its Landes geese in PRJNA631863, which
+  explains the 47 public runs against 57 birds; its Methods describe sampling the Roman geese ("collected from
+  Ningbo Langde Company in Zhejiang province"), DNA from whole blood and ~10X sequencing on the Illumina X10.
+  Call: P8, `data_availability`, confidence high. Not consequential (no type, QC or cohort change).
 
 ## Sample type (DEC2, DEC3, DEC4)
 
@@ -59,6 +64,12 @@ wintering season, so their `location_notes` say the breeding origin is unknown. 
 Kazakh birds to the eastern subspecies rubrirostris by locality; that is recorded as a note on
 SAMEA112262521-SAMEA112262525 (applied by collector and locality, not from a record field).
 
+Update 2026-12-23 (f-18): the published P14 was obtained. The sample statements relied on from its author
+revision (P15) are unchanged, and its Appendix S1 says the collection's Iranian and Norwegian birds were shot
+in the hunting season and the Finnish birds collected through the Finnish Game and Research Institute with
+hunters; the Greek material was moulted feathers and one carcass. That is more direct support for wild birds;
+specimen codes are still not given, so the link stays by collector and locality. DEC2 confirmed unchanged.
+
 ### SAMEA104378306: `captive (possible)` (DEC3)
 
 - The only greylag of PRJEB20373 and of P1/P2. P1's appendix: "All samples were collected from captive
@@ -85,6 +96,10 @@ so `bred line`, basis `record`. Provenance fields are empty: a breed's place of 
 Italy; Yili, Xinjiang) is breed history, not a wild founder locality; `location_notes` keep that and, for the
 P6 flock, the sampling place (Nanfeng County, Jiangxi). The independent reviewer agreed.
 
+Update 2026-12-23 (f-18): P8 names the Roman flock, "collected from Ningbo Langde Company in Zhejiang province",
+one of six domestic breeds it sampled. DEC4 is confirmed unchanged; the farm is added to the Roman geese's
+`location_notes` (provenance fields stay empty).
+
 ## Chromosome panel and sex (DEC11)
 
 `kinship/panel.json` uses the NCBI sequence report [D2]: chromosomes 1-39 primary (autosomal), Z
@@ -101,6 +116,12 @@ male pattern). The twelve show the female pattern (Z depth 0.38-0.47, Z heterozy
 missing 0.16-0.25). Most likely the sex field was filled uniformly at submission, but that is not
 established. Under POLICY 44 the records are left as they are and the conflict is in `attention`. No
 decision depends on sex.
+
+Update 2026-12-23 (f-18, DEC14 supersedes DEC11, same outcome): P8 Table 1a gives its ten Roman geese (RM1-RM10)
+as one male and nine female, sexed by down colour in the first week. The nine sheet birds RM2-RM10 all show the
+female pattern, so the BioSample `male` is wrong for at least eight of them, which fits uniform filling at
+submission. P8 gives no per-bird sexes, so no `kinship/sex.tsv` is added and the records stay as they are; the
+`attention` notes now cite P8.
 
 ## DNA quality: GC-dependent coverage (DEC5)
 
@@ -340,7 +361,7 @@ sites, 38 fitted; previously 33,410 sites, 37 fitted, with SAMEA112262522 exclud
 from domestic on PC1 (17.5%), Roman from Landes on PC2 (6.3%), and eastern from northern European greylags on
 PC3 (3.7%; Iran and Kazakhstan -0.19 to -0.35, Greece -0.35, Sweden and Finland +0.08 to +0.46; the axis sign
 flipped relative to the earlier fit). PC4 (3.4%) separates the Greek greylag (+0.87) from the eastern birds
-(-0.11 to -0.33) and is not interpreted. SAMEA112262522 sits with the Eastern birds on PC3 (-0.31); on PC1 it is
+(-0.11 to -0.33). See the Prespa Lakes follow-up below. SAMEA112262522 sits with the Eastern birds on PC3 (-0.31); on PC1 it is
 the least negative greylag (-0.17 against -0.20 to -0.23), as expected for the bird with the most missing PCA
 genotypes (27,838 called of 33,706, against 31,371 or more for every other bird), so its PC1 offset is not read
 as ancestry. SAMN21928429 is projected (hybrid) and SAMN26740353 projected (separate from SAMN26740357). The archived pipeline PCA shows the same
@@ -348,10 +369,66 @@ east-west split on its PC3, including the evenly covered Kazakh bird, so the spl
 
 Populations (`populations.tsv`): Northern European greylag (Sweden and Finland, 7) and Eastern greylag
 (rubrirostris; Iran and Kazakhstan, 5) are separated because the split is the main structure within the wild
-birds and matches the subspecies assignment in P5; the Swedish-Finnish gradient stays within one group. The
-Greek bird is unassigned (with the eastern birds on PC3, alone on PC4, no subspecies statement, few
-calls). Domestic breeds are their own groups (Landes 15 across three projects in one tight cluster; Roman 9;
+birds and matches the subspecies assignment in P5; the Swedish-Finnish gradient stays within one group. The third wild population is Prespa Lakes greylag (U09, DEC15).
+Domestic breeds are their own groups (Landes 15 across three projects in one tight cluster; Roman 9;
 Yili, YL2 only, with the hybrid YL3 unassigned). SAMEA104378306 is unassigned (captive, unknown origin).
+
+### Prespa Lakes (U09, SAMEA112262526, DEC15)
+
+The initial review left U09 unassigned. Tim assigned it to Prespa Lakes greylag on 2026-12-23.
+P3 Table S1 links U09 to GR1, collected at Miliónas near Little Prespa (D6). Bounas et al. (P16)
+document a small, resident population there with evidence of a bottleneck. Their 51 mitochondrial
+samples shared E7, also reported in the six Greek birds in P14 Table 2. We cannot identify U09
+among those specimens. A visiting bird remains possible. We infer local membership from the
+collection locality, the published population history and the autosomal evidence.
+
+U09 overlaps the eastern birds on PC3 but separates on PC4. Uneven coverage could distort the fit.
+To check this, we repeated PCA with the 13 wild birds alone, starting with the 74,733 site-filtered
+autosomal SNPs. We kept 7,539 sites called in every bird at DP ≥8, GQ ≥20 and heterozygote allele
+balance 20–80%, omitting the upper depth cap. Of these, 3,173 had at least two copies of the minor
+allele. After centering and scaling by the expected genotype standard deviation, U09 had the largest
+absolute score on the second axis. That held when omitting each autosome in turn. Shared sites
+preferentially sample well-covered regions, so this check addresses missing genotypes and single
+chromosomes without resolving all coverage bias. The PCA alone could not establish residency.
+
+**Mitochondrial check.** We checked the U09 BAM read-group sample, then used its CSI index to
+read the control region on OZ124297.1 (D7, D8). We counted one base per template, retaining the
+higher-quality observation in overlapping mates, using primary, nonduplicate, QC-passing proper
+pairs with mapping quality ≥30 and base quality ≥25. The consensus between the P14 primer sites
+was unchanged on relaxing the alignment filters. A cytosine run around 15,614 had variable length
+and lies outside the shorter marker comparison below.
+
+We reconstructed the 204 positions of the P17 Fig. 3 comparison from the two sequenced blocks
+of MH491824.1, checking the D4/D5 sequence (MH491823.1) against all 30 variable positions in
+Table S2. U09 matched the ANS10 sequence (KT276342.1), equivalent to E6 on those 204 bases,
+at 203 positions. At marker position 102 (OZ124297.1:15806), 15,017 of 15,059 templates carried
+T instead of C, with support on both strands. E7 and E8 are each one step from E6 in Fig. 3.
+The network gives distances without identifying the substitutions, and we found no labelled
+E7 reference sequence in the sources checked. E7 is plausible given the population evidence.
+The BAM does not establish that label. The assignment does not depend on it.
+
+## Human review of coverage and publication notes
+
+The nine DNA quality notes now give the fraction of 74,733 autosomal sites retaining
+a genotype under the complete kinship filters. Earlier percentages above describe
+the fraction of existing calls on chromosomes 1–9 reaching depth eight. Those two
+quantities have different denominators. U05 retained 5,964 genotypes (8.0%).
+At least 11 of 13 wild birds passed at 3,587 sites. Removing only the sample-specific
+upper depth cutoff raised that count to 19,327 (investigations/overlap.tsv).
+
+We compared U05 to U01 in 16 prespecified intervals on chromosomes 1, 2, 9 and 24.
+An increasing function of GC content in 1,024 bp neighborhoods explained 69% of
+U05 log-transformed depth variation when predicting each chromosome from the other
+three. At high-depth SNPs supported by other birds, independent sets of eight
+fragments repeated both alleles in 983 of 1,035 U05 tests. The contrast between
+the two chromosome 9 intervals shows that this result depends on mapping quality.
+The test measures repeatability within a library. It cannot establish a genome-wide
+error rate or justify accepting every high-depth call. See investigations/local-depth/report.md
+and inputs.tsv for the methods, GenomeArk alignments, variant calls and assembly sequence.
+
+Tim retained the existing QC decisions and all 13 wild birds. The publication notes
+describe the coverage limitation, the twelve recorded-sex discrepancies (DEC14) and
+the independent evidence for Prespa (DEC15). We preserved the original sex records.
 
 ## Independent review
 
@@ -391,3 +468,6 @@ adopted (reason above).
   collections, decisions, QC failure and hybrid flag, PCA, heterozygosity, QC and relatedness figures,
   populations, grouped notes for reanalysis, per-sample evidence).
 - Reassessed: POLICY 56 (judgement), 2026-12-23, v2-p56-10: SAMEA112262522 (AnAn01U05), a former reviewer-dependent rule failure (REV1 "high missingness"), is pass with notes: the most extreme of the GC-dependent coverage series (chromosome 1-9 median depth 3, F_MISS 0.21, 5,964 filtered genotypes against 7,539 for SAMEA112262526) with ordinary heterozygosity, allele balance, homozygote other-allele reads and kinship row at adequate depth; DEC12 supersedes DEC5 (other eight birds unchanged); its two pairs `not needed` -> `keep both`, no restriction; PCA refitted (38 fitted, 33,706 sites); independent Fable reviewer agreed (pass with notes, alternative concern rejected); validation 0 errors, 0 warnings; report rebuilt and inspected; counts QC pass 39 -> 40, passing wild 12 -> 13, candidates 12 -> 13, selected 12 -> 13 (Eastern greylag 4 -> 5); DNA quality 8 -> 9 pass with notes, 31 pass, 1 -> 0 fail; open decisions none.
+- Updated: new papers (P8, P14), 2026-12-23, f-18: P8 (Yang et al. 2022, full text) read: PRJNA722049 link `sample_match` -> `data_availability` (DEC13 supersedes DEC7); Roman flock (Ningbo Langde Company, Zhejiang) added to location_notes, DEC4 confirmed; P8 Table 1a (Roman 1 male, 9 female) supports the recorded-sex conflict, records unchanged (DEC14 supersedes DEC11). P14 published version and supplements filed (P15 author revision agrees; Appendix S1 adds hunting/field collection modes): DEC2 confirmed. No consequential change, so no independent reviewer was needed (none run in this filing run). Kinship inputs unchanged, not rerun. Open decisions none; counts unchanged (sequenced 40, QC pass 40, passing wild 13, candidates 13, selected 13).
+- Human review, 2026-12-23. Tim approved Prespa Lakes greylag for U09 (DEC15). Updated the northern and eastern PCA ranges. All 13 wild birds remain in the default cohort.
+- 2026-12-23. Tim approved the final review with the nine revised DNA quality notes, PC3–PC4 view and three publication sections. No QC, kinship or cohort changes.

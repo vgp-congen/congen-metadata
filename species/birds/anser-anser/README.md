@@ -18,7 +18,7 @@
 
 No default samples have coordinates. **13** have only a place name. The PCA uses **38 fitted samples** and 33,706 SNPs. The detailed report includes 2 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
 
-PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the eastern greylags (Iran, Kazakhstan) from the Swedish and Finnish birds, with the Greek bird at the eastern end.
+The first two principal components separate wild greylags from domestic breeds and distinguish the major domestic lineages. Among wild birds, PC3 separates Sweden and Finland from Iran and Kazakhstan. The single Greek bird falls near the eastern birds on PC3 but separates strongly on PC4, consistent with its inferred origin in the isolated Prespa Lakes population.
 
 [Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
@@ -27,8 +27,9 @@ PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the e
 | Eastern greylag (rubrirostris) | Iran, Kazakhstan | 5 | 5 | 0 |
 | Landes goose (breed) | Unknown | 15 | 0 | 0 |
 | Northern European greylag | Finland, Sweden | 7 | 7 | 0 |
+| Prespa Lakes greylag | Greece | 1 | 1 | 0 |
 | Roman goose (breed) | Unknown | 9 | 0 | 0 |
-| Unassigned | Greece, unknown | 3 | 1 | 0 |
+| Unassigned | Unknown | 2 | 0 | 0 |
 | Yili goose (breed) | Unknown | 1 | 0 | 0 |
 | **Total** | | **40** | **13** | **0** |
 
@@ -61,7 +62,7 @@ PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the e
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (27)</summary>
@@ -102,6 +103,12 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Why can a 22× genome have so little usable coverage?](sample_qc/notes.md#why-can-a-22-genome-have-so-little-usable-coverage)
+- [Which recorded sexes conflict with the genomic evidence?](sample_qc/notes.md#which-recorded-sexes-conflict-with-the-genomic-evidence)
+- [Why does the Greek bird have its own population?](sample_qc/notes.md#why-does-the-greek-bird-have-its-own-population)
 
 ## Getting the data
 

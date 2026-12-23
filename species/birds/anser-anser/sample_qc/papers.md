@@ -1,6 +1,6 @@
 # *Anser anser* · Source papers
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 Which study generated the reads in each BioProject, as established in the species review. Credit these studies when using the data. Papers that only reuse the data are listed under each project.
 
@@ -81,12 +81,12 @@ P11 (10.1016/j.psj.2022.102269), P12 (10.3389/fvets.2022.847481), P13 (10.1016/j
 [PRJNA722049](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA722049/) · Selective signature associated with coat colour in swan and greylag geese · 9 samples
 
 **P8** · [Yang Y, Wang H, Li G, Liu Y, Wang C, Qiu S, Wang X, Yao J, Zhu L, He D (2022). Using comparative genomics to detect mutations regulating plumage variations in graylag (A. anser) and swan geese (A. cygnoides). Gene 834:146612](https://doi.org/10.1016/j.gene.2022.146612)  
-Link: `sample_match`
+Link: `data_availability`
 
 <details>
 <summary>Evidence linking these samples to the source</summary>
 
-No data statement could be read (P8 not obtained) and the BioProject links no paper [D4]. The match rests on independent details (calls.md, PRJNA722049): the BioProject says "In total, 57 geese were re-sequenced at &#126;10X depth on Illumina X10 platform" and concerns white coat colour and EDNRB2 [BP(PRJNA722049)]; P8 reports "genomes from 57 individuals belonging to six breeds showing different plumages were sequenced at ∼10X depth" and an EDNRB2 candidate region [D5]; the project owner is the Shanghai Academy of Agricultural Sciences [D4], the affiliation of nine of P8's ten authors [D5]; runs released 2021-07-31, P8 published August 2022. Sheet runs are HiSeq X Ten [RUN(SAMN18744284):Model="HiSeq X Ten"] with breed Roman. P7 independently describes PRJNA722049 as the source of its Roman and Hortobagy goose data [P7:Methods]
+P8 data statement: "The raw reads from re-sequencing Magang (MG), Lionhead (ST), Zi (HZ), Roman (RM), and Hortobagy (HT) goose breeds were deposited in NCBI (PRJNA722049). Whole genome sequencing data for the Landes geese (LD) has been released in the project of PRJNA631863" [P8:6. Software and data availability]. P8 Methods describe generating these genomes: "There were 57 geese belonging to six breeds ... (2) Roman geese (RM) were collected from Ningbo Langde Company in Zhejiang province"; "Genomic DNA was extracted from whole blood ... All libraries were sequenced with &#126;10X depth on the Illumina X10 platform" [P8:2.1, 2.2]; Table 1a lists RM n = 10 (1 male, 9 female) [P8:Table 1a]. The BioProject text matches ("In total, 57 geese were re-sequenced at &#126;10X depth on Illumina X10 platform") [BP(PRJNA722049)]; owner Shanghai Academy of Agricultural Sciences [D4], the authors' institution. ENA holds 47 runs (RM1-RM10, HT1-HT10 and the Chinese breeds), i.e. the 57 birds less the 10 Landes geese deposited in PRJNA631863. Sheet runs are HiSeq X Ten [RUN(SAMN18744284):Model="HiSeq X Ten"] with breed Roman, RM2-RM10. P7 independently describes PRJNA722049 as the source of its Roman and Hortobagy goose data [P7:Methods]
 
 </details>
 
@@ -160,3 +160,7 @@ none
 **P14** · [Heikkinen ME, Ruokonen M, Alexander M, Aspi J, Pyhäjärvi T, Searle JB (2015). Relationship between wild greylag and European domestic geese based on mitochondrial DNA. Animal Genetics 46(5):485-497](https://doi.org/10.1111/age.12319)
 
 **P15** · [Heikkinen ME et al. (2015). Relationship between wild greylag and European domestic geese based on mitochondrial DNA. Submitted revision of P14, dated 27 April 2015, White Rose eprints 100627](https://eprints.whiterose.ac.uk/100627/1/Submitted_revision_Heikkinen_et_al_27042015.pdf)
+
+**P16** · [Bounas A, Catsadorakis G, Logotheti A, Voslamber B, Magoulas A, Tsaparis D (2018). Conservation genetics of a resident population of Greylag Goose (Anser anser) at the southernmost limit of the species’ distribution in Europe. Avian Research 9:47](https://doi.org/10.1186/s40657-018-0139-0)
+
+**P17** · [Honka J, Heino MT, Kvist L, Askeyev IV, Shaymuratova DN, Askeyev OV, Askeyev AO, Heikkinen ME, Searle JB, Aspi J (2018). Over a Thousand Years of Evolutionary History of Domestic Geese from Russian Archaeological Sites, Analysed Using Ancient DNA. Genes 9(7):367](https://doi.org/10.3390/genes9070367)

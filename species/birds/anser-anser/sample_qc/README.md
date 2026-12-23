@@ -1,8 +1,8 @@
 # *Anser anser* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
-**13 of 40** samples in the default cohort across 5 populations. **40 of 40** pass QC.
+**13 of 40** samples in the default cohort across 6 populations. **40 of 40** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
@@ -24,10 +24,11 @@ The **default cohort** is a suggested starting set for population genetic analys
 | --- | --- | --- | --- | --- | --- |
 | Northern European greylag | 7 | 7 | 7 | 7 | 3 |
 | Eastern greylag (rubrirostris) | 5 | 5 | 5 | 5 | 1 |
+| Prespa Lakes greylag | 1 | 1 | 1 | 1 | 0 |
 | Landes goose (breed) | 15 | 15 | 0 | 0 | 0 |
 | Roman goose (breed) | 9 | 9 | 0 | 0 | 0 |
 | Yili goose (breed) | 1 | 1 | 0 | 0 | 0 |
-| *Unassigned* | 3 | 3 | 1 | 1 | 0 |
+| *Unassigned* | 2 | 2 | 0 | 0 | 0 |
 
 Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
@@ -83,7 +84,7 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [AnAn01U13](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262529/) (SAMEA112262529) | Northern European greylag | pass with notes |
 | [AnAn01U14](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262530/) (SAMEA112262530) | Northern European greylag | pass with notes |
 | [AnAn01U15](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262531/) (SAMEA112262531) | Northern European greylag | pass |
-| [AnAn01U09](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262526/) (SAMEA112262526) | — | pass with notes |
+| [AnAn01U09](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262526/) (SAMEA112262526) | Prespa Lakes greylag | pass with notes |
 
 </details>
 
@@ -97,37 +98,37 @@ Among samples that pass QC: 31 pass · 9 pass with notes.
 For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **4 of 13** samples in the default cohort.
 
 **AnAn01U04** (SAMEA112262521) · pass with notes · in the default cohort  
-subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 7 (chromosomes 10-39 at 15), so standard depth filters keep 45% of their calls, while depth-filtered calls are ordinary
+subspecies rubrirostris by sampling locality; DNA quality note: Uneven GC-dependent coverage. Mean depth is 29.1× and median genotype depth is 8× (7× on chromosomes 1–9). The kinship filters retain genotypes at 26.4% of autosomal QC sites. Filtered heterozygosity is within the range of other wild greylags.
 
 **AnAn01U05** (SAMEA112262522) · pass with notes · in the default cohort  
-subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 3 (chromosomes 10-39 at 13), so standard depth filters keep 33% of their calls, unfiltered F and missingness are inflated by heterozygote dropout and this bird keeps the fewest usable calls of the greylags, while depth-filtered calls are ordinary
+subspecies rubrirostris by sampling locality; DNA quality note: Extremely uneven GC-dependent coverage. Mean depth is 21.6× and median genotype depth is 5× (3× on chromosomes 1–9). The kinship filters retain genotypes at 8.0% of autosomal QC sites. Heterozygote dropout can inflate estimates of inbreeding. Many high-depth genotypes have strong read support in well-mapped regions. See species notes.
 
 **AnAn01U06** (SAMEA112262523) · pass with notes · in the default cohort  
-subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 5 (chromosomes 10-39 at 14), so standard depth filters keep 37% of their calls and unfiltered F is inflated by heterozygote dropout, while depth-filtered calls are ordinary
+subspecies rubrirostris by sampling locality; DNA quality note: Extremely uneven GC-dependent coverage. Mean depth is 27.0× and median genotype depth is 6× (5× on chromosomes 1–9). The kinship filters retain genotypes at 16.0% of autosomal QC sites. Heterozygote dropout can inflate estimates of inbreeding. Filtered heterozygosity is within the range of other wild greylags.
 
 **AnAn01U07** (SAMEA112262524) · pass with notes · in the default cohort  
-subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 7 (chromosomes 10-39 at 17), so standard depth filters keep 50% of their calls, while depth-filtered calls are ordinary
+subspecies rubrirostris by sampling locality; DNA quality note: Uneven GC-dependent coverage. Mean depth is 23.6× and median genotype depth is 9× (7× on chromosomes 1–9). The kinship filters retain genotypes at 33.2% of autosomal QC sites. Filtered heterozygosity is within the range of other wild greylags.
 
 **AnAn01U09** (SAMEA112262526) · pass with notes · in the default cohort  
-DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 4 (chromosomes 10-39 at 14), so standard depth filters keep 32% of their calls and unfiltered F is inflated by heterozygote dropout, while depth-filtered calls are ordinary
+DNA quality note: Extremely uneven GC-dependent coverage. Mean depth is 26.4× and median genotype depth is 5× (4× on chromosomes 1–9). The kinship filters retain genotypes at 10.1% of autosomal QC sites. Heterozygote dropout can inflate estimates of inbreeding. Filtered heterozygosity is within the range of other wild greylags.
 
 **AnAn01U11** (SAMEA112262527) · pass with notes · in the default cohort  
-DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 10 (chromosomes 10-39 at 32), so standard depth filters keep 59% of their calls, while depth-filtered calls are ordinary
+DNA quality note: Uneven GC-dependent coverage. Mean depth is 30.9× and median genotype depth is 13× (10× on chromosomes 1–9). The kinship filters retain genotypes at 40.3% of autosomal QC sites. Filtered heterozygosity is within the range of other wild greylags.
 
 **AnAn01U12** (SAMEA112262528) · pass with notes · in the default cohort  
-DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 9 (chromosomes 10-39 at 14), so standard depth filters keep 59% of their calls, while depth-filtered calls are ordinary
+DNA quality note: Uneven GC-dependent coverage. Mean depth is 12.9× and median genotype depth is 11× (9× on chromosomes 1–9). The kinship filters retain genotypes at 58.6% of autosomal QC sites. Filtered heterozygosity is within the range of other wild greylags.
 
 **AnAn01U13** (SAMEA112262529) · pass with notes · in the default cohort  
-DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 11 (chromosomes 10-39 at 20), so standard depth filters keep 65% of their calls, while depth-filtered calls are ordinary
+DNA quality note: Uneven GC-dependent coverage. Mean depth is 16.5× and median genotype depth is 13× (11× on chromosomes 1–9). The kinship filters retain genotypes at 63.9% of autosomal QC sites. Filtered heterozygosity is within the range of other wild greylags.
 
 **AnAn01U14** (SAMEA112262530) · pass with notes · in the default cohort  
-DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 6 (chromosomes 10-39 at 19), so standard depth filters keep 44% of their calls and unfiltered F is inflated by heterozygote dropout, while depth-filtered calls are ordinary
+DNA quality note: Uneven GC-dependent coverage. Mean depth is 19.1× and median genotype depth is 8× (6× on chromosomes 1–9). The kinship filters retain genotypes at 24.8% of autosomal QC sites. Heterozygote dropout can inflate estimates of inbreeding. Filtered heterozygosity is within the range of other wild greylags.
 
 ## Population structure
 
-![PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the eastern greylags (Iran, Kazakhstan) from the Swedish and Finnish birds, with the Greek bird at the eastern end.](figures/pca.png)
+![The first two principal components separate wild greylags from domestic breeds and distinguish the major domestic lineages. Among wild birds, PC3 separates Sweden and Finland from Iran and Kazakhstan. The single Greek bird falls near the eastern birds on PC3 but separates strongly on PC4, consistent with its inferred origin in the isolated Prespa Lakes population.](figures/pca.png)
 
-PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the eastern greylags (Iran, Kazakhstan) from the Swedish and Finnish birds, with the Greek bird at the eastern end.
+The first two principal components separate wild greylags from domestic breeds and distinguish the major domestic lineages. Among wild birds, PC3 separates Sweden and Finland from Iran and Kazakhstan. The single Greek bird falls near the eastern birds on PC3 but separates strongly on PC4, consistent with its inferred origin in the isolated Prespa Lakes population.
 
 38 fitted, 2 projected, 0 not in the PCA. 33,706 SNPs on the autosomal panel. Percentages show variance in the fit.
 
@@ -143,9 +144,9 @@ The wild greylags are far more heterozygous than the Landes and Yili domestic br
 
 ## Depth and missingness
 
-![All samples pass the depth and missingness criteria; mean depth overstates usable depth for the GC-biased greylags, most of all the Iranian greylag SAMEA112262522, whose missingness (0.21) comes from low-depth dropout on GC-poor chromosomes.](figures/qc.png)
+![All samples pass the depth and missingness criteria. Nine wild birds have uneven coverage that tracks GC content. U05 averages 21.6×, yet the kinship filters retain genotypes at only 8.0% of autosomal QC sites.](figures/qc.png)
 
-All samples pass the depth and missingness criteria; mean depth overstates usable depth for the GC-biased greylags, most of all the Iranian greylag SAMEA112262522, whose missingness (0.21) comes from low-depth dropout on GC-poor chromosomes.
+All samples pass the depth and missingness criteria. Nine wild birds have uneven coverage that tracks GC content. U05 averages 21.6×, yet the kinship filters retain genotypes at only 8.0% of autosomal QC sites.
 
 40 of 40 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria.
 
@@ -155,19 +156,39 @@ All samples pass the depth and missingness criteria; mean depth overstates usabl
 
 One first-degree pair (Landes LD01-LD05) and a few second-degree ties among the domestic breeds; among wild greylags only a weak Finnish pair (SAMEA112262530-SAMEA112262531), recorded but not pruned.
 
-780 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately.
+780 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 2 measured samples are assigned to no population; their pairs are shown separately.
 
 [780 of 780 possible pairs (TSV)](kinship.tsv) among 40 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
+
+## Gc and depth
+
+![Gc and depth](figures/gc-and-depth.png)
+
+## Mapping comparison
+
+![Mapping comparison](figures/mapping-comparison.png)
+
+## Prespa
+
+![Prespa](figures/prespa.png)
+
+## Two greylags
+
+![Two greylags](figures/two-greylags.png)
 
 ## Populations
 
 ### Northern European greylag
 
-7 samples. Wild greylags from Sweden (Uppland, Öland) and Finland (five sites) [P3:Additional file 1 Table S1]. They form one end of report PCA PC3 (scores -0.06 to -0.47, a gradient from the Swedish to the Finnish birds) and of pipeline PC3, apart from the eastern birds; their pairwise kinship is ordinary ([DEC1](decisions.md#dec1)). P5 lists Northern and Southern Finland among its wild graylag populations [P5:Supplementary File 1 Table S1]; the Sweden-Finland gradient is left within the group
+7 samples. Wild greylags from Sweden (Uppland, Öland) and Finland (five sites) [P3:Additional file 1 Table S1]. They form one end of report PCA PC3 (scores +0.08 to +0.46, a gradient from the Swedish to the Finnish birds) and of pipeline PC3, apart from the eastern birds; their pairwise kinship is ordinary ([DEC1](decisions.md#dec1)). P5 lists Northern and Southern Finland among its wild graylag populations [P5:Supplementary File 1 Table S1]; the Sweden-Finland gradient is left within the group
 
 ### Eastern greylag (rubrirostris)
 
-5 samples. Wild greylags from Gilan and Fereydunkenar (Iran, wintering birds) and Kulykol (Kazakhstan) [P3:Additional file 1 Table S1]; P5 states "we can be confident that the Iranian and Kazakhstani samples belonged to the eastern subspecies rubrirostris" [P5:Materials and methods, Sampling]. They separate from the Northern European birds on report PCA PC3 (0.20 to 0.38) and pipeline PC3, including the evenly covered Kazakh bird SAMEA112262525, so the split is not a coverage artifact. The Iranian birds were sampled in winter, so their breeding populations are unknown. The Greek bird SAMEA112262526 is left unassigned: it scores with the eastern birds on PC3 but alone on PC4, P5 does not assign it a subspecies, and it has few filtered calls (second fewest of the greylags after SAMEA112262522)
+5 samples. Wild greylags from Gilan and Fereydunkenar (Iran, wintering birds) and Kulykol (Kazakhstan) [P3:Additional file 1 Table S1]; P5 states "we can be confident that the Iranian and Kazakhstani samples belonged to the eastern subspecies rubrirostris" [P5:Materials and methods, Sampling]. They separate from the Northern European birds on report PCA PC3 (-0.35 to -0.19) and pipeline PC3, including the evenly covered Kazakh bird SAMEA112262525, so the split is not a coverage artifact. The Iranian birds were sampled in winter, so their breeding populations are unknown.
+
+### Prespa Lakes greylag
+
+1 samples. U09 (GR1) was collected at Miliónas near Little Prespa [P3:Additional file 1 Table S1] [D6]. The lakes support a small resident population with evidence of genetic isolation and a past bottleneck [P16:Results and Discussion]. U09 falls near the eastern birds on PC3 but separates on PC4. The separation persists at sites called in all 13 wild birds. We infer local membership from the collection site and genetic evidence ([DEC15](decisions.md#dec15)). Individual residency is unconfirmed.
 
 ### Landes goose (breed)
 
@@ -181,10 +202,12 @@ One first-degree pair (Landes LD01-LD05) and a few second-degree ties among the 
 
 1 samples. Yili domestic breed of Xinjiang [P7:Methods, Sampling]; P7 finds structure within the breed from Chinese domestic goose introgression. The hybrid YL3 (SAMN21928429), which P7 places in its own group (YL pop1) and which carries recent Anser cygnoides ancestry ([DEC6](decisions.md#dec6)), is left unassigned
 
+[Coverage, sex metadata and population structure in the greylag goose](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

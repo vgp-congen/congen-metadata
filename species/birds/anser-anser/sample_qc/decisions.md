@@ -1,8 +1,8 @@
 # *Anser anser* · Review decisions
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
-**11 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
+**12 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
@@ -14,9 +14,10 @@ Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README
 | [DEC8](#dec8) | Relatedness | Are Landes geese LD01 and LD05 likely first-degree relatives? | settled |
 | [DEC9](#dec9) | Other | How should the second-degree and weaker pairs be treated? | settled |
 | [DEC10](#dec10) | Relatedness | Are the two records named AnAn01U02 the same bird? | settled |
-| [DEC11](#dec11) | Other | Do recorded sexes agree with Z dosage? | settled |
 | [DEC12](#dec12) | Other | Are the genotypes of the PRJEB35788 greylags with GC-dependent coverage, including SAMEA112262522 now that the reviewer-dependent criterion no longer applies (POLICY 56), usable for ordinary population genomics? | settled |
-| [DEC7](#dec7) | Metadata | Which paper generated the PRJNA722049 Roman goose runs? | settled |
+| [DEC14](#dec14) | Other | Do recorded sexes agree with Z dosage? | settled |
+| [DEC15](#dec15) | Other | Should U09 be grouped with the northern or eastern greylags, left unassigned or assigned to Prespa Lakes? | settled |
+| [DEC13](#dec13) | Metadata | Which paper generated the PRJNA722049 Roman goose runs? | settled |
 
 ## DEC6
 
@@ -138,21 +139,6 @@ different studies and sources; filtered KING -0.048 and IBS0 0.030, an ordinary 
 P1; P3; pairs.tsv; calls.md (Relationships)  
 Policy 13, 22, 25
 
-## DEC11
-
-**Do recorded sexes agree with Z dosage?**
-
-Other · Settled by an agent · 2026-12-21 · Affects SAMN18744284-SAMN18744292; SAMN21928429; SAMN21928430; SAMN21928432
-
-Twelve BioSamples recorded male (nine Roman, SAMN21928429, SAMN21928430, SAMN21928432) show the female ZW pattern (Z depth about 0.4-0.47 of the primary panel, few Z heterozygotes, W calls present); flagged in attention and left as recorded
-
-**Rationale**  
-sex-linked depth and heterozygosity in chromosome_stats; a sex anomaly alone never changes a label
-
-**Evidence**  
-kinship/chromosome_stats.tsv; biosamples.tsv sex; calls.md (Chromosome panel and sex)  
-Policy 44
-
 ## DEC12
 
 **Are the genotypes of the PRJEB35788 greylags with GC-dependent coverage, including SAMEA112262522 now that the reviewer-dependent criterion no longer applies (POLICY 56), usable for ordinary population genomics?**
@@ -176,17 +162,63 @@ pass with notes for eight samples: a DNA quality note giving the chromosome 1-9 
 
 </details>
 
-## DEC7
+## DEC14
+
+**Do recorded sexes agree with Z dosage?**
+
+Other · Settled by an agent · 2026-12-23 · Affects SAMN18744284-SAMN18744292; SAMN21928429; SAMN21928430; SAMN21928432
+
+Unchanged from [DEC11](#dec11): twelve BioSamples recorded male (nine Roman, SAMN21928429, SAMN21928430, SAMN21928432) show the female ZW pattern; flagged in attention and left as recorded. New support for the nine Roman geese: P8 Table 1a gives its 10 Roman geese (RM1-RM10) as 1 male and 9 female (sexed by down colour in the first week), so at most one of RM2-RM10 can be male and the BioSample value "male" for all nine is a record error at breed level. P8 gives no per-bird sex, so no kinship/sex.tsv is added
+
+**Rationale**  
+sex-linked depth and heterozygosity in chromosome_stats; P8 breed-level sex counts; a sex anomaly alone never changes a label
+
+**Evidence**  
+kinship/chromosome_stats.tsv; biosamples.tsv sex; P8 Table 1a; calls.md (Chromosome panel and sex)  
+Policy 44
+
+<details>
+<summary>Earlier decisions · DEC11</summary>
+
+**DEC11** · 2026-12-21 · agent  
+Twelve BioSamples recorded male (nine Roman, SAMN21928429, SAMN21928430, SAMN21928432) show the female ZW pattern (Z depth about 0.4-0.47 of the primary panel, few Z heterozygotes, W calls present); flagged in attention and left as recorded
+
+</details>
+
+## DEC15
+
+**Should U09 be grouped with the northern or eastern greylags, left unassigned or assigned to Prespa Lakes?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMEA112262526
+
+Assign U09 to Prespa Lakes greylag. Its origin in the resident population is inferred. Keep wild status, pass with notes and default membership. No individual E7 call.
+
+**Rationale**  
+Documented resident population at the collection locality and reproducible autosomal differentiation
+
+**Evidence**  
+P3 Table S1, D6, P14 Table 2, P16 Results, pca/pca.tsv, calls.md (Prespa Lakes)  
+Policy 42
+
+## DEC13
 
 **Which paper generated the PRJNA722049 Roman goose runs?**
 
-Metadata · Settled by an agent · 2026-12-21 · Affects PRJNA722049
+Metadata · Settled by an agent · 2026-12-23 · Affects PRJNA722049
 
-P8 (Yang et al. 2022, Gene), link sample_match; P8 not obtained
+P8 (Yang et al. 2022, Gene), link data_availability: P8's data statement deposits its Roman (RM) and four other breeds' re-sequencing reads in PRJNA722049, and its Methods describe sampling and sequencing them (Roman geese "collected from Ningbo Langde Company in Zhejiang province"; whole blood; &#126;10X on Illumina X10). The 47 public runs against 57 birds are explained: the 10 Landes geese went to PRJNA631863. Sample type unchanged (bred line, [DEC4](#dec4))
 
 **Rationale**  
-same institution, sample count (57), depth (&#126;10x), topic and timing; P7 and P10 are reuse
+paper data statement and methods, now read in full; supersedes the sample_match call made without the full text
 
 **Evidence**  
-BP(PRJNA722049); D4; D5; P7; calls.md (PRJNA722049)  
+P8; BP(PRJNA722049); D4; D1; calls.md (PRJNA722049)  
 Policy 2, 12
+
+<details>
+<summary>Earlier decisions · DEC7</summary>
+
+**DEC7** · 2026-12-21 · agent  
+P8 (Yang et al. 2022, Gene), link sample_match; P8 not obtained
+
+</details>

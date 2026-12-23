@@ -3,25 +3,26 @@
   "species": "anser-anser",
   "assembly": "GCA_964211835.1",
   "evidence_repository": "sample-evidence-v2",
-  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "evidence_commit": "8a36fbb7027fcfda877dea3f436e1410e5d5cc61",
   "uncommitted_changes": false,
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-p56-10",
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
     "released_on": "2026-12-23",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "af941933a9356ea90b973691b92a219635e38b12",
     "note": null
   },
   "agents": [
     "v2-b43",
-    "v2-p56-10"
+    "v2-p56-10",
+    "f-18"
   ],
   "exporter": {
-    "version": "0.1.0",
-    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+    "version": "0.2.0",
+    "commit": "8a36fbb7027fcfda877dea3f436e1410e5d5cc61",
     "modified": false
   },
   "files": [
@@ -30,11 +31,16 @@
     "sample_qc/calls.md",
     "sample_qc/decisions.md",
     "sample_qc/decisions.tsv",
+    "sample_qc/figures/gc-and-depth.png",
     "sample_qc/figures/heterozygosity.png",
+    "sample_qc/figures/mapping-comparison.png",
     "sample_qc/figures/pca.png",
+    "sample_qc/figures/prespa.png",
     "sample_qc/figures/qc.png",
     "sample_qc/figures/relatedness.png",
+    "sample_qc/figures/two-greylags.png",
     "sample_qc/kinship.tsv",
+    "sample_qc/notes.md",
     "sample_qc/pairs.tsv",
     "sample_qc/papers.md",
     "sample_qc/pca/pca.tsv",
@@ -43,10 +49,5 @@
     "sample_qc/pca/pca_meta.json",
     "sample_qc/provenance.json",
     "sample_qc/publication.json"
-  ],
-  "table_migration": {
-    "from_schema": 1,
-    "to_schema": 2,
-    "commit": "42709da20aa41cc5459eab5778de926fcd38dbd3"
-  }
+  ]
 }
