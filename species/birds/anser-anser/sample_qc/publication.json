@@ -1,0 +1,579 @@
+{
+  "schema": 1,
+  "species": "anser-anser",
+  "scientific_name": "Anser anser",
+  "group": "birds",
+  "assembly": "GCA_964211835.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-10",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b43",
+    "v2-p56-10"
+  ],
+  "counts": {
+    "sequenced": 40,
+    "individual_wgs": 40,
+    "pass_qc": 40,
+    "wild_pass": 13,
+    "eligible": 13,
+    "selected": 13,
+    "strict": 4,
+    "dna_quality": {
+      "pass": 31,
+      "pass with notes": 9
+    }
+  },
+  "populations": [
+    {
+      "name": "Northern European greylag",
+      "assigned": 7,
+      "evidence": "Wild greylags from Sweden (Uppland, Öland) and Finland (five sites) [P3:Additional file 1 Table S1]. They form one end of report PCA PC3 (scores -0.06 to -0.47, a gradient from the Swedish to the Finnish birds) and of pipeline PC3, apart from the eastern birds; their pairwise kinship is ordinary (DEC1). P5 lists Northern and Southern Finland among its wild graylag populations [P5:Supplementary File 1 Table S1]; the Sweden-Finland gradient is left within the group",
+      "pass_qc": 7,
+      "wild_pass": 7,
+      "selected": 7,
+      "strict": 3
+    },
+    {
+      "name": "Eastern greylag (rubrirostris)",
+      "assigned": 5,
+      "evidence": "Wild greylags from Gilan and Fereydunkenar (Iran, wintering birds) and Kulykol (Kazakhstan) [P3:Additional file 1 Table S1]; P5 states \"we can be confident that the Iranian and Kazakhstani samples belonged to the eastern subspecies rubrirostris\" [P5:Materials and methods, Sampling]. They separate from the Northern European birds on report PCA PC3 (0.20 to 0.38) and pipeline PC3, including the evenly covered Kazakh bird SAMEA112262525, so the split is not a coverage artifact. The Iranian birds were sampled in winter, so their breeding populations are unknown. The Greek bird SAMEA112262526 is left unassigned: it scores with the eastern birds on PC3 but alone on PC4, P5 does not assign it a subspecies, and it has few filtered calls (second fewest of the greylags after SAMEA112262522)",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 1
+    },
+    {
+      "name": "Landes goose (breed)",
+      "assigned": 15,
+      "evidence": "Landes/Landaise domestic breed in three projects (P6 Jiangxi flock, P7 China Agricultural University birds); one tight cluster in report PCA (PC1 0.14-0.15, PC2 0.12-0.16) and pipeline PCA, high filtered F (0.33-0.45) as expected for a closed breed. Contains first- and second-degree families (DEC8, DEC9)",
+      "pass_qc": 15,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Roman goose (breed)",
+      "assigned": 9,
+      "evidence": "Roman domestic breed of PRJNA722049 [BP(PRJNA722049)]; a separate cluster on report PCA PC2 (-0.17 to -0.35) from the Landes geese and the wild greylags",
+      "pass_qc": 9,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Yili goose (breed)",
+      "assigned": 1,
+      "evidence": "Yili domestic breed of Xinjiang [P7:Methods, Sampling]; P7 finds structure within the breed from Chinese domestic goose introgression. The hybrid YL3 (SAMN21928429), which P7 places in its own group (YL pop1) and which carries recent Anser cygnoides ancestry (DEC6), is left unassigned",
+      "pass_qc": 1,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN26740353",
+      "label": "LD01",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN26740354",
+      "label": "LD02",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26740355",
+      "label": "LD03",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26740356",
+      "label": "LD04",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26740357",
+      "label": "LD05",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN26740358",
+      "label": "LD06",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN21928430",
+      "label": "LD1",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814035",
+      "label": "LD19",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN21928432",
+      "label": "LD3",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814046",
+      "label": "LD30",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814047",
+      "label": "LD31",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814048",
+      "label": "LD32",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814049",
+      "label": "LD33",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814054",
+      "label": "LD38",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814062",
+      "label": "LD46",
+      "population": "Landes goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744292",
+      "label": "RM10",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744284",
+      "label": "RM2",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744285",
+      "label": "RM3",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744286",
+      "label": "RM4",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744287",
+      "label": "RM5",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744288",
+      "label": "RM6",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744289",
+      "label": "RM7",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744290",
+      "label": "RM8",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744291",
+      "label": "RM9",
+      "population": "Roman goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN21928428",
+      "label": "YL2",
+      "population": "Yili goose (breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA104378306",
+      "label": "AnAn01U02",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN21928429",
+      "label": "YL3",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB20373",
+      "heading": "PRJEB20373",
+      "anchor": "prjeb20373",
+      "title": "A Phylogenomic Perspective on the Evolutionary History of the True Geese",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Ottenburghs J, Megens HJ, Kraus RHS, van Hooft P, van Wieren SE, Crooijmans RPMA, Ydenberg RC, Groenen MAM, Prins HHT (2017). A history of hybrids? Genomic patterns of introgression in the True Geese. BMC Evolutionary Biology 17:201",
+      "doi": "10.1186/s12862-017-1048-2",
+      "url": "https://doi.org/10.1186/s12862-017-1048-2",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA104378306"
+      ],
+      "runs": [
+        "ERR2193522",
+        "ERR2193523",
+        "ERR2193524"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB35788",
+      "heading": "PRJEB35788",
+      "anchor": "prjeb35788",
+      "title": "Recent introgression between Taiga Bean Goose and Tundra Bean Goose results in a largely homogeneous landscape of genetic differentiation",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Ottenburghs J, Honka J, Heikkinen ME, Madsen J, Müskens GJDM, Ellegren H (2023). Highly differentiated loci resolve phylogenetic relationships in the Bean Goose complex. BMC Ecology and Evolution 23:2",
+      "doi": "10.1186/s12862-023-02103-3",
+      "url": "https://doi.org/10.1186/s12862-023-02103-3",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA112262519",
+        "SAMEA112262520",
+        "SAMEA112262521",
+        "SAMEA112262522",
+        "SAMEA112262523",
+        "SAMEA112262524",
+        "SAMEA112262525",
+        "SAMEA112262526",
+        "SAMEA112262527",
+        "SAMEA112262528",
+        "SAMEA112262529",
+        "SAMEA112262530",
+        "SAMEA112262531"
+      ],
+      "runs": [
+        "ERR11530872",
+        "ERR11530873",
+        "ERR11530874",
+        "ERR11530875",
+        "ERR11530876",
+        "ERR11530877",
+        "ERR11530878",
+        "ERR11530879",
+        "ERR11530880",
+        "ERR11530881",
+        "ERR11530882",
+        "ERR11530883",
+        "ERR11530884"
+      ],
+      "n_samples": 13
+    },
+    {
+      "bioproject": "PRJNA678815",
+      "heading": "PRJNA678815",
+      "anchor": "prjna678815",
+      "title": "Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Ouyang J, Zheng S, Huang M, Tang H, Qiu X, Chen S, Wang Z, Zhou Z, Gao Y, Xiong Y, Zeng G, Huang J (2022). Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese. Communications Biology 5:1191",
+      "doi": "10.1038/s42003-022-04125-x",
+      "url": "https://doi.org/10.1038/s42003-022-04125-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16814035",
+        "SAMN16814046",
+        "SAMN16814047",
+        "SAMN16814048",
+        "SAMN16814049",
+        "SAMN16814054",
+        "SAMN16814062"
+      ],
+      "runs": [
+        "SRR13119652",
+        "SRR13119660",
+        "SRR13119666",
+        "SRR13119667",
+        "SRR13119668",
+        "SRR13119669",
+        "SRR13119681"
+      ],
+      "n_samples": 7
+    },
+    {
+      "bioproject": "PRJNA722049",
+      "heading": "PRJNA722049",
+      "anchor": "prjna722049",
+      "title": "Selective signature associated with coat colour in swan and greylag geese",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Yang Y, Wang H, Li G, Liu Y, Wang C, Qiu S, Wang X, Yao J, Zhu L, He D (2022). Using comparative genomics to detect mutations regulating plumage variations in graylag (A. anser) and swan geese (A. cygnoides). Gene 834:146612",
+      "doi": "10.1016/j.gene.2022.146612",
+      "url": "https://doi.org/10.1016/j.gene.2022.146612",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN18744284",
+        "SAMN18744285",
+        "SAMN18744286",
+        "SAMN18744287",
+        "SAMN18744288",
+        "SAMN18744289",
+        "SAMN18744290",
+        "SAMN18744291",
+        "SAMN18744292"
+      ],
+      "runs": [
+        "SRR14534370",
+        "SRR14534371",
+        "SRR14534372",
+        "SRR14534373",
+        "SRR14534374",
+        "SRR14534375",
+        "SRR14534376",
+        "SRR14534378",
+        "SRR14534379"
+      ],
+      "n_samples": 9
+    },
+    {
+      "bioproject": "PRJNA767757",
+      "heading": "PRJNA767757",
+      "anchor": "prjna767757",
+      "title": "Whole Genome Sequencing of goose",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Wen J, Li H, Wang H, Yu J, Zhu T, Zhang J, Li X, Jiang Z, Ning Z, Qu L (2023). Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26",
+      "doi": "10.1186/s40104-022-00826-9",
+      "url": "https://doi.org/10.1186/s40104-022-00826-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN21928428",
+        "SAMN21928429",
+        "SAMN21928430",
+        "SAMN21928432"
+      ],
+      "runs": [
+        "SRR16146148",
+        "SRR16146150",
+        "SRR16146151",
+        "SRR16146155"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA817006",
+      "heading": "PRJNA817006",
+      "anchor": "prjna817006",
+      "title": "Whole Genome Sequencing of goose",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Wen J, Li H, Wang H, Yu J, Zhu T, Zhang J, Li X, Jiang Z, Ning Z, Qu L (2023). Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26",
+      "doi": "10.1186/s40104-022-00826-9",
+      "url": "https://doi.org/10.1186/s40104-022-00826-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN26740353",
+        "SAMN26740354",
+        "SAMN26740355",
+        "SAMN26740356",
+        "SAMN26740357",
+        "SAMN26740358"
+      ],
+      "runs": [
+        "SRR18355627",
+        "SRR18355628",
+        "SRR18355629",
+        "SRR18355649",
+        "SRR18355650",
+        "SRR18355651"
+      ],
+      "n_samples": 6
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the eastern greylags (Iran, Kazakhstan) from the Swedish and Finnish birds, with the Greek bird at the eastern end.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "38 fitted, 2 projected, 0 not in the PCA. 33,706 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The wild greylags are far more heterozygous than the Landes and Yili domestic breeds; the GC-biased greylags have low median genotype depth but ordinary filtered F, and the hybrid Yili goose YL3 has extreme excess heterozygosity.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "40 of 40 samples have filtered estimates. Pipeline F is available for 40 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All samples pass the depth and missingness criteria; mean depth overstates usable depth for the GC-biased greylags, most of all the Iranian greylag SAMEA112262522, whose missingness (0.21) comes from low-depth dropout on GC-poor chromosomes.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "40 of 40 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One first-degree pair (Landes LD01-LD05) and a few second-degree ties among the domestic breeds; among wild greylags only a weak Finnish pair (SAMEA112262530-SAMEA112262531), recorded but not pruned.",
+      "options": "",
+      "color_by": "",
+      "note": "780 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 40,
+    "possible_pairs": 780,
+    "measured_pairs": 780,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

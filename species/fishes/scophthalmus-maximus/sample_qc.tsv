@@ -1,16 +1,16 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA3673148	pass		unknown				
-SAMN11618026	pass		hatchery/farmed stock (possible)				flag: high depth for the species (39.3×)
-SAMN11618027	pass		hatchery/farmed stock (possible)				flag: excess heterozygosity (het_f -0.14)
-SAMN15667284	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	flag: high depth for the species (139.8×)
-SAMN15907216	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907217	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907218	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907219	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907220	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907221	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907222	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907223	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907224	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN15907225	pass		hatchery/farmed stock	42.5000	-8.8000	Spain: Ribeira	
-SAMN24443466	pass		hatchery/farmed stock (possible)				flag: high depth for the species (75.6×)
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA3673148	pass		pass	unknown				Fish of the first turbot genome, sequenced at CNAG (Spain) for a study led from the University of Santiago de Compostela; where it came from is not described.	
+SAMN11618026	pass		pass	bred line (possible)				Held at the Yellow Sea Fisheries Research Institute, China. Turbot was introduced to China for farming in the 1990s; the origin of this fish's stock is not documented.	
+SAMN11618027	fail	QC fail: genotype-dependent missingness: missing calls concentrated where the alternative allele is rare, inflating heterozygosity (f_miss 0.19, F -0.22)	fail	bred line (possible)				Held at the Yellow Sea Fisheries Research Institute, China. Turbot was introduced to China for farming in the 1990s; the origin of this fish's stock is not documented.	mate pair
+SAMN15667284	fail	pool-seq	fail	bred line			Atlantic Ocean: Northeast Atlantic	Combined reads of ten fish from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	
+SAMN15907216	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	
+SAMN15907217	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	
+SAMN15907218	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	
+SAMN15907219	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	
+SAMN15907220	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	
+SAMN15907221	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	WW female
+SAMN15907222	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	WW female
+SAMN15907223	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	WW female
+SAMN15907224	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	WW female
+SAMN15907225	pass		pass	bred line			Atlantic Ocean: Northeast Atlantic	Bred line: from a turbot company's breeding programme, selectively bred for five generations from founders of NE Atlantic origin; sampled in indoor tanks at a turbot farm in Ribeira, Spain.	WW female
+SAMN24443466	pass		pass	bred line (possible)				Held at the Yellow Sea Fisheries Research Institute, China. Turbot was introduced to China for farming in 1992; the origin of this fish's stock is not documented.	flag: WW super-female, homozygous across the genome (filtered F 0.99), production not described; flag: insufficient kinship information

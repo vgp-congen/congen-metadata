@@ -1,0 +1,546 @@
+{
+  "schema": 1,
+  "species": "catharus-ustulatus",
+  "scientific_name": "Catharus ustulatus",
+  "group": "birds",
+  "assembly": "GCA_009819885.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b41",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 50,
+    "individual_wgs": 44,
+    "pass_qc": 36,
+    "wild_pass": 36,
+    "eligible": 33,
+    "selected": 33,
+    "strict": 31,
+    "dna_quality": {
+      "pass": 32,
+      "pass with concern": 2,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "coastal subspecies group",
+      "assigned": 9,
+      "evidence": "Allopatric coastal parental birds named by P1 (Vancouver and Sunshine Coast pools, the Vancouver genome bird) and P3 (Porpoise Bay and Pacific Spirit Park parental adults); they form the negative end of PC1 in the report PCA (PC1 9% of variance), where the Costa Rica wintering bird SAMN21302709 falls with them (its breeding population is not recorded, so its membership rests on genetics alone). SAMN03353681 and SAMN35616344 are the same bird. P1 found the coastal and inland groups differentiated, with the hybrid zone between them.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 4
+    },
+    {
+      "name": "inland subspecies group",
+      "assigned": 9,
+      "evidence": "Allopatric inland birds named by P1 (Kelowna and Kamloops pools) and P3 (Kamloops parental adults), the Kamloops VGP reference bird, and the boreal museum birds from Minnesota and Maine; all lie at the positive end of PC1. Membership of the Minnesota and Maine birds rests on their PCA position and breeding-season boreal origin; the group spans a wide area from British Columbia to Maine, and finer structure is not resolved here.",
+      "pass_qc": 7,
+      "wild_pass": 7,
+      "selected": 4,
+      "strict": 4
+    },
+    {
+      "name": "Coast Mountains hybrid zone (admixed)",
+      "assigned": 30,
+      "evidence": "Birds sampled in the coastal x inland hybrid zone at Pemberton, Hope, Tatlayoko or Bella Coola (British Columbia), Hyder (Alaska) and Cle Elum (Washington), which P3, P4 and P6 treat as hybrid populations. They spread along PC1 between the parental groups, and P7 and P6 give per-bird ancestry from nearly inland to nearly coastal; this is a sampling-defined admixed population, not a genetic cluster, so analyses should use per-bird ancestry.",
+      "pass_qc": 24,
+      "wild_pass": 24,
+      "selected": 24,
+      "strict": 23
+    },
+    {
+      "name": null,
+      "assigned": 2,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN35616303",
+      "label": "CH31H07_S81_L001",
+      "population": "Coast Mountains hybrid zone (admixed)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.8×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35616311",
+      "label": "CI04H03_S91_L001",
+      "population": "Coast Mountains hybrid zone (admixed)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37694810",
+      "label": "DH27H05",
+      "population": "Coast Mountains hybrid zone (admixed)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37694826",
+      "label": "DH28H09",
+      "population": "Coast Mountains hybrid zone (admixed)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37694631",
+      "label": "JF05K04",
+      "population": "Coast Mountains hybrid zone (admixed)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37694689",
+      "label": "KF22K02",
+      "population": "Coast Mountains hybrid zone (admixed)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35616346",
+      "label": "KF08K03",
+      "population": "coastal subspecies group",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess heterozygotes",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN03353677",
+      "label": "coastal_1",
+      "population": "coastal subspecies group",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC1"
+      ]
+    },
+    {
+      "sample_id": "SAMN03353678",
+      "label": "coastal_2",
+      "population": "coastal subspecies group",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC1"
+      ]
+    },
+    {
+      "sample_id": "SAMN03353681",
+      "label": "genome_reads",
+      "population": "coastal subspecies group",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN35616344",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN35616348",
+      "label": "KF14K01",
+      "population": "inland subspecies group",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygotes rising with population frequency, with a raised kinship row). Check a read-based contamination estimate on the BAM",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN35616351",
+      "label": "KF16K01",
+      "population": "inland subspecies group",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygotes rising with population frequency, with excess heterozygotes). Check a read-based contamination estimate on the BAM",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN12618602",
+      "label": "Swainson's thrush sample for G10K-VGP reference genome",
+      "population": "inland subspecies group",
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN03353679",
+      "label": "inland_1",
+      "population": "inland subspecies group",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC1"
+      ]
+    },
+    {
+      "sample_id": "SAMN03353680",
+      "label": "inland_2",
+      "population": "inland subspecies group",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC1"
+      ]
+    },
+    {
+      "sample_id": "SAMN04998769",
+      "label": "GBS Lane 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.96); depth below 5× (1.2×)",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN04998770",
+      "label": "GBS Lane 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.97); depth below 5× (1.1×)",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA275819",
+      "heading": "PRJNA275819",
+      "anchor": "prjna275819",
+      "title": "Whole genome sequencing of Swainson's thrushes",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Delmore KE, Hübner S, Kane NC, Schuster R, Andrew RL, Câmara F, Guigó R, Irwin DE (2015). Genomic analysis of a migratory divide reveals candidate genes for migration and implicates selective sweeps in generating islands of differentiation. Molecular Ecology 24(8):1873-1888",
+      "doi": "10.1111/mec.13150",
+      "url": "https://doi.org/10.1111/mec.13150",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN03353677",
+        "SAMN03353678",
+        "SAMN03353679",
+        "SAMN03353680",
+        "SAMN03353681"
+      ],
+      "runs": [
+        "SRR1812117",
+        "SRR1812165",
+        "SRR1812367",
+        "SRR1812368",
+        "SRR1812373",
+        "SRR1812374",
+        "SRR1813059",
+        "SRR1813075"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJNA321499",
+      "heading": "PRJNA321499",
+      "anchor": "prjna321499",
+      "title": "Catharus ustulatus Raw sequence reads",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Delmore KE, Toews DPL, Germain RR, Owens GL, Irwin DE (2016). The genetics of seasonal migration and plumage color. Current Biology 26(16):2167-2173",
+      "doi": "10.1016/j.cub.2016.06.015",
+      "url": "https://doi.org/10.1016/j.cub.2016.06.015",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN04998769",
+        "SAMN04998770"
+      ],
+      "runs": [
+        "SRR3501776",
+        "SRR3501827"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1008127",
+      "heading": "PRJNA1008127",
+      "anchor": "prjna1008127",
+      "title": "Catharus ustulatus (Swainson's thrush) genome, bCatUst1, sequence data.",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN12618602"
+      ],
+      "runs": [
+        "SRR25728368",
+        "SRR25728373"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA761298",
+      "heading": "PRJNA761298",
+      "anchor": "prjna761298",
+      "title": "Comparative population genomics of cryptic speciation and adaptive divergence in Bicknell's and Gray-cheeked Thrushes (Aves: Catharus bicknelli and C. minimus) Journal: Genome Biology and Evolution",
+      "status": "matched",
+      "source": "P9",
+      "citation": "Termignoni-Garcia F, Kirchman JJ, Clark J, Edwards SV (2022). Comparative population genomics of cryptic speciation and adaptive divergence in Bicknell's and Gray-cheeked thrushes (Aves: Catharus bicknelli and Catharus minimus). Genome Biology and Evolution 14(1):evab255",
+      "doi": "10.1093/gbe/evab255",
+      "url": "https://doi.org/10.1093/gbe/evab255",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN21302709",
+        "SAMN21302710"
+      ],
+      "runs": [
+        "SRR15809679",
+        "SRR15809680"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA979932",
+      "heading": "PRJNA979932",
+      "anchor": "prjna979932",
+      "title": "Mapping seasonal migration in a songbird hybrid zone.",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Justen HC, Easton WE, Delmore KE (2024). Mapping seasonal migration in a songbird hybrid zone -- heritability, genetic correlations, and genomic patterns linked to speciation. Proceedings of the National Academy of Sciences USA 121(18):e2313442121",
+      "doi": "10.1073/pnas.2313442121",
+      "url": "https://doi.org/10.1073/pnas.2313442121",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN35616070",
+        "SAMN35616143",
+        "SAMN35616229",
+        "SAMN35616267",
+        "SAMN35616268",
+        "SAMN35616269",
+        "SAMN35616303",
+        "SAMN35616306",
+        "SAMN35616311",
+        "SAMN35616313",
+        "SAMN35616316",
+        "SAMN35616343",
+        "SAMN35616344",
+        "SAMN35616345",
+        "SAMN35616346",
+        "SAMN35616347",
+        "SAMN35616348",
+        "SAMN35616349",
+        "SAMN35616350",
+        "SAMN35616351",
+        "SAMN35616355",
+        "SAMN35616357"
+      ],
+      "runs": [
+        "SRR25018731",
+        "SRR25018733",
+        "SRR25018739",
+        "SRR25018742",
+        "SRR25018778",
+        "SRR25018780",
+        "SRR25018784",
+        "SRR25018785",
+        "SRR25018787",
+        "SRR25018788",
+        "SRR25018789",
+        "SRR25018790",
+        "SRR25018791",
+        "SRR25018792",
+        "SRR25018793",
+        "SRR25018797",
+        "SRR25018824",
+        "SRR25018921",
+        "SRR25018951",
+        "SRR25019008",
+        "SRR25019009",
+        "SRR25019010"
+      ],
+      "n_samples": 22
+    },
+    {
+      "bioproject": "PRJNA1024534",
+      "heading": "PRJNA1024534",
+      "anchor": "prjna1024534",
+      "title": "Swainson's thrush hybrid zone sequencing",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Blain SA, Justen HC, Easton W, Delmore KE (2024). Reduced hybrid survival in a migratory divide between songbirds. Ecology Letters 27(4):e14420",
+      "doi": "10.1111/ele.14420",
+      "url": "https://doi.org/10.1111/ele.14420",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN37694567",
+        "SAMN37694572",
+        "SAMN37694577",
+        "SAMN37694578",
+        "SAMN37694626",
+        "SAMN37694631",
+        "SAMN37694642",
+        "SAMN37694654",
+        "SAMN37694684",
+        "SAMN37694689",
+        "SAMN37694729",
+        "SAMN37694730",
+        "SAMN37694766",
+        "SAMN37694793",
+        "SAMN37694810",
+        "SAMN37694822",
+        "SAMN37694826"
+      ],
+      "runs": [
+        "SRR26292091",
+        "SRR26292094",
+        "SRR26292110",
+        "SRR26292111",
+        "SRR26292124",
+        "SRR26292149",
+        "SRR26292196",
+        "SRR26292201",
+        "SRR26292246",
+        "SRR26292311",
+        "SRR26292315",
+        "SRR26292329",
+        "SRR26292350",
+        "SRR26292351",
+        "SRR26292367",
+        "SRR26292370",
+        "SRR26292437"
+      ],
+      "n_samples": 17
+    },
+    {
+      "bioproject": "PRJNA1130443",
+      "heading": "PRJNA1130443 1",
+      "anchor": "prjna1130443-1",
+      "title": "Comparative phylogeography of North American migratory birds",
+      "status": "matched",
+      "source": "P10",
+      "citation": "Pegan TM, Kimmitt AA, Benz BW, Weeks BC, Aubry Y, Burg TM, Hudon J, Jones AW, Kirchman JJ, Ruegg KC, Winger BM (2025). Long-distance seasonal migration to the tropics promotes genetic diversity but not gene flow in boreal birds. Nature Ecology & Evolution",
+      "doi": "10.1038/s41559-025-02699-3",
+      "url": "https://doi.org/10.1038/s41559-025-02699-3",
+      "link": "bioproject_link",
+      "scope": "runs",
+      "samples": [
+        "SAMN42203754"
+      ],
+      "runs": [
+        "SRR29663737"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1130443",
+      "heading": "PRJNA1130443 2",
+      "anchor": "prjna1130443-2",
+      "title": "Comparative phylogeography of North American migratory birds",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "runs",
+      "samples": [
+        "SAMN42203754"
+      ],
+      "runs": [
+        "SRR32479977"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Breeding-season sites in British Columbia, Alaska, Washington, Minnesota and Maine, plus one wintering bird from Costa Rica; parental coastal and inland birds lie either side of the Coast Mountains hybrid zone.",
+      "options": "",
+      "color_by": "group",
+      "note": "17 of 50 samples have no coordinates and are not shown (Hybrid-zone juveniles with radio tags 10, Coastal and inland pools (migratory divide study) 4, Hybrid-zone GBS lanes 2, Hybrid-zone adults with archival tags 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates coastal from inland ancestry, with hybrid-zone birds spread between the parental samples.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "34 fitted, 0 projected, 16 not in the PCA. 14,947 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Most Texas A&M libraries leave 24-43% of QC sites uncalled even at 18-29x; six low-coverage birds fall below 5x.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "50 of 50 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Coastal parental birds are more homozygous than inland ones; KF08K03 and KF16K01 have lower F (more heterozygotes) than their groups, from the allele-balance artefact.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "44 of 50 samples have filtered estimates. Pipeline F is available for 44 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 44,
+    "possible_pairs": 946,
+    "measured_pairs": 946,
+    "excluded_samples": 6,
+    "file": "kinship.tsv"
+  }
+}

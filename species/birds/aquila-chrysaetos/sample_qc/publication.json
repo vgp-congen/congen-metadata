@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "species": "aquila-chrysaetos",
+  "scientific_name": "Aquila chrysaetos",
+  "group": "birds",
+  "assembly": "GCA_900496995.4",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-r8",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-a2",
+    "v2-r8"
+  ],
+  "counts": {
+    "sequenced": 18,
+    "individual_wgs": 18,
+    "pass_qc": 17,
+    "wild_pass": 17,
+    "eligible": 17,
+    "selected": 17,
+    "strict": 16,
+    "dna_quality": {
+      "pass": 16,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Scotland",
+      "assigned": 6,
+      "evidence": "Direct: P1 assigns the five Scottish DDBJ birds to its Scotland cluster (PCA, NGSadmix K = 5 and trees) [P2:Results, lines 236-251]. Extrapolated: the reference bird (SAMEA994725), not analysed by P1, by its Scottish origin [P4:Methods], its first-degree-level relationship with SAMD00454450 (pairs.tsv) and its PC1 position with the five in the pipeline PCA (archive plink.eigenvec); the report PCA leaves it out as a QC failure. Small, inbred island population [P2:Discussion, lines 379-383]; the report PCA separates the five on PC1 (15.6%).",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "Central/South Europe",
+      "assigned": 10,
+      "evidence": "Direct: P1's cluster \"Central/South Europe (n = 11, Italy, Spain, and Switzerland)\" holds 9 of these 10 birds (8 Swiss and I-130; P1's two Spanish birds are not in this sheet), with Swiss birds of both mtDNA lineages together [P2:Results, lines 239-246]. Extrapolated: GR44 (SAMD00454455), not analysed by P1, a Swiss bird by record that sits with the Swiss birds on report PC1 and has its lowest IBS0 with Swiss birds; its high homozygosity gives it its own axis (report PC3). Filtered KING within the group: median -0.068.",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 10
+    },
+    {
+      "name": "Northern Europe",
+      "assigned": 2,
+      "evidence": "Direct: P1 assigns N-62 (SAMD00454458, Norway) alone to \"Northern Europe (n = 1, Norway)\" on PCA, NGSadmix K = 5 and trees, and states its distinctiveness [P2:Results, lines 239-251] [P2:Discussion, lines 295-297]. Extrapolated (POLICY 42, DEC12): L11 (SAMD00454457, Latvia), not analysed by P1. L11 and N-62 share the leading non-Scottish axis in the report PCA (PC2 -0.78 and -0.49; all 15 others 0.00 to +0.27) and in a continental-only sensitivity PCA (PC1 -0.72 and -0.53; ten Central/South birds +0.05 to +0.31); L11's nearest bird by filtered KING is N-62 (-0.113; transversions -0.110) against -0.154 to -0.192 with Central/South birds. Limits: two birds from distant localities that also separate from each other (report PC4); N-62 is about as close to Central/South birds (KING to BE9 -0.119) as to L11; P1 cites a Baltic gene-flow hub [P2:Introduction, lines 96-100], so L11 may be intermediate; the split from Central/South (median KING -0.135 for N-62) is mild next to Scotland (-0.322).",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 1
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA994725",
+      "label": "bAquChr1",
+      "population": "Scotland",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced heterozygous calls (transversion-rich, all autosomes)",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC3",
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJDB13385",
+      "heading": "PRJDB13385",
+      "anchor": "prjdb13385",
+      "title": "Whole genome low coverage resequencing data from Golden eagles",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Sato Y, Humble E, Ogden R (2023). Genomic data reveal strong differentiation and reduced genetic diversity in island golden eagle populations. Biological Journal of the Linnean Society 143(1): blad172 (published online 2023-12-29)",
+      "doi": "10.1093/biolinnean/blad172",
+      "url": "https://doi.org/10.1093/biolinnean/blad172",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMD00454443",
+        "SAMD00454446",
+        "SAMD00454447",
+        "SAMD00454448",
+        "SAMD00454449",
+        "SAMD00454450",
+        "SAMD00454451",
+        "SAMD00454452",
+        "SAMD00454453",
+        "SAMD00454454",
+        "SAMD00454455",
+        "SAMD00454456",
+        "SAMD00454457",
+        "SAMD00454458",
+        "SAMD00454459",
+        "SAMD00454460",
+        "SAMD00454461"
+      ],
+      "runs": [
+        "DRR361046",
+        "DRR361049",
+        "DRR361050",
+        "DRR361051",
+        "DRR361052",
+        "DRR361053",
+        "DRR361054",
+        "DRR361055",
+        "DRR361056",
+        "DRR361057",
+        "DRR361058",
+        "DRR361059",
+        "DRR361060",
+        "DRR361061",
+        "DRR361062",
+        "DRR361063",
+        "DRR361064"
+      ],
+      "n_samples": 17
+    },
+    {
+      "bioproject": "PRJEB22206",
+      "heading": "PRJEB22206",
+      "anchor": "prjeb22206",
+      "title": "25_Genomes_for_25_Years_of_Genomics",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Mead D, Ogden R, Meredith A, Peniche G, Smith M, Corton C, Oliver K, Skelton J, et al., Blaxter M (2021). The genome sequence of the European golden eagle, Aquila chrysaetos chrysaetos Linnaeus 1758. Wellcome Open Research 6:112",
+      "doi": "10.12688/wellcomeopenres.16631.1",
+      "url": "https://doi.org/10.12688/wellcomeopenres.16631.1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA994725"
+      ],
+      "runs": [
+        "ERR3316068"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Scottish and continental birds separate on PC1; the Norwegian and Latvian birds (Northern Europe) pull out PC2 together and separate from each other on PC4 (not shown); PC3 reflects GR44's high homozygosity. The 17-bird default subset spans three populations.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "17 fitted, 0 projected, 1 not in the PCA. 55,394 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Scottish birds and GR44 carry markedly less heterozygosity than continental birds; the reference bird's low F reflects excess allele-imbalanced heterozygous calls, and it fails QC.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "18 of 18 samples have filtered estimates. Pipeline F is available for 18 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Only the reference bird (10x linked reads) stands apart on missingness; all others are ordinary 11-20x resequencing.",
+      "options": "",
+      "color_by": "population",
+      "note": "18 of 18 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One close pair, C17 with the reference bird; every other pair is population background, so no passing bird is left out for relatedness.",
+      "options": "",
+      "color_by": "",
+      "note": "153 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 18,
+    "possible_pairs": 153,
+    "measured_pairs": 153,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

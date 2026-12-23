@@ -1,0 +1,729 @@
+{
+  "schema": 1,
+  "species": "ovis-aries",
+  "scientific_name": "Ovis aries",
+  "group": "mammals",
+  "assembly": "GCA_040805955.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b55",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 26,
+    "individual_wgs": 25,
+    "pass_qc": 23,
+    "wild_pass": 3,
+    "eligible": 3,
+    "selected": 3,
+    "strict": 3,
+    "dna_quality": {
+      "pass": 22,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "European mouflon (Säppi)",
+      "assigned": 3,
+      "evidence": "An introduced island population of European mouflon descended from Sardinian stock [P18] [P2]; the three form a tight cluster on PC1 apart from every domestic animal and share elevated within-group kinship. Only three animals, all female, from one point",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": "Domestic sheep",
+      "assigned": 22,
+      "evidence": "All domestic animals of the sheet (named breeds, crosses and village or farm sheep). One population only in the sense of the domestic gene pool: PC2 separates European and Australasian breeds from Asian breeds and PC3-PC4 separate the African and Yunnan animals, so breed or regional groups need their own treatment. Includes failing samples (membership is independent of QC)",
+      "pass_qc": 20,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN47932393",
+      "label": "96_clean",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN07344165",
+      "label": "AUBORM000000000020",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN11022558",
+      "label": "CMCAMU000000000016",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN44414226",
+      "label": "D",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN44414283",
+      "label": "D",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA112160742",
+      "label": "Dmilk11C",
+      "population": "Domestic sheep",
+      "category": "QC failure",
+      "reason": "non-WGS: methylation",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN11022721",
+      "label": "ETARBU000000000100",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA5239890",
+      "label": "EXS001",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN15575712",
+      "label": "H36",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15575730",
+      "label": "H54",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43821053",
+      "label": "KH35A",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN05285224",
+      "label": "NZCMPM100016647605",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN05285148",
+      "label": "NZCPWM100017160543",
+      "population": "Domestic sheep",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA112775188",
+      "label": "OAR0496",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMEA8492257",
+      "label": "OAR342",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23487767",
+      "label": "SFK1",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN44773879",
+      "label": "TH-5",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN27647613",
+      "label": "WZMQ_10",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28099837",
+      "label": "X-471",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN25524948",
+      "label": "YNS_54",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN25524982",
+      "label": "YNS_88",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43821096",
+      "label": "s63",
+      "population": "Domestic sheep",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN06909321",
+      "label": "Ovis musimon",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.60)",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB30931",
+      "heading": "PRJEB30931 1",
+      "anchor": "prjeb30931-1",
+      "title": "This is a data repository for sheep genomes that have been re-sequenced for various congenital traits",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Jacinto J, Letko A, Gentile A, Otter A, Floyd T, Collins R et al. 2025. Exploring skeletal disorders in cattle and sheep: a WGS-based framework for diagnosis and classification. Genetics Selection Evolution 57:51",
+      "doi": "10.1186/s12711-025-01002-z",
+      "url": "https://doi.org/10.1186/s12711-025-01002-z",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMEA112775188"
+      ],
+      "runs": [
+        "ERR11012152"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB30931",
+      "heading": "PRJEB30931 2",
+      "anchor": "prjeb30931-2",
+      "title": "This is a data repository for sheep genomes that have been re-sequenced for various congenital traits",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "samples",
+      "samples": [
+        "SAMEA5239890"
+      ],
+      "runs": [
+        "ERR3086452"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB30931",
+      "heading": "PRJEB30931 3",
+      "anchor": "prjeb30931-3",
+      "title": "This is a data repository for sheep genomes that have been re-sequenced for various congenital traits",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "samples",
+      "samples": [
+        "SAMEA8492257"
+      ],
+      "runs": [
+        "ERR5643266"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB56589",
+      "heading": "PRJEB56589",
+      "anchor": "prjeb56589",
+      "title": "Whole-Genome Bisulfite Sequencing analysis of milk samples from Assaf ewes",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Fonseca PAS, Suárez-Vega A, Esteban-Blanco C, Pelayo R, Marina H, Gutiérrez-Gil B et al. 2023. Epigenetic regulation of functional candidate genes for milk production traits in dairy sheep subjected to protein restriction in the prepubertal stage. BMC Genomics 24:511",
+      "doi": "10.1186/s12864-023-09611-y",
+      "url": "https://doi.org/10.1186/s12864-023-09611-y",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA112160742"
+      ],
+      "runs": [
+        "ERR10542465"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1159114",
+      "heading": "PRJNA1159114",
+      "anchor": "prjna1159114",
+      "title": "Whole genome resequencing data from sheep",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN43821053",
+        "SAMN43821096"
+      ],
+      "runs": [
+        "SRR30719394",
+        "SRR30719515"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1177205",
+      "heading": "PRJNA1177205",
+      "anchor": "prjna1177205",
+      "title": "Ovis aries Raw sequence reads",
+      "status": "matched",
+      "source": "P13",
+      "citation": "Fang C, Druet T, Cao H, Liu W, Chen Q, Farnir F. 2025. Whole genome sequences of 297 Duolang sheep for litter size. Scientific Data 12:1086",
+      "doi": "10.1038/s41597-025-05448-0",
+      "url": "https://doi.org/10.1038/s41597-025-05448-0",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN44414226",
+        "SAMN44414283"
+      ],
+      "runs": [
+        "SRR31326613",
+        "SRR31326625"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1186817",
+      "heading": "PRJNA1186817",
+      "anchor": "prjna1186817",
+      "title": "whole genome sequencing",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN44773879"
+      ],
+      "runs": [
+        "SRR31366163"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1250171",
+      "heading": "PRJNA1250171",
+      "anchor": "prjna1250171",
+      "title": "Tianhua mutton sheep genome",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN47932393"
+      ],
+      "runs": [
+        "SRR33141895"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA325682",
+      "heading": "PRJNA325682",
+      "anchor": "prjna325682",
+      "title": "SheepCRC whole genome sequencing",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN07344165"
+      ],
+      "runs": [
+        "SRR5991448"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA385882",
+      "heading": "PRJNA385882",
+      "anchor": "prjna385882",
+      "title": "Ovis aries musimon Raw sequence reads",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Su R, Qiao X, Gao Y, Li X, Jiang W, Chen W et al. 2020. Draft genome of the European mouflon (Ovis orientalis musimon). Frontiers in Genetics 11:533611",
+      "doi": "10.3389/fgene.2020.533611",
+      "url": "https://doi.org/10.3389/fgene.2020.533611",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN06909321"
+      ],
+      "runs": [
+        "SRR5520617",
+        "SRR5520618",
+        "SRR5520620",
+        "SRR5521313",
+        "SRR5521433",
+        "SRR5521436"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA509694",
+      "heading": "PRJNA509694",
+      "anchor": "prjna509694",
+      "title": "Ovis aries Genome sequencing",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN05285148",
+        "SAMN05285224"
+      ],
+      "runs": [
+        "SRR19144751",
+        "SRR19144954"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA523711",
+      "heading": "PRJNA523711 1",
+      "anchor": "prjna523711-1",
+      "title": "African sheep whole genome sequences (SheepGenomeDB)",
+      "status": "matched",
+      "source": "P11",
+      "citation": "Wiener P, Friedrich J, Marr MM, Simo G, Tanya VN, Ballingall KT et al. 2025. Genomic analysis of hair sheep from West/Central Africa reveals unique genetic diversity and ancestral links to breed formation in the Caribbean. Molecular Ecology 34:e17796",
+      "doi": "10.1111/mec.17796",
+      "url": "https://doi.org/10.1111/mec.17796",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN11022558"
+      ],
+      "runs": [
+        "SRR8766975"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA523711",
+      "heading": "PRJNA523711 2",
+      "anchor": "prjna523711-2",
+      "title": "African sheep whole genome sequences (SheepGenomeDB)",
+      "status": "matched",
+      "source": "P12",
+      "citation": "Wiener P, Robert C, Ahbara A, Salavati M, Abebe A, Kebede A et al. 2021. Whole-genome sequence data suggest environmental adaptation of Ethiopian sheep populations. Genome Biology and Evolution 13:evab014",
+      "doi": "10.1093/gbe/evab014",
+      "url": "https://doi.org/10.1093/gbe/evab014",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN11022721"
+      ],
+      "runs": [
+        "SRR8766871"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA647051",
+      "heading": "PRJNA647051",
+      "anchor": "prjna647051",
+      "title": "Ovis aries Genome sequencing",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN15575712",
+        "SAMN15575730"
+      ],
+      "runs": [
+        "SRR12358345",
+        "SRR12358365"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA764308",
+      "heading": "PRJNA764308",
+      "anchor": "prjna764308",
+      "title": "Ovis aries, Ovis ammon, Ovis canadensis, Ovis vignei, Ovis musimon, Ovis nivicola, Ovis dalli, Ovis orientalis Clean sequence reads",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Chen ZH, Xu YX, Xie XL, Wang DF, Aguilar-Gómez D, Liu GJ et al. 2021. Whole-genome sequence analysis unveils different origins of European and Asiatic mouflon and domestication-related genes in sheep. Communications Biology 4:1307",
+      "doi": "10.1038/s42003-021-02817-4",
+      "url": "https://doi.org/10.1038/s42003-021-02817-4",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN21500175",
+        "SAMN21500176",
+        "SAMN21500177"
+      ],
+      "runs": [
+        "SRR16036508",
+        "SRR16036509",
+        "SRR16036510"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA784366",
+      "heading": "PRJNA784366",
+      "anchor": "prjna784366",
+      "title": "High-quality reference genome assemblies of Suffolk sheep",
+      "status": "matched",
+      "source": "P15",
+      "citation": "Li R, Gong M, Zhang X, Wang F, Liu Z, Zhang L et al. 2023. A sheep pangenome reveals the spectrum of structural variations and their effects on tail phenotypes. Genome Research 33:463-477",
+      "doi": "10.1101/gr.277372.122",
+      "url": "https://doi.org/10.1101/gr.277372.122",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN23487767"
+      ],
+      "runs": [
+        "SRR17165101"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA802268",
+      "heading": "PRJNA802268",
+      "anchor": "prjna802268",
+      "title": "High-Depth Resequencing of 150 Yunnan sheep",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN25524948",
+        "SAMN25524982"
+      ],
+      "runs": [
+        "SRR17839534",
+        "SRR17839571"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA827983",
+      "heading": "PRJNA827983",
+      "anchor": "prjna827983",
+      "title": "Ovis aries Raw sequence reads",
+      "status": "matched",
+      "source": "P14",
+      "citation": "Liu T, Guo W, Zhang T, Zhang Y, Yang L, Xie J et al. 2022. Analysis of differences between different sheep breeds based on whole-genome resequencing technology. Research Square preprint rs.3.rs-1732438/v1",
+      "doi": "10.21203/rs.3.rs-1732438/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-1732438/v1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN27647613"
+      ],
+      "runs": [
+        "SRR18923304"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA835294",
+      "heading": "PRJNA835294",
+      "anchor": "prjna835294",
+      "title": "Raw illumina sequence reads for hybrids of Marco Polo sheep and Tibetan sheep",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Li X, He SG, Li WR, Luo LY, Yan Z, Mo DX et al. 2022. Genomic analyses of wild argali, domestic sheep, and their hybrids provide insights into chromosome evolution, phenotypic variation, and germplasm innovation. Genome Research 32:1669-1684",
+      "doi": "10.1101/gr.276769.122",
+      "url": "https://doi.org/10.1101/gr.276769.122",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN28099837"
+      ],
+      "runs": [
+        "SRR19392215"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "The three Säppi mouflon form their own cluster apart from the domestic breeds; X-471 (Tibetan sheep from an argali hybrid programme) sits with the domestic sheep.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "23 fitted, 0 projected, 3 not in the PCA. 28,368 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The wild mouflon have far higher F than the domestic breeds at similar depth, as expected for a small island population scored against mostly domestic allele frequencies.",
+      "options": "",
+      "color_by": "type",
+      "note": "25 of 26 samples have filtered estimates."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Three samples fail: one shallow (4x), one zoo mouflon with high missingness, one bisulfite (non-WGS) sample.",
+      "options": "",
+      "color_by": "type",
+      "note": "26 of 26 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Only the three wild mouflon have a biological origin: one shared point on Säppi island, Finland.",
+      "options": "",
+      "color_by": "type",
+      "note": "23 of 26 samples have no coordinates and are not shown. Marker size shows the number of samples at a site."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 25,
+    "possible_pairs": 300,
+    "measured_pairs": 300,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

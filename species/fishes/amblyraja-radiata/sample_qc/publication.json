@@ -1,0 +1,276 @@
+{
+  "schema": 1,
+  "species": "amblyraja-radiata",
+  "scientific_name": "Amblyraja radiata",
+  "group": "fishes",
+  "assembly": "GCA_010909765.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-r7",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-a1",
+    "v2-r7"
+  ],
+  "counts": {
+    "sequenced": 50,
+    "individual_wgs": 50,
+    "pass_qc": 49,
+    "wild_pass": 49,
+    "eligible": 47,
+    "selected": 47,
+    "strict": 47,
+    "dna_quality": {
+      "pass": 47,
+      "pass with concern": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Northeast Atlantic",
+      "assigned": 28,
+      "evidence": "P1 finds two genetic clusters, NEA and NWA, with sNMF ancestry \"perfectly matching\" and FST 0.173-0.189 between regions against 0.002-0.004 within; K = 1 within NEA [P1:Results]. Here all 28 form one KING cluster (within-cluster median filtered KING -0.023, against -0.21 to NWA; kinship.html). Members: the Norway, Greenland and Iceland samples and GN21823 (SAMN44979993), assigned by its genetic cluster and identified as P1's Western Norway animal (DEC7). Fine-scale clinal structure within the region is not resolved. Reassessed under POLICY 42 (2026-12-21): P3's mitogenomes show no significant differentiation among the Northeast regions, and although they do not separate South Greenland from Newfoundland [P3:Table 3], P1's nuclear clusters and our KING place every Greenland sample in this group, so no finer or different split is supported.",
+      "pass_qc": 27,
+      "wild_pass": 27,
+      "selected": 27,
+      "strict": 27
+    },
+    {
+      "name": "Northwest Atlantic",
+      "assigned": 22,
+      "evidence": "The NWA cluster of P1 (\"individuals from CAN and GoM\"), K = 1 within it, with weak GoM-CAN differentiation on PC2 [P1:Results]. Here one KING cluster (within-cluster median -0.023). Members: the Gulf of Maine and Newfoundland samples and the reference individual (Gulf of Maine record; its KING row is low but closest to NWA, median -0.094 against -0.268 to NEA). Gulf of Maine and Newfoundland are not separated: P3's mitogenomic FST between them is significant but low (0.056) with reciprocal gene flow [P3:Table 3] [P3:Discussion], and P1 finds K = 1 and FST 0.002-0.004 within the cluster [P1:Results] (reassessed under POLICY 42, 2026-12-21). Residual structure: the chromosome 2 supergene (about 17-48 Mb), whose HB allele introgressed from another species within about 160,000 years and is polymorphic only here (HB/HB 9, HB/HS 2, HS/HS 10 among P1's 21 NWA genomes) [P1:Results]; genome-wide PC2 within this group may follow it (untested): GN19258 and GN19262 (HB/HB) sit at its positive end and GN19147 (HB/HS) near zero [P1:Supplementary Data 1] (DEC13).",
+      "pass_qc": 22,
+      "wild_pass": 22,
+      "selected": 20,
+      "strict": 20
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN44979951",
+      "label": "GN17945",
+      "population": "Northeast Atlantic",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with other-allele reads at homozygous calls; excess heterozygosity (F -0.08)",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN44979980",
+      "label": "GN19413",
+      "population": "Northwest Atlantic",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (other-allele reads at homozygous calls rising with allele frequency). Check read-level allele fractions at deep homozygous sites, or the mitochondrial reads for a second haplotype",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN09948523",
+      "label": "Thorny skate tissue for G10K-VGP reference genome",
+      "population": "Northwest Atlantic",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (heterozygote calls unstable at low depth at called sites). Check heterozygosity and kinship after re-calling with linked-read barcodes trimmed, or against peers downsampled to the same depth at called sites",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1189519",
+      "heading": "PRJNA1189519",
+      "anchor": "prjna1189519",
+      "title": "Whole Genome data of the thorny skate (Amblyraja radiata) and the arctic skate (Amblyraja hyperborea)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Lesturgie P, Denton JSS, Yang L, Corrigan S, Kneebone J, Laso-Jadart R, Lynghammar A, Fedrigo O, Mona S, Naylor GJP (2025). Short-term evolutionary implications of an introgressed size-determining supergene in a vulnerable population. Nature Communications 16:1096",
+      "doi": "10.1038/s41467-025-56126-z",
+      "url": "https://doi.org/10.1038/s41467-025-56126-z",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN44979945",
+        "SAMN44979946",
+        "SAMN44979947",
+        "SAMN44979948",
+        "SAMN44979949",
+        "SAMN44979950",
+        "SAMN44979951",
+        "SAMN44979952",
+        "SAMN44979953",
+        "SAMN44979954",
+        "SAMN44979955",
+        "SAMN44979956",
+        "SAMN44979957",
+        "SAMN44979958",
+        "SAMN44979959",
+        "SAMN44979960",
+        "SAMN44979961",
+        "SAMN44979962",
+        "SAMN44979963",
+        "SAMN44979964",
+        "SAMN44979965",
+        "SAMN44979966",
+        "SAMN44979967",
+        "SAMN44979968",
+        "SAMN44979969",
+        "SAMN44979970",
+        "SAMN44979971",
+        "SAMN44979972",
+        "SAMN44979973",
+        "SAMN44979974",
+        "SAMN44979975",
+        "SAMN44979976",
+        "SAMN44979977",
+        "SAMN44979978",
+        "SAMN44979979",
+        "SAMN44979980",
+        "SAMN44979981",
+        "SAMN44979982",
+        "SAMN44979983",
+        "SAMN44979984",
+        "SAMN44979985",
+        "SAMN44979986",
+        "SAMN44979987",
+        "SAMN44979988",
+        "SAMN44979989",
+        "SAMN44979990",
+        "SAMN44979991",
+        "SAMN44979992",
+        "SAMN44979993"
+      ],
+      "runs": [
+        "SRR31452053",
+        "SRR31452054",
+        "SRR31452055",
+        "SRR31452056",
+        "SRR31452057",
+        "SRR31452059",
+        "SRR31452060",
+        "SRR31452061",
+        "SRR31452062",
+        "SRR31452063",
+        "SRR31452064",
+        "SRR31452065",
+        "SRR31452066",
+        "SRR31452067",
+        "SRR31452068",
+        "SRR31452069",
+        "SRR31452070",
+        "SRR31452071",
+        "SRR31452072",
+        "SRR31452073",
+        "SRR31452074",
+        "SRR31452075",
+        "SRR31452076",
+        "SRR31452077",
+        "SRR31452078",
+        "SRR31452079",
+        "SRR31452080",
+        "SRR31452081",
+        "SRR31452082",
+        "SRR31452083",
+        "SRR31452084",
+        "SRR31452085",
+        "SRR31452086",
+        "SRR31452087",
+        "SRR31452088",
+        "SRR31452089",
+        "SRR31452090",
+        "SRR31452091",
+        "SRR31452092",
+        "SRR31452093",
+        "SRR31452094",
+        "SRR31452095",
+        "SRR31452096",
+        "SRR31452097",
+        "SRR31452098",
+        "SRR31452099",
+        "SRR31452100",
+        "SRR31452101",
+        "SRR31452102"
+      ],
+      "n_samples": 49
+    },
+    {
+      "bioproject": "PRJNA1008113",
+      "heading": "PRJNA1008113",
+      "anchor": "prjna1008113",
+      "title": "Amblyraja radiata (thorny skate) genome, sAmbRad1, sequence data.",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Rhie A, McCarthy SA, Fedrigo O, Damas J, Formenti G, Koren S et al. (2021). Towards complete and error-free genome assemblies of all vertebrate species. Nature 592:737-746",
+      "doi": "10.1038/s41586-021-03451-0",
+      "url": "https://doi.org/10.1038/s41586-021-03451-0",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN09948523"
+      ],
+      "runs": [
+        "SRR25728178",
+        "SRR25728202",
+        "SRR25728213",
+        "SRR25728233",
+        "SRR25728235",
+        "SRR25728236"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling sites span the North Atlantic; GN21823 (Western Norway, no published point) and GN21821-2 (Gulf of Maine, record point withheld) have no marker.",
+      "options": "",
+      "color_by": "population",
+      "note": "3 of 50 samples have no coordinates and are not shown (Northwest Atlantic 2, Northeast Atlantic 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample between; GN21823, recorded as Gulf of Maine, falls with the Northeast Atlantic. PC2 splits Northwest Atlantic samples, possibly by the chromosome 2 supergene (untested).",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "47 fitted, 0 projected, 3 not in the PCA. 31,898 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All samples pass depth and missingness; the reference (10x) has the highest missingness, and GN17945 fails on allele balance, not on these axes.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "50 of 50 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F is higher in Northeast than Northwest Atlantic samples against pooled allele frequencies (a structure effect); GN17945 sits low among Northeast samples and the 10x reference high at a median genotype depth of 5.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "50 of 50 samples have filtered estimates. Pipeline F is available for 50 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 50,
+    "possible_pairs": 1225,
+    "measured_pairs": 1225,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

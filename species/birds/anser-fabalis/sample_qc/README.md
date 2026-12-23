@@ -1,0 +1,109 @@
+# *Anser fabalis* · Sample QC
+
+Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance](provenance.json)
+
+**7 of 10** samples in the default cohort across 1 population. **9 of 10** pass QC.
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+
+## Choosing samples
+
+| Stage | Samples | Change |
+| --- | --- | --- |
+| Sequenced | **10** |  |
+| Individual WGS of this species | **10** |  |
+| Pass QC | **9** | −1 failed QC |
+| Wild or possibly wild | **7** | −2 captive, bred line or unknown |
+| Eligible for selection | **7** |  |
+| Default cohort | **7** |  |
+| Strict subset (also `dna_quality = pass`) | **5** |  |
+
+| Population | Assigned | Pass QC | Wild passing | Default cohort | Strict |
+| --- | --- | --- | --- | --- | --- |
+| Taiga Bean Goose, Fennoscandian migrants | 8 | 7 | 7 | 7 | 5 |
+| *Unassigned* | 2 | 2 | 0 | 0 | 0 |
+
+For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+
+| Outside the cohort | Population | Category | Reason | Decisions |
+| --- | --- | --- | --- | --- |
+| [AnFa01U03](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505025/) (SAMEA6505025) | Taiga Bean Goose, Fennoscandian migrants | **QC failure** | QC fail: low depth across most of the genome (chromosomes 1-7 at 3-5×, median genotype depth 6× despite mean 27.1×) with heterozygote dropout | [DEC8](decisions.md#dec8) |
+| [AnFa01U01](https://www.ncbi.nlm.nih.gov/biosample/SAMEA104378308/) (SAMEA104378308) | — | **Sample type** | type captive | [DEC3](decisions.md#dec3) |
+| [AnSe01U01](https://www.ncbi.nlm.nih.gov/biosample/SAMEA104378310/) (SAMEA104378310) | — | **Sample type** | type captive (possible) | [DEC4](decisions.md#dec4), [DEC5](decisions.md#dec5) |
+
+<details>
+<summary>Samples in the default cohort (7)</summary>
+
+| Sample | Population | DNA quality |
+| --- | --- | --- |
+| [AnFa01U02](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505024/) (SAMEA6505024) | Taiga Bean Goose, Fennoscandian migrants | pass |
+| [AnFa01U04](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505026/) (SAMEA6505026) | Taiga Bean Goose, Fennoscandian migrants | pass with notes |
+| [AnFa01U05](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505027/) (SAMEA6505027) | Taiga Bean Goose, Fennoscandian migrants | pass |
+| [AnFa01U06](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505028/) (SAMEA6505028) | Taiga Bean Goose, Fennoscandian migrants | pass |
+| [AnFa01U07](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505029/) (SAMEA6505029) | Taiga Bean Goose, Fennoscandian migrants | pass |
+| [AnFa01U08](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505030/) (SAMEA6505030) | Taiga Bean Goose, Fennoscandian migrants | pass |
+| [AnFa01U09](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505031/) (SAMEA6505031) | Taiga Bean Goose, Fennoscandian migrants | pass with notes |
+
+</details>
+
+## DNA quality
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+
+Among samples that pass QC: 6 pass · 3 pass with notes.
+
+For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **5 of 7** samples in the default cohort.
+
+**AnFa01U01** (SAMEA104378308) · pass with notes · outside the cohort  
+captive facility; DNA quality note: inbred genome (filtered F 0.26, runs of homozygosity up to 40 Mb) carrying whole-chromosome stretches identical to the reference assembly haplotype, so homozygous-ALT calls are about 40% below peers
+
+**AnFa01U04** (SAMEA6505026) · pass with notes · in the default cohort  
+DNA quality note: GC-skewed coverage leaves chromosomes 1-7 at 7-10× (median genotype depth 11×), so standard depth filters keep 43% of panel genotypes, and its mapping rate is the lowest of the cohort
+
+**AnFa01U09** (SAMEA6505031) · pass with notes · in the default cohort  
+DNA quality note: GC-skewed coverage leaves chromosomes 1-7 at 6-8× (median genotype depth 9×), so standard depth filters keep 31% of panel genotypes and unfiltered calls lose heterozygotes
+
+## Heterozygosity
+
+![Filtered F against median genotype depth: the captive AnFa01U01 is inbred at full depth, while pipeline F for the GC-skewed 2020 libraries (AnFa01U03, U09, U04) mostly reflects heterozygote loss at low depth and disappears after depth filtering.](figures/heterozygosity.png)
+
+Filtered F against median genotype depth: the captive AnFa01U01 is inbred at full depth, while pipeline F for the GC-skewed 2020 libraries (AnFa01U03, U09, U04) mostly reflects heterozygote loss at low depth and disappears after depth filtering.
+
+10 of 10 samples have filtered estimates. Pipeline F is available for 10 of them.
+
+## Population structure
+
+![Report PCA of passing birds: no structure among the wild Taiga Bean Geese; each axis isolates a single bird, and the captive Tundra Bean Goose (AnSe01U01) and the inbred captive AnFa01U01 sit apart from the wild birds.](figures/pca.png)
+
+Report PCA of passing birds: no structure among the wild Taiga Bean Geese; each axis isolates a single bird, and the captive Tundra Bean Goose (AnSe01U01) and the inbred captive AnFa01U01 sit apart from the wild birds.
+
+9 fitted, 0 projected, 1 not in the PCA. 66,185 SNPs on the autosomal panel. Percentages show variance in the fit.
+
+[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+
+## Kinship
+
+![Filtered KING against IBS0: no relatives; the inbred AnFa01U01 has a shifted row with every partner and the Tundra Bean Goose sits just outside the Taiga background.](figures/relatedness.png)
+
+Filtered KING against IBS0: no relatives; the inbred AnFa01U01 has a shifted row with every partner and the Tundra Bean Goose sits just outside the Taiga background.
+
+45 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 2 measured samples are assigned to no population; their pairs are shown separately.
+
+[45 of 45 possible pairs](kinship.tsv) among 10 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+
+## Populations
+
+### Taiga Bean Goose, Fennoscandian migrants
+
+8 samples. Wild A. f. fabalis sampled on migration or in winter in Finland and Sweden [P1:Table S1]; breeding origins unknown [P1:Results]. P1 saw only weak structure within the taxon (PC2) and nuclear microsatellites show no structure among Central flyway breeding regions (FST 0.002-0.005) [P5]. Our eight birds form one undifferentiated group (filtered KING -0.002 to -0.040 among all pairs, no pair or bird stands apart; kinship/pairs_stats.tsv). Membership includes the QC-failed SAMEA6505025. The captive birds SAMEA104378308 (unknown, inbred captive stock) and SAMEA104378310 (Tundra Bean Goose) are left unassigned ([DEC12](decisions.md#dec12)).
+
+## Evidence and history
+
+[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+
+The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
+
+The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "species": "syngnathus-typhle",
+  "scientific_name": "Syngnathus typhle",
+  "group": "fishes",
+  "assembly": "GCA_048301445.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b56",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b56"
+  ],
+  "counts": {
+    "sequenced": 26,
+    "individual_wgs": 26,
+    "pass_qc": 26,
+    "wild_pass": 26,
+    "eligible": 25,
+    "selected": 25,
+    "strict": 24,
+    "dna_quality": {
+      "pass": 24,
+      "pass with concern": 1,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Western Norway",
+      "assigned": 9,
+      "evidence": "West-coast fish from Stavanger, Manger (the paper's Bergen) and Ålesund. Knutsen et al. 2022 describe a notable genetic break between Skagerrak and western samples [P1:4] and, from WGS, \"a decline in effective population size in the western sample with an onset about 1000 years bp\" [P1:3.2]. In the report PCA these nine sit on the western side of axis 1, and axis 4 runs from Stavanger through Manger to Ålesund, a north-south gradient kept as internal structure. Pairwise FST among western localities is high (0.027-0.11, [P1:3.4]), so analyses should allow for local drift.",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 8,
+      "strict": 7
+    },
+    {
+      "name": "Egersund",
+      "assigned": 3,
+      "evidence": "The three Egersund fish form their own axis 2 in the report PCA, and their filtered KING with other western fish (median -0.12) is as low as between the Skagerrak and the west (-0.10). Knutsen et al. 2022 call the Egersund sample \"somewhat of an outsider\" in their PCA and report its genetic diversity as the lowest (HE 0.0626) [P1:3.4]. Kept apart from Western Norway as a substantially differentiated local population. The three are not close relatives (KING -0.023 to 0.000).",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": "Skagerrak and Danish Straits",
+      "assigned": 14,
+      "evidence": "The 12 Norwegian Skagerrak fish (Søgne, Lillesand, Tvedestrand, Hvaler) form the \"dense southern (Skagerrak) cluster\" of Knutsen et al. 2022 [P1:3.4]. Drewalowski et al. 2026 place Helsingør, the source of SAMN14333275, in a Danish Straits cluster spanning Kristineberg on the Swedish Skagerrak to Guldborgsund in the western Baltic [P4:Results]; the Kiel Fjord specimen SAMEA5563360 lies inside that range but was not sampled by them (extrapolation). In this cohort the Kiel and Øresund samples are each other's closest partners and sit among the Skagerrak fish on axes 1 and 3 of the report PCA; their KING with them (median -0.040 and -0.058) is close to Skagerrak-Skagerrak values (-0.034). Axis 3 splits five Skagerrak carriers of a divergent chromosome 5 haplotype from the rest; that is one region, not a population boundary (calls.md). Drewalowski et al. separate Kristineberg from the other Danish Straits sites at finer resolution, so substructure is likely.",
+      "pass_qc": 14,
+      "wild_pass": 14,
+      "selected": 14,
+      "strict": 14
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA10921795",
+      "label": "SYN56",
+      "population": "Western Norway",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (genome-wide excess of allele-imbalanced heterozygotes). Check REF-read fractions at homozygous-ALT calls in the full call set and the mitochondrial reads for a second contributor",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC13"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB32126",
+      "heading": "PRJEB32126",
+      "anchor": "prjeb32126",
+      "title": "Evolution of pregnancy reveals remodeling of vertebrate immunity",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Roth O, Solbakken MH, Tørresen OK, Bayer T, Matschiner M, Baalsrud HT, Hoff SNK, Brieuc MSO, Haase D, Hanel R, Reusch TBH, Jentoft S (2020). Evolution of male pregnancy associated with remodeling of canonical vertebrate immunity in seahorses and pipefishes. Proceedings of the National Academy of Sciences USA 117(17):9431-9439",
+      "doi": "10.1073/pnas.1916251117",
+      "url": "https://doi.org/10.1073/pnas.1916251117",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA5563360"
+      ],
+      "runs": [
+        "ERR3278810",
+        "ERR3278811",
+        "ERR3278812",
+        "ERR3278813"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB48726",
+      "heading": "PRJEB48726",
+      "anchor": "prjeb48726",
+      "title": "Gene flow in coastal fishes in Norway",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Knutsen H, Catarino D, Rogers L, Sodeland M, Mattingsdal M, Jahnke M, Hutchings JA, Mellerud I, Espeland SH, Johanneson K, Roth O, Hansen MM, Jentoft S, André C, Jorde PE (2022). Combining population genomics with demographic analyses highlights habitat patchiness and larval dispersal as determinants of connectivity in coastal fish species. Molecular Ecology 31(9):2562-2577",
+      "doi": "10.1111/mec.16415",
+      "url": "https://doi.org/10.1111/mec.16415",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA10921733",
+        "SAMEA10921735",
+        "SAMEA10921737",
+        "SAMEA10921739",
+        "SAMEA10921741",
+        "SAMEA10921743",
+        "SAMEA10921745",
+        "SAMEA10921747",
+        "SAMEA10921749",
+        "SAMEA10921751",
+        "SAMEA10921753",
+        "SAMEA10921755",
+        "SAMEA10921757",
+        "SAMEA10921759",
+        "SAMEA10921763",
+        "SAMEA10921767",
+        "SAMEA10921769",
+        "SAMEA10921771",
+        "SAMEA10921777",
+        "SAMEA10921779",
+        "SAMEA10921781",
+        "SAMEA10921789",
+        "SAMEA10921793",
+        "SAMEA10921795"
+      ],
+      "runs": [
+        "ERR7287992",
+        "ERR7287993",
+        "ERR7287994",
+        "ERR7287995",
+        "ERR7287996",
+        "ERR7287997",
+        "ERR7287998",
+        "ERR7287999",
+        "ERR7288000",
+        "ERR7288001",
+        "ERR7288002",
+        "ERR7288003",
+        "ERR7288004",
+        "ERR7288005",
+        "ERR7288007",
+        "ERR7288009",
+        "ERR7288010",
+        "ERR7288011",
+        "ERR7288014",
+        "ERR7288015",
+        "ERR7288016",
+        "ERR7288020",
+        "ERR7288022",
+        "ERR7288023"
+      ],
+      "n_samples": 24
+    },
+    {
+      "bioproject": "PRJNA607895",
+      "heading": "PRJNA607895",
+      "anchor": "prjna607895",
+      "title": "Raw sequence reads from Danish species",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Margaryan A, Noer CL, Richter SR, Restrup ME, Bülow-Hansen JL, Leerhøi F, Langkjær EMR, Gopalakrishnan S, Carøe C, Gilbert MTP, Bohmann K (2021). Mitochondrial genomes of Danish vertebrate species generated for the national DNA reference database, DNAmark. Environmental DNA 3(2):472-480",
+      "doi": "10.1002/edn3.138",
+      "url": "https://doi.org/10.1002/edn3.138",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN14333275"
+      ],
+      "runs": [
+        "SRR11679506"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Western Norway, Egersund and the Skagerrak and Danish Straits samples separate; axis 3 splits Skagerrak fish by a shared chromosome 5 haplotype, not by place",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "25 fitted, 0 projected, 1 not in the PCA. 25,921 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Egersund fish are the most homozygous (a low-diversity population); SYN56 alone shows excess heterozygosity, matching its DNA quality concern",
+      "options": "compare",
+      "color_by": "population",
+      "note": "26 of 26 samples have filtered estimates. Pipeline F is available for 26 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All 26 samples pass the depth and missingness criteria; the Kiel genome specimen is sequenced about 16 times deeper than the rest",
+      "options": "",
+      "color_by": "group",
+      "note": "26 of 26 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 26,
+    "possible_pairs": 325,
+    "measured_pairs": 325,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

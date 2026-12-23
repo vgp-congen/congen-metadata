@@ -1,0 +1,284 @@
+{
+  "schema": 1,
+  "species": "eubalaena-glacialis",
+  "scientific_name": "Eubalaena glacialis",
+  "group": "mammals",
+  "assembly": "GCA_028564815.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b73",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b73"
+  ],
+  "counts": {
+    "sequenced": 15,
+    "individual_wgs": 15,
+    "pass_qc": 14,
+    "wild_pass": 14,
+    "eligible": 11,
+    "selected": 9,
+    "strict": 8,
+    "dna_quality": {
+      "pass": 11,
+      "pass with concern": 1,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Western North Atlantic right whale",
+      "assigned": 14,
+      "evidence": "P1: the species has \"an estimated 336 individuals remaining in a single population\" and \"there is only one extant population of North Atlantic right whale\" [P1:Introduction, Discussion]; P1's 12 whales were sampled across the western North Atlantic range [P1:Methods]. In our data the 14 right whales share one background: apart from two parent-offspring pairs and a few weaker ties (DEC1), pairwise filtered KING centres on -0.005 with no clusters, and the report PCA shows no geographic split between Bay of Fundy, Roseway Basin, Cape Cod Bay and Florida samples (which are seasonal habitats of the same migratory population). SAMN07201758 is genetically divergent (DEC5) and unassigned. SAMN32366534 (QC fail) and SAMN32366530 (DNA quality concern) are members by sampling; their genotypes should not be used to judge structure.",
+      "pass_qc": 13,
+      "wild_pass": 13,
+      "selected": 9,
+      "strict": 8
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN32366530",
+      "label": "Egl013-3qa",
+      "population": "Western North Atlantic right whale",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess private allele-imbalanced C>A and T>G heterozygotes, about 10% more heterozygous calls than peers after standard filters). Check calls made from the 2023 run SRR22863740 alone against depth-matched peers",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN32366537",
+      "label": "Egl140-1",
+      "population": "Western North Atlantic right whale",
+      "category": "relatedness",
+      "reason": "Close relative of Egl312-1a (high confidence). Egl312-1a was kept",
+      "retained": "SAMN32366533",
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN32366532",
+      "label": "Egl276-1",
+      "population": "Western North Atlantic right whale",
+      "category": "relatedness",
+      "reason": "Close relative of Egl272-1 (high confidence). Egl272-1 was kept",
+      "retained": "SAMN32366538",
+      "decisions": [
+        "DEC4",
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN32366534",
+      "label": "Egl336_1b",
+      "population": "Western North Atlantic right whale",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced private heterozygous calls on every autosome",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN14122067",
+      "label": "Sample2475",
+      "population": "Western North Atlantic right whale",
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN07201758",
+      "label": "Egl_F68",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC6",
+        "DEC7"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA389516",
+      "heading": "PRJNA389516",
+      "anchor": "prjna389516",
+      "title": "Baleen whale resequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Árnason U, Lammers F, Kumar V, Nilsson MA, Janke A (2018) Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4): eaap9873",
+      "doi": "10.1126/sciadv.aap9873",
+      "url": "https://doi.org/10.1126/sciadv.aap9873",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07201758"
+      ],
+      "runs": [
+        "SRR5665640"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA512907",
+      "heading": "PRJNA512907",
+      "anchor": "prjna512907",
+      "title": "DNA Zoo",
+      "status": "matched",
+      "source": "D3",
+      "citation": "DNA Zoo dataset description (README.json) for Eubalaena_glacialis: sample Sample2475, WGS library DNA550 and Hi-C library HIC10785, specimen notes and draft assembly reference text",
+      "doi": null,
+      "url": "https://dnazoo.s3.wasabisys.com/Eubalaena_glacialis/README.json",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN14122067"
+      ],
+      "runs": [
+        "SRR11097130"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA914998",
+      "heading": "PRJNA914998",
+      "anchor": "prjna914998",
+      "title": "A comparison of genomic diversity and demographic history of right whales",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Crossman CA, Fontaine MC, Frasier TR (2024) A comparison of genomic diversity and demographic history of the North Atlantic and Southwest Atlantic southern right whales. Molecular Ecology 33(20): e17099 (published online 2023-08-14)",
+      "doi": "10.1111/mec.17099",
+      "url": "https://doi.org/10.1111/mec.17099",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN32366527",
+        "SAMN32366528",
+        "SAMN32366529",
+        "SAMN32366530",
+        "SAMN32366531",
+        "SAMN32366532",
+        "SAMN32366533",
+        "SAMN32366534",
+        "SAMN32366535",
+        "SAMN32366536",
+        "SAMN32366537",
+        "SAMN32366538"
+      ],
+      "runs": [
+        "SRR22863734",
+        "SRR22863735",
+        "SRR22863736",
+        "SRR22863737",
+        "SRR22863738",
+        "SRR22863739",
+        "SRR22863740",
+        "SRR22863743",
+        "SRR22863752",
+        "SRR22863753",
+        "SRR22863754",
+        "SRR22863755",
+        "SRR29386315",
+        "SRR29386319",
+        "SRR29386321"
+      ],
+      "n_samples": 12
+    },
+    {
+      "bioproject": "PRJNA1018098",
+      "heading": "PRJNA1018098",
+      "anchor": "prjna1018098",
+      "title": "Highly amplified KRTAP hair genes have been repurposed as 'baleen genes' in filter-feeding mysticete whales",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN37420687"
+      ],
+      "runs": [
+        "SRR26078640"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling points of wild right whales: Bay of Fundy and Roseway Basin summer feeding areas, Cape Cod Bay and the Florida calving ground; the cell culture has no recorded origin and the KRTAP sample only 'Atlantic Ocean'.",
+      "options": "",
+      "color_by": "group",
+      "note": "2 of 15 samples have no coordinates and are not shown (UC Riverside KRTAP project 1, Árnason et al. cell culture 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Two parent-offspring pairs (KING about 0.24, almost no opposite homozygotes) stand apart from second-degree ties near 0.12; one member of each parent-offspring pair is left out of the default cohort.",
+      "options": "",
+      "color_by": "",
+      "note": "105 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The divergent cell culture SAMN07201758 has strongly negative F (far more heterozygous and homozygous-ALT calls than any right whale); SAMN32366534 and SAMN32366530 sit below the other right whales because of excess false heterozygotes; the genome individual is highest.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "15 of 15 samples have filtered estimates. Pipeline F is available for 15 of them."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Report PCA of passing right whales: each axis is driven by single individuals or families, not by feeding or calving area. The divergent cell culture is projected (hollow) near the centre because the fitted SNPs are right whale polymorphisms; its divergence shows in the heterozygosity panel.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "10 fitted, 3 projected, 2 not in the PCA. 24,329 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: all samples pass the fixed criteria; SAMN32366534 fails by judgement and has the highest missingness for its depth.",
+      "options": "",
+      "color_by": "group",
+      "note": "15 of 15 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 15,
+    "possible_pairs": 105,
+    "measured_pairs": 105,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

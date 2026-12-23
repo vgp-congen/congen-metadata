@@ -1,0 +1,399 @@
+{
+  "schema": 1,
+  "species": "megaptera-novaeangliae",
+  "scientific_name": "Megaptera novaeangliae",
+  "group": "mammals",
+  "assembly": "GCA_041834305.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b72",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b72"
+  ],
+  "counts": {
+    "sequenced": 16,
+    "individual_wgs": 15,
+    "pass_qc": 3,
+    "wild_pass": 3,
+    "eligible": 3,
+    "selected": 3,
+    "strict": 3,
+    "dna_quality": {
+      "pass": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "North Atlantic",
+      "assigned": 2,
+      "evidence": "Published ocean-basin structure: PC1 separates North Atlantic from Southern Ocean humpbacks [P1:Supplementary Text, fig. S4]. Assignment is extrapolated from each whale's documented ocean basin: Salt was biopsied in the Gulf of Maine [P2:Methods] (the same region as P1's North Atlantic samples) and P2 calls the Árnason whale \"a second North Atlantic humpback whale\" [P2:Results]. Not tested with our data: Salt is non-WGS and the QC panel is dominated by damage sites; Mno_8087 is less similar to the two undocumented modern whales than they are to each other (filtered KING -0.12 vs -0.02), consistent with a different basin.",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": "Southern Ocean",
+      "assigned": 12,
+      "evidence": "Direct assignment by P1: all 12 historical bones are \"Southern Ocean\", epoch \"Historical\" [P1:Table S2], and P1's PCA places the historical and contemporary Southern Ocean samples in one cluster apart from the North Atlantic [P1:Supplementary Text, fig. S4]. These are early 20th-century (pre-depletion) animals; P1 reports some temporal differentiation at K = 3 [P1:Supplementary Text]. All fail QC here.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 2,
+      "evidence": "",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN10585801",
+      "label": "Salt",
+      "population": "North Atlantic",
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936822",
+      "label": "SG07",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936823",
+      "label": "SG15",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936824",
+      "label": "SG26",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936825",
+      "label": "SG36",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936826",
+      "label": "SG37",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936827",
+      "label": "SG38",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936828",
+      "label": "SG39",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936829",
+      "label": "SG42",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936830",
+      "label": "SG44",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936831",
+      "label": "SG45",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936832",
+      "label": "SG51",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN47936833",
+      "label": "SG54",
+      "population": "Southern Ocean",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious C>T/G>A heterozygotes consistent with post-mortem DNA damage",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1250286",
+      "heading": "PRJNA1250286",
+      "anchor": "prjna1250286",
+      "title": "Humpack whale demography",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Furni F, Bérubé M, Suárez-Menéndez M, Secchi ER, Reeves RR, Robbins J, Speller CF, Palsbøll PJ (2025). Humpback whale genomes reflect the increased efficiency of commercial whaling. Science Advances 11(51): eady7091.",
+      "doi": "10.1126/sciadv.ady7091",
+      "url": "https://doi.org/10.1126/sciadv.ady7091",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN47936822",
+        "SAMN47936823",
+        "SAMN47936824",
+        "SAMN47936825",
+        "SAMN47936826",
+        "SAMN47936827",
+        "SAMN47936828",
+        "SAMN47936829",
+        "SAMN47936830",
+        "SAMN47936831",
+        "SAMN47936832",
+        "SAMN47936833"
+      ],
+      "runs": [
+        "SRR33120818",
+        "SRR33120829",
+        "SRR33120840",
+        "SRR33120851",
+        "SRR33120854",
+        "SRR33120855",
+        "SRR33120856",
+        "SRR33120857",
+        "SRR33120858",
+        "SRR33120859",
+        "SRR33120860",
+        "SRR33120861",
+        "SRR33120862",
+        "SRR33120863",
+        "SRR33120864",
+        "SRR33120865",
+        "SRR33120866",
+        "SRR33120867",
+        "SRR33120868",
+        "SRR33120869",
+        "SRR33120870",
+        "SRR33120871",
+        "SRR33120872",
+        "SRR33120873",
+        "SRR33120874",
+        "SRR33120875",
+        "SRR33120876",
+        "SRR33120887",
+        "SRR33120893",
+        "SRR33120894",
+        "SRR33120895",
+        "SRR33120896",
+        "SRR33120897",
+        "SRR33120898",
+        "SRR33120907",
+        "SRR33120908",
+        "SRR33120919",
+        "SRR33120930",
+        "SRR33120941",
+        "SRR33120952",
+        "SRR33120963",
+        "SRR33120974",
+        "SRR33120985",
+        "SRR33120996",
+        "SRR33121007",
+        "SRR33121018",
+        "SRR33121019",
+        "SRR33121020"
+      ],
+      "n_samples": 12
+    },
+    {
+      "bioproject": "PRJNA389516",
+      "heading": "PRJNA389516",
+      "anchor": "prjna389516",
+      "title": "Baleen whale resequencing",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Árnason Ú, Lammers F, Kumar V, Nilsson MA, Janke A (2018). Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4): eaap9873.",
+      "doi": "10.1126/sciadv.aap9873",
+      "url": "https://doi.org/10.1126/sciadv.aap9873",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07201759"
+      ],
+      "runs": [
+        "SRR5665639"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA509641",
+      "heading": "PRJNA509641",
+      "anchor": "prjna509641",
+      "title": "Megaptera novaeangliae isolate:ASU/GRON-1 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Tollis M, Robbins J, Webb AE, Kuderna LFK, Caulin AF, Garcia JD, Bèrubè M, Pourmand N, Marques-Bonet T, O'Connell MJ, Palsbøll PJ, Maley CC (2019). Return to the Sea, Get Huge, Beat Cancer: An Analysis of Cetacean Genomes Including an Assembly for the Humpback Whale (Megaptera novaeangliae). Molecular Biology and Evolution 36(8): 1746-1763.",
+      "doi": "10.1093/molbev/msz099",
+      "url": "https://doi.org/10.1093/molbev/msz099",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN10585801"
+      ],
+      "runs": [
+        "SRR8385995",
+        "SRR8385997",
+        "SRR8385999",
+        "SRR8386000",
+        "SRR8386003",
+        "SRR8386005"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA512907",
+      "heading": "PRJNA512907",
+      "anchor": "prjna512907",
+      "title": "DNA Zoo",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN25565065"
+      ],
+      "runs": [
+        "SRR17870678"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1018098",
+      "heading": "PRJNA1018098",
+      "anchor": "prjna1018098",
+      "title": "Highly amplified KRTAP hair genes have been repurposed as 'baleen genes' in filter-feeding mysticete whales",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN37420686"
+      ],
+      "runs": [
+        "SRR26078639"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Every sample clears the depth and missingness criteria; the 12 historical bones (crosses) fail by judgement for DNA damage and Salt fails as non-WGS, so their failures do not show on these axes.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "16 of 16 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Damage-inflated heterozygote calls push the historical bones far below the modern whales in F; the modern whales' high F (about 0.89) is an artefact of a panel built mostly from damage sites, not inbreeding (their transversion F is 0.09-0.13).",
+      "options": "compare",
+      "color_by": "bioproject",
+      "note": "15 of 16 samples have filtered estimates. Pipeline F is available for 15 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 15,
+    "possible_pairs": 105,
+    "measured_pairs": 105,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

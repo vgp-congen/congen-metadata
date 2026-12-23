@@ -1,0 +1,280 @@
+{
+  "schema": 1,
+  "species": "chlamydotis-macqueenii",
+  "scientific_name": "Chlamydotis macqueenii",
+  "group": "birds",
+  "assembly": "GCA_036417535.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-r5",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-a6",
+    "v2-r5"
+  ],
+  "counts": {
+    "sequenced": 33,
+    "individual_wgs": 33,
+    "pass_qc": 33,
+    "wild_pass": 31,
+    "eligible": 31,
+    "selected": 31,
+    "strict": 28,
+    "dna_quality": {
+      "pass": 30,
+      "pass with notes": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "Eastern Kazakhstan",
+      "assigned": 11,
+      "evidence": "The paper's Eastern Kazakhstan ESU7: distinct from the other sampled populations in Fst, DAPC and ADMIXTURE [P1:Results]. Separated from Mongolia and Israel on GenomeArk PC1 here. All 11 birds trapped in Ayagoz District [P1:Table S1]. Contains a second-degree pair (N12078-N12108) and a weaker pair (N12064-P2538)",
+      "pass_qc": 11,
+      "wild_pass": 11,
+      "selected": 11,
+      "strict": 11
+    },
+    {
+      "name": "Israel",
+      "assigned": 5,
+      "evidence": "The paper's Israel ESU2: a small (200-300 birds), isolated non-migratory population and a distinct DAPC cluster [P1:Results] [P1:Discussion]. These five birds form the positive end of GenomeArk PC1. G24813 is highly inbred",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 4
+    },
+    {
+      "name": "Mongolia",
+      "assigned": 14,
+      "evidence": "The paper's Mongolia ESU8, the second most distinct population after Yemen [P1:Results]. Forms the negative end of GenomeArk PC1. Includes P3793, whose point lies far west of the others but which clusters with them genetically (the assignment does not set its provenance). Contains the P3744/P3800/P3752 family (one second-degree pair and two weaker links), which pulls the ends of the report PCA's PC1 and PC2",
+      "pass_qc": 14,
+      "wild_pass": 14,
+      "selected": 14,
+      "strict": 12
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN39296384",
+      "label": "Animal sample from father of Chlamydotis macqueenii (MacQueen's bustard) for VGP genome, bChlMac2",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN39296385",
+      "label": "Animal sample from mother of Chlamydotis macqueenii (MacQueen's bustard) for VGP genome, bChlMac3",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1338100",
+      "heading": "PRJNA1338100",
+      "anchor": "prjna1338100",
+      "title": "Chlamydotis macqueenii Genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Hoareau TB, Collier KA, Miller MJ, Hingrat Y, Le Nuz E, Batbayar N, Hatzofe O, Mayrose A, Lesobre L (2026). Genome wide data recover hierarchical genetic structure and help define conservation units for the threatened Asian Houbara. Scientific Reports 16:3691",
+      "doi": "10.1038/s41598-025-33691-3",
+      "url": "https://doi.org/10.1038/s41598-025-33691-3",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN52655189",
+        "SAMN52655190",
+        "SAMN52655191",
+        "SAMN52655192",
+        "SAMN52655193",
+        "SAMN52655194",
+        "SAMN52655195",
+        "SAMN52655196",
+        "SAMN52655197",
+        "SAMN52655198",
+        "SAMN52655199",
+        "SAMN52655200",
+        "SAMN52655201",
+        "SAMN52655202",
+        "SAMN52655203",
+        "SAMN52655204",
+        "SAMN52655205",
+        "SAMN52655206",
+        "SAMN52655207",
+        "SAMN52655208",
+        "SAMN52655209",
+        "SAMN52655210",
+        "SAMN52655211",
+        "SAMN52655212",
+        "SAMN52655213",
+        "SAMN52655214",
+        "SAMN52655215",
+        "SAMN52655216",
+        "SAMN52655217",
+        "SAMN52655218"
+      ],
+      "runs": [
+        "SRR35788366",
+        "SRR35788367",
+        "SRR35788369",
+        "SRR35788370",
+        "SRR35788371",
+        "SRR35788372",
+        "SRR35788373",
+        "SRR35788374",
+        "SRR35788376",
+        "SRR35788377",
+        "SRR35788378",
+        "SRR35788379",
+        "SRR35788381",
+        "SRR35788388",
+        "SRR35788408",
+        "SRR35788409",
+        "SRR35788410",
+        "SRR35788411",
+        "SRR35788413",
+        "SRR35788414",
+        "SRR35788415",
+        "SRR35788416",
+        "SRR35788417",
+        "SRR35788418",
+        "SRR35788419",
+        "SRR35788420",
+        "SRR35788421",
+        "SRR35788422",
+        "SRR35788423",
+        "SRR35788425"
+      ],
+      "n_samples": 30
+    },
+    {
+      "bioproject": "PRJNA212891",
+      "heading": "PRJNA212891",
+      "anchor": "prjna212891",
+      "title": "Chlamydotis macqueenii Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Zhang G, Li B, Li C, Gilbert MTP, Jarvis ED, Wang J, The Avian Genome Consortium (2014). Comparative genomic data of the Avian Phylogenomics Project. GigaScience 3:26",
+      "doi": "10.1186/2047-217X-3-26",
+      "url": "https://doi.org/10.1186/2047-217X-3-26",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN02324157"
+      ],
+      "runs": [
+        "SRR954903",
+        "SRR954904"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1140157",
+      "heading": "PRJNA1140157",
+      "anchor": "prjna1140157",
+      "title": "Chlamydotis macqueenii (MacQueen's bustard) genome, bChlMac2, sequence data",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Formenti G, Absolon DE, Abueg LAL, Ackerman F, Al-Ajli FO, et al. (2026). The Vertebrate Genomes Project Phase I: A global reference genome resource. bioRxiv (preprint)",
+      "doi": "10.64898/2026.06.24.732306",
+      "url": "https://doi.org/10.64898/2026.06.24.732306",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN39296384"
+      ],
+      "runs": [
+        "SRR29988703"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1140158",
+      "heading": "PRJNA1140158",
+      "anchor": "prjna1140158",
+      "title": "Chlamydotis macqueenii (MacQueen's bustard) genome, bChlMac3, sequence data",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Formenti G, Absolon DE, Abueg LAL, Ackerman F, Al-Ajli FO, et al. (2026). The Vertebrate Genomes Project Phase I: A global reference genome resource. bioRxiv (preprint)",
+      "doi": "10.64898/2026.06.24.732306",
+      "url": "https://doi.org/10.64898/2026.06.24.732306",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN39296385"
+      ],
+      "runs": [
+        "SRR29988518"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Where the wild birds were trapped: three breeding populations at the west and east edges of the range, plus 3 samples with no wild locality (listed with notes).",
+      "options": "",
+      "color_by": "population",
+      "note": "3 of 33 samples have no coordinates and are not shown (unassigned 3). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of passing birds: Israel, Eastern Kazakhstan and Mongolia separate on PC1 and PC2. All 33 are fitted; the two recorded second-degree pairs (P3744-P3800, N12078-N12108) sit at the ends of PC2, which shows family structure rather than populations, and the captive trio parents sit apart on PC3.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "33 fitted, 0 projected, 0 not in the PCA. 42,656 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Two second-degree pairs (P3744-P3800, N12078-N12108) and four weaker pairs lift above the within-population cloud. None is likely first-degree, so all are recorded and none costs a bird in the default subset.",
+      "options": "",
+      "color_by": "",
+      "note": "528 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against genotype depth: G24813 stands out from its peers because it is inbred (paper ROH 20%), not because of poor DNA.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "33 of 33 samples have filtered estimates. Pipeline F is available for 33 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 33,
+    "possible_pairs": 528,
+    "measured_pairs": 528,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

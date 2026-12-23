@@ -1,0 +1,1670 @@
+{
+  "schema": 1,
+  "species": "camelus-dromedarius",
+  "scientific_name": "Camelus dromedarius",
+  "group": "mammals",
+  "assembly": "GCA_036321535.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b19",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b19"
+  ],
+  "counts": {
+    "sequenced": 109,
+    "individual_wgs": 109,
+    "pass_qc": 101,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 99,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Arabian Peninsula",
+      "assigned": 90,
+      "evidence": "Domestic dromedaries sampled on the Arabian Peninsula (Oman, Kuwait, Saudi Arabia, Qatar, UAE, Qatar-Jordan border). The studies that sampled most of them find one weakly structured gene pool: ADMIXTURE cross-validation is lowest at K = 1 across Saudi, Kuwaiti and Omani populations [P2:Results] [P5:Results] and within Oman [P1:Results], with \"substantial\" admixture; P4 finds only a Saudi-Oman gradient on PC1 (3%) with Kuwait intermediate and no racing/non-racing split [P4:Results]. The report PCA (pca/) agrees: these samples form one cloud with internal structure: the seven Awarik camels of southwest Saudi Arabia separate on PC1 (4.0%), as in P2, and are more homozygous (filtered F 0.24-0.39), and four Omani camels of PRJEB66318 separate on PC3 (1.6%). These are kept inside the broad group (POLICY 42); analysts should allow for them. Qatar, UAE and Saudi animals of P6, P7, P10 and the VGP trio parents are extrapolated from their sampling places and their PCA positions within the cloud, not from a study assignment. Samples from the USA, Austria (North African and Canary Islands parentage), Kenya, Sudan, Pakistan, Algeria and Iran are left unassigned: too few per region and no published grouping in the sources read; the Iranian camels also carry Bactrian introgression (DEC8). Membership ignores QC and duplicates (DEC19).",
+      "pass_qc": 86,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 19,
+      "evidence": "",
+      "pass_qc": 15,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA114604919",
+      "label": "1",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604928",
+      "label": "10",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626148",
+      "label": "10a",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604929",
+      "label": "11",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604930",
+      "label": "12",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604931",
+      "label": "13",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604932",
+      "label": "14",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604933",
+      "label": "15",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604934",
+      "label": "16",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604935",
+      "label": "17",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604936",
+      "label": "18",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577327",
+      "label": "18",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604937",
+      "label": "19",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626142",
+      "label": "1a",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604920",
+      "label": "2",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604938",
+      "label": "20",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604939",
+      "label": "21",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604940",
+      "label": "22",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604941",
+      "label": "23",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604942",
+      "label": "24",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604943",
+      "label": "25",
+      "population": "Arabian Peninsula",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygosity with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMEA114604944",
+      "label": "26",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604945",
+      "label": "27",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604946",
+      "label": "28",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604947",
+      "label": "29",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626143",
+      "label": "2a",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604921",
+      "label": "3",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604948",
+      "label": "30",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577328",
+      "label": "37",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577329",
+      "label": "38",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604922",
+      "label": "4",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577330",
+      "label": "41",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577331",
+      "label": "42",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604923",
+      "label": "5",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626144",
+      "label": "5a",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604924",
+      "label": "6",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626145",
+      "label": "6a",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604925",
+      "label": "7",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626146",
+      "label": "7a",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604926",
+      "label": "8",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626147",
+      "label": "8a",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114604927",
+      "label": "9",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN39296381",
+      "label": "Animal sample from father of Camelus dromedarius (Arabian camel) for VGP reference genome, mCamDro2",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN39296382",
+      "label": "Animal sample from mother of Camelus dromedarius (Arabian camel) for VGP reference genome, mCamDro3",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03000646",
+      "label": "BGI-Dromedary",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626139",
+      "label": "Camel-DNA-1",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626140",
+      "label": "Camel-DNA-3",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626141",
+      "label": "Camel-DNA-4",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03365955",
+      "label": "Drom439",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03365956",
+      "label": "Drom795",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03365957",
+      "label": "Drom796",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03365958",
+      "label": "Drom797",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03365960",
+      "label": "Drom802",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626137",
+      "label": "KW-H76",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626138",
+      "label": "KW-H77",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577333",
+      "label": "KW-RC-02",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577334",
+      "label": "KW-RC-03",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577335",
+      "label": "KW-RC-04",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577336",
+      "label": "KW-RC-05",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626149",
+      "label": "KWC",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577342",
+      "label": "KWH",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577337",
+      "label": "KW_RC_06",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577338",
+      "label": "KW_RC_07",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577339",
+      "label": "KW_RC_08",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577340",
+      "label": "KW_RC_09",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115577341",
+      "label": "KW_RC_10",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4521412",
+      "label": "QA45",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4521413",
+      "label": "QA48",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4521414",
+      "label": "QA49",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4521415",
+      "label": "QA69",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4521416",
+      "label": "QC70",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485869",
+      "label": "Racing_1",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485877",
+      "label": "Racing_10",
+      "population": "Arabian Peninsula",
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117485876",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485878",
+      "label": "Racing_11",
+      "population": "Arabian Peninsula",
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117485872",
+      "retained": null,
+      "decisions": [
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117485879",
+      "label": "Racing_12",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485870",
+      "label": "Racing_2",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485871",
+      "label": "Racing_3",
+      "population": "Arabian Peninsula",
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117485876",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485872",
+      "label": "Racing_5",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117485873",
+      "label": "Racing_6",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485874",
+      "label": "Racing_7",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117485875",
+      "label": "Racing_8",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC18"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117485876",
+      "label": "Racing_9",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626133",
+      "label": "S26",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626129",
+      "label": "S42",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626130",
+      "label": "S43",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626135",
+      "label": "S45",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626127",
+      "label": "SFR_1",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626132",
+      "label": "SFR_2",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626134",
+      "label": "SWFR",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626128",
+      "label": "WED_1",
+      "population": "Arabian Peninsula",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN04455907",
+      "label": "Camelus dromedarius (Targui breed)",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.57); depth below 5× (3.2×)",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN03365959",
+      "label": "Drom800",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN03252735",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN03365961",
+      "label": "Drom806",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03365962",
+      "label": "Drom816",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03365963",
+      "label": "Drom820",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN26082892",
+      "label": "Hybrid3",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26082893",
+      "label": "Hybrid4",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN25390691",
+      "label": "ID2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN06759213",
+      "retained": null,
+      "decisions": [
+        "DEC9",
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN06759211",
+      "label": "Sample_192",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN06759212",
+      "label": "Sample_194",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN06759213",
+      "label": "Sample_199",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC9",
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN06759214",
+      "label": "Sample_200",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN06759212",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN07962211",
+      "label": "TrD",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC18"
+      ]
+    },
+    {
+      "sample_id": "SAMEA4516826",
+      "label": "US1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4515529",
+      "label": "US3",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4515540",
+      "label": "US4",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA4515581",
+      "label": "US6",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03252735",
+      "label": "Varis",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN07962184",
+      "label": "YaD",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC9",
+      "question": "Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression?",
+      "interim": "interim: introgression note only, no hybrid flag.",
+      "affected_samples": 2
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJEB15365",
+      "heading": "PRJEB15365",
+      "anchor": "prjeb15365",
+      "title": "A frameshift mutation in KIT is associated with white spotting in the Arabian camel.",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Holl H, Isaza R, Mohamoud Y, Ahmed A, Almathen F, Youcef C, Gaouar S, Antczak DF, Brooks S (2017). A frameshift mutation in KIT is associated with white spotting in the Arabian camel. Genes 8(3):102",
+      "doi": "10.3390/genes8030102",
+      "url": "https://doi.org/10.3390/genes8030102",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA4515529",
+        "SAMEA4515540",
+        "SAMEA4515581",
+        "SAMEA4516826",
+        "SAMEA4521412",
+        "SAMEA4521413",
+        "SAMEA4521414",
+        "SAMEA4521415",
+        "SAMEA4521416"
+      ],
+      "runs": [
+        "ERR1695771",
+        "ERR1695772",
+        "ERR1695822",
+        "ERR1697181",
+        "ERR1700762",
+        "ERR1700763",
+        "ERR1700764",
+        "ERR1700765",
+        "ERR1700766"
+      ],
+      "n_samples": 9
+    },
+    {
+      "bioproject": "PRJEB66318",
+      "heading": "PRJEB66318",
+      "anchor": "prjeb66318",
+      "title": "signatures of selection on dromedary genome",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Bahbahani H, Alfoudari A, Al-Ateeqi A, Al Abri M, Almathen F (2024). Positive selection footprints and haplotype distribution in the genome of dromedary camels. animal 18(3):101098",
+      "doi": "10.1016/j.animal.2024.101098",
+      "url": "https://doi.org/10.1016/j.animal.2024.101098",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA114626127",
+        "SAMEA114626128",
+        "SAMEA114626129",
+        "SAMEA114626130",
+        "SAMEA114626132",
+        "SAMEA114626133",
+        "SAMEA114626134",
+        "SAMEA114626135",
+        "SAMEA114626137",
+        "SAMEA114626138",
+        "SAMEA114626139",
+        "SAMEA114626140",
+        "SAMEA114626141",
+        "SAMEA114626142",
+        "SAMEA114626143",
+        "SAMEA114626144",
+        "SAMEA114626145",
+        "SAMEA114626146",
+        "SAMEA114626147",
+        "SAMEA114626148",
+        "SAMEA114626149"
+      ],
+      "runs": [
+        "ERR12354388",
+        "ERR12354389",
+        "ERR12354390",
+        "ERR12354391",
+        "ERR12354393",
+        "ERR12354394",
+        "ERR12354395",
+        "ERR12354396",
+        "ERR12354398",
+        "ERR12354399",
+        "ERR12354400",
+        "ERR12354401",
+        "ERR12354402",
+        "ERR12354403",
+        "ERR12354404",
+        "ERR12354405",
+        "ERR12354406",
+        "ERR12354407",
+        "ERR12354408",
+        "ERR12354409",
+        "ERR12354410"
+      ],
+      "n_samples": 21
+    },
+    {
+      "bioproject": "PRJEB67314",
+      "heading": "PRJEB67314",
+      "anchor": "prjeb67314",
+      "title": "dromedary samples from the Southeast Arabian Peninsula in Oman; 10 from Muscat, 14 from Al-Batinah, and 5 from Al-Sharqiya, were investigated to assess their genetic relationship and to define candidate signatures of positive selection.",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Al Abri M, Alfoudari A, Mohammad Z, Almathen F, Al-Marzooqi W, Al-Hajri S, Al-Amri M, Bahbahani H (2023). Assessing genetic diversity and defining signatures of positive selection on the genome of dromedary camels from the southeast of the Arabian Peninsula. Frontiers in Veterinary Science 10:1296610",
+      "doi": "10.3389/fvets.2023.1296610",
+      "url": "https://doi.org/10.3389/fvets.2023.1296610",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA114604919",
+        "SAMEA114604920",
+        "SAMEA114604921",
+        "SAMEA114604922",
+        "SAMEA114604923",
+        "SAMEA114604924",
+        "SAMEA114604925",
+        "SAMEA114604926",
+        "SAMEA114604927",
+        "SAMEA114604928",
+        "SAMEA114604929",
+        "SAMEA114604930",
+        "SAMEA114604931",
+        "SAMEA114604932",
+        "SAMEA114604933",
+        "SAMEA114604934",
+        "SAMEA114604935",
+        "SAMEA114604936",
+        "SAMEA114604937",
+        "SAMEA114604938",
+        "SAMEA114604939",
+        "SAMEA114604940",
+        "SAMEA114604941",
+        "SAMEA114604942",
+        "SAMEA114604943",
+        "SAMEA114604944",
+        "SAMEA114604945",
+        "SAMEA114604946",
+        "SAMEA114604947",
+        "SAMEA114604948"
+      ],
+      "runs": [
+        "ERR12304539",
+        "ERR12304540",
+        "ERR12304541",
+        "ERR12304542",
+        "ERR12304543",
+        "ERR12304544",
+        "ERR12304545",
+        "ERR12304546",
+        "ERR12304547",
+        "ERR12304548",
+        "ERR12304549",
+        "ERR12304550",
+        "ERR12304551",
+        "ERR12304552",
+        "ERR12304553",
+        "ERR12304554",
+        "ERR12304555",
+        "ERR12304556",
+        "ERR12304557",
+        "ERR12304558",
+        "ERR12304559",
+        "ERR12304560",
+        "ERR12304561",
+        "ERR12304562",
+        "ERR12304563",
+        "ERR12304564",
+        "ERR12304565",
+        "ERR12304566",
+        "ERR12304567",
+        "ERR12304568"
+      ],
+      "n_samples": 30
+    },
+    {
+      "bioproject": "PRJEB75021",
+      "heading": "PRJEB75021",
+      "anchor": "prjeb75021",
+      "title": "Copy number variations on the genome of dromedary camels",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Bahbahani H, Mohammad Z, Al-Ateeqi A, Almathen F (2024). A comprehensive map of copy number variations in dromedary camels based on whole genome sequence data. Scientific Reports 14:25573",
+      "doi": "10.1038/s41598-024-77773-0",
+      "url": "https://doi.org/10.1038/s41598-024-77773-0",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA115577327",
+        "SAMEA115577328",
+        "SAMEA115577329",
+        "SAMEA115577330",
+        "SAMEA115577331",
+        "SAMEA115577333",
+        "SAMEA115577334",
+        "SAMEA115577335",
+        "SAMEA115577336",
+        "SAMEA115577337",
+        "SAMEA115577338",
+        "SAMEA115577339",
+        "SAMEA115577340",
+        "SAMEA115577341",
+        "SAMEA115577342"
+      ],
+      "runs": [
+        "ERR13164936",
+        "ERR13164937",
+        "ERR13164938",
+        "ERR13164939",
+        "ERR13164940",
+        "ERR13164942",
+        "ERR13164943",
+        "ERR13164944",
+        "ERR13164945",
+        "ERR13164946",
+        "ERR13164947",
+        "ERR13164948",
+        "ERR13164949",
+        "ERR13164950",
+        "ERR13164951"
+      ],
+      "n_samples": 15
+    },
+    {
+      "bioproject": "PRJEB82798",
+      "heading": "PRJEB82798",
+      "anchor": "prjeb82798",
+      "title": "signatures of selection in racing camels",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Bahbahani H, Mohammad Z, Alfoudari A, Al Abri M (2025). Genomic insights into racing camels: inbreeding levels and positive selection linked to athletic traits. animal 19(4):101467",
+      "doi": "10.1016/j.animal.2025.101467",
+      "url": "https://doi.org/10.1016/j.animal.2025.101467",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA117485869",
+        "SAMEA117485870",
+        "SAMEA117485871",
+        "SAMEA117485872",
+        "SAMEA117485873",
+        "SAMEA117485874",
+        "SAMEA117485875",
+        "SAMEA117485876",
+        "SAMEA117485877",
+        "SAMEA117485878",
+        "SAMEA117485879"
+      ],
+      "runs": [
+        "ERR14244207",
+        "ERR14244208",
+        "ERR14244209",
+        "ERR14244210",
+        "ERR14244211",
+        "ERR14244212",
+        "ERR14244213",
+        "ERR14244214",
+        "ERR14244215",
+        "ERR14244216",
+        "ERR14244217"
+      ],
+      "n_samples": 11
+    },
+    {
+      "bioproject": "PRJNA1141624",
+      "heading": "PRJNA1141624",
+      "anchor": "prjna1141624",
+      "title": "Camelus dromedarius (Arabian camel) genome, mCamDro2, sequence data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN39296381"
+      ],
+      "runs": [
+        "SRR30031401"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1141699",
+      "heading": "PRJNA1141699",
+      "anchor": "prjna1141699",
+      "title": "Camelus dromedarius (Arabian camel) genome, mCamDro3, sequence data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN39296382"
+      ],
+      "runs": [
+        "SRR30031513"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA234474",
+      "heading": "PRJNA234474",
+      "anchor": "prjna234474",
+      "title": "Camelus dromedarius breed:Arabia Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P10",
+      "citation": "Wu H, Guang X, Al-Fageeh MB, Cao J, Pan S, Zhou H, Zhang L, Abutarboush MH, et al. (2014). Camelid genomes reveal evolution and adaptation to desert environments. Nature Communications 5:5188",
+      "doi": "10.1038/ncomms6188",
+      "url": "https://doi.org/10.1038/ncomms6188",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN03000646"
+      ],
+      "runs": [
+        "SRR1555057",
+        "SRR1555058",
+        "SRR1555061",
+        "SRR1555064",
+        "SRR1555066",
+        "SRR1555067",
+        "SRR1555068",
+        "SRR1555073",
+        "SRR1555075",
+        "SRR1555079",
+        "SRR1555087",
+        "SRR1555089",
+        "SRR1555095"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA269274",
+      "heading": "PRJNA269274",
+      "anchor": "prjna269274",
+      "title": "Camelus dromedarius breed:African Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Fitak RR, Mohandesan E, Corander J, Burger PA (2016). The de novo genome assembly and annotation of a female domestic dromedary of North African origin. Molecular Ecology Resources 16(1):314-324",
+      "doi": "10.1111/1755-0998.12443",
+      "url": "https://doi.org/10.1111/1755-0998.12443",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN03252735"
+      ],
+      "runs": [
+        "SRR1693816",
+        "SRR1693817"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA276064",
+      "heading": "PRJNA276064",
+      "anchor": "prjna276064",
+      "title": "Genome resequencing of Old World camels",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Fitak RR, Mohandesan E, Corander J, Yadamsuren A, Chuluunbat B, Abdelhadi O, Raziq A, Nagy P, Walzer C, Faye B, Burger PA (2020). Genomic signatures of domestication in Old World camels. Communications Biology 3:316",
+      "doi": "10.1038/s42003-020-1039-5",
+      "url": "https://doi.org/10.1038/s42003-020-1039-5",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN03365955",
+        "SAMN03365956",
+        "SAMN03365957",
+        "SAMN03365958",
+        "SAMN03365959",
+        "SAMN03365960",
+        "SAMN03365961",
+        "SAMN03365962",
+        "SAMN03365963"
+      ],
+      "runs": [
+        "SRR1947230",
+        "SRR1947231",
+        "SRR1947232",
+        "SRR1947233",
+        "SRR1947234",
+        "SRR1947235",
+        "SRR1947236",
+        "SRR1947237",
+        "SRR1947238",
+        "SRR1948188",
+        "SRR1948191",
+        "SRR1948192",
+        "SRR1948193",
+        "SRR1948195",
+        "SRR1948196",
+        "SRR1948198",
+        "SRR1948199",
+        "SRR1948200"
+      ],
+      "n_samples": 9
+    },
+    {
+      "bioproject": "PRJNA310822",
+      "heading": "PRJNA310822",
+      "anchor": "prjna310822",
+      "title": "Camelus dromedarius Genome sequencing",
+      "status": "matched",
+      "source": "P15",
+      "citation": "Alim FZD, Romanova EV, Tay YL, Rahman AYbA, Chan KG, Hong KW, Rogers M, Southey BR, et al. (2019). Seasonal adaptations of the hypothalamo-neurohypophyseal system of the dromedary camel. PLoS ONE 14(6):e0216679",
+      "doi": "10.1371/journal.pone.0216679",
+      "url": "https://doi.org/10.1371/journal.pone.0216679",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN04455907"
+      ],
+      "runs": [
+        "SRR3202816",
+        "SRR3202817",
+        "SRR3202818"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA383081",
+      "heading": "PRJNA383081",
+      "anchor": "prjna383081",
+      "title": "Bactrian camel genome sequencing",
+      "status": "matched",
+      "source": "P12",
+      "citation": "Ming L, Yuan L, Yi L, Ding G, Hasi S, Chen G, Jambl T, Hedayat-Evright N, et al. (2020). Whole-genome sequencing of 128 camels across Asia reveals origin and migration of domestic Bactrian camels. Communications Biology 3:1",
+      "doi": "10.1038/s42003-019-0734-6",
+      "url": "https://doi.org/10.1038/s42003-019-0734-6",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN06759211",
+        "SAMN06759212",
+        "SAMN06759213",
+        "SAMN06759214"
+      ],
+      "runs": [
+        "SRR5563498",
+        "SRR5563499",
+        "SRR5563500",
+        "SRR5563504"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA416695",
+      "heading": "PRJNA416695",
+      "anchor": "prjna416695",
+      "title": "Camelus dromedarius isolate:Yazd Station | breed:Yazdi Raw sequence reads",
+      "status": "matched",
+      "source": "P13",
+      "citation": "Khalkhali-Evrigh R, Hafezian SH, Hedayat-Evrigh N, Farhadi A, Bakhtiarizadeh MR (2018). Genetic variants analysis of three dromedary camels using whole genome sequencing data. PLoS ONE 13(9):e0204028",
+      "doi": "10.1371/journal.pone.0204028",
+      "url": "https://doi.org/10.1371/journal.pone.0204028",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07962184"
+      ],
+      "runs": [
+        "SRR6761093",
+        "SRR6761094"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA416700",
+      "heading": "PRJNA416700",
+      "anchor": "prjna416700",
+      "title": "Camelus dromedarius breed:Trodi Raw sequence reads",
+      "status": "matched",
+      "source": "P13",
+      "citation": "Khalkhali-Evrigh R, Hafezian SH, Hedayat-Evrigh N, Farhadi A, Bakhtiarizadeh MR (2018). Genetic variants analysis of three dromedary camels using whole genome sequencing data. PLoS ONE 13(9):e0204028",
+      "doi": "10.1371/journal.pone.0204028",
+      "url": "https://doi.org/10.1371/journal.pone.0204028",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07962211"
+      ],
+      "runs": [
+        "SRR6481367",
+        "SRR6481369"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA510735",
+      "heading": "PRJNA510735",
+      "anchor": "prjna510735",
+      "title": "Camelus bactrianus Raw sequence reads",
+      "status": "matched",
+      "source": "P11",
+      "citation": "Felkel S, Wallner B, Chuluunbat B, Yadamsuren A, Faye B, Brem G, Walzer C, Burger PA (2019). A first Y-chromosomal haplotype network to investigate male-driven population dynamics in domestic and wild Bactrian camels. Frontiers in Genetics 10:423",
+      "doi": "10.3389/fgene.2019.00423",
+      "url": "https://doi.org/10.3389/fgene.2019.00423",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN03365963"
+      ],
+      "runs": [
+        "SRR8352543"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA801784",
+      "heading": "PRJNA801784",
+      "anchor": "prjna801784",
+      "title": "Whole genome sequencing of camels",
+      "status": "matched",
+      "source": "P14",
+      "citation": "Khalkhali-Evrigh R, Hedayat N, Ming L, Jirimutu (2022). Identification of selection signatures in Iranian dromedary and Bactrian camels using whole genome sequencing data. Scientific Reports 12:9653",
+      "doi": "10.1038/s41598-022-14376-7",
+      "url": "https://doi.org/10.1038/s41598-022-14376-7",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN25390691"
+      ],
+      "runs": [
+        "SRR17817910"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA808262",
+      "heading": "PRJNA808262",
+      "anchor": "prjna808262",
+      "title": "Camel genome sequencing; introgression",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN26082892",
+        "SAMN26082893"
+      ],
+      "runs": [
+        "SRR18070714",
+        "SRR18070715"
+      ],
+      "n_samples": 2
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: one sample fails the depth and missingness criteria (the mate-pair-only Targui genome); the hair-bulb Oman samples sit at 8-15x with missingness near 0.2 but pass.",
+      "options": "",
+      "color_by": "group",
+      "note": "109 of 109 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth: the declared hybrids and Sample_192 stand far below the cohort (interspecific ancestry), and the Oman sample SAMEA114604943 stands below its own collection (failed by judgement for allele-balance distortion).",
+      "options": "compare",
+      "color_by": "group",
+      "note": "108 of 109 samples have filtered estimates. Pipeline F is available for 108 of them."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels separate on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "98 fitted, 3 projected, 8 not in the PCA. 33,585 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: the six same-genome pairs sit at KING 0.5 with no opposite homozygotes; no first-degree pairs among non-hybrid dromedaries; the hybrid pairs are inflated by shared Bactrian ancestry.",
+      "options": "",
+      "color_by": "",
+      "note": "5778 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 18 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 109,
+    "possible_pairs": 5886,
+    "measured_pairs": 5778,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

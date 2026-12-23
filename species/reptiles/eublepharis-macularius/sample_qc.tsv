@@ -1,27 +1,27 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN05601430	pass		lab strain/research colony			Pakistan	
-SAMN19217404	pass		ornamental/pet trade				
-SAMN19217405	fail	pool-seq	ornamental/pet trade				
-SAMN19217406	fail	pool-seq	ornamental/pet trade				flag: excess heterozygosity (het_f -0.76)
-SAMN19217407	fail	pool-seq	ornamental/pet trade				
-SAMN19217408	fail	non-WGS: RAD/GBS; QC fail: genotype missingness above the pipeline limit (f_miss 0.94), low depth (0.7×)	ornamental/pet trade				
-SAMN19217409	fail	non-WGS: RNA-seq; QC fail: genotype missingness above the pipeline limit (f_miss 0.80)	ornamental/pet trade				
-SAMN19217410	fail	non-WGS: RNA-seq; QC fail: genotype missingness above the pipeline limit (f_miss 0.82)	ornamental/pet trade				
-SAMN35723121	pass		ornamental/pet trade				
-SAMN35723122	fail	pool-seq	ornamental/pet trade				
-SAMN35723123	fail	pool-seq	ornamental/pet trade				
-SAMN35723124	fail	pool-seq	ornamental/pet trade				
-SAMN46889285	pass		ornamental/pet trade			Switzerland: Geneva	
-SAMN46889286	pass		ornamental/pet trade			Switzerland: Geneva	
-SAMN46889287	fail	pool-seq	ornamental/pet trade			Switzerland: Geneva	
-SAMN46889288	fail	pool-seq	ornamental/pet trade			Switzerland: Geneva	
-SAMN46889289	pass		ornamental/pet trade			Switzerland: Geneva	
-SAMN46889290	pass		ornamental/pet trade			Switzerland: Geneva	
-SAMN46889291	pass		ornamental/pet trade			Switzerland: Geneva	
-SAMN46889292	fail	pool-seq	ornamental/pet trade			Switzerland: Geneva	
-SAMN46889293	fail	pool-seq	ornamental/pet trade			Switzerland: Geneva	
-SAMN46889294	pass		ornamental/pet trade			Switzerland: Geneva	
-SAMN46889295	pass		ornamental/pet trade			Switzerland: Geneva	
-SAMN46889296	fail	pool-seq	ornamental/pet trade			Switzerland: Geneva	
-SAMN46889297	fail	pool-seq	ornamental/pet trade			Switzerland: Geneva	
-SAMN46889298	pass		ornamental/pet trade			Switzerland: Geneva	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN05601430	pass		pass	bred line (possible)				Captive-born after 30+ generations of inbreeding of a strain founded from animals of Indian origin (Woodland Park Zoo, Seattle) and imports from Pakistan (National Zoo, Washington, DC). The record's Pakistan covers only part of the founding stock.	inbred strain (30+ generations of captive inbreeding); 2016 draft-genome individual, not the mapped assembly individual
+SAMN19217404	pass		pass	bred line				Acquired from a commercial breeder and held at UCLA. Wild origin of the pet-trade stock unknown.	Lemon Frost morph founder (heterozygous lf/+)
+SAMN19217405	fail	pool-seq	fail	bred line				Lemon Frost colony bred at UCLA from animals acquired from a commercial breeder. Wild origin unknown.	flag: offspring of deliberate crosses (Lemon Frost breeding colony)
+SAMN19217406	fail	pool-seq	fail	bred line				Lemon Frost colony bred at UCLA from animals acquired from a commercial breeder. Wild origin unknown.	flag: offspring of deliberate crosses (Lemon Frost breeding colony)
+SAMN19217407	fail	pool-seq	fail	bred line				Lemon Frost colony bred at UCLA from animals acquired from a commercial breeder. Wild origin unknown.	flag: Lemon Frost colony animals from deliberate crosses (whether founders are included is not stated)
+SAMN19217408	fail	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.94); depth below 5× (0.7×)	fail	bred line				Lemon Frost colony bred at UCLA from animals acquired from a commercial breeder. Wild origin unknown.	flag: Lemon Frost breeding pedigree, mostly offspring of deliberate crosses
+SAMN19217409	fail	pool-seq; non-WGS: RNA-seq; QC fail: missingness above 0.50 (f_miss 0.80)	fail	bred line				Lemon Frost study animals at UCLA, from a commercial breeder and the lab colony. Wild origin unknown.	
+SAMN19217410	fail	pool-seq; non-WGS: RNA-seq; QC fail: missingness above 0.50 (f_miss 0.82)	fail	bred line				Lemon Frost study animals at UCLA, from a commercial breeder and the lab colony. Wild origin unknown.	
+SAMN35723121	pass		pass	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Mack Super Snow (mss/mss)
+SAMN35723122	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Mack Snow (mss/+)
+SAMN35723123	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Mack Super Snow mss/mss x Mack Snow mss/+ mapping cross)
+SAMN35723124	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Mack Super Snow mss/mss x Mack Snow mss/+ mapping cross)
+SAMN46889285	pass		pass	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Tremper albino (Homozygous)
+SAMN46889286	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Tremper albino (Heterozygous)
+SAMN46889287	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Tremper albino mapping family)
+SAMN46889288	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Tremper albino mapping family)
+SAMN46889289	fail	QC fail: mixed DNA: pool-like allele balance and heterozygosity on all chromosomes	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Tremper albino mapping family)
+SAMN46889290	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Rainwater albino (Homozygous)
+SAMN46889291	pass		pass	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Rainwater albino (Heterozygous)
+SAMN46889292	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Rainwater albino mapping family)
+SAMN46889293	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Rainwater albino mapping family)
+SAMN46889294	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Bell albino (Homozygous)
+SAMN46889295	pass		pass	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	colour-morph line: Bell albino (Heterozygous)
+SAMN46889296	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Bell albino mapping family)
+SAMN46889297	fail	pool-seq	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Bell albino mapping family)
+SAMN46889298	fail	QC fail: mixed DNA: pool-like allele balance and heterozygosity on all chromosomes	fail	bred line				Bred and held at the LANE animal facility, University of Geneva. Wild origin of the pet-trade stock unknown.	flag: offspring of a deliberate cross (Bell albino mapping family)

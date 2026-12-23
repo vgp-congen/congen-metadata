@@ -1,0 +1,231 @@
+{
+  "schema": 1,
+  "species": "myotis-myotis",
+  "scientific_name": "Myotis myotis",
+  "group": "mammals",
+  "assembly": "GCA_014108235.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b89",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 11,
+    "individual_wgs": 10,
+    "pass_qc": 8,
+    "wild_pass": 8,
+    "eligible": 7,
+    "selected": 7,
+    "strict": 7,
+    "dna_quality": {
+      "pass": 8
+    }
+  },
+  "populations": [
+    {
+      "name": "Moravia (Czech Republic)",
+      "assigned": 7,
+      "evidence": "Seven bats wing-punched at one hibernation site, Simon a Juda Mine, Moravia, on 2018-03-20 [P4:Table S1]. They form one coherent genetic group with no internal structure: in the report PCA the French bat alone defines PC1 and PC2-PC4 each isolate a single Czech bat with near-equal variance shares (14.3-14.5%), and all 21 pairs have filtered KING -0.043 to -0.024 (DEC1). A hibernation site gathers bats from a wide catchment, so this is a regional sample. The French bats are left unassigned: one passing animal (the genome individual) cannot show whether Brittany and Moravia differ enough to separate, and no source here gives a published grouping (DEC12)",
+      "pass_qc": 7,
+      "wild_pass": 7,
+      "selected": 7,
+      "strict": 7
+    },
+    {
+      "name": null,
+      "assigned": 4,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN37977959",
+      "label": "MMY243_Myotis_myotis",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess low-fraction private heterozygotes",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN37977960",
+      "label": "MMY4_Myotis_myotis",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.52); depth below 5× (3.7×)",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN07678038",
+      "label": "MyoMyo_1_DISCOVAR",
+      "population": null,
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN14734277",
+      "label": "Myotis myotis (Greater mouse-eared bat) for Bat1K reference genome",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC3"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1031993",
+      "heading": "PRJNA1031993",
+      "anchor": "prjna1031993",
+      "title": "Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation.",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Foley NM, Harris AJ, Bredemeyer KR, Ruedi M, Puechmaille SJ, Teeling EC, Criscitiello MF, Murphy WJ (2024). Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation. Cell Genomics 4(2): 100482",
+      "doi": "10.1016/j.xgen.2023.100482",
+      "url": "https://doi.org/10.1016/j.xgen.2023.100482",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN37977959",
+        "SAMN37977960"
+      ],
+      "runs": [
+        "SRR26641648",
+        "SRR26641650"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1051501",
+      "heading": "PRJNA1051501",
+      "anchor": "prjna1051501",
+      "title": "Myotis Phylogenomics",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Twort VG, Laine VN, Field KA, Whiting-Fawcett F, Ito F, Reiman M, Bartonicka T, Fritze M, Ilyukha VA, Belkin VV, Khizhkin EA, Reeder DM, Fukui D, Jiang TL, Lilley TM (2024). Signals of positive selection in genomes of palearctic Myotis-bats coexisting with a fungal pathogen. BMC Genomics 25: 828",
+      "doi": "10.1186/s12864-024-10722-3",
+      "url": "https://doi.org/10.1186/s12864-024-10722-3",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN38777296",
+        "SAMN38777300",
+        "SAMN38777301",
+        "SAMN38777302",
+        "SAMN38777303",
+        "SAMN38777304",
+        "SAMN38777305"
+      ],
+      "runs": [
+        "SRR27216487",
+        "SRR27216488",
+        "SRR27216489",
+        "SRR27216493",
+        "SRR27216500",
+        "SRR27216501",
+        "SRR27216502"
+      ],
+      "n_samples": 7
+    },
+    {
+      "bioproject": "PRJNA399444",
+      "heading": "PRJNA399444",
+      "anchor": "prjna399444",
+      "title": "Myotis myotis isolate:US100 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Zoonomia Consortium: Genereux DP, Serres A, Armstrong J, Johnson J, Marinescu VD, Murén E, Juan D, Bejerano G, Casewell NR, Chemnick LG, et al. (2020). A comparative genomics multitool for scientific discovery and conservation. Nature 587(7833): 240-245",
+      "doi": "10.1038/s41586-020-2876-6",
+      "url": "https://doi.org/10.1038/s41586-020-2876-6",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN07678038"
+      ],
+      "runs": [
+        "SRR7704823"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA628559",
+      "heading": "PRJNA628559",
+      "anchor": "prjna628559",
+      "title": "Myotis myotis isolate:mMyoMyo1 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Jebb D, Huang Z, Pippel M, Hughes GM, Lavrichenko K, Devanna P, Winkler S, Jermiin LS, Skirmuntt EC, Katzourakis A, Burkitt-Gray L, Ray DA, Sullivan KAM, Roscito JG, Kirilenko BM, Dávalos LM, Corthals AP, Power ML, Jones G, Ransome RD, Dechmann DKN, Locatelli AG, Puechmaille SJ, Fedrigo O, Jarvis ED, Hiller M, Vernes SC, Myers EW, Teeling EC (2020). Six reference-quality genomes reveal evolution of bat adaptations. Nature 583(7817): 578-584",
+      "doi": "10.1038/s41586-020-2486-3",
+      "url": "https://doi.org/10.1038/s41586-020-2486-3",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN14734277"
+      ],
+      "runs": [
+        "SRR11732436"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "SAMN37977959 (Brittany, 16x) has far lower F than every bat at its depth: excess heterozygotes from distorted allele balance, failed by judgement. SAMN37977960 is shallow and genetically divergent. The F of about 0.3 shared by ordinary bats comes from panel sites polymorphic only because of SAMN37977960 (falls to 0.00-0.07 without them), not inbreeding.",
+      "options": "compare",
+      "color_by": "bioproject",
+      "note": "10 of 11 samples have filtered estimates. Pipeline F is available for 10 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: SAMN37977960 fails both fixed criteria; SAMN37977959 has more missing genotypes than bats of lower depth (the reviewer flag) and fails by judgement on allele balance. The Hi-C library of the reference bat fails on data type, not on these metrics.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "11 of 11 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Eight passing bats fitted. PC1 separates the single French bat (US100, the genome individual) from the seven Czech bats; PC2 and further axes each isolate one Czech bat with near-equal variance, so the Czech hibernation-site sample has no internal structure.",
+      "options": "1-2",
+      "color_by": "population",
+      "note": "8 fitted, 0 projected, 3 not in the PCA. 46,146 SNPs on the autosomal panel. Percentages show variance in the fit."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 10,
+    "possible_pairs": 45,
+    "measured_pairs": 45,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,457 @@
+{
+  "schema": 1,
+  "species": "manis-pentadactyla",
+  "scientific_name": "Manis pentadactyla",
+  "group": "mammals",
+  "assembly": "GCA_030020395.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b36",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b36"
+  ],
+  "counts": {
+    "sequenced": 60,
+    "individual_wgs": 59,
+    "pass_qc": 55,
+    "wild_pass": 55,
+    "eligible": 55,
+    "selected": 55,
+    "strict": 52,
+    "dna_quality": {
+      "pass": 52,
+      "pass with notes": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "Taiwan Northern",
+      "assigned": 12,
+      "evidence": "Zhai et al. assign these animals to the Northern population of the Taiwan subspecies, isolated from the non-Northern population by the Xueshan and Central Mountain Ranges, with a more severe bottleneck and proposed as a separate conservation unit [P2:Abstract] [P3:Table S1]; MPE899 is their MPP34 (Northern) [P3:Table S2]. Report PCA: positive PC3, apart from non-Northern Taiwan; SAMN43044535 (MPP28) is intermediate. Could be combined with Taiwan non-Northern as one island population if a single Taiwan group is wanted.",
+      "pass_qc": 12,
+      "wild_pass": 12,
+      "selected": 12,
+      "strict": 12
+    },
+    {
+      "name": "Taiwan non-Northern",
+      "assigned": 22,
+      "evidence": "Zhai et al. genetic population \"non-Northern\" for these animals (central, southern and eastern Taiwan) [P3:Table S1], with a distinct, less severe demographic history [P2:Abstract]. Report PCA: negative PC3; SAMN43044512 (MPP05, Taichung) is intermediate. Includes the duplicate SAMN43044518 and the failing SAMN43044536 (membership is independent of QC).",
+      "pass_qc": 20,
+      "wild_pass": 20,
+      "selected": 20,
+      "strict": 17
+    },
+    {
+      "name": "Mainland MPB1 (Yunnan)",
+      "assigned": 14,
+      "evidence": "Zhai et al. Table S2 assign Hu et al. MP01-MP14 to population MPB1 [P3:Table S2]; Hu et al. place the Yunnan known-origin animals in their lineage MPA [P1:Results, Revealing population identity]. Report PCA: high PC2 cluster, with a gradient on PC4 between the 1990-2000 known-origin specimens and the 2016-2017 seized animals. SAMN04155648 is the same animal as SAMN11464727 (DEC9).",
+      "pass_qc": 12,
+      "wild_pass": 12,
+      "selected": 12,
+      "strict": 12
+    },
+    {
+      "name": "MPA lineage (Hu et al. MPB)",
+      "assigned": 8,
+      "evidence": "Hu et al. describe a \"highly diverged\" Chinese pangolin population seized on the Sino-Burmese border that \"very likely\" originates from Myanmar (their MPB) [P1:Results, Revealing population identity]; Zhai et al. Table S2 list MP15-MP23 as population MPA [P3:Table S2]. Report PCA: PC1 (46% of fitted variance) separates these eight from all other animals. Geographic origin not established (seized animals).",
+      "pass_qc": 8,
+      "wild_pass": 8,
+      "selected": 8,
+      "strict": 8
+    },
+    {
+      "name": "MPB2 (east and south China)",
+      "assigned": 3,
+      "evidence": "Zhai et al. assign MP95 (Zhejiang) and MP96 (Hainan) to population MPB2, the group of their east and south China samples (Guangdong, Hainan, Fujian, Jiangxi, Zhejiang and others) [P3:Table S1] [P3:Table S2]. SAMN41491307 (MP-LG, rescued in Guangdong, origin unknown) is added by extrapolation from our data: it clusters with MP95 on PC4 of the report PCA and its highest filtered KING partners are MP95 and MP96 (pairs.tsv). Only three animals; MP96 lies toward MPB1 on PC4.",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN11464726",
+      "label": "MP10",
+      "population": "Mainland MPB1 (Yunnan)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN11464725",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN04155648",
+      "label": "zh01",
+      "population": "Mainland MPB1 (Yunnan)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN11464727",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN43044518",
+      "label": "MPP11",
+      "population": "Taiwan non-Northern",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43044519",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN43044536",
+      "label": "MPP29",
+      "population": "Taiwan non-Northern",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN11464812",
+      "label": "MP20",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Manis javanica",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC3"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1144830",
+      "heading": "PRJNA1144830",
+      "anchor": "prjna1144830",
+      "title": "Manis pentadactyla Raw sequence reads",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Zhai TY, Wang JC, Zhan GQ, Hu JY, Yu L (2025) Population genomic landscapes and insights for conservation of the critically endangered island-endemic Chinese pangolin in Taiwan. Science China Life Sciences",
+      "doi": "10.1007/s11427-024-2904-6",
+      "url": "https://doi.org/10.1007/s11427-024-2904-6",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN43044508",
+        "SAMN43044509",
+        "SAMN43044510",
+        "SAMN43044511",
+        "SAMN43044512",
+        "SAMN43044513",
+        "SAMN43044514",
+        "SAMN43044515",
+        "SAMN43044516",
+        "SAMN43044517",
+        "SAMN43044518",
+        "SAMN43044519",
+        "SAMN43044520",
+        "SAMN43044521",
+        "SAMN43044522",
+        "SAMN43044523",
+        "SAMN43044524",
+        "SAMN43044525",
+        "SAMN43044526",
+        "SAMN43044527",
+        "SAMN43044528",
+        "SAMN43044529",
+        "SAMN43044530",
+        "SAMN43044531",
+        "SAMN43044532",
+        "SAMN43044533",
+        "SAMN43044534",
+        "SAMN43044535",
+        "SAMN43044536",
+        "SAMN43044537",
+        "SAMN43044538",
+        "SAMN43044539",
+        "SAMN43044540",
+        "SAMN43044541",
+        "SAMN43044542"
+      ],
+      "runs": [
+        "SRR31209249",
+        "SRR31209250",
+        "SRR31209251",
+        "SRR31209252",
+        "SRR31209253",
+        "SRR31209254",
+        "SRR31209255",
+        "SRR31209256",
+        "SRR31209257",
+        "SRR31209258",
+        "SRR31209259",
+        "SRR31209260",
+        "SRR31209261",
+        "SRR31209262",
+        "SRR31209263",
+        "SRR31209264",
+        "SRR31209265",
+        "SRR31209266",
+        "SRR31209267",
+        "SRR31209268",
+        "SRR31209269",
+        "SRR31209270",
+        "SRR31209271",
+        "SRR31209272",
+        "SRR31209273",
+        "SRR31209274",
+        "SRR31209275",
+        "SRR31209276",
+        "SRR31209277",
+        "SRR31209278",
+        "SRR31209279",
+        "SRR31209280",
+        "SRR31209281",
+        "SRR31209282",
+        "SRR31209283"
+      ],
+      "n_samples": 35
+    },
+    {
+      "bioproject": "PRJNA20331",
+      "heading": "PRJNA20331",
+      "anchor": "prjna20331",
+      "title": "Chinese pangolin, sometimes referred to as the spiny anteater",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Choo SW, Rayko M, Tan TK, Hari R, et al. (2016) Pangolin genomes and the evolution of mammalian scales and immunity. Genome Research 26(10):1312-1322",
+      "doi": "10.1101/gr.203521.115",
+      "url": "https://doi.org/10.1101/gr.203521.115",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN01943338"
+      ],
+      "runs": [
+        "SRR770317",
+        "SRR770322",
+        "SRR770326",
+        "SRR770327",
+        "SRR770328",
+        "SRR770329",
+        "SRR770330",
+        "SRR770331",
+        "SRR770332",
+        "SRR770333",
+        "SRR770334",
+        "SRR770336",
+        "SRR770337",
+        "SRR770339",
+        "SRR770341",
+        "SRR770342",
+        "SRR770345",
+        "SRR770346",
+        "SRR770347",
+        "SRR770348",
+        "SRR770349",
+        "SRR770351"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA298142",
+      "heading": "PRJNA298142",
+      "anchor": "prjna298142",
+      "title": "Pangoling genome sequencing",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN04155648"
+      ],
+      "runs": [
+        "SRR2591032"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA529512",
+      "heading": "PRJNA529512",
+      "anchor": "prjna529512",
+      "title": "Manis javanica isolate:MJ74 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Hu J-Y, Hao Z-Q, Frantz L, Wu S-F, et al. (2020) Genomic consequences of population decline in critically endangered pangolins and their demographic histories. National Science Review 7(4):798-814",
+      "doi": "10.1093/nsr/nwaa031",
+      "url": "https://doi.org/10.1093/nsr/nwaa031",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN11464812"
+      ],
+      "runs": [
+        "SRR9005030",
+        "SRR9005032",
+        "SRR9005035",
+        "SRR9005038",
+        "SRR9005046",
+        "SRR9005055",
+        "SRR9005062",
+        "SRR9005065",
+        "SRR9005070"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA529540",
+      "heading": "PRJNA529540",
+      "anchor": "prjna529540",
+      "title": "Asian pangolin Genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Hu J-Y, Hao Z-Q, Frantz L, Wu S-F, et al. (2020) Genomic consequences of population decline in critically endangered pangolins and their demographic histories. National Science Review 7(4):798-814",
+      "doi": "10.1093/nsr/nwaa031",
+      "url": "https://doi.org/10.1093/nsr/nwaa031",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN11464718",
+        "SAMN11464719",
+        "SAMN11464720",
+        "SAMN11464721",
+        "SAMN11464722",
+        "SAMN11464723",
+        "SAMN11464724",
+        "SAMN11464725",
+        "SAMN11464726",
+        "SAMN11464727",
+        "SAMN11464728",
+        "SAMN11464729",
+        "SAMN11464730",
+        "SAMN11464731",
+        "SAMN11464732",
+        "SAMN11464733",
+        "SAMN11464734",
+        "SAMN11464735",
+        "SAMN11464736",
+        "SAMN11464737",
+        "SAMN11464738"
+      ],
+      "runs": [
+        "SRR9018583",
+        "SRR9018584",
+        "SRR9018585",
+        "SRR9018590",
+        "SRR9018591",
+        "SRR9018592",
+        "SRR9018593",
+        "SRR9018594",
+        "SRR9018595",
+        "SRR9018596",
+        "SRR9018600",
+        "SRR9018601",
+        "SRR9018602",
+        "SRR9018603",
+        "SRR9018604",
+        "SRR9018605",
+        "SRR9018606",
+        "SRR9018607",
+        "SRR9018608",
+        "SRR9018609",
+        "SRR9018653"
+      ],
+      "n_samples": 21
+    },
+    {
+      "bioproject": "PRJNA1114675",
+      "heading": "PRJNA1114675",
+      "anchor": "prjna1114675",
+      "title": "Manis javanica and Manis pentadactyla Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Lan T, Tian Y, Shi M, Liu B, et al. (2025) Enhancing inbreeding estimation and global conservation insights through chromosome-level assemblies of the Chinese and Malayan pangolin. GigaScience 14:giaf003",
+      "doi": "10.1093/gigascience/giaf003",
+      "url": "https://doi.org/10.1093/gigascience/giaf003",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN41491307"
+      ],
+      "runs": [
+        "SRR29468386"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Road-kill localities on Taiwan come from Zhai et al.; mainland animals have province-level origin (Yunnan, Zhejiang, Hainan) or none (seized or rescued), so most of the mainland is not on the map.",
+      "options": "",
+      "color_by": "population",
+      "note": "35 of 60 samples have no coordinates and are not shown (Mainland MPB1 (Yunnan) 14, MPA lineage (Hu et al. MPB) 8, Taiwan non-Northern 5, Taiwan Northern 4, MPB2 (east and south China) 3, unassigned 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the divergent MPA lineage (seized animals, likely Myanmar), PC2 Taiwan from the mainland, PC3 Northern from non-Northern Taiwan and PC4 east China (MP95, MP-LG, MP96) from Yunnan.",
+      "options": "1-2 1-3 1-4",
+      "color_by": "population",
+      "note": "55 fitted, 0 projected, 5 not in the PCA. 18,790 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Taiwan animals sit at filtered F 0.65-0.82 against a mainland-dominated panel, at about 10x depth; this reflects island diversity, not sample quality. MPP29 (lower F) fails for distorted allele balance.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "59 of 60 samples have filtered estimates. Pipeline F is available for 59 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Within-group backgrounds differ (Taiwan pairs near KING -0.3); three same-genome pairs sit at 0.5, and MPP17-MPP26 (0.15) is the only elevated non-duplicate pair, recorded but not separated.",
+      "options": "",
+      "color_by": "",
+      "note": "1711 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 49 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All samples pass the depth and missingness criteria; the reviewer-flagged Taiwan samples MPP01-MPP03 have missingness high for their depth (few genotypes pass filters).",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "60 of 60 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 59,
+    "possible_pairs": 1711,
+    "measured_pairs": 1711,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

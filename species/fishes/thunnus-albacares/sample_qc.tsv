@@ -1,12 +1,12 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA4032484	pass		wild			Cabo Verde: Mindelo	
-SAMEA4032485	pass		wild			Cabo Verde: Mindelo	
-SAMEA4032497	pass		wild			Côte d'Ivoire: Abidjan	
-SAMEA4032499	pass		wild			Côte d'Ivoire: Abidjan	
-SAMEA4032503	pass		wild			Japan: Sagami Bay or Okinawa	
-SAMEA4032512	pass		wild			Oman: Barka	
-SAMEA4032524	pass		wild			USA: Rhode Island	
-SAMEA4032525	pass		wild			USA: Rhode Island	
-SAMEA8654761	pass		wild	-21.5000	154.5000	Australia: Coral Sea	genome sample; flag: PCA outlier
-SAMN36466073	pass		wild			USA: Gulf of Mexico	
-SAMN36466074	fail	duplicate of SAMN36466073 (KING 0.484)	wild			USA: Gulf of Mexico	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA4032484	fail	QC fail: frequency-dependent other-allele reads at homozygotes and allele-balance distortion genome-wide	fail	wild			Cabo Verde: Mindelo	Sampling locality from the paper, a port city; how the fish was obtained and its capture position are not reported. FAO fishing area Atlantic, Eastern Central. Sampled 2014.	
+SAMEA4032485	pass		pass	wild			Cabo Verde: Mindelo	Sampling locality from the paper, a port city; how the fish was obtained and its capture position are not reported. FAO fishing area Atlantic, Eastern Central. Sampled 2014.	
+SAMEA4032497	fail	QC fail: frequency-dependent other-allele reads at homozygotes and allele-balance distortion genome-wide	fail	wild			Cote d'Ivoire: Abidjan	Sampling locality from the paper, a port city; how the fish was obtained and its capture position are not reported. FAO fishing area Atlantic, Eastern Central. Sampled May 2014.	
+SAMEA4032499	pass		pass	wild			Cote d'Ivoire: Abidjan	Sampling locality from the paper, a port city; how the fish was obtained and its capture position are not reported. FAO fishing area Atlantic, Eastern Central. Sampled May 2014.	
+SAMEA4032503	pass		pass	wild			Japan: Sagami Bay	Sampled in Sagami Bay in July 2014; exact capture position not reported. FAO fishing area Pacific, Northwest.	
+SAMEA4032512	pass		pass	wild			Western Indian Ocean	Bought at a local fish market in Barka, Oman (Feb 2014). The region is the FAO fishing area the paper assigns ("Indian Ocean, Western"); the catch location is not documented and the market gives no country of origin.	
+SAMEA4032524	pass		pass	wild			Northwest Atlantic Ocean	Bought at a local fish market in Rhode Island, USA (Sept 2014). The region is the FAO fishing area the paper assigns ("Atlantic, Northwest"); the catch location is not documented and the market gives no country of origin.	
+SAMEA4032525	pass		pass	wild			Northwest Atlantic Ocean	Bought at a local fish market in Rhode Island, USA (Sept 2014). The region is the FAO fishing area the paper assigns ("Atlantic, Northwest"); the catch location is not documented and the market gives no country of origin.	
+SAMEA8654761	pass		pass with concern	wild	-21.5000	154.5000	Australia: Coral Sea		10x; genome sample; flag: PCA outlier; flag: DNA quality concern (excess heterozygous calls with reduced allele balance, cause unresolved). Check heterozygosity against the specimen's PacBio HiFi reads or a k-mer estimate
+SAMN36466073	pass		pass	wild			USA: Gulf of Mexico		
+SAMN36466074	fail	duplicate of SAMN36466073	fail	wild			USA: Gulf of Mexico		

@@ -1,44 +1,44 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA4809152	pass		wild	36.9629	-7.8169	Portugal: Algarve	genome sample; flag: high missingness (f_miss 0.22)
-SAMN09664902	pass		wild	41.5019	-8.8517	Portugal: Esposende	genome sample
-SAMN17179014	pass		wild	37.8000	-26.7000	Portugal: Azores	
-SAMN17179031	pass		wild	40.2000	22.9000	Greece: Aegean Sea	
-SAMN17179034	pass		wild	40.2000	22.9000	Greece: Aegean Sea	
-SAMN17179037	pass		wild	32.0000	-16.9000	Portugal: Madeira	
-SAMN17179057	pass		wild	44.9000	13.1000	Italy: Trieste, Adriatic Sea	
-SAMN17179062	pass		wild	44.9000	13.1000	Italy: Trieste, Adriatic Sea	
-SAMN29996646	fail	QC fail: genotype missingness above the pipeline limit (f_miss 0.97), low depth (0.1×)	wild	28.8000	-15.0000	Spain: Canary Islands	
-SAMN46401022	fail	pool-seq	wild	50.6890	-4.9500	United Kingdom: England, Bristol Channel	
-SAMN46401023	fail	pool-seq	wild	50.1750	-4.5850	United Kingdom: England, English Channel	
-SAMN46401024	fail	pool-seq	wild	50.1150	-3.4190	United Kingdom: England, English Channel	
-SAMN46401025	fail	pool-seq	wild	46.0540	-2.0560	France: Atlantic Ocean	
-SAMN46401026	fail	pool-seq	wild	46.0540	-2.0560	France: Atlantic Ocean	
-SAMN46401027	fail	pool-seq	wild	45.4660	-1.3100	France: Atlantic Ocean	
-SAMN46401028	fail	pool-seq	wild	44.0610	-1.3910	France: Atlantic Ocean	
-SAMN46401029	fail	pool-seq	wild	43.7500	-7.1400	Spain: Atlantic Ocean	
-SAMN46401030	fail	pool-seq	wild	43.5960	-6.1030	Spain: Atlantic Ocean	
-SAMN46401031	fail	pool-seq	wild	43.4400	-2.6400	Spain: Atlantic Ocean	
-SAMN46401032	fail	pool-seq	wild	43.4300	-8.4500	Spain: Atlantic Ocean	
-SAMN46401033	fail	pool-seq	wild	42.7300	-9.0600	Spain: Atlantic Ocean	
-SAMN46401034	fail	pool-seq	wild	40.8590	-8.7590	Portugal	
-SAMN46401035	fail	pool-seq	wild	39.2080	-9.3780	Portugal	
-SAMN46401036	fail	pool-seq	wild	37.4320	-8.8230	Portugal	
-SAMN46401037	fail	pool-seq	wild	37.0110	-8.9920	Portugal	
-SAMN46401038	fail	pool-seq	wild	36.8380	-6.7920	Spain: Gulf of Cadiz	
-SAMN46401039	fail	pool-seq	wild	36.9550	-7.0070	Spain: Gulf of Cadiz	
-SAMN46401040	fail	pool-seq	wild	36.3980	-6.4180	Spain: Gulf of Cadiz	
-SAMN46401041	fail	pool-seq	wild	28.5210	-16.1190	Spain: Canary Islands	
-SAMN46401042	fail	pool-seq	wild	28.0380	-15.3490	Spain: Canary Islands	
-SAMN46401043	fail	pool-seq	wild	35.6760	-6.5900	Morocco: Atlantic ocean	
-SAMN46401044	fail	pool-seq	wild	34.7660	-6.6950	Morocco: Atlantic ocean	
-SAMN46401045	fail	pool-seq	wild	30.1170	-9.7010	Morocco: Atlantic ocean	
-SAMN46401046	fail	pool-seq	wild	27.0500	-13.5680	Morocco: Atlantic ocean	
-SAMN46401047	fail	pool-seq	wild	23.6680	-16.4520	Morocco: Atlantic ocean	
-SAMN46401048	fail	pool-seq	wild	35.6420	-5.0720	Morocco: Mediterranean Sea	
-SAMN46401049	fail	pool-seq	wild	38.0500	-0.5230	Spain: Mediterranean Sea	
-SAMN46401050	fail	pool-seq	wild	41.0740	1.3860	Spain: Mediterranean Sea	
-SAMN46401051	fail	pool-seq	wild	42.8060	3.4830	France: Mediterranean SeaGulf	
-SAMN46401052	fail	pool-seq	wild	45.2010	13.0160	Italy: Northern Adriatic Sea	
-SAMN46401053	fail	pool-seq	wild	38.8170	20.4970	Greece: Ionian Sea	
-SAMN46401054	fail	pool-seq	wild	40.6180	23.9280	Greece: Northern Aegean Sea	
-SAMN46401055	fail	pool-seq	wild	40.8360	24.5140	Greece: Northern Aegean Sea	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA4809152	pass		pass with notes	wild	36.9629	-7.8169	Portugal: Algarve	Caught by commercial fishing in coastal waters off Olhão, then kept live at IPMA's EPPO aquaculture research station in Olhão (17 months in captivity per the record) before blood sampling.	10x; DNA quality note: only linked-read (10x) library, with the cohort's highest heterozygosity (filtered F -0.16, genome-wide) and broader allele balance than the standard libraries, so its heterozygosity may partly reflect the library as well as its southern Iberian origin
+SAMN09664902	pass		pass	wild	41.5019	-8.8517	Portugal: Esposende		
+SAMN17179014	pass		pass	wild	37.8000	-26.7000	Portugal: Azores	Bought at a local fish market in the Azores (June 2017); P3 assigns it to its Azores sampling site. Coordinates are P3's site point for that sample group; the capture point is unknown.	
+SAMN17179031	pass		pass	wild	40.2000	22.9000	Greece (Aegean Sea)	Bought at a local fish market in Greece (August 2017); P3 assigns it to its Aegean Sea sampling site. Coordinates are P3's site point for that sample group; the capture point is unknown.	
+SAMN17179034	pass		pass	wild	40.2000	22.9000	Greece (Aegean Sea)	Bought at a local fish market in Greece (August 2017); P3 assigns it to its Aegean Sea sampling site. Coordinates are P3's site point for that sample group; the capture point is unknown.	
+SAMN17179037	pass		pass	wild	32.0000	-16.9000	Portugal: Madeira	Bought at a local fish market in Madeira (July 2017); P3 assigns it to its Madeira sampling site. Coordinates are P3's site point for that sample group; the capture point is unknown.	
+SAMN17179057	pass		pass	wild	44.9000	13.1000	Adriatic Sea	Bought at a local fish market, recorded as Trieste, Italy (August 2017); P3 assigns it to its Adriatic Sea sampling site. Coordinates are P3's site point for that sample group; the capture point is unknown.	
+SAMN17179062	pass		pass	wild	44.9000	13.1000	Adriatic Sea	Bought at a local fish market, recorded as Trieste, Italy (August 2017); P3 assigns it to its Adriatic Sea sampling site. Coordinates are P3's site point for that sample group; the capture point is unknown.	
+SAMN29996646	fail	QC fail: missingness above 0.50 (f_miss 0.97); depth below 5× (0.1×)	fail	wild	28.8000	-15.0000	Spain: Canary Islands	Supplied by collaborators from the Canary Islands (P3). Coordinates are P3's site point for its Canary Islands sample group; the capture point is unknown.	flag: insufficient kinship information
+SAMN46401022	fail	pool-seq	fail	wild	50.6890	-4.9500	United Kingdom: England, Bristol Channel		
+SAMN46401023	fail	pool-seq	fail	wild	50.1750	-4.5850	United Kingdom: England, English Channel		
+SAMN46401024	fail	pool-seq	fail	wild	50.1150	-3.4190	United Kingdom: England, English Channel		
+SAMN46401025	fail	pool-seq	fail	wild	46.0540	-2.0560	France (Atlantic Ocean)		
+SAMN46401026	fail	pool-seq	fail	wild	46.0540	-2.0560	France (Atlantic Ocean)		
+SAMN46401027	fail	pool-seq	fail	wild	45.4660	-1.3100	France (Atlantic Ocean)		
+SAMN46401028	fail	pool-seq	fail	wild	44.0610	-1.3910	France (Atlantic Ocean)		
+SAMN46401029	fail	pool-seq	fail	wild	43.7500	-7.1400	Spain (Atlantic Ocean)		
+SAMN46401030	fail	pool-seq	fail	wild	43.5960	-6.1030	Spain (Atlantic Ocean)		
+SAMN46401031	fail	pool-seq	fail	wild	43.4400	-2.6400	Spain (Atlantic Ocean)		
+SAMN46401032	fail	pool-seq	fail	wild	43.4300	-8.4500	Spain (Atlantic Ocean)		
+SAMN46401033	fail	pool-seq	fail	wild	42.7300	-9.0600	Spain (Atlantic Ocean)		
+SAMN46401034	fail	pool-seq	fail	wild	40.8590	-8.7590	Portugal		
+SAMN46401035	fail	pool-seq	fail	wild	39.2080	-9.3780	Portugal		
+SAMN46401036	fail	pool-seq	fail	wild	37.4320	-8.8230	Portugal		
+SAMN46401037	fail	pool-seq	fail	wild	37.0110	-8.9920	Portugal		
+SAMN46401038	fail	pool-seq	fail	wild	36.8380	-6.7920	Spain: Gulf of Cadiz		
+SAMN46401039	fail	pool-seq	fail	wild	36.9550	-7.0070	Spain: Gulf of Cadiz		
+SAMN46401040	fail	pool-seq	fail	wild	36.3980	-6.4180	Spain: Gulf of Cadiz		
+SAMN46401041	fail	pool-seq	fail	wild	28.5210	-16.1190	Spain: Canary Islands		
+SAMN46401042	fail	pool-seq	fail	wild	28.0380	-15.3490	Spain: Canary Islands		
+SAMN46401043	fail	pool-seq	fail	wild	35.6760	-6.5900	Morocco (Atlantic Ocean)		
+SAMN46401044	fail	pool-seq	fail	wild	34.7660	-6.6950	Morocco (Atlantic Ocean)		
+SAMN46401045	fail	pool-seq	fail	wild	30.1170	-9.7010	Morocco (Atlantic Ocean)		
+SAMN46401046	fail	pool-seq	fail	wild	27.0500	-13.5680	Morocco (Atlantic Ocean)		
+SAMN46401047	fail	pool-seq	fail	wild	23.6680	-16.4520	Morocco (Atlantic Ocean)		
+SAMN46401048	fail	pool-seq	fail	wild	35.6420	-5.0720	Morocco (Mediterranean Sea)		
+SAMN46401049	fail	pool-seq	fail	wild	38.0500	-0.5230	Spain (Mediterranean Sea)		
+SAMN46401050	fail	pool-seq	fail	wild	41.0740	1.3860	Spain (Mediterranean Sea)		
+SAMN46401051	fail	pool-seq	fail	wild	42.8060	3.4830	France (Mediterranean Sea)		
+SAMN46401052	fail	pool-seq	fail	wild	45.2010	13.0160	Italy (Northern Adriatic Sea)		
+SAMN46401053	fail	pool-seq	fail	wild	38.8170	20.4970	Greece (Ionian Sea)		
+SAMN46401054	fail	pool-seq	fail	wild	40.6180	23.9280	Greece (Northern Aegean Sea)		
+SAMN46401055	fail	pool-seq	fail	wild	40.8360	24.5140	Greece (Northern Aegean Sea)		

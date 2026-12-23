@@ -1,15 +1,15 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN37687925	pass		wild			France: Oir river	
-SAMN37687927	pass		wild			France: Oir river	
-SAMN37687929	pass		wild			France: Oir river	
-SAMN37687931	pass		wild			France: Oir river	
-SAMN37687933	pass		wild			USA: Leonardtown, MD	
-SAMN44282437	pass		wild			USA: Great Lakes	
-SAMN23067069	fail	duplicate of SAMN44282437 (KING 0.475)	wild			USA: Great Lakes	
-SAMN06921184	pass		wild				
-SAMN08109816	pass		wild				
-SAMN08109817	pass		wild				
-SAMN52826238	fail	QC fail: low depth (2.9×)	wild	41.3888	-71.0607	Atlantic Ocean: USA	
-SAMN55037059	fail	QC fail: low depth (2.4×)	wild	38.9970	-75.7840	USA: Maryland, Caroline County, Gravelly Branch, Choptank River	
-SAMN55037060	fail	QC fail: low depth (2.5×)	wild	39.4320	-76.2980	USA: Maryland, Harford County, Bush River, Otter Point Creek	
-SAMN57239938	fail	QC fail: low depth (2.5×)	wild	41.0785	-68.5371	Atlantic Ocean: USA	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN06921184	pass		pass	wild			Great Lakes	Spawning-run adult from the Great Lakes; no lake, tributary or country recorded.	introduced population (Great Lakes)
+SAMN08109816	pass		pass	wild			Rhine River	River named in P2 Table S1; site and country not given.	
+SAMN08109817	pass		pass	wild (possible)				P2 lists this larva (Pm#1) from the River Rhine, but its genotypes group with the Great Lakes samples rather than the European ones; origin unresolved.	
+SAMN23067069	fail	duplicate of SAMN44282437	fail	wild			USA: Great Lakes		introduced population (Great Lakes)
+SAMN37687925	pass		pass	wild			France: Oir river		
+SAMN37687927	pass		pass	wild			France: Oir river		
+SAMN37687929	pass		pass	wild			France: Oir river		
+SAMN37687931	pass		pass	wild			France: Oir river		
+SAMN37687933	pass		pass	wild (possible)			USA: Maryland, Leonardtown		
+SAMN44282437	pass		pass	wild			USA: Great Lakes		introduced population (Great Lakes)
+SAMN52826238	fail	QC fail: depth below 5× (2.9×)	fail	wild	41.3888	-71.0607	USA (Atlantic Ocean)		flag: insufficient kinship information
+SAMN55037059	fail	QC fail: depth below 5× (2.4×)	fail	wild	38.9970	-75.7840	USA: Maryland, Caroline County, Gravelly Branch, Choptank River		flag: insufficient kinship information
+SAMN55037060	fail	QC fail: depth below 5× (2.5×)	fail	wild	39.4320	-76.2980	USA: Maryland, Harford County, Bush River, Otter Point Creek		flag: insufficient kinship information
+SAMN57239938	fail	QC fail: depth below 5× (2.5×)	fail	wild	41.0785	-68.5371	USA (Atlantic Ocean)		flag: insufficient kinship information

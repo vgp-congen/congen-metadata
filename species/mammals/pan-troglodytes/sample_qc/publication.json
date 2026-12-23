@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "species": "pan-troglodytes",
+  "scientific_name": "Pan troglodytes",
+  "group": "mammals",
+  "assembly": "GCA_028858775.3",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b94",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b94"
+  ],
+  "counts": {
+    "sequenced": 10,
+    "individual_wgs": 10,
+    "pass_qc": 10,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 10
+    }
+  },
+  "populations": [
+    {
+      "name": "Western (P. t. verus)",
+      "assigned": 4,
+      "evidence": "The source assigned founders 1031, 1034, 1059 and 1064 to the Western subspecies: they \"clustered with the labelled Western samples\" in a PCA with 49 published chimpanzees [P1:Methods] [P1:Supplementary Table 3]. Our data agree: the six pairs among them have 2118-2424 opposite homozygotes (IBS0 0.030-0.034) against 16131-16274 with the Eastern founder 2003, and nearly identical filtered F (0.40-0.41). A recognised subspecies with its own demographic history (DEC9)",
+      "pass_qc": 4,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Eastern (P. t. schweinfurthii)",
+      "assigned": 1,
+      "evidence": "The source assigned founder 2003 to the Eastern subspecies: it \"clustered with the Eastern samples\" in the same PCA [P1:Methods] [P1:Supplementary Table 3]. It shares 16131-16274 opposite homozygotes with each Western founder, about seven times the within-Western level. Single sample; F1 and backcross offspring are admixed and left unassigned (DEC9)",
+      "pass_qc": 1,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 5,
+      "evidence": "",
+      "pass_qc": 5,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN53084325",
+      "label": "2003",
+      "population": "Eastern (P. t. schweinfurthii)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN53084319",
+      "label": "1031",
+      "population": "Western (P. t. verus)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN53084320",
+      "label": "1034",
+      "population": "Western (P. t. verus)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN53084321",
+      "label": "1059",
+      "population": "Western (P. t. verus)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN53084322",
+      "label": "1064",
+      "population": "Western (P. t. verus)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN53084323",
+      "label": "1076",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN53084324",
+      "label": "1078",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN53084326",
+      "label": "2047",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN53084327",
+      "label": "2059",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN53084328",
+      "label": "2073",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC4",
+      "question": "Were the five pedigree founders 1031, 1034, 1059, 1064 and 2003 born in the wild or in captivity?",
+      "interim": "interim: captive (possible), type_basis judgement, note origin unknown: may be wild-born or captive-bred; out of the default cohort. A colony record, the North American chimpanzee studbook or the authors could give each founder's birthplace: a documented wild birth would make that founder wild and a default-cohort candidate",
+      "affected_samples": 5
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA1357362",
+      "heading": "PRJNA1357362",
+      "anchor": "prjna1357362",
+      "title": "Whole genome sequencing of a chimpanzee pedigree",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Munby H, Przeworski M. 2025 (v2 2026). Revisiting the evidence for long-lived balancing selection in humans. bioRxiv preprint",
+      "doi": "10.1101/2025.11.10.687682",
+      "url": "https://doi.org/10.1101/2025.11.10.687682",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN53084319",
+        "SAMN53084320",
+        "SAMN53084321",
+        "SAMN53084322",
+        "SAMN53084323",
+        "SAMN53084324",
+        "SAMN53084325",
+        "SAMN53084326",
+        "SAMN53084327",
+        "SAMN53084328"
+      ],
+      "runs": [
+        "SRR35946049",
+        "SRR35946050",
+        "SRR35946051",
+        "SRR35946052",
+        "SRR35946053",
+        "SRR35946054",
+        "SRR35946055",
+        "SRR35946056",
+        "SRR35946057",
+        "SRR35946058"
+      ],
+      "n_samples": 10
+    }
+  ],
+  "figures": [
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F follows ancestry, not DNA quality: Western founders near +0.40, Eastern founder 2003 and the backcross offspring near -0.05 to -0.19, Western x Eastern F1s near -0.60 (grey = admixed offspring, unassigned); pipeline F (right) shows the same order behind the reviewers' het_f flags.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "10 of 10 samples have filtered estimates. Pipeline F is available for 10 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Confirmed parent-offspring pairs sit at IBS0 near zero across a wide KING range, because KING is shifted by Western/Eastern ancestry; read relatives by IBS0 here. The recorded father-daughter pair 2059-1076 sits with second-degree pairs, not parent-offspring.",
+      "options": "",
+      "color_by": "type",
+      "note": "45 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 5 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 10,
+    "possible_pairs": 45,
+    "measured_pairs": 45,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

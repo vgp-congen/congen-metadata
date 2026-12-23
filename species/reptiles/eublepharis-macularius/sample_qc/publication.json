@@ -1,0 +1,436 @@
+{
+  "schema": 1,
+  "species": "eublepharis-macularius",
+  "scientific_name": "Eublepharis macularius",
+  "group": "reptiles",
+  "assembly": "GCA_028583425.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b54",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 26,
+    "individual_wgs": 8,
+    "pass_qc": 6,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 6
+    }
+  },
+  "populations": [],
+  "excluded": [
+    {
+      "sample_id": "SAMN46889298",
+      "label": "Bell_offspring_Hom",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA: pool-like allele balance and heterozygosity on all chromosomes",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN46889297",
+      "label": "Bell_offspring_Pool-Het",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889296",
+      "label": "Bell_offspring_Pool-Hom",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889295",
+      "label": "Bell_parent_Het",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN46889294",
+      "label": "Bell_parent_Hom",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19217408",
+      "label": "BreedingPedigree_RADseq",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.94); depth below 5× (0.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19217405",
+      "label": "LemonFrost_pool_wgs",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35723122",
+      "label": "MackSnow_Females",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35723124",
+      "label": "MackSnow_offspring",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35723121",
+      "label": "MackSuperSnow_Male",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19217404",
+      "label": "MrFrosty_wgs",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35723123",
+      "label": "Mss_Offspring",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19217407",
+      "label": "Normal_pool_wgs",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889293",
+      "label": "Rain_offspring_Pool-Het",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889292",
+      "label": "Rain_offspring_Pool-Hom",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889291",
+      "label": "Rain_parent_Het",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889290",
+      "label": "Rain_parent_Hom",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19217410",
+      "label": "Skin_transcriptome_mutant",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RNA-seq; QC fail: missingness above 0.50 (f_miss 0.82)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19217409",
+      "label": "Skin_transcriptome_wildtype",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RNA-seq; QC fail: missingness above 0.50 (f_miss 0.80)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19217406",
+      "label": "SuperLemonFrost_pool_wgs",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN05601430",
+      "label": "TG1477",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN46889289",
+      "label": "Tremp_offspring_Hom",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA: pool-like allele balance and heterozygosity on all chromosomes",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN46889288",
+      "label": "Tremp_offspring_Pool-Het",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889287",
+      "label": "Tremp_offspring_Pool-Hom",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889286",
+      "label": "Tremp_parent_Het",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46889285",
+      "label": "Tremp_parent_Hom",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1225496",
+      "heading": "PRJNA1225496",
+      "anchor": "prjna1225496",
+      "title": "Homozygous and Heterozygous Hypomelanistic leopard gecko blood DNA-Seq",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Beaudier P, Ullate-Agote A, Tzika AC. 2026. Candidate genes underlying hypomelanistic morphs in squamate reptiles. Genetics 232:iyaf236",
+      "doi": "10.1093/genetics/iyaf236",
+      "url": "https://doi.org/10.1093/genetics/iyaf236",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN46889285",
+        "SAMN46889286",
+        "SAMN46889287",
+        "SAMN46889288",
+        "SAMN46889289",
+        "SAMN46889290",
+        "SAMN46889291",
+        "SAMN46889292",
+        "SAMN46889293",
+        "SAMN46889294",
+        "SAMN46889295",
+        "SAMN46889296",
+        "SAMN46889297",
+        "SAMN46889298"
+      ],
+      "runs": [
+        "SRR32393738",
+        "SRR32393739",
+        "SRR32393740",
+        "SRR32393741",
+        "SRR32393742",
+        "SRR32393743",
+        "SRR32393744",
+        "SRR32393745",
+        "SRR32393746",
+        "SRR32393747",
+        "SRR32393748",
+        "SRR32393749",
+        "SRR32393750",
+        "SRR32393751"
+      ],
+      "n_samples": 14
+    },
+    {
+      "bioproject": "PRJNA339626",
+      "heading": "PRJNA339626",
+      "anchor": "prjna339626",
+      "title": "Eublepharis macularius Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Xiong Z, Li F, Li Q, Zhou L, Gamble T, Zheng J, Kui L, Li C, Li S, Yang H, Zhang G. 2016. Draft genome of the leopard gecko, Eublepharis macularius. GigaScience 5:47",
+      "doi": "10.1186/s13742-016-0151-4",
+      "url": "https://doi.org/10.1186/s13742-016-0151-4",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN05601430"
+      ],
+      "runs": [
+        "SRR4046280",
+        "SRR4046283",
+        "SRR4046293",
+        "SRR4046294"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA730084",
+      "heading": "PRJNA730084",
+      "anchor": "prjna730084",
+      "title": "Genome sequencing to identify Lemon Frost mutation in Leopard Geckos",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Guo L, Bloom J, Sykes S, Huang E, Kashif Z, Pham E, Ho K, Alcaraz A, Xiao XG, Duarte-Vogel S, Kruglyak L. 2021. Genetics of white color and iridophoroma in “Lemon Frost” leopard geckos. PLoS Genetics 17:e1009580",
+      "doi": "10.1371/journal.pgen.1009580",
+      "url": "https://doi.org/10.1371/journal.pgen.1009580",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN19217404",
+        "SAMN19217405",
+        "SAMN19217406",
+        "SAMN19217407",
+        "SAMN19217408",
+        "SAMN19217409",
+        "SAMN19217410"
+      ],
+      "runs": [
+        "SRR14552566",
+        "SRR14552567",
+        "SRR14552568",
+        "SRR14552569",
+        "SRR14552570",
+        "SRR14552571",
+        "SRR14552572"
+      ],
+      "n_samples": 7
+    },
+    {
+      "bioproject": "PRJNA983248",
+      "heading": "PRJNA983248",
+      "anchor": "prjna983248",
+      "title": "Whole genome sequencing for Mack Super Snow leopard gecko mapping",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Ullate-Agote A, Tzika AC. 2024. The dynamic behavior of chromatophores marks the transition from bands to spots in leopard geckos. PNAS 121:e2400486121",
+      "doi": "10.1073/pnas.2400486121",
+      "url": "https://doi.org/10.1073/pnas.2400486121",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN35723121",
+        "SAMN35723122",
+        "SAMN35723123",
+        "SAMN35723124"
+      ],
+      "runs": [
+        "SRR24906718",
+        "SRR24906719",
+        "SRR24906720",
+        "SRR24906721"
+      ],
+      "n_samples": 4
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: the RAD-seq and RNA-seq runs fail the numerical criteria; every other library has ordinary depth and missingness, so the other 15 pools and the 2 mixed-DNA libraries fail on design or genotype evidence, not on these metrics.",
+      "options": "",
+      "color_by": "group",
+      "note": "26 of 26 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth for the 8 singly sequenced libraries: the two documented single embryos (F near -0.6) sit far from the six adults (F 0.00 to 0.10) at similar depth, the excess heterozygosity of mixed DNA; pipeline F (right) shows the same split.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "8 of 26 samples have filtered estimates. Pipeline F is available for 8 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 8,
+    "possible_pairs": 28,
+    "measured_pairs": 28,
+    "excluded_samples": 18,
+    "file": "kinship.tsv"
+  }
+}

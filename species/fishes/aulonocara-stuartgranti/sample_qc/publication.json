@@ -1,0 +1,583 @@
+{
+  "schema": 1,
+  "species": "aulonocara-stuartgranti",
+  "scientific_name": "Aulonocara stuartgranti",
+  "group": "fishes",
+  "assembly": "GCA_965226115.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b44",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b44"
+  ],
+  "counts": {
+    "sequenced": 35,
+    "individual_wgs": 35,
+    "pass_qc": 34,
+    "wild_pass": 4,
+    "eligible": 4,
+    "selected": 4,
+    "strict": 4,
+    "dna_quality": {
+      "pass": 32,
+      "pass with concern": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Nkhata Bay",
+      "assigned": 3,
+      "evidence": "Wild fish from two neighbouring reefs at Nkhata Bay (Kampango Point, Viking Reef) [P2:Table S1]. Mutually unrelated (filtered KING -0.04 to -0.01) but strongly differentiated from every other fish here (KING -0.11 to -0.40, kinship/pairs_stats.tsv) and tightly clustered on the GenomeArk PCA. Limitation: three fish from one site cluster.",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": "Cape Maclear (Thumbi West)",
+      "assigned": 1,
+      "evidence": "Single wild fish from Thumbi West, Lake Malawi National Park, which P2 lists as a separate form, Aulonocara \"stuartgranti-cape-maclear\" [P2:Table S1]. Filtered KING -0.24 to -0.29 with the Nkhata Bay fish, as differentiated as the lab stocks are from them, and on its own GenomeArk PCA axis; kept apart from Nkhata Bay on that evidence, not on geography.",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": "Cambridge lab stock",
+      "assigned": 24,
+      "evidence": "Captive laboratory stock sampled at the Cambridge aquarium in 2024 [BP(PRJEB48145)]: two full-sib families (DEC9) plus two second-degree relatives, separated from all other fish on GenomeArk PC1. Wild origin of the stock undocumented. Family structure dominates any analysis of this group.",
+      "pass_qc": 23,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Usisya lab strain",
+      "assigned": 6,
+      "evidence": "Lab-held fish recorded from or assigned to the Usisya region ([R(SAMEA1920096):sample description=\"Usisya region\"] [P3:Table S1]): the mutation-rate trio, two further offspring of the same pair and a Bangor aquaria fish that is a second-degree relative of the trio father (DEC10); they cluster together on GenomeArk PC2. Includes captive-bred offspring; one family dominates.",
+      "pass_qc": 6,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA115844138",
+      "label": "90297",
+      "population": "Cambridge lab stock",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (excess allele-imbalanced heterozygotes on all chromosomes)",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA115844139",
+      "label": "90298",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844140",
+      "label": "90299",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844149",
+      "label": "90308",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844150",
+      "label": "90309",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844151",
+      "label": "90310",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844160",
+      "label": "90319",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844161",
+      "label": "90320",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844162",
+      "label": "90321",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844171",
+      "label": "90330",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844172",
+      "label": "90331",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844173",
+      "label": "90332",
+      "population": "Cambridge lab stock",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (low-level second-allele reads at homozygous sites and allele-balance tails, consistent with a minor DNA mixture). Check a read-level contamination estimate from the BAM against population allele frequencies",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMEA115844183",
+      "label": "90342",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844184",
+      "label": "90343",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844185",
+      "label": "90344",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844195",
+      "label": "90354",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844196",
+      "label": "90355",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844197",
+      "label": "90356",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844207",
+      "label": "90366",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844208",
+      "label": "90367",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844209",
+      "label": "90368",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844219",
+      "label": "90378",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115844220",
+      "label": "90379",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMEA115844221",
+      "label": "90380",
+      "population": "Cambridge lab stock",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA2661292",
+      "label": "A__stuartgranti_female_offspring_1-sc-2016623",
+      "population": "Usisya lab strain",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA2661294",
+      "label": "A__stuartgranti_female_offspring_2-sc-2016625",
+      "population": "Usisya lab strain",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA1920096",
+      "label": "Aulonocara_stuartgranti__Usisya___father_-sc-2013-01-28T12:01:21Z-1530727",
+      "population": "Usisya lab strain",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMEA1920097",
+      "label": "Aulonocara_stuartgranti__Usisya___mother_-sc-2013-01-28T12:01:22Z-1530728",
+      "population": "Usisya lab strain",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA1920098",
+      "label": "Aulonocara_stuartgranti__Usisya___offspring_-sc-2013-01-28T12:01:23Z-1530729",
+      "population": "Usisya lab strain",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117806133",
+      "label": "ERS23795754",
+      "population": "Usisya lab strain",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC10",
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMEA1877489",
+      "label": "Aulonocara_stuartgranti__maisoni_-sc-2012-12-14T14:26:39Z-1512704",
+      "population": null,
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (low-level second-allele reads at homozygous sites and skewed shared heterozygotes, consistent with a minor DNA mixture). Check a read-level contamination estimate from the BAM against population allele frequencies",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC8",
+        "DEC12"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB1254",
+      "heading": "PRJEB1254 1",
+      "anchor": "prjeb1254-1",
+      "title": "Cichlid_diversity_sequencing___WTMGM_student_project",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Malinsky M, Svardal H, Tyers AM, Miska EA, Genner MJ, Turner GF, Durbin R (2018). Whole genome sequences of Malawi cichlids reveal multiple radiations interconnected by gene flow. Nature Ecology & Evolution 2(12):1940-1955",
+      "doi": "10.1038/s41559-018-0717-x",
+      "url": "https://doi.org/10.1038/s41559-018-0717-x",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMEA1920096",
+        "SAMEA1920097",
+        "SAMEA1920098"
+      ],
+      "runs": [
+        "ERR303345",
+        "ERR303346",
+        "ERR303347",
+        "ERR303354",
+        "ERR303355",
+        "ERR303356",
+        "ERR303363",
+        "ERR303364",
+        "ERR303365",
+        "ERR303372",
+        "ERR303373",
+        "ERR303374",
+        "ERR303381",
+        "ERR303383",
+        "ERR303390",
+        "ERR303400",
+        "ERR303401",
+        "ERR303408",
+        "ERR303409",
+        "ERR303410"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJEB1254",
+      "heading": "PRJEB1254 2",
+      "anchor": "prjeb1254-2",
+      "title": "Cichlid_diversity_sequencing___WTMGM_student_project",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Malinsky M, Svardal H, Tyers AM, Miska EA, Genner MJ, Turner GF, Durbin R (2018). Whole genome sequences of Malawi cichlids reveal multiple radiations interconnected by gene flow. Nature Ecology & Evolution 2(12):1940-1955",
+      "doi": "10.1038/s41559-018-0717-x",
+      "url": "https://doi.org/10.1038/s41559-018-0717-x",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMEA1877489",
+        "SAMEA2661292",
+        "SAMEA2661294"
+      ],
+      "runs": [
+        "ERR266506",
+        "ERR271667",
+        "ERR271675",
+        "ERR715526",
+        "ERR715528"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJEB21343",
+      "heading": "PRJEB21343",
+      "anchor": "prjeb21343",
+      "title": "Whole_genome_sequences_of_Lake_Malawi_haplochromine_cichlid_fish",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Blumer LM, Burskaia V, Artiushin I, Saha J, Camacho Garcia J, et al., Durbin R, Svardal H (2025). Introgression dynamics of sex-linked chromosomal inversions shape the Malawi cichlid radiation. Science 388(6752):eadr9961",
+      "doi": "10.1126/science.adr9961",
+      "url": "https://doi.org/10.1126/science.adr9961",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA117805487",
+        "SAMEA117805547",
+        "SAMEA117805548",
+        "SAMEA117806099",
+        "SAMEA117806133"
+      ],
+      "runs": [
+        "ERR14733833",
+        "ERR14734122",
+        "ERR14734153",
+        "ERR14734154",
+        "ERR14734160"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJEB48145",
+      "heading": "PRJEB48145",
+      "anchor": "prjeb48145",
+      "title": "WGS_from_laboratory_crosses_of_cichlid_fish",
+      "status": "unpublished",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA115844138",
+        "SAMEA115844139",
+        "SAMEA115844140",
+        "SAMEA115844149",
+        "SAMEA115844150",
+        "SAMEA115844151",
+        "SAMEA115844160",
+        "SAMEA115844161",
+        "SAMEA115844162",
+        "SAMEA115844171",
+        "SAMEA115844172",
+        "SAMEA115844173",
+        "SAMEA115844183",
+        "SAMEA115844184",
+        "SAMEA115844185",
+        "SAMEA115844195",
+        "SAMEA115844196",
+        "SAMEA115844197",
+        "SAMEA115844207",
+        "SAMEA115844208",
+        "SAMEA115844209",
+        "SAMEA115844219",
+        "SAMEA115844220",
+        "SAMEA115844221"
+      ],
+      "runs": [
+        "ERR14746649",
+        "ERR14746650",
+        "ERR14746651",
+        "ERR14746652",
+        "ERR14746653",
+        "ERR14746654",
+        "ERR14746655",
+        "ERR14746656",
+        "ERR14746657",
+        "ERR14746658",
+        "ERR14746659",
+        "ERR14746660",
+        "ERR14746661",
+        "ERR14746662",
+        "ERR14746663",
+        "ERR14746664",
+        "ERR14746665",
+        "ERR14746666",
+        "ERR14746673",
+        "ERR14746674",
+        "ERR14746676",
+        "ERR14746677",
+        "ERR14746681",
+        "ERR14746682"
+      ],
+      "n_samples": 24
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of the passing, non-concern fish: the Cambridge lab stock, the Usisya lab strain, Nkhata Bay and Cape Maclear separate clearly; only the four wild fish form the default cohort.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "11 fitted, 21 projected, 3 not in the PCA. 38,216 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: the recorded Usisya trio anchors parent-offspring and full-sib values, the two lab-stock full-sib families sit with them, and the four wild fish are unrelated.",
+      "options": "",
+      "color_by": "",
+      "note": "595 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth: SAMEA115844138 stands far below its sibs (excess skewed heterozygotes from mixed DNA), while the inbred lab fish, especially the Bangor aquaria fish, sit high; the wild fish are ordinary.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "35 of 35 samples have filtered estimates. Pipeline F is available for 35 of them."
+    },
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Only the three Nkhata Bay fish have coordinates; the Thumbi West fish and the Usisya-origin lab fish have places without points, and the Cambridge lab stock has no wild origin.",
+      "options": "",
+      "color_by": "population",
+      "note": "32 of 35 samples have no coordinates and are not shown (Cambridge lab stock 24, Usisya lab strain 6, Cape Maclear (Thumbi West) 1, unassigned 1). Marker size shows the number of samples at a site."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 35,
+    "possible_pairs": 595,
+    "measured_pairs": 595,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

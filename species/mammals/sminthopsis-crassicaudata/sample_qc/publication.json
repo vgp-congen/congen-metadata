@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "species": "sminthopsis-crassicaudata",
+  "scientific_name": "Sminthopsis crassicaudata",
+  "group": "mammals",
+  "assembly": "GCA_048593235.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b81",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 13,
+    "individual_wgs": 1,
+    "pass_qc": 1,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass with notes": 1
+    }
+  },
+  "populations": [],
+  "excluded": [
+    {
+      "sample_id": "SAMEA120519483",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E10 pooled embryos, biological replicate 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519484",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E10 pooled embryos, biological replicate 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519485",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E12 pooled embryos, biological replicate 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519486",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E12 pooled embryos, biological replicate 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519487",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E13 pooled embryos, biological replicate 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519488",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E13 pooled embryos, biological replicate 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.55)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519489",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E9 pooled embryos, biological replicate 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.56)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519490",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E9 pooled embryos, biological replicate 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.56)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519481",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) adult female liver, biological replicate 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519482",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) adult female liver, biological replicate 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519491",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) sperm, biological replicate 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA120519492",
+      "label": "E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) sperm, biological replicate 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.53)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26430055",
+      "label": "Scras1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC6",
+        "DEC7",
+        "DEC8"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB102787",
+      "heading": "PRJEB102787",
+      "anchor": "prjeb102787",
+      "title": "Enzymatic methyl-seq of embryonic development in the fat-tailed dunnart (Sminthopsis crassicaudata)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Angeloni A, Hammond JM, Peters TJ, Reis ALM, Kemp L, Amos TG, Gamaarachchi H, Humphries S, Wilmott LA, Pal S, Masamsetti VP, Weatherstone M, Ip CK, Pazaky K, Steel A, Lyons R, Walters ED, Liu N, Tam P, Polo JM, Waters PD, Clark SJ, Richards LJ, Smith AD, Lee HJ, Deveson IW, Griffith OW, Skvortsova K (2026). DNA methylation reprogramming in marsupial embryos is restricted to the extraembryonic lineage. Nature Communications 17:7538",
+      "doi": "10.1038/s41467-026-73847-x",
+      "url": "https://doi.org/10.1038/s41467-026-73847-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA120519481",
+        "SAMEA120519482",
+        "SAMEA120519483",
+        "SAMEA120519484",
+        "SAMEA120519485",
+        "SAMEA120519486",
+        "SAMEA120519487",
+        "SAMEA120519488",
+        "SAMEA120519489",
+        "SAMEA120519490",
+        "SAMEA120519491",
+        "SAMEA120519492"
+      ],
+      "runs": [
+        "ERR15843714",
+        "ERR15843715",
+        "ERR15843716",
+        "ERR15843717",
+        "ERR15843718",
+        "ERR15843719",
+        "ERR15843720",
+        "ERR15843721",
+        "ERR15843722",
+        "ERR15843723",
+        "ERR15843724",
+        "ERR15843725",
+        "ERR15843726",
+        "ERR15843727",
+        "ERR15843728",
+        "ERR15843729",
+        "ERR15843730",
+        "ERR15843731",
+        "ERR15843732",
+        "ERR15843733",
+        "ERR15843734",
+        "ERR15843735",
+        "ERR15843736",
+        "ERR15843737",
+        "ERR15843738",
+        "ERR15843739",
+        "ERR15843740",
+        "ERR15843741",
+        "ERR15843742",
+        "ERR15843743",
+        "ERR15843744",
+        "ERR15843745",
+        "ERR15843746",
+        "ERR15843747",
+        "ERR15843748",
+        "ERR15843749",
+        "ERR15843750",
+        "ERR15843751",
+        "ERR15843752",
+        "ERR15843753",
+        "ERR15843754",
+        "ERR15843755",
+        "ERR15843756",
+        "ERR15843757",
+        "ERR15843758",
+        "ERR15843759",
+        "ERR15843761"
+      ],
+      "n_samples": 12
+    },
+    {
+      "bioproject": "PRJNA812859",
+      "heading": "PRJNA812859",
+      "anchor": "prjna812859",
+      "title": "Genome sequencing of the fat-tailed dunnart (Sminthopsis crassicaudata)",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Feigin C, Frankenberg S, Pask A (2022). A chromosome-scale hybrid genome assembly of the extinct Tasmanian tiger (Thylacinus cynocephalus). Genome Biology and Evolution 14(4):evac048",
+      "doi": "10.1093/gbe/evac048",
+      "url": "https://doi.org/10.1093/gbe/evac048",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN26430055"
+      ],
+      "runs": [
+        "SRR18219588"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness for all 13 samples: the 12 Macquarie EM-seq libraries (crosses; failed as methylation data, 8 also as embryo pools, 4 also above 0.50 missingness) and the single whole-genome animal Scras1 (passing, captive, 49.5x).",
+      "options": "",
+      "color_by": "group",
+      "note": "13 of 13 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 1,
+    "possible_pairs": 0,
+    "measured_pairs": 0,
+    "excluded_samples": 12,
+    "file": "kinship.tsv"
+  }
+}

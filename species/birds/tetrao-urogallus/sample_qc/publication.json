@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "species": "tetrao-urogallus",
+  "scientific_name": "Tetrao urogallus",
+  "group": "birds",
+  "assembly": "GCA_951394365.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b77",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b77"
+  ],
+  "counts": {
+    "sequenced": 15,
+    "individual_wgs": 15,
+    "pass_qc": 15,
+    "wild_pass": 13,
+    "eligible": 13,
+    "selected": 13,
+    "strict": 12,
+    "dna_quality": {
+      "pass": 14,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Balkans (Rhodope)",
+      "assigned": 5,
+      "evidence": "The Bulgarian birds form the strongest genetic group: alone at one end of PC1 in the pipeline and report PCA (17% of variance), positive kinship among themselves (filtered KING 0.045-0.055) against about -0.23 with every other bird, and lower heterozygosity. A genome-wide ddRAD study of European capercaillie recovers the Balkans as a separate group within the European unit [P3:Results, Genetic structure of capercaillie populations] and P2 shows the Bulgarian genomes as a distinct cluster [P2:Results, Population structure and kinship].",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "Alps",
+      "assigned": 5,
+      "evidence": "The five Austrian birds share the positive end of report PC2 (0.26 to 0.31) and have near-zero kinship among the four non-inbred birds (median -0.016). SAMEA111437135 is strongly inbred (filtered F 0.25), which gives it its own axis (report PC3) and negative KING with everyone, but it sits with the Austrian birds on PC2; its exact locality is uncertain (record region and coordinates disagree). P3 recovers the Alps as a group at K = 5 [P3:Results, Genetic structure of capercaillie populations]. Separation from the Western Carpathians is weaker than from the Balkans: P2 plotted Slovakia and Austria together [P2:Results, Population structure and kinship], so analysts may merge the two.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 4
+    },
+    {
+      "name": "Western Carpathians",
+      "assigned": 2,
+      "evidence": "The two wild Slovak birds share the negative end of report PC2 (-0.41, -0.42) and have the closest kinship of any non-Bulgarian pair (filtered KING 0.018) against about -0.12 with the Austrian birds. P3 recovers the Carpathians as a group at K = 5 [P3:Results, Genetic structure of capercaillie populations]. Only two birds: the group rests on the published structure as much as on these data.",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
+    },
+    {
+      "name": "Western boreal (Sweden)",
+      "assigned": 1,
+      "evidence": "The single Swedish bird separates from the central European birds in the GenomeArk PCA (PC3) and shows similar differentiation from the Alpine and Carpathian birds (median KING -0.09 and -0.11). P3 identifies a western boreal group at K = 5 [P3:Results, Genetic structure of capercaillie populations] and P2 treats this Jämtland genome as a separate Swedish population [P2:Results, Population structure and kinship].",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": null,
+      "assigned": 2,
+      "evidence": "",
+      "pass_qc": 2,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA111437131",
+      "label": "26786",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC6",
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMEA111437141",
+      "label": "26796",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC6",
+        "DEC8"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB58761",
+      "heading": "PRJEB58761",
+      "anchor": "prjeb58761",
+      "title": "Tetrao_urogallus_Popgen",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA111437128",
+        "SAMEA111437129",
+        "SAMEA111437130",
+        "SAMEA111437131",
+        "SAMEA111437132",
+        "SAMEA111437133",
+        "SAMEA111437134",
+        "SAMEA111437135",
+        "SAMEA111437136",
+        "SAMEA111437137",
+        "SAMEA111437139",
+        "SAMEA111437140",
+        "SAMEA111437141",
+        "SAMEA111437142",
+        "SAMEA111437143"
+      ],
+      "runs": [
+        "ERR14184260",
+        "ERR14184261",
+        "ERR14184262",
+        "ERR14184263",
+        "ERR14184264",
+        "ERR14184265",
+        "ERR14184266",
+        "ERR14184267",
+        "ERR14184268",
+        "ERR14184269",
+        "ERR14184270",
+        "ERR14184271",
+        "ERR14184272",
+        "ERR14184273",
+        "ERR14184274"
+      ],
+      "n_samples": 15
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Where the 13 wild birds came from: Rhodope (Bulgaria), the Austrian Alps, the Slovak Western Carpathians and central Sweden. The two captive hatching-station juveniles have no wild origin and SAMEA111437135 has no point because its record coordinates conflict with its region.",
+      "options": "",
+      "color_by": "country",
+      "note": "3 of 15 samples have no coordinates and are not shown (no location 2, Austria 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure: Bulgaria separates on PC1; PC2 separates the Austrian from the Slovak birds, with hatching-station juvenile SAMEA111437141 between them; PC3 isolates the strongly inbred Austrian SAMEA111437135.",
+      "options": "1-2 1-3",
+      "color_by": "country",
+      "note": "15 fitted, 0 projected, 0 not in the PCA. 50,984 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "All birds are deeply covered (median genotype depth 32-41x), so the high F of SAMEA111437129 (Bulgaria) and SAMEA111437135 (Austria) is real homozygosity, not dropout; Bulgarian birds are generally less heterozygous than central European ones.",
+      "options": "compare",
+      "color_by": "country",
+      "note": "15 of 15 samples have filtered estimates. Pipeline F is available for 15 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "No pair approaches first- or second-degree values, so no bird is left out for kinship; the Bulgarian pairs sit slightly higher, reflecting the background kinship of that small population.",
+      "options": "",
+      "color_by": "",
+      "note": "105 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 2 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 15,
+    "possible_pairs": 105,
+    "measured_pairs": 105,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

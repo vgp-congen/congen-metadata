@@ -1,0 +1,316 @@
+{
+  "schema": 1,
+  "species": "hemiscyllium-ocellatum",
+  "scientific_name": "Hemiscyllium ocellatum",
+  "group": "fishes",
+  "assembly": "GCA_020745735.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b82",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b82"
+  ],
+  "counts": {
+    "sequenced": 12,
+    "individual_wgs": 12,
+    "pass_qc": 12,
+    "wild_pass": 2,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 2,
+      "pass with notes": 10
+    }
+  },
+  "populations": [],
+  "excluded": [
+    {
+      "sample_id": "SAMN22550098",
+      "label": "Animal sample from Hemiscyllium ocellatum (epaulette shark) for VGP genome, sHemOce1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791144",
+      "label": "ind1722",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791145",
+      "label": "ind1835",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791146",
+      "label": "ind1895",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791147",
+      "label": "ind1923",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791148",
+      "label": "ind1925",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791149",
+      "label": "ind1983",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791150",
+      "label": "ind2023",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791151",
+      "label": "ind2024",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN35791152",
+      "label": "ind2046",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN36403480",
+      "label": "sHemOce2",
+      "population": null,
+      "category": "reference animal",
+      "reason": "parent of the genome individual (trio parent)",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN36403481",
+      "label": "sHemOce3",
+      "population": null,
+      "category": "reference animal",
+      "reason": "parent of the genome individual (trio parent)",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC7"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1008657",
+      "heading": "PRJNA1008657",
+      "anchor": "prjna1008657",
+      "title": "Hemiscyllium ocellatum (epaulette shark) genome, sHemOce1, sequence data",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Sendell-Price AT, Tulenko FJ, Pettersson M, Kang D, Montandon M, Winkler S, et al., Currie PD, Burgess SM, Simakov O, Andersson L (2023). Low mutation rate in epaulette sharks is consistent with a slow rate of evolution in sharks. Nature Communications 14:6628",
+      "doi": "10.1038/s41467-023-42238-x",
+      "url": "https://doi.org/10.1038/s41467-023-42238-x",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN22550098"
+      ],
+      "runs": [
+        "SRR25748912",
+        "SRR25748919",
+        "SRR25748920",
+        "SRR25748922"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA900175",
+      "heading": "PRJNA900175",
+      "anchor": "prjna900175",
+      "title": "Hemiscyllium ocellatum Raw sequence reads",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Sendell-Price AT, Tulenko FJ, Pettersson M, Kang D, Montandon M, Winkler S, et al., Currie PD, Burgess SM, Simakov O, Andersson L (2023). Low mutation rate in epaulette sharks is consistent with a slow rate of evolution in sharks. Nature Communications 14:6628",
+      "doi": "10.1038/s41467-023-42238-x",
+      "url": "https://doi.org/10.1038/s41467-023-42238-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN35791144",
+        "SAMN35791145",
+        "SAMN35791146",
+        "SAMN35791147",
+        "SAMN35791148",
+        "SAMN35791149",
+        "SAMN35791150",
+        "SAMN35791151",
+        "SAMN35791152",
+        "SAMN36403480",
+        "SAMN36403481"
+      ],
+      "runs": [
+        "SRR25133476",
+        "SRR25133478",
+        "SRR25144537",
+        "SRR25144540",
+        "SRR25144541",
+        "SRR25144542",
+        "SRR25144547",
+        "SRR25144548",
+        "SRR25144549",
+        "SRR25144551",
+        "SRR25144552",
+        "SRR25144554",
+        "SRR25144555",
+        "SRR25144557",
+        "SRR25144558",
+        "SRR25144561",
+        "SRR25144562",
+        "SRR25144564",
+        "SRR25144565",
+        "SRR25144567",
+        "SRR25144568",
+        "SRR25144570",
+        "SRR25144572",
+        "SRR25144575",
+        "SRR25144576",
+        "SRR25144577",
+        "SRR25144582",
+        "SRR25144583",
+        "SRR25144584",
+        "SRR25144585",
+        "SRR25144586",
+        "SRR25144587",
+        "SRR25144588",
+        "SRR25144593",
+        "SRR25516228",
+        "SRR25516233",
+        "SRR25516234"
+      ],
+      "n_samples": 11
+    }
+  ],
+  "figures": [
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One family: parent-offspring pairs have near-zero IBS0, full siblings sit higher, and the two wild-caught parents are unrelated; every link is documented by the source paper.",
+      "options": "",
+      "color_by": "",
+      "note": "66 pairs plotted. Each panel has its own scales. Dotted lines in the within-group panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Linked-read offspring (captive) have higher missingness than their PCR-free wild-caught parents at similar or lower depth; all pass the QC criteria.",
+      "options": "",
+      "color_by": "type",
+      "note": "12 of 12 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The offspring's negative F reflects a cohort made of one family (F1 of two parents) plus excess linked-read false heterozygotes, not inbreeding or failure; the parents sit near zero.",
+      "options": "compare",
+      "color_by": "type",
+      "note": "12 of 12 samples have filtered estimates. Pipeline F is available for 12 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 12,
+    "possible_pairs": 66,
+    "measured_pairs": 66,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

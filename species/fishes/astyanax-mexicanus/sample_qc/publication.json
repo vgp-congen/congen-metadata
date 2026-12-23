@@ -1,0 +1,1081 @@
+{
+  "schema": 1,
+  "species": "astyanax-mexicanus",
+  "scientific_name": "Astyanax mexicanus",
+  "group": "fishes",
+  "assembly": "GCA_023375975.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b12",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b12"
+  ],
+  "counts": {
+    "sequenced": 149,
+    "individual_wgs": 147,
+    "pass_qc": 123,
+    "wild_pass": 110,
+    "eligible": 108,
+    "selected": 107,
+    "strict": 105,
+    "dna_quality": {
+      "pass": 120,
+      "pass with concern": 1,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "El Abra caves",
+      "assigned": 36,
+      "evidence": "P3 groups \"the majority of the other El Abra cave populations (i.e., Jos, Montecillos, Palma Seca, Sabinos, Tigre, and Tinaja)\" as one genetic group [P3:Supplementary Note 1], and the cave-like Arroyo fish group \"with old lineage cave populations\" [P3:Supplementary Note 1]; the pipeline PCA shows one cluster for these fish [D6]. Tigre membership follows the fish in the data (DEC8). Internal structure by cave is small next to the split from Pachón and Japonés-Yerbaniz",
+      "pass_qc": 27,
+      "wild_pass": 27,
+      "selected": 27,
+      "strict": 25
+    },
+    {
+      "name": "Japonés-Yerbaniz caves",
+      "assigned": 10,
+      "evidence": "\"Japones and Yerbaniz cave populations grouped together, separate from the majority of the other El Abra cave populations\", less than 2 km apart and possibly interconnected [P3:Supplementary Note 1]; a distinct pipeline PCA cluster (PC4) [D6]. Two Tigre-labelled BioSamples hold Yerbaniz fish (DEC8)",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 9,
+      "strict": 9
+    },
+    {
+      "name": "Pachón cave",
+      "assigned": 14,
+      "evidence": "\"Pachón was also categorized as a distinct genetic group from the other El Abra caves\" [P3:Supplementary Note 1]; distinct on pipeline PC4 [D6]. Includes laboratory fish of Pachón origin; membership is genetic and independent of sample type",
+      "pass_qc": 12,
+      "wild_pass": 10,
+      "selected": 9,
+      "strict": 9
+    },
+    {
+      "name": "Chica-Toro caves",
+      "assigned": 19,
+      "evidence": "\"Chica and Toro, the two southernmost El Abra caves that are geographically very close to one another, were also grouped\" [P3:Supplementary Note 1]; both carry surface ancestry (Chica a hybrid population [P2:Results], admixed ancestry in Toro [P3:Supplementary Note 1]); TORO1 sits between this cluster and the main El Abra cluster",
+      "pass_qc": 17,
+      "wild_pass": 17,
+      "selected": 17,
+      "strict": 17
+    },
+    {
+      "name": "Guatemala-region caves",
+      "assigned": 22,
+      "evidence": "Lineage 1 caves of the Guatemala region (\"Jineo and Molino caves (both Lineage 1 and in the Guatemala region)\" [P3:Supplementary Note 1]; Escondido a \"Lineage 1/Guatemala region cavefish population\" [P3:Methods]); one tight pipeline PCA cluster with very low diversity (filtered F about 0.92) [D6]. Includes the laboratory Molino F0 male",
+      "pass_qc": 18,
+      "wild_pass": 17,
+      "selected": 16,
+      "strict": 16
+    },
+    {
+      "name": "Vasquez cave",
+      "assigned": 3,
+      "evidence": "Vasquez is a Lineage 1 cave in P3 [P3:Supplementary Table 3] but forms its own pipeline PCA cluster (PC6), separate from the other Guatemala-region caves [D6]; Vanquez3 joins by genetics only (its recorded population name is unverified)",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
+    },
+    {
+      "name": "Lineage 1 surface",
+      "assigned": 13,
+      "evidence": "P3 Lineage 1 surface fish include \"Río Choy, and Mante surface populations\" [P3:Introduction]; the surface-like Arroyo fish cluster \"with Lineage 1 surface populations\" [P3:Supplementary Note 1]; one pipeline PCA cluster (PC3) with the laboratory Río Choy female and the Río Sabinas x Río Valles cross [D6]",
+      "pass_qc": 13,
+      "wild_pass": 11,
+      "selected": 11,
+      "strict": 11
+    },
+    {
+      "name": "Rascón-Gallinas surface",
+      "assigned": 7,
+      "evidence": "\"Gallinas and Rascón (which are within the same drainage)\" are Lineage 2 surface populations \"historically isolated from other surface populations\" [P3:Results]; one pipeline PCA cluster (PC5-6) [D6]",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 4,
+      "strict": 4
+    },
+    {
+      "name": "Los Peroles surface",
+      "assigned": 7,
+      "evidence": "Los Peroles is a historically isolated Lineage 2 surface population [P3:Results] and the most distinct cluster on pipeline PC2 [D6]",
+      "pass_qc": 7,
+      "wild_pass": 7,
+      "selected": 7,
+      "strict": 7
+    },
+    {
+      "name": "Subterráneo cave",
+      "assigned": 5,
+      "evidence": "\"the Micos region Subterráneo cave population\", of Lineage 2 origin with heavy Lineage 1 surface gene flow [P3:Introduction]; its own pipeline PCA cluster (PC5-6) [D6]",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": null,
+      "assigned": 13,
+      "evidence": "",
+      "pass_qc": 8,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN32912814",
+      "label": "Chica 1",
+      "population": "Chica-Toro caves",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN05589762",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN32912817",
+      "label": "Chica 4",
+      "population": "Chica-Toro caves",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN05589766",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN12478792",
+      "label": "T5879_Tigre",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: genotype depth too low for reliable calls (median 2× at QC SNPs; mean depth 11.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12478793",
+      "label": "T5882_Tigre",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: genotype depth too low for reliable calls (median 4× at QC SNPs; mean depth 12.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339118",
+      "label": "T5885_Tigre_S28",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339119",
+      "label": "T5890_Tigre_S14",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911687",
+      "label": "Tigre2",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339120",
+      "label": "Tigre_T5891_S1",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339121",
+      "label": "Tigre_T5893_S2",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.1×)",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN13911689",
+      "label": "Tinaja2B",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911691",
+      "label": "Tinaja3",
+      "population": "El Abra caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911671",
+      "label": "Escondido2",
+      "population": "Guatemala-region caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN30594046",
+      "label": "Jineo_2",
+      "population": "Guatemala-region caves",
+      "category": "relatedness",
+      "reason": "Close relative of Jineo_5 (moderate confidence). Jineo_5 was kept. Excluded by review",
+      "retained": "SAMN30594049",
+      "decisions": [
+        "DEC20"
+      ]
+    },
+    {
+      "sample_id": "SAMN13911674",
+      "label": "Molino1B",
+      "population": "Guatemala-region caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911675",
+      "label": "Molino2B",
+      "population": "Guatemala-region caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911677",
+      "label": "Molino4B",
+      "population": "Guatemala-region caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339077",
+      "label": "Molino_F0_male_S8",
+      "population": "Guatemala-region caves",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911673",
+      "label": "Japones3B",
+      "population": "Japonés-Yerbaniz caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08200084",
+      "label": "900027",
+      "population": "Lineage 1 surface",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339079",
+      "label": "Surface_F0_female_S10",
+      "population": "Lineage 1 surface",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01780250",
+      "label": "146567",
+      "population": "Pachón cave",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN01780245",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN01780245",
+      "label": "146603",
+      "population": "Pachón cave",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN13911679",
+      "label": "Pachon2B",
+      "population": "Pachón cave",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN30594053",
+      "label": "Pachon_1Gross",
+      "population": "Pachón cave",
+      "category": "relatedness",
+      "reason": "Close relative of Pachon_2Gross (moderate confidence). Pachon_2Gross was kept (and 1 more kept relatives)",
+      "retained": "SAMN30594054",
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339078",
+      "label": "Pachon_F0_male_S7",
+      "population": "Pachón cave",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911681",
+      "label": "Rascon2",
+      "population": "Rascón-Gallinas surface",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911682",
+      "label": "Rascon3B",
+      "population": "Rascón-Gallinas surface",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03421325",
+      "label": "Rascon_15",
+      "population": "Rascón-Gallinas surface",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess heterozygous calls with skewed allele balance). Check read-level allele balance and a contamination estimate against Rascon_04 and Rascon_13",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN13911694",
+      "label": "Vanquez3",
+      "population": "Vasquez cave",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14118023",
+      "label": "0B_mex_LGI_01",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14118360",
+      "label": "1B_mex_LGI_01",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14118361",
+      "label": "2B_mex_LGI_01",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911672",
+      "label": "Japlin1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18310659",
+      "label": "Pachon_cave_FPool",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18310658",
+      "label": "Pachon_cave_MPool",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339080",
+      "label": "SurfacexMolino_F1_female_S4",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339081",
+      "label": "SurfacexMolino_F1_male_S1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339083",
+      "label": "SurfacexPachon_F1_male_S3",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339084",
+      "label": "SurfacexTinaja_F1_female_S5",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339085",
+      "label": "SurfacexTinaja_F1_male_S2",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03734634",
+      "label": "Texas_Surface",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC16"
+      ]
+    },
+    {
+      "sample_id": "SAMN03421323",
+      "label": "Tinaja_E",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC13"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA260715",
+      "heading": "PRJNA260715",
+      "anchor": "prjna260715",
+      "title": "Astyanax Genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Herman A, Brandvain Y, Weagley J, Jeffery WR, Keene AC, Kono TJY, Bilandžija H, Borowsky R, Espinasa L, O'Quin K, Ornelas-García CP, Yoshizawa M, Carlson B, Maldonado E, Gross JB, Cartwright RA, Rohner N, Warren WC, McGaugh SE (2018). The role of gene flow in rapid and repeated evolution of cave-related traits in Mexican tetra, Astyanax mexicanus. Molecular Ecology 27(22):4397-4416",
+      "doi": "10.1111/mec.14877",
+      "url": "https://doi.org/10.1111/mec.14877",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN03024476",
+        "SAMN03024482",
+        "SAMN03024484",
+        "SAMN03024489",
+        "SAMN03024494",
+        "SAMN03024496",
+        "SAMN03024499",
+        "SAMN03024503",
+        "SAMN03421314",
+        "SAMN03421319",
+        "SAMN03421322",
+        "SAMN03421323",
+        "SAMN03421324",
+        "SAMN03421325",
+        "SAMN03734634"
+      ],
+      "runs": [
+        "SRR1575271",
+        "SRR1575277",
+        "SRR1575279",
+        "SRR1575284",
+        "SRR1575289",
+        "SRR1575291",
+        "SRR1575294",
+        "SRR1575298",
+        "SRR1927184",
+        "SRR1927221",
+        "SRR1927232",
+        "SRR1927233",
+        "SRR1927234",
+        "SRR1927235",
+        "SRR2040423"
+      ],
+      "n_samples": 15
+    },
+    {
+      "bioproject": "PRJNA339312",
+      "heading": "PRJNA339312",
+      "anchor": "prjna339312",
+      "title": "Astyanax Genome sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Moran RL, Jaggard JB, Roback EY, Kenzior A, Rohner N, Kowalko JE, Ornelas-García CP, McGaugh SE, Keene AC (2022). Hybridization underlies localized trait evolution in cavefish. iScience 25(2):103778",
+      "doi": "10.1016/j.isci.2022.103778",
+      "url": "https://doi.org/10.1016/j.isci.2022.103778",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN05589753",
+        "SAMN05589756",
+        "SAMN05589758",
+        "SAMN05589760",
+        "SAMN05589762",
+        "SAMN05589763",
+        "SAMN05589765",
+        "SAMN05589766",
+        "SAMN05589767",
+        "SAMN05589768",
+        "SAMN05589771"
+      ],
+      "runs": [
+        "SRR4044469",
+        "SRR4044470",
+        "SRR4044471",
+        "SRR4044472",
+        "SRR4044475",
+        "SRR4044476",
+        "SRR4044477",
+        "SRR4044478",
+        "SRR4044479",
+        "SRR4044480",
+        "SRR4044486",
+        "SRR4044487",
+        "SRR4044490",
+        "SRR4044491",
+        "SRR4044493",
+        "SRR4044494",
+        "SRR4044499",
+        "SRR4044500",
+        "SRR4044503",
+        "SRR4044520",
+        "SRR4044524",
+        "SRR4044525"
+      ],
+      "n_samples": 11
+    },
+    {
+      "bioproject": "PRJNA558458",
+      "heading": "PRJNA558458 1",
+      "anchor": "prjna558458-1",
+      "title": "Astyanax genome re-sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Moran RL, Jaggard JB, Roback EY, Kenzior A, Rohner N, Kowalko JE, Ornelas-García CP, McGaugh SE, Keene AC (2022). Hybridization underlies localized trait evolution in cavefish. iScience 25(2):103778",
+      "doi": "10.1016/j.isci.2022.103778",
+      "url": "https://doi.org/10.1016/j.isci.2022.103778",
+      "link": "bioproject_link",
+      "scope": "samples",
+      "samples": [
+        "SAMN13339086"
+      ],
+      "runs": [
+        "SRR10501628"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA558458",
+      "heading": "PRJNA558458 2",
+      "anchor": "prjna558458-2",
+      "title": "Astyanax genome re-sequencing",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Moran RL, Richards EJ, Ornelas-García CP, Gross JB, Donny A, Wiese J, Keene AC, Kowalko JE, Rohner N, McGaugh SE (2023). Selection-driven trait loss in independently evolved cavefish populations. Nature Communications 14:2557",
+      "doi": "10.1038/s41467-023-37909-8",
+      "url": "https://doi.org/10.1038/s41467-023-37909-8",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN12478772",
+        "SAMN12478773",
+        "SAMN12478774",
+        "SAMN12478775",
+        "SAMN12478777",
+        "SAMN12478779",
+        "SAMN12478782",
+        "SAMN12478783",
+        "SAMN12478784",
+        "SAMN12478786",
+        "SAMN12478787",
+        "SAMN12478790",
+        "SAMN12478791",
+        "SAMN12478792",
+        "SAMN12478793",
+        "SAMN12478796",
+        "SAMN12478798",
+        "SAMN13339073",
+        "SAMN13339076",
+        "SAMN13339088",
+        "SAMN13339089",
+        "SAMN13339090",
+        "SAMN13339091",
+        "SAMN13339092",
+        "SAMN13339093",
+        "SAMN13339094",
+        "SAMN13339096",
+        "SAMN13339097",
+        "SAMN13339098",
+        "SAMN13339101",
+        "SAMN13339104",
+        "SAMN13339105",
+        "SAMN13339106",
+        "SAMN13339109",
+        "SAMN13339110",
+        "SAMN13339111",
+        "SAMN13339112",
+        "SAMN13339113",
+        "SAMN13339115",
+        "SAMN13339116",
+        "SAMN13339118",
+        "SAMN13339119",
+        "SAMN13339120",
+        "SAMN13339121",
+        "SAMN13339122",
+        "SAMN13339123",
+        "SAMN13339124",
+        "SAMN13339125",
+        "SAMN13339126",
+        "SAMN13339127",
+        "SAMN13339128",
+        "SAMN13911671",
+        "SAMN13911672",
+        "SAMN13911673",
+        "SAMN13911674",
+        "SAMN13911675",
+        "SAMN13911677",
+        "SAMN13911679",
+        "SAMN13911681",
+        "SAMN13911682",
+        "SAMN13911687",
+        "SAMN13911689",
+        "SAMN13911691",
+        "SAMN13911694",
+        "SAMN30594026",
+        "SAMN30594027",
+        "SAMN30594028",
+        "SAMN30594029",
+        "SAMN30594030",
+        "SAMN30594031",
+        "SAMN30594034",
+        "SAMN30594035",
+        "SAMN30594036",
+        "SAMN30594037",
+        "SAMN30594038",
+        "SAMN30594039",
+        "SAMN30594041",
+        "SAMN30594042",
+        "SAMN30594044",
+        "SAMN30594045",
+        "SAMN30594046",
+        "SAMN30594047",
+        "SAMN30594048",
+        "SAMN30594049",
+        "SAMN30594051",
+        "SAMN30594052",
+        "SAMN30594053",
+        "SAMN30594054",
+        "SAMN30594055",
+        "SAMN30594056",
+        "SAMN30594057",
+        "SAMN30594058",
+        "SAMN30594059",
+        "SAMN30594060",
+        "SAMN30594061",
+        "SAMN30594062",
+        "SAMN30594063",
+        "SAMN30594067",
+        "SAMN30594068",
+        "SAMN30594069",
+        "SAMN30594071"
+      ],
+      "runs": [
+        "SRR10501613",
+        "SRR10501614",
+        "SRR10501615",
+        "SRR10501616",
+        "SRR10501617",
+        "SRR10501619",
+        "SRR10501620",
+        "SRR10501621",
+        "SRR10501622",
+        "SRR10501623",
+        "SRR10501624",
+        "SRR10501625",
+        "SRR10501626",
+        "SRR10501639",
+        "SRR10501642",
+        "SRR10501645",
+        "SRR10501646",
+        "SRR10501647",
+        "SRR10501648",
+        "SRR10501649",
+        "SRR10501650",
+        "SRR10501651",
+        "SRR10501652",
+        "SRR10501653",
+        "SRR10501654",
+        "SRR10501655",
+        "SRR10501656",
+        "SRR10501658",
+        "SRR10501659",
+        "SRR10501661",
+        "SRR10501662",
+        "SRR10501663",
+        "SRR10501664",
+        "SRR10501665",
+        "SRR10959178",
+        "SRR10959180",
+        "SRR10959182",
+        "SRR10959183",
+        "SRR10959184",
+        "SRR10959187",
+        "SRR10959188",
+        "SRR10959190",
+        "SRR10959192",
+        "SRR10959197",
+        "SRR10959198",
+        "SRR10959199",
+        "SRR10959200",
+        "SRR10980116",
+        "SRR21389436",
+        "SRR21389439",
+        "SRR21389440",
+        "SRR21389441",
+        "SRR21389442",
+        "SRR21389443",
+        "SRR21389444",
+        "SRR21389445",
+        "SRR21389447",
+        "SRR21389448",
+        "SRR21389449",
+        "SRR21389450",
+        "SRR21389451",
+        "SRR21389452",
+        "SRR21389453",
+        "SRR21389454",
+        "SRR21389456",
+        "SRR21389458",
+        "SRR21389459",
+        "SRR21389460",
+        "SRR21389464",
+        "SRR21389465",
+        "SRR21389466",
+        "SRR21389467",
+        "SRR21389468",
+        "SRR21389469",
+        "SRR21389470",
+        "SRR21389471",
+        "SRR21389472",
+        "SRR21389473",
+        "SRR21389474",
+        "SRR21389475",
+        "SRR21389476",
+        "SRR21389477",
+        "SRR21389479",
+        "SRR21389480",
+        "SRR21389481",
+        "SRR9897632",
+        "SRR9897635",
+        "SRR9897636",
+        "SRR9897637",
+        "SRR9897638",
+        "SRR9897640",
+        "SRR9897642",
+        "SRR9897644",
+        "SRR9897645",
+        "SRR9897648",
+        "SRR9897650",
+        "SRR9897651",
+        "SRR9897652",
+        "SRR9897656",
+        "SRR9897659",
+        "SRR9897661",
+        "SRR9897662"
+      ],
+      "n_samples": 101
+    },
+    {
+      "bioproject": "PRJNA558458",
+      "heading": "PRJNA558458 3",
+      "anchor": "prjna558458-3",
+      "title": "Astyanax genome re-sequencing",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "samples",
+      "samples": [
+        "SAMN13339077",
+        "SAMN13339078",
+        "SAMN13339079",
+        "SAMN13339080",
+        "SAMN13339081",
+        "SAMN13339083",
+        "SAMN13339084",
+        "SAMN13339085"
+      ],
+      "runs": [
+        "SRR10501629",
+        "SRR10501630",
+        "SRR10501631",
+        "SRR10501634",
+        "SRR10501635",
+        "SRR10501636",
+        "SRR10501637",
+        "SRR10501638"
+      ],
+      "n_samples": 8
+    },
+    {
+      "bioproject": "PRJNA899818",
+      "heading": "PRJNA899818",
+      "anchor": "prjna899818",
+      "title": "Evolutionary history of Astyanax",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Garduño-Sánchez M, Hernández-Lozano J, Moran RL, Miranda-Gamboa R, Gross JB, Rohner N, Elliott WR, Miller J, Lozano-Vilano L, McGaugh SE, Ornelas-García CP (2023). Phylogeographic relationships and morphological evolution between cave and surface Astyanax mexicanus populations (De Filippi 1853) (Actinopterygii, Characidae). Molecular Ecology 32(20):5626-5644",
+      "doi": "10.1111/mec.17128",
+      "url": "https://doi.org/10.1111/mec.17128",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN32912814",
+        "SAMN32912815",
+        "SAMN32912816",
+        "SAMN32912817",
+        "SAMN32912818"
+      ],
+      "runs": [
+        "SRR23225660",
+        "SRR23225661",
+        "SRR23225662",
+        "SRR23225663",
+        "SRR23225664"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJNA606808",
+      "heading": "PRJNA606808",
+      "anchor": "prjna606808",
+      "title": "Integrative genomic analysis reveals the gene contents, repeats landscapes and evolutionary dynamics of the B chromosomes in multiple species",
+      "status": "matched",
+      "source": "P9",
+      "citation": "Ahmad SF, Jehangir M, Cardoso AL, Wolf IR, Margarido VP, Cabral-de-Mello DC, O'Neill R, Valente GT, Martins C (2020). B chromosomes of multiple species have intense evolutionary dynamics and accumulated genes related to important biological processes. BMC Genomics 21:656",
+      "doi": "10.1186/s12864-020-07072-1",
+      "url": "https://doi.org/10.1186/s12864-020-07072-1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN14118023",
+        "SAMN14118360",
+        "SAMN14118361"
+      ],
+      "runs": [
+        "SRR11095917",
+        "SRR11095918",
+        "SRR11095919"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA533584",
+      "heading": "PRJNA533584",
+      "anchor": "prjna533584",
+      "title": "Astyanax mexicanus isolate:Pachon cavefish Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P6",
+      "citation": "McGaugh SE, Gross JB, Aken B, Blin M, Borowsky R, Chalopin D, Hinaux H, Jeffery WR, Keene A, Ma L, Minx P, Murphy D, O'Quin KE, Rétaux S, Rohner N, Searle SMJ, Stahl BA, Tabin C, Volff JN, Yoshizawa M, Warren WC (2014). The cavefish genome reveals candidate genes for eye loss. Nature Communications 5:5307",
+      "doi": "10.1038/ncomms6307",
+      "url": "https://doi.org/10.1038/ncomms6307",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN01780245",
+        "SAMN01780250"
+      ],
+      "runs": [
+        "SRR608878",
+        "SRR608890",
+        "SRR608902",
+        "SRR608903",
+        "SRR608905",
+        "SRR608907",
+        "SRR608908",
+        "SRR608910",
+        "SRR608941",
+        "SRR608996",
+        "SRR609132"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA734455",
+      "heading": "PRJNA734455",
+      "anchor": "prjna734455",
+      "title": "Pachon cavefish Astyanax mexicanus genome sequencing and assembly",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Imarazene B, Du K, Beille S, Jouanno E, Feron R, Pan Q, Torres-Paz J, Lopez-Roques C, Castinel A, Gil L, Kuchly C, Donnadieu C, Parrinello H, Journot L, Cabau C, Zahm M, Klopp C, Pavlica T, Al-Rikabi A, Liehr T, Simanovsky SA, Bohlen J, Sember A, Perez J, Veyrunes F, Mueller TD, Postlethwait JH, Schartl M, Herpin A, Rétaux S, Guiguen Y (2021). A supernumerary \"B-sex\" chromosome drives male sex determination in the Pachón cavefish, Astyanax mexicanus. Current Biology 31(21):4800-4809.e9",
+      "doi": "10.1016/j.cub.2021.08.030",
+      "url": "https://doi.org/10.1016/j.cub.2021.08.030",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN18310658",
+        "SAMN18310659"
+      ],
+      "runs": [
+        "SRR14729057",
+        "SRR14729061"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA89115",
+      "heading": "PRJNA89115",
+      "anchor": "prjna89115",
+      "title": "Astyanax mexicanus isolate:Rio Sabinas/Rio Valles surface cross Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Warren WC, Boggs TE, Borowsky R, Carlson BM, Ferrufino E, Gross JB, Hillier L, Hu Z, Keene AC, Kenzior A, Kowalko JE, Tomlinson C, Kremitzki M, Lemieux ME, Graves-Lindsay T, McGaugh SE, Miller JT, Mommersteeg MTM, Moran RL, Peuß R, Rice ES, Riddle MR, Sifuentes-Romero I, Stanhope BA, Tabin CJ, Thakur S, Yamamoto Y, Rohner N (2021). A chromosome-level genome of Astyanax mexicanus surface fish for comparing population-specific genetic differences contributing to trait evolution. Nature Communications 12:1447",
+      "doi": "10.1038/s41467-021-21733-z",
+      "url": "https://doi.org/10.1038/s41467-021-21733-z",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08200084"
+      ],
+      "runs": [
+        "SRR6386652"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of passing fish: cave and surface groups separate clearly; hollow points are projected fish (haploid-like until reviewed, relatives set aside).",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "114 fitted, 8 projected, 27 not in the PCA. 28,245 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: the Chica, Pachón and Escondido duplicates sit at top left; inbred Guatemala-region caves raise background KING for every pair.",
+      "options": "",
+      "color_by": "",
+      "note": "10585 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11 measured samples are assigned to no population; their pairs are shown separately. 168 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Heterozygosity deficit by depth: cave populations are strongly homozygous by nature; 10x libraries sit below their populations because of excess false heterozygotes.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "146 of 149 samples have filtered estimates. Pipeline F is available for 146 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: no fish breaks the fixed criteria; the judgement failures (10x, low-genotype-depth Tigre, Texas, Tinaja_E) are not visible here.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "149 of 149 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 147,
+    "possible_pairs": 10731,
+    "measured_pairs": 10585,
+    "excluded_samples": 2,
+    "file": "kinship.tsv"
+  }
+}

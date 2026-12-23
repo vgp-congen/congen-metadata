@@ -1,25 +1,25 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN06379698	fail	non-WGS: RAD/GBS; QC fail: genotype missingness above the pipeline limit (f_miss 0.90), low depth (0.4×)	unknown				
-SAMN06379700	fail	non-WGS: RAD/GBS; QC fail: genotype missingness above the pipeline limit (f_miss 0.91), low depth (0.4×)	unknown				
-SAMN06379701	fail	non-WGS: RAD/GBS; QC fail: genotype missingness above the pipeline limit (f_miss 0.93), low depth (0.4×)	unknown				
-SAMN16988351	pass		wild				lab-bred F1 of wild-caught parents; flag: high missingness (f_miss 0.28)
-SAMN16993257	pass		wild			Nicaragua: Lake Managua	
-SAMN16993258	pass		wild			Nicaragua: Lake Managua	
-SAMN16993259	pass		wild			Nicaragua: Lake Managua	
-SAMN16993260	pass		wild			Nicaragua: Lake Managua	
-SAMN16993261	pass		wild			Nicaragua: Lake Managua	
-SAMN16993262	pass		wild			Nicaragua: Lake Managua	
-SAMN16993263	pass		wild			Nicaragua: Lake Managua	
-SAMN16993264	pass		wild			Nicaragua: Lake Managua	
-SAMN16993265	pass		wild			Nicaragua: Lake Managua	
-SAMN16993266	pass		wild			Nicaragua: Lake Managua	
-SAMN16993267	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993268	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993269	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993270	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993271	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993272	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993273	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993274	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993275	pass		wild			Nicaragua: Lake Xiloá	
-SAMN16993276	pass		wild			Nicaragua: Lake Xiloá	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN06379698	fail	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.90); depth below 5× (0.4×)	fail	wild			Nicaragua	Pool of 9 or 12 fish collected in 2012 in Lake Managua and/or crater Lake Xiloá; which lake each contributor came from is in P2 Table S4, not obtained.	
+SAMN06379700	fail	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.91); depth below 5× (0.4×)	fail	wild			Nicaragua	Pool of 9 or 12 fish collected in 2012 in Lake Managua and/or crater Lake Xiloá; which lake each contributor came from is in P2 Table S4, not obtained.	
+SAMN06379701	fail	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.93); depth below 5× (0.4×)	fail	wild			Nicaragua	Pool of 9 or 12 fish collected in 2012 in Lake Managua and/or crater Lake Xiloá; which lake each contributor came from is in P2 Table S4, not obtained.	
+SAMN16988351	pass		pass with concern	captive				Lab-bred F1 offspring of wild-caught parents; where the parents were caught is not stated.	mate pair; parents wild-caught; flag: DNA quality concern (genome-wide excess heterozygosity on a mate-pair library, filtered F -0.50). Check heterozygosity in the same female's paired-end runs SRR13192256-SRR13192260 against these calls
+SAMN16993257	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993258	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993259	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993260	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993261	pass		pass with notes	wild			Nicaragua: Lake Managua		DNA quality note: other-allele reads at homozygous calls rise with population allele frequency about three times as steeply as in the other lake fish (c_hom 0.0083 vs 0.0015-0.0035), with ordinary heterozygosity and allele balance
+SAMN16993262	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993263	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993264	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993265	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993266	pass		pass	wild			Nicaragua: Lake Managua		
+SAMN16993267	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993268	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993269	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993270	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993271	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993272	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993273	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993274	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993275	pass		pass	wild			Nicaragua: Lake Xiloá		
+SAMN16993276	pass		pass	wild			Nicaragua: Lake Xiloá		

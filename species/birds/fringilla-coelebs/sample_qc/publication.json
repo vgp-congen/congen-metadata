@@ -1,0 +1,341 @@
+{
+  "schema": 1,
+  "species": "fringilla-coelebs",
+  "scientific_name": "Fringilla coelebs",
+  "group": "birds",
+  "assembly": "GCA_963513975.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b57",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b57"
+  ],
+  "counts": {
+    "sequenced": 25,
+    "individual_wgs": 24,
+    "pass_qc": 23,
+    "wild_pass": 23,
+    "eligible": 8,
+    "selected": 8,
+    "strict": 8,
+    "dna_quality": {
+      "pass": 23
+    }
+  },
+  "populations": [
+    {
+      "name": "La Palma",
+      "assigned": 15,
+      "evidence": "The island population sampled as F. coelebs palmae, one of the island-continental pairs of P1 [P1:Key Resources Table]; strongly differentiated from the Iberian mainland (mean Fst 0.44 between Segovia and La Palma chaffinches [P3:Table 1]; filtered heterozygosity at panel sites 0.034-0.040 against 0.216-0.219; between-population filtered KING -3.8 to -4.8 with no overlap). Its species status is open (DEC2). One sampling site; the group includes a parent-offspring family (CHAFU3, CHAFU6, CHAFU9) and several weaker ties (DEC4), not a separate population.",
+      "pass_qc": 15,
+      "wild_pass": 15,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Iberian mainland (Segovia)",
+      "assigned": 10,
+      "evidence": "The continental population of P1 [P1:Key Resources Table], sampled at one Segovia site, plus the P4 assembly specimen from Torreiglesias, 37 km away in the same province [P4:Materials and Methods]. The nine resequenced birds form one cluster with no relatives beyond the background (DEC1); SAMN16636146 is not in the genetic panel (Chicago library) and is placed here by locality and subspecies record (nominate coelebs). Leaves finer Iberian structure unresolved.",
+      "pass_qc": 8,
+      "wild_pass": 8,
+      "selected": 8,
+      "strict": 8
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN16636146",
+      "label": "112335",
+      "population": "Iberian mainland (Segovia)",
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN16094458",
+      "label": "Fringilla coelebs CHASE8",
+      "population": "Iberian mainland (Segovia)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN16094453",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN16094436",
+      "label": "Fringilla coelebs palmae CHAFU1",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094445",
+      "label": "Fringilla coelebs palmae CHAFU10",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094446",
+      "label": "Fringilla coelebs palmae CHAFU11",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094447",
+      "label": "Fringilla coelebs palmae CHAFU12",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094437",
+      "label": "Fringilla coelebs palmae CHAFU2",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094438",
+      "label": "Fringilla coelebs palmae CHAFU3",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094439",
+      "label": "Fringilla coelebs palmae CHAFU4",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094440",
+      "label": "Fringilla coelebs palmae CHAFU5",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094441",
+      "label": "Fringilla coelebs palmae CHAFU6",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094442",
+      "label": "Fringilla coelebs palmae CHAFU7",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094443",
+      "label": "Fringilla coelebs palmae CHAFU8",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094444",
+      "label": "Fringilla coelebs palmae CHAFU9",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094448",
+      "label": "Fringilla coelebs palmae CHASE10",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094449",
+      "label": "Fringilla coelebs palmae CHASE11",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16094450",
+      "label": "Fringilla coelebs palmae CHASE12",
+      "population": "La Palma",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC2",
+      "question": "Should the 15 La Palma chaffinches, recorded as Fringilla coelebs palmae, be treated as another species (Canary Islands chaffinch, Fringilla canariensis), as genetically divergent members of F. coelebs, or as an ordinary F. coelebs population?",
+      "interim": "interim: not another species: NCBI Taxonomy, the records and the source paper P1 place palmae in F. coelebs, so other_problem stays none and the birds keep their QC pass with the note recorded subspecies: palmae. Because they are set apart far beyond ordinary population structure (filtered heterozygosity 0.034-0.040 against 0.216-0.219 in Segovia; mean Fst 0.44 [P3:Table 1]) and Birds of the World 2022 (cited by P3) and P5 place the Canary Islands lineage in a separate species, they carry flag: genetically divergent (another species or a highly structured population) and stay out of the default cohort, which becomes Segovia-only. A human should decide which taxonomy the project follows; if F. canariensis, these 15 fail as other species: Fringilla canariensis; if F. coelebs sensu lato, the flag is removed and up to 13 La Palma birds join the cohort.",
+      "affected_samples": 15
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA661201",
+      "heading": "PRJNA661201",
+      "anchor": "prjna661201",
+      "title": "Birds Island Genomic",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Leroy T, Rousselle M, Tilak M-K, Caizergues AE, Scornavacca C, Recuerda M, Fuchs J, Illera JC, De Swardt DH, Blanco G, Thébaud C, Milá B, Nabholz B. 2021. Island songbirds as windows into evolution in small populations. Current Biology 31(6):1303-1310.e4",
+      "doi": "10.1016/j.cub.2020.12.040",
+      "url": "https://doi.org/10.1016/j.cub.2020.12.040",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16094436",
+        "SAMN16094437",
+        "SAMN16094438",
+        "SAMN16094439",
+        "SAMN16094440",
+        "SAMN16094441",
+        "SAMN16094442",
+        "SAMN16094443",
+        "SAMN16094444",
+        "SAMN16094445",
+        "SAMN16094446",
+        "SAMN16094447",
+        "SAMN16094448",
+        "SAMN16094449",
+        "SAMN16094450",
+        "SAMN16094451",
+        "SAMN16094452",
+        "SAMN16094453",
+        "SAMN16094454",
+        "SAMN16094455",
+        "SAMN16094456",
+        "SAMN16094457",
+        "SAMN16094458",
+        "SAMN16094459"
+      ],
+      "runs": [
+        "SRR12816834",
+        "SRR12816835",
+        "SRR12816836",
+        "SRR12816837",
+        "SRR12816838",
+        "SRR12816839",
+        "SRR12816840",
+        "SRR12816841",
+        "SRR12816842",
+        "SRR12816843",
+        "SRR12816844",
+        "SRR12816845",
+        "SRR12816846",
+        "SRR12816847",
+        "SRR12816848",
+        "SRR12816849",
+        "SRR12816850",
+        "SRR12816851",
+        "SRR12816852",
+        "SRR12816853",
+        "SRR12816854",
+        "SRR12816855",
+        "SRR12816856",
+        "SRR12816857"
+      ],
+      "n_samples": 24
+    },
+    {
+      "bioproject": "PRJNA674347",
+      "heading": "PRJNA674347",
+      "anchor": "prjna674347",
+      "title": "Fringilla coelebs coelebs isolate:17-825 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Recuerda M, Vizueta J, Cuevas-Caballé C, Blanco G, Rozas J, Milá B. 2021. Chromosome-level genome assembly of the common chaffinch (Aves: Fringilla coelebs): a valuable resource for evolutionary biology. Genome Biology and Evolution 13(4):evab034",
+      "doi": "10.1093/gbe/evab034",
+      "url": "https://doi.org/10.1093/gbe/evab034",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16636146"
+      ],
+      "runs": [
+        "SRR12998621"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Two sampling areas, one shared coordinate each: 15 La Palma birds (Canary Islands; withheld as genetically divergent while DEC2 is open) and nine Segovia birds plus the Torreiglesias assembly specimen on the Iberian mainland.",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Within La Palma, CHAFU9 is parent or offspring of CHAFU3 and CHAFU6 (KING 0.23-0.26, IBS0 near zero) and a tier of second-degree ties follows; in Segovia only CHASE3 and CHASE8 stand out, as one genome (KING 0.50). Between-population pairs fall far below zero.",
+      "options": "",
+      "color_by": "",
+      "note": "276 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F separates the two populations, not good and bad samples: La Palma birds sit near 0.76 and Segovia birds near -0.40 because F is measured against allele frequencies pooled across both; within each population values are tight at every depth (14-23x).",
+      "options": "filtered",
+      "color_by": "population",
+      "note": "24 of 25 samples have filtered estimates."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 24,
+    "possible_pairs": 276,
+    "measured_pairs": 276,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

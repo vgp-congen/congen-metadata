@@ -1,0 +1,2799 @@
+{
+  "schema": 1,
+  "species": "columba-livia",
+  "scientific_name": "Columba livia",
+  "group": "birds",
+  "assembly": "GCA_036013475.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b6",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b6"
+  ],
+  "counts": {
+    "sequenced": 227,
+    "individual_wgs": 226,
+    "pass_qc": 220,
+    "wild_pass": 3,
+    "eligible": 3,
+    "selected": 3,
+    "strict": 3,
+    "dna_quality": {
+      "pass": 217,
+      "pass with concern": 2,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "domestic and feral rock pigeon",
+      "assigned": 226,
+      "evidence": "All C. livia birds of this sheet descend from one domestication and are analysed together in the source studies; P1 found the ADMIXTURE best fit \"at K=1 (a single population ...)\" and that its two feral pigeons \"grouped with the wattle and homer breeds\" [P1]; P13 describes Korean feral pigeons as originating \"from domestic pigeons that abandoned or escaped from farms\" [P13]. In our report PCA (217 fitted birds, 54,262 sites) PC1 (4.5%) separates racing homers of all studies (China, Europe, USA) from most fancy breeds, with the three ferals between; PC2-PC4 (2.6%, 1.8%, 1.5%) spread fancy breeds. Residual structure is strong: breeds are inbred (filtered F up to 0.81) and pairs from different breeds have negative KING (median -0.51), so analyses should stratify by breed or breed group. The three ferals (Utah, Virginia, South Korea) are separate feral populations; with one bird each they are kept in this broad group rather than split by place.",
+      "pass_qc": 220,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN10715651",
+      "label": "11186X10_ARM_UPS12-059_Y_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715652",
+      "label": "11186X11_BAC_UPS12-092_R_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286836",
+      "label": "11186X12_F2HOM_MDS349_ALM_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN11518949",
+      "label": "11263X1_DAT_F",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN11518950",
+      "label": "11298X2_UZT_GN68_muff",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286837",
+      "label": "11573X1_ICE_UPS13-01",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286838",
+      "label": "11573X2_MOD_UPS14-26",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286839",
+      "label": "11573X3_RAH_UPS14-41",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286840",
+      "label": "11573X4_ARC_UPS14-51",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286841",
+      "label": "11573X5_CHO_UPS14-55",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286842",
+      "label": "11573X6_RAH_CT14-12",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286843",
+      "label": "11573X7_BIR_CT15-05",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08286844",
+      "label": "11573X8_ODC_CT15-09",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN11518954",
+      "label": "12097X1_POM_UPS12-10_B_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715670",
+      "label": "12097X2_ENT_UPS15-20_ALM_F",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715671",
+      "label": "12097X3_ENT_UPS15-61_ALM_F",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN11518953",
+      "label": "12097X4_ENT_FB2831_B_F",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN11518952",
+      "label": "12097X5_PYG_UPS15-88_B_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN11518951",
+      "label": "12097X6_PYG_MDS496_C_F",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715662",
+      "label": "12319X1_EST_UPS15-07_DUN_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715663",
+      "label": "12319X2_BST_UPS15-08_GRZ_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715664",
+      "label": "12319X3_BST_UPS15-15_GRZ_F",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715665",
+      "label": "12319X4_OGO_UPS15-19_STRWB_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715666",
+      "label": "12319X5_RAF_UPS15-28_C_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715667",
+      "label": "12319X6_HEL_UPS14-57_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715668",
+      "label": "12319X7_ORF_MDS484_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10715669",
+      "label": "12319X8_OGO_MDS0619_F",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912471",
+      "label": "14064X1_COF",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912472",
+      "label": "14064X2_AFO",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912473",
+      "label": "14064X3_LFT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912474",
+      "label": "14064X5_HEL",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912475",
+      "label": "14064X6_CNT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912476",
+      "label": "14064X7_BUT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912477",
+      "label": "14064X8_ITO",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912478",
+      "label": "14619X1_RAH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN16912479",
+      "label": "14619X2_RAH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN16912480",
+      "label": "14619X3_RAH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN16912481",
+      "label": "14619X4_RAH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912482",
+      "label": "14619X5_RAH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912483",
+      "label": "14619X6_RAH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912484",
+      "label": "15321X1_AFO",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912485",
+      "label": "15321X2_BST",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912486",
+      "label": "15321X3_BUT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912487",
+      "label": "15321X4_EGS",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912488",
+      "label": "15321X5_ELT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912489",
+      "label": "15321X6_EST",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912490",
+      "label": "15321X7_HEL",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912491",
+      "label": "15321X8_ITO",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912492",
+      "label": "15321X9_UZT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912502",
+      "label": "15778X10_RUS",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912503",
+      "label": "15778X11_AMH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912504",
+      "label": "15778X12_HAM",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912505",
+      "label": "15778X13_BOK",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912506",
+      "label": "15778X14_KOT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912507",
+      "label": "15778X15_BUP",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912508",
+      "label": "15778X16_MIF",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912509",
+      "label": "15778X17_NAK",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912510",
+      "label": "15778X18_TUT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912511",
+      "label": "15778X19_AUT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912493",
+      "label": "15778X1_DAH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912512",
+      "label": "15778X20_NOC",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912513",
+      "label": "15778X21_TAG",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912494",
+      "label": "15778X2_TEM",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912495",
+      "label": "15778X3_SCM",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912496",
+      "label": "15778X4_FAS",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912497",
+      "label": "15778X5_HGH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912498",
+      "label": "15778X6_CSF",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912499",
+      "label": "15778X7_SAI",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912500",
+      "label": "15778X8_FRT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912501",
+      "label": "15778X9_NUN",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912522",
+      "label": "16238X10_SCA",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912523",
+      "label": "16238X11_MAC",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912524",
+      "label": "16238X12_RHR",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912514",
+      "label": "16238X1_CAN",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912515",
+      "label": "16238X2_GRA",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912516",
+      "label": "16238X3_VMT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912517",
+      "label": "16238X4_BLT",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912518",
+      "label": "16238X5_DAM",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912519",
+      "label": "16238X6_DRA",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912520",
+      "label": "16238X7_ENC",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16912521",
+      "label": "16238X8_ENM",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36892106",
+      "label": "18282X1_RAH_MDS_004_M",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842936",
+      "label": "18808X10_ELP_UPS18-09",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842937",
+      "label": "18808X11_IRH_UPS18-11",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842938",
+      "label": "18808X12_ODC_UPS15-17",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842939",
+      "label": "18808X13_BIR_UPS12-084",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842927",
+      "label": "18808X1_AFT_UPS16-094",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842928",
+      "label": "18808X2_SHA_UPS19-01",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842929",
+      "label": "18808X3_PAR_GN122",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842930",
+      "label": "18808X4_ORR_UPS15-71",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842931",
+      "label": "18808X5_BIR_UPS14-014",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842932",
+      "label": "18808X6_TUT_MDS1219",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842933",
+      "label": "18808X7_KOT_8B62290",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842934",
+      "label": "18808X8_WOE_MDS1137",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN35842935",
+      "label": "18808X9_VSC_UPS17-14",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN00993249",
+      "label": "BGI_PI-1",
+      "population": "domestic and feral rock pigeon",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN00993251",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN00993250",
+      "label": "BGI_PI-2",
+      "population": "domestic and feral rock pigeon",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN00993251",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN00993251",
+      "label": "BGI_PI-3",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN00993252",
+      "label": "BGI_PI-4",
+      "population": "domestic and feral rock pigeon",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN00993251",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN00993253",
+      "label": "BGI_PI-5",
+      "population": "domestic and feral rock pigeon",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN00993251",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN00993254",
+      "label": "BGI_PI-6",
+      "population": "domestic and feral rock pigeon",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN00993251",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057557",
+      "label": "BGI_PI-AB",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057554",
+      "label": "BGI_PI-AD",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057555",
+      "label": "BGI_PI-AF",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057540",
+      "label": "BGI_PI-AG",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057541",
+      "label": "BGI_PI-AH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057542",
+      "label": "BGI_PI-AI",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057543",
+      "label": "BGI_PI-AJ",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057544",
+      "label": "BGI_PI-AK",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057546",
+      "label": "BGI_PI-AM",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057547",
+      "label": "BGI_PI-AN",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057548",
+      "label": "BGI_PI-AO",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057550",
+      "label": "BGI_PI-AQ",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057552",
+      "label": "BGI_PI-AS",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057565",
+      "label": "BGI_PI-AU",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057566",
+      "label": "BGI_PI-AV",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057568",
+      "label": "BGI_PI-AX",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057569",
+      "label": "BGI_PI-AY",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057570",
+      "label": "BGI_PI-AZ",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057571",
+      "label": "BGI_PI-BA",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057558",
+      "label": "BGI_PI-BD",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057559",
+      "label": "BGI_PI-BE",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057560",
+      "label": "BGI_PI-BF",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057561",
+      "label": "BGI_PI-BG",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057562",
+      "label": "BGI_PI-BH",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057563",
+      "label": "BGI_PI-BI",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057564",
+      "label": "BGI_PI-BJ",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057535",
+      "label": "BGI_PI-DI",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057533",
+      "label": "BGI_fan",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057532",
+      "label": "BGI_idfan",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005599",
+      "label": "COLI0678",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005601",
+      "label": "COLI0696",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005602",
+      "label": "COLI0703",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005603",
+      "label": "COLI0710",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005604",
+      "label": "COLI0720",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005605",
+      "label": "COLI0735",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005606",
+      "label": "COLI0753",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005608",
+      "label": "COLI0759",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005609",
+      "label": "COLI0760",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005611",
+      "label": "COLI0777",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005612",
+      "label": "COLI0781",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005613",
+      "label": "COLI0813",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005614",
+      "label": "COLI0819",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005615",
+      "label": "COLI0824",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005616",
+      "label": "COLI0829",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005617",
+      "label": "COLI0835",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005618",
+      "label": "COLI0836",
+      "population": "domestic and feral rock pigeon",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess heterozygosity",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN17005619",
+      "label": "COLI0999",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005620",
+      "label": "COLI1003",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005621",
+      "label": "COLI1016",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005622",
+      "label": "COLI1031",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005623",
+      "label": "COLI1046",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005624",
+      "label": "COLI1052",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005625",
+      "label": "COLI1054",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005626",
+      "label": "COLI1056",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005627",
+      "label": "COLI1061",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005629",
+      "label": "COLI1246",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005630",
+      "label": "COLI1250",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005631",
+      "label": "COLI1253",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005632",
+      "label": "COLI1254",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005633",
+      "label": "COLI1259",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005634",
+      "label": "COLI1273",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005635",
+      "label": "COLI1294",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005636",
+      "label": "COLI1299",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005637",
+      "label": "COLI1321",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005638",
+      "label": "COLI1322",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005639",
+      "label": "COLI1331",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005640",
+      "label": "COLI1332",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005641",
+      "label": "COLI1353",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005642",
+      "label": "COLI1356",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005643",
+      "label": "COLI1357",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005644",
+      "label": "COLI1362",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005645",
+      "label": "COLI1376",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005646",
+      "label": "COLI1378",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005647",
+      "label": "COLI1382",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005648",
+      "label": "COLI1477",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005649",
+      "label": "COLI1488",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005650",
+      "label": "COLI1501",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005651",
+      "label": "COLI1504",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005652",
+      "label": "COLI1511",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005653",
+      "label": "COLI1512",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005655",
+      "label": "COLI1518",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005656",
+      "label": "COLI1520",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005657",
+      "label": "COLI1522",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005659",
+      "label": "COLI1535",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005660",
+      "label": "COLI1539",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005661",
+      "label": "COLI1554",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005663",
+      "label": "COLI1568",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005664",
+      "label": "COLI1569",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005666",
+      "label": "COLI1582",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005667",
+      "label": "COLI1599",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005668",
+      "label": "COLI1603",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005669",
+      "label": "COLI1604",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005670",
+      "label": "COLI1606",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005671",
+      "label": "COLI1610",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005673",
+      "label": "COLI1632",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005674",
+      "label": "COLI1795",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005675",
+      "label": "COLI1808",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005676",
+      "label": "COLI1816",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005677",
+      "label": "COLI1835",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005679",
+      "label": "COLI1848",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005680",
+      "label": "COLI1850",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005682",
+      "label": "COLI1855",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005683",
+      "label": "COLI1859",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005684",
+      "label": "COLI1866",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005685",
+      "label": "COLI1872",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005686",
+      "label": "COLI1873",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005687",
+      "label": "COLI2023",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005688",
+      "label": "COLI2027",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005689",
+      "label": "COLI2032",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17005690",
+      "label": "COLI2033",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08237484",
+      "label": "GENOME_RP_1",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08237486",
+      "label": "GENOME_RP_3",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08237487",
+      "label": "GENOME_RP_4",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08237488",
+      "label": "GENOME_RP_5",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08237489",
+      "label": "GENOME_RP_6",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08237490",
+      "label": "GENOME_RP_7",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43039852",
+      "label": "bColLiv2",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43039853",
+      "label": "bColLiv3",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12697399",
+      "label": "s46_KIZ-HOP16",
+      "population": "domestic and feral rock pigeon",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (widespread allele-balance distortion with other-allele reads at homozygous calls). Check a read-level contamination estimate against depth-matched controls before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12697424",
+      "label": "s51_KIZ-SHT1",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12697476",
+      "label": "s52_KIZ-SHT2",
+      "population": "domestic and feral rock pigeon",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12697536",
+      "label": "s54_KIZ-SHT4",
+      "population": "domestic and feral rock pigeon",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (widespread allele-balance distortion with other-allele reads at homozygous calls). Check a read-level contamination estimate against depth-matched controls before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01057534",
+      "label": "BGI_C-rup",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Columba rupestris",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA167554",
+      "heading": "PRJNA167554",
+      "anchor": "prjna167554",
+      "title": "Columba livia Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Shapiro MD, Kronenberg Z, Li C, Domyan ET, Pan H, Campbell M, Tan H, Huff CD, Hu H, Vickrey AI, Nielsen SC, Stringham SA, et al. (2013). Genomic diversity and evolution of the head crest in the rock pigeon. Science 339(6123):1063-1067",
+      "doi": "10.1126/science.1230422",
+      "url": "https://doi.org/10.1126/science.1230422",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN00993249",
+        "SAMN00993250",
+        "SAMN00993251",
+        "SAMN00993252",
+        "SAMN00993253",
+        "SAMN00993254",
+        "SAMN01057532",
+        "SAMN01057533",
+        "SAMN01057534",
+        "SAMN01057535",
+        "SAMN01057539",
+        "SAMN01057540",
+        "SAMN01057541",
+        "SAMN01057542",
+        "SAMN01057543",
+        "SAMN01057544",
+        "SAMN01057546",
+        "SAMN01057547",
+        "SAMN01057548",
+        "SAMN01057550",
+        "SAMN01057552",
+        "SAMN01057554",
+        "SAMN01057555",
+        "SAMN01057557",
+        "SAMN01057558",
+        "SAMN01057559",
+        "SAMN01057560",
+        "SAMN01057561",
+        "SAMN01057562",
+        "SAMN01057563",
+        "SAMN01057564",
+        "SAMN01057565",
+        "SAMN01057566",
+        "SAMN01057568",
+        "SAMN01057569",
+        "SAMN01057570",
+        "SAMN01057571",
+        "SAMN01057572"
+      ],
+      "runs": [
+        "SRR511892",
+        "SRR511911",
+        "SRR511912",
+        "SRR511913",
+        "SRR511914",
+        "SRR511915",
+        "SRR516967",
+        "SRR516968",
+        "SRR516969",
+        "SRR516970",
+        "SRR516971",
+        "SRR516972",
+        "SRR516976",
+        "SRR516977",
+        "SRR516978",
+        "SRR516979",
+        "SRR516980",
+        "SRR516981",
+        "SRR516983",
+        "SRR516984",
+        "SRR516985",
+        "SRR516987",
+        "SRR516989",
+        "SRR516991",
+        "SRR516992",
+        "SRR516994",
+        "SRR516995",
+        "SRR516996",
+        "SRR516997",
+        "SRR516998",
+        "SRR516999",
+        "SRR517000",
+        "SRR517001",
+        "SRR517002",
+        "SRR517003",
+        "SRR517005",
+        "SRR517006",
+        "SRR517007",
+        "SRR517008",
+        "SRR517009"
+      ],
+      "n_samples": 38
+    },
+    {
+      "bioproject": "PRJNA427400",
+      "heading": "PRJNA427400",
+      "anchor": "prjna427400",
+      "title": "Racing Pigeons Genome and Transcriptome sequencing",
+      "status": "matched",
+      "source": "P10",
+      "citation": "Gazda MA, Andrade P, Afonso S, Dilyte J, Archer JP, Lopes RJ, Faria R, Carneiro M (2018). Signatures of selection on standing genetic variation underlie athletic and navigational performance in racing pigeons. Molecular Biology and Evolution 35(5):1176-1189",
+      "doi": "10.1093/molbev/msy030",
+      "url": "https://doi.org/10.1093/molbev/msy030",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08237484",
+        "SAMN08237486",
+        "SAMN08237487",
+        "SAMN08237488",
+        "SAMN08237489",
+        "SAMN08237490"
+      ],
+      "runs": [
+        "SRR6415109",
+        "SRR6415110",
+        "SRR6415111",
+        "SRR6415112",
+        "SRR6415113",
+        "SRR6415115"
+      ],
+      "n_samples": 6
+    },
+    {
+      "bioproject": "PRJNA428271",
+      "heading": "PRJNA428271",
+      "anchor": "prjna428271",
+      "title": "Genetics of wing pigment patterning in rock pigeon",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Vickrey AI, Bruders R, Kronenberg Z, Mackey E, Bohlender RJ, Maclary ET, Maynez R, Osborne EJ, Johnson KP, Huff CD, Yandell M, Shapiro MD (2018). Introgression of regulatory alleles and a missense coding mutation drive plumage pattern diversity in the rock pigeon. eLife 7:e34803",
+      "doi": "10.7554/eLife.34803",
+      "url": "https://doi.org/10.7554/eLife.34803",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08286836",
+        "SAMN08286837",
+        "SAMN08286838",
+        "SAMN08286839",
+        "SAMN08286840",
+        "SAMN08286841",
+        "SAMN08286842",
+        "SAMN08286843",
+        "SAMN08286844"
+      ],
+      "runs": [
+        "SRR6435906",
+        "SRR6435919",
+        "SRR6435925",
+        "SRR6435926",
+        "SRR6435927",
+        "SRR6435930",
+        "SRR6435931",
+        "SRR6435936",
+        "SRR6435937"
+      ],
+      "n_samples": 9
+    },
+    {
+      "bioproject": "PRJNA513877",
+      "heading": "PRJNA513877",
+      "anchor": "prjna513877",
+      "title": "C. livia genome resquencing",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Bruders R, Van Hollebeke H, Osborne EJ, Kronenberg Z, Maclary E, Yandell M, Shapiro MD (2020). A copy number variant is associated with a spectrum of pigmentation patterns in the rock pigeon (Columba livia). PLoS Genetics 16(5):e1008274",
+      "doi": "10.1371/journal.pgen.1008274",
+      "url": "https://doi.org/10.1371/journal.pgen.1008274",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN10715651",
+        "SAMN10715652",
+        "SAMN10715662",
+        "SAMN10715663",
+        "SAMN10715664",
+        "SAMN10715665",
+        "SAMN10715666",
+        "SAMN10715667",
+        "SAMN10715668",
+        "SAMN10715669",
+        "SAMN10715670",
+        "SAMN10715671",
+        "SAMN11518949",
+        "SAMN11518950",
+        "SAMN11518951",
+        "SAMN11518952",
+        "SAMN11518953",
+        "SAMN11518954"
+      ],
+      "runs": [
+        "SRR8420387",
+        "SRR8420388",
+        "SRR8420389",
+        "SRR8420390",
+        "SRR8420391",
+        "SRR8420393",
+        "SRR8420394",
+        "SRR8420395",
+        "SRR8420396",
+        "SRR8420397",
+        "SRR8420406",
+        "SRR8420407",
+        "SRR9003406",
+        "SRR9003407",
+        "SRR9003408",
+        "SRR9003409",
+        "SRR9003410",
+        "SRR9003411"
+      ],
+      "n_samples": 18
+    },
+    {
+      "bioproject": "PRJNA532675",
+      "heading": "PRJNA532675",
+      "anchor": "prjna532675",
+      "title": "Columba livia Genome sequencing",
+      "status": "matched",
+      "source": "P11",
+      "citation": "Shao Y, Tian HY, Zhang JJ, Kharrati-Koopaee H, Guo X, Zhuang XL, Li ML, Nanaie HA, Dehghani Tafti E, Shojaei B, Reza Namavar M, Sotoudeh N, Oluwakemi Ayoola A, Li JL, Liang B, Esmailizadeh A, Wang S, Wu DD (2020). Genomic and phenotypic analyses reveal mechanisms underlying homing ability in pigeon. Molecular Biology and Evolution 37(1):134-148",
+      "doi": "10.1093/molbev/msz208",
+      "url": "https://doi.org/10.1093/molbev/msz208",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12697399",
+        "SAMN12697424",
+        "SAMN12697476",
+        "SAMN12697536"
+      ],
+      "runs": [
+        "SRR10103012",
+        "SRR10103014",
+        "SRR10103015",
+        "SRR10103019"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA680754",
+      "heading": "PRJNA680754",
+      "anchor": "prjna680754",
+      "title": "Genetics of craniofacial variation in domestic pigeon",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Boer EF, Van Hollebeke HF, Maclary ET, Holt C, Yandell M, Shapiro MD (2021). A ROR2 coding variant is associated with craniofacial variation in domestic pigeons. Current Biology 31(22):5069-5076.e5",
+      "doi": "10.1016/j.cub.2021.08.068",
+      "url": "https://doi.org/10.1016/j.cub.2021.08.068",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16912471",
+        "SAMN16912472",
+        "SAMN16912473",
+        "SAMN16912474",
+        "SAMN16912475",
+        "SAMN16912476",
+        "SAMN16912477",
+        "SAMN16912478",
+        "SAMN16912479",
+        "SAMN16912480",
+        "SAMN16912481",
+        "SAMN16912482",
+        "SAMN16912483",
+        "SAMN16912484",
+        "SAMN16912485",
+        "SAMN16912486",
+        "SAMN16912487",
+        "SAMN16912488",
+        "SAMN16912489",
+        "SAMN16912490",
+        "SAMN16912491",
+        "SAMN16912492",
+        "SAMN16912493",
+        "SAMN16912494",
+        "SAMN16912495",
+        "SAMN16912496",
+        "SAMN16912497",
+        "SAMN16912498",
+        "SAMN16912499",
+        "SAMN16912500",
+        "SAMN16912501",
+        "SAMN16912502",
+        "SAMN16912503",
+        "SAMN16912504",
+        "SAMN16912505",
+        "SAMN16912506",
+        "SAMN16912507",
+        "SAMN16912508",
+        "SAMN16912509",
+        "SAMN16912510",
+        "SAMN16912511",
+        "SAMN16912512",
+        "SAMN16912513",
+        "SAMN16912514",
+        "SAMN16912515",
+        "SAMN16912516",
+        "SAMN16912517",
+        "SAMN16912518",
+        "SAMN16912519",
+        "SAMN16912520",
+        "SAMN16912521",
+        "SAMN16912522",
+        "SAMN16912523",
+        "SAMN16912524"
+      ],
+      "runs": [
+        "SRR13166947",
+        "SRR13166955",
+        "SRR13166960",
+        "SRR13166971",
+        "SRR13166979",
+        "SRR13166980",
+        "SRR13166981",
+        "SRR13166982",
+        "SRR13166983",
+        "SRR13166984",
+        "SRR13166985",
+        "SRR13166986",
+        "SRR13166987",
+        "SRR13166988",
+        "SRR13166989",
+        "SRR13166990",
+        "SRR13166991",
+        "SRR13166992",
+        "SRR13166993",
+        "SRR13166994",
+        "SRR13166995",
+        "SRR13166996",
+        "SRR13166997",
+        "SRR13166998",
+        "SRR13166999",
+        "SRR13167000",
+        "SRR13167001",
+        "SRR13167002",
+        "SRR13167003",
+        "SRR13167004",
+        "SRR13167005",
+        "SRR13167006",
+        "SRR13167007",
+        "SRR13167008",
+        "SRR13167009",
+        "SRR13167010",
+        "SRR13167011",
+        "SRR13167012",
+        "SRR13167013",
+        "SRR13167014",
+        "SRR13167015",
+        "SRR13167016",
+        "SRR13167017",
+        "SRR13167018",
+        "SRR13167019",
+        "SRR13167020",
+        "SRR13167021",
+        "SRR13167022",
+        "SRR13167023",
+        "SRR13167024",
+        "SRR13167025",
+        "SRR13167026",
+        "SRR13167027",
+        "SRR13167028"
+      ],
+      "n_samples": 54
+    },
+    {
+      "bioproject": "PRJNA682513",
+      "heading": "PRJNA682513",
+      "anchor": "prjna682513",
+      "title": "The genetics of eye color in domestic pigeons",
+      "status": "matched",
+      "source": "P9",
+      "citation": "Si S, Xu X, Zhuang Y, Gao X, Zhang H, Zou Z, Luo SJ (2021). The genetics and evolution of eye color in domestic pigeons (Columba livia). PLoS Genetics 17(8):e1009770",
+      "doi": "10.1371/journal.pgen.1009770",
+      "url": "https://doi.org/10.1371/journal.pgen.1009770",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN17005599",
+        "SAMN17005601",
+        "SAMN17005602",
+        "SAMN17005603",
+        "SAMN17005604",
+        "SAMN17005605",
+        "SAMN17005606",
+        "SAMN17005608",
+        "SAMN17005609",
+        "SAMN17005611",
+        "SAMN17005612",
+        "SAMN17005613",
+        "SAMN17005614",
+        "SAMN17005615",
+        "SAMN17005616",
+        "SAMN17005617",
+        "SAMN17005618",
+        "SAMN17005619",
+        "SAMN17005620",
+        "SAMN17005621",
+        "SAMN17005622",
+        "SAMN17005623",
+        "SAMN17005624",
+        "SAMN17005625",
+        "SAMN17005626",
+        "SAMN17005627",
+        "SAMN17005629",
+        "SAMN17005630",
+        "SAMN17005631",
+        "SAMN17005632",
+        "SAMN17005633",
+        "SAMN17005634",
+        "SAMN17005635",
+        "SAMN17005636",
+        "SAMN17005637",
+        "SAMN17005638",
+        "SAMN17005639",
+        "SAMN17005640",
+        "SAMN17005641",
+        "SAMN17005642",
+        "SAMN17005643",
+        "SAMN17005644",
+        "SAMN17005645",
+        "SAMN17005646",
+        "SAMN17005647",
+        "SAMN17005648",
+        "SAMN17005649",
+        "SAMN17005650",
+        "SAMN17005651",
+        "SAMN17005652",
+        "SAMN17005653",
+        "SAMN17005655",
+        "SAMN17005656",
+        "SAMN17005657",
+        "SAMN17005659",
+        "SAMN17005660",
+        "SAMN17005661",
+        "SAMN17005663",
+        "SAMN17005664",
+        "SAMN17005666",
+        "SAMN17005667",
+        "SAMN17005668",
+        "SAMN17005669",
+        "SAMN17005670",
+        "SAMN17005671",
+        "SAMN17005673",
+        "SAMN17005674",
+        "SAMN17005675",
+        "SAMN17005676",
+        "SAMN17005677",
+        "SAMN17005679",
+        "SAMN17005680",
+        "SAMN17005682",
+        "SAMN17005683",
+        "SAMN17005684",
+        "SAMN17005685",
+        "SAMN17005686",
+        "SAMN17005687",
+        "SAMN17005688",
+        "SAMN17005689",
+        "SAMN17005690"
+      ],
+      "runs": [
+        "SRR13203340",
+        "SRR13203341",
+        "SRR13203342",
+        "SRR13203343",
+        "SRR13203344",
+        "SRR13203345",
+        "SRR13203346",
+        "SRR13203347",
+        "SRR13203348",
+        "SRR13203349",
+        "SRR13203351",
+        "SRR13203352",
+        "SRR13203355",
+        "SRR13203356",
+        "SRR13203357",
+        "SRR13203358",
+        "SRR13203359",
+        "SRR13203361",
+        "SRR13203362",
+        "SRR13203363",
+        "SRR13203364",
+        "SRR13203365",
+        "SRR13203366",
+        "SRR13203367",
+        "SRR13203369",
+        "SRR13203370",
+        "SRR13203372",
+        "SRR13203373",
+        "SRR13203374",
+        "SRR13203375",
+        "SRR13203377",
+        "SRR13203378",
+        "SRR13203379",
+        "SRR13203381",
+        "SRR13203382",
+        "SRR13203383",
+        "SRR13203384",
+        "SRR13203385",
+        "SRR13203386",
+        "SRR13203387",
+        "SRR13203388",
+        "SRR13203389",
+        "SRR13203390",
+        "SRR13203391",
+        "SRR13203392",
+        "SRR13203393",
+        "SRR13203394",
+        "SRR13203395",
+        "SRR13203396",
+        "SRR13203397",
+        "SRR13203398",
+        "SRR13203399",
+        "SRR13203400",
+        "SRR13203401",
+        "SRR13203402",
+        "SRR13203403",
+        "SRR13203404",
+        "SRR13203405",
+        "SRR13203406",
+        "SRR13203407",
+        "SRR13203408",
+        "SRR13203410",
+        "SRR13203411",
+        "SRR13203412",
+        "SRR13203413",
+        "SRR13203414",
+        "SRR13203415",
+        "SRR13203416",
+        "SRR13203417",
+        "SRR13203418",
+        "SRR13203419",
+        "SRR13203420",
+        "SRR13203421",
+        "SRR13203422",
+        "SRR13203423",
+        "SRR13203424",
+        "SRR13203425",
+        "SRR13203426",
+        "SRR13203427",
+        "SRR13203430",
+        "SRR13203432"
+      ],
+      "n_samples": 81
+    },
+    {
+      "bioproject": "PRJNA837397",
+      "heading": "PRJNA837397",
+      "anchor": "prjna837397",
+      "title": "Korean Columbidae family genome variation",
+      "status": "matched",
+      "source": "P13",
+      "citation": "Kim JA, Choi BS, Kim NS, Kang SG, Park JY, Yeo YG, Bae JH, Lee JH, Um T, Choi IY, An J (2022). Whole-genome sequencing revealed different demographic histories among the Korean endemic hill pigeon (Columba rupestris), rock pigeon (Columba livia var. domestica) and oriental turtle dove (Streptopelia orientalis). Genes & Genomics 44(10):1231-1242",
+      "doi": "10.1007/s13258-022-01288-z",
+      "url": "https://doi.org/10.1007/s13258-022-01288-z",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN28200689"
+      ],
+      "runs": [
+        "SRR19175028"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA986561",
+      "heading": "PRJNA986561",
+      "anchor": "prjna986561",
+      "title": "Genetics of piebald patterning in domestic pigeons",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Maclary ET, Wauer R, Phillips B, Brown A, Boer EF, Samani AM, Shapiro MD (2023). An allelic series at the EDNRB2 locus controls diverse piebalding patterns in the domestic pigeon. PLoS Genetics 19(10):e1010880",
+      "doi": "10.1371/journal.pgen.1010880",
+      "url": "https://doi.org/10.1371/journal.pgen.1010880",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN35842927",
+        "SAMN35842928",
+        "SAMN35842929",
+        "SAMN35842930",
+        "SAMN35842931",
+        "SAMN35842932",
+        "SAMN35842933",
+        "SAMN35842934",
+        "SAMN35842935",
+        "SAMN35842936",
+        "SAMN35842937",
+        "SAMN35842938",
+        "SAMN35842939"
+      ],
+      "runs": [
+        "SRR25008933",
+        "SRR25008934",
+        "SRR25008935",
+        "SRR25008936",
+        "SRR25008937",
+        "SRR25008938",
+        "SRR25008948",
+        "SRR25008959",
+        "SRR25008967",
+        "SRR25008968",
+        "SRR25008969",
+        "SRR25008970",
+        "SRR25008971"
+      ],
+      "n_samples": 13
+    },
+    {
+      "bioproject": "PRJNA1003477",
+      "heading": "PRJNA1003477",
+      "anchor": "prjna1003477",
+      "title": "Columba livia isolate:18282X1_RAH_MDS_004_M | breed:Homer Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Maclary ET, Holt C, Concepcion GT, Sovic I, Vickrey AI, Yandell M, Kronenberg Z, Shapiro MD (2024). Assembly and annotation of 2 high-quality columbid reference genomes from sequencing of a Columba livia x Columba guinea F1 hybrid. G3: Genes, Genomes, Genetics 14(2):jkad280",
+      "doi": "10.1093/g3journal/jkad280",
+      "url": "https://doi.org/10.1093/g3journal/jkad280",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN36892106"
+      ],
+      "runs": [
+        "SRR25956418"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1145953",
+      "heading": "PRJNA1145953",
+      "anchor": "prjna1145953",
+      "title": "Columba livia (rock pigeon) genome, bColLiv2, sequence data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN43039852"
+      ],
+      "runs": [
+        "SRR30172937"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1145944",
+      "heading": "PRJNA1145944",
+      "anchor": "prjna1145944",
+      "title": "Columba livia (rock pigeon) genome, bColLiv3, sequence data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN43039853"
+      ],
+      "runs": [
+        "SRR30172931"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "The three free-living feral pigeons (blue) sit between the racing homers (right on PC1) and the fancy breeds; every other bird is a domestic breed (orange). The three wild birds are the whole default subset.",
+      "options": "1-2 1-3",
+      "color_by": "type",
+      "note": "217 fitted, 1 projected, 9 not in the PCA. 54,262 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Feral pigeons are the most heterozygous birds; fancy breeds are inbred (filtered F up to 0.81). COLI0836 (F -0.36, a fail) and two Iranian birds with a DNA quality concern stand out from their peers.",
+      "options": "compare",
+      "color_by": "type",
+      "note": "226 of 227 samples have filtered estimates. Pipeline F is available for 226 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Six BioSamples of the 2013 reference-genome Danish tumbler form a same-genome cluster (KING about 0.5) and one racing-homer trio gives two parent-offspring pairs; no relatives among the three feral candidates.",
+      "options": "",
+      "color_by": "",
+      "note": "25425 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11312 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth and missingness pass the fixed criteria for every sample; rings mark reviewer flags (missingness, duplicate rate) that did not reach the failure bar.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "227 of 227 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 226,
+    "possible_pairs": 25425,
+    "measured_pairs": 25425,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "species": "lemur-catta",
+  "scientific_name": "Lemur catta",
+  "group": "mammals",
+  "assembly": "GCA_020740605.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b83",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b83"
+  ],
+  "counts": {
+    "sequenced": 12,
+    "individual_wgs": 12,
+    "pass_qc": 4,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 3,
+      "pass with notes": 1
+    }
+  },
+  "populations": [],
+  "excluded": [
+    {
+      "sample_id": "SAMEA5533100",
+      "label": "0ef7b7cc-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533102",
+      "label": "0f31beae-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533100",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533103",
+      "label": "0f4e6572-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533100",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533105",
+      "label": "0f86a4b4-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533100",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533110",
+      "label": "1015d670-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533100",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533120",
+      "label": "112b4c0c-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533122",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533121",
+      "label": "11470910-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533122",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533122",
+      "label": "11629d92-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533123",
+      "label": "117d6ef6-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533122",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5533126",
+      "label": "11d25a38-4eeb-11e9-9de7-68b59976a384",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA5533122",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA112483149",
+      "label": "PD_0620",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN12621102",
+      "label": "Ring-tailed lemur sample for G10K-VGP reference genome",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC9",
+        "DEC10"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB32376",
+      "heading": "PRJEB32376",
+      "anchor": "prjeb32376",
+      "title": "Cross_species_somatic_mutation_rate_project___ring_tailed_lemur",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Cagan A, Baez-Ortega A, Brzozowska N, et al. (2022) Somatic mutation rates scale with lifespan across mammals. Nature 604:517-524",
+      "doi": "10.1038/s41586-022-04618-z",
+      "url": "https://doi.org/10.1038/s41586-022-04618-z",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMEA5533100",
+        "SAMEA5533102",
+        "SAMEA5533103",
+        "SAMEA5533105",
+        "SAMEA5533110",
+        "SAMEA5533120",
+        "SAMEA5533121",
+        "SAMEA5533122",
+        "SAMEA5533123",
+        "SAMEA5533126"
+      ],
+      "runs": [
+        "ERR4163399",
+        "ERR4163401",
+        "ERR4163402",
+        "ERR4163403",
+        "ERR4163404",
+        "ERR4163405",
+        "ERR4163406",
+        "ERR4163407",
+        "ERR4163408",
+        "ERR4163409",
+        "ERR4163410",
+        "ERR4163411",
+        "ERR4163412",
+        "ERR4163413",
+        "ERR4163414",
+        "ERR4163415",
+        "ERR4189640",
+        "ERR4189641",
+        "ERR4189642",
+        "ERR4189644",
+        "ERR4189645",
+        "ERR4189646",
+        "ERR4189647",
+        "ERR4189648",
+        "ERR4189649",
+        "ERR4189650",
+        "ERR4189651",
+        "ERR4189652",
+        "ERR4189658",
+        "ERR4189662",
+        "ERR5192588",
+        "ERR5192589"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJEB59576",
+      "heading": "PRJEB59576",
+      "anchor": "prjeb59576",
+      "title": "WGS data for primates sequenced in Kuderna et al., 2023",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Kuderna LFK, Gao H, Janiak MC, et al. (2023) A global catalog of whole-genome diversity from 233 primate species. Science 380:906-913",
+      "doi": "10.1126/science.abn7829",
+      "url": "https://doi.org/10.1126/science.abn7829",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMEA112483149"
+      ],
+      "runs": [
+        "ERR11476908"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1008634",
+      "heading": "PRJNA1008634",
+      "anchor": "prjna1008634",
+      "title": "Lemur catta (Ring-tailed lemur) genome, mLemCat1, sequence data",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Palmada-Flores M, Orkin JD, Haase B, et al. (2022) A high-quality, long-read genome assembly of the endangered ring-tailed lemur (Lemur catta). GigaScience 11:giac026",
+      "doi": "10.1093/gigascience/giac026",
+      "url": "https://doi.org/10.1093/gigascience/giac026",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12621102"
+      ],
+      "runs": [
+        "SRR25750970",
+        "SRR25750999"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Ten of the twelve samples are five libraries each of two zoo animals (KING near 0.5); the filtered setting plotted here pushes the four distinct genomes to negative KING because duplicate copies distort the site filters (DEC1).",
+      "options": "",
+      "color_by": "",
+      "note": "66 pairs plotted. Each panel has its own scales. Dotted lines in the within-group panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All samples clear the depth and missingness criteria; the reference specimen's higher missingness comes from uncalled reference-homozygous genotypes in its 10x data.",
+      "options": "",
+      "color_by": "type",
+      "note": "12 of 12 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F is shifted by the duplicate copies and, for the 10x reference, by uncalled homozygous genotypes; neither is a sample-quality failure.",
+      "options": "compare",
+      "color_by": "type",
+      "note": "12 of 12 samples have filtered estimates. Pipeline F is available for 12 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 12,
+    "possible_pairs": 66,
+    "measured_pairs": 66,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

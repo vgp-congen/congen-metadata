@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "species": "pogoniulus-pusillus",
+  "scientific_name": "Pogoniulus pusillus",
+  "group": "birds",
+  "assembly": "GCA_015220805.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b65",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b65"
+  ],
+  "counts": {
+    "sequenced": 21,
+    "individual_wgs": 21,
+    "pass_qc": 21,
+    "wild_pass": 21,
+    "eligible": 20,
+    "selected": 20,
+    "strict": 20,
+    "dna_quality": {
+      "pass": 20,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Southern Africa (P. p. pusillus)",
+      "assigned": 10,
+      "evidence": "Allopatric red-fronted tinkerbirds of the nominate subspecies from KwaZulu-Natal and lowland Eswatini [P1:Table S16]; P2 recovers P. p. pusillus as one of four main lineages [P2:Results]. One cluster on PC1 of the report PCA, with IBS0 about 0.01-0.02 within and 0.18-0.25 to East African birds (kinship/pairs_stats.tsv). Residual structure: the four Big Bend birds (Eswatini, about 95-108 km from the extoni contact zone) are about twice as heterozygous as the six KwaZulu-Natal birds (filtered heterozygote rate 0.126-0.129 against 0.061-0.075) and P2 gives them pusillus ancestry Q 0.984-0.992 against 0.99999 for the KwaZulu-Natal birds [P2:Appendix 1, Samples_metadata_SA], so they may carry a little extoni ancestry; they are kept with KwaZulu-Natal because the two separate only on PC4 (3.9% of variance) with between-group filtered KING median -0.44 and IBS0 0.024, less than the affinis-uropygialis difference (-0.56, 0.055) and far below the north-south split (-3.5, 0.225), and P1 treats both as allopatric pusillus. The hybrid genome sample from the contact zone is left unassigned.",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 10
+    },
+    {
+      "name": "East Africa (P. p. affinis-uropygialis)",
+      "assigned": 10,
+      "evidence": "P2 finds \"P. p. affinis (with P. p. uropygialis nested within)\" as one of four main lineages, deeply separated from southern P. p. pusillus, and merges uropygialis with affinis for its analyses [P2:Results]. In our data these ten form the other PC1 cluster. Internal structure: the four Ethiopian uropygialis separate on PC2 (P2: monophyletic \"and separated by relatively long branches\" [P2:Results]); the Kenyan K38705 (Watamu) and t132482 (Marsabit) are the most differentiated pair (filtered KING -0.25); AS32044 (Dolo Mena, affinis) lies between affinis and uropygialis. These are not split further: affinis-uropygialis pairs have filtered KING median -0.56 and IBS0 0.055 against -3.5 and 0.225 across the north-south split, the subgroups hold one to four birds, AS32044 is intermediate on PC2, and P2 treats them as one lineage. P2 notes species limits may not match the two-species taxonomy (open decision DEC5).",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 10
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN15098508",
+      "label": "bPogPus1_blood",
+      "population": null,
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC3",
+        "DEC4"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC5",
+      "question": "Should the East African P. p. affinis and uropygialis birds share the default cohort with southern P. p. pusillus, given their deep genetic split and P2's remark that species limits may not follow the two-species taxonomy?",
+      "interim": "interim: yes. No other-species assignment (no independent identification: records, P2 and NCBI Taxonomy name them P. pusillus subspecies) and no divergent flag (the split matches documented subspecies, not genetics alone). Both lineages stay eligible and are separate populations. A human should confirm the taxonomic scope; flagging them would remove these ten from the default cohort.",
+      "affected_samples": 10
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA1008668",
+      "heading": "PRJNA1008668",
+      "anchor": "prjna1008668",
+      "title": "Pogoniulus pusillus (red-fronted tinkerbird) genome, bPogPus1, sequence data",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Sebastianelli M, Lukhele SM, Secomandi S, de Souza SG, Haase B, Moysi M, Nikiforou C, Hutfluss A, Mountcastle J, Balacco J, Pelan S, Chow W, Fedrigo O, Downs CT, Monadjem A, Dingemanse NJ, Jarvis ED, Brelsford A, vonHoldt BM, Kirschel ANG (2024) A genomic basis of vocal rhythm in birds. Nature Communications 15:3095",
+      "doi": "10.1038/s41467-024-47305-5",
+      "url": "https://doi.org/10.1038/s41467-024-47305-5",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN15098508"
+      ],
+      "runs": [
+        "SRR25748939"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1241442",
+      "heading": "PRJNA1241442",
+      "anchor": "prjna1241442",
+      "title": "Introgression across narrow contact zones shapes the genomic landscape of phylogenetic variation in an African bird clade",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Rancilhac L, de Souza SG, Lukhele SM, Sebastianelli M, Ogolowa BO, Moysi M, Nikiforou C, Asfaw T, Downs CT, Brelsford A, vonHoldt BM, Kirschel ANG (2025) Introgression across narrow contact zones shapes the genomic landscape of phylogenetic variation in an African bird clade. Systematic Biology 74(6):935-951",
+      "doi": "10.1093/sysbio/syaf033",
+      "url": "https://doi.org/10.1093/sysbio/syaf033",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN47449872",
+        "SAMN47555414",
+        "SAMN47555415",
+        "SAMN47555420",
+        "SAMN47555421",
+        "SAMN47555422",
+        "SAMN47555426",
+        "SAMN47555428",
+        "SAMN47555433",
+        "SAMN47555438"
+      ],
+      "runs": [
+        "SRR32849542",
+        "SRR32849543",
+        "SRR32849544",
+        "SRR32849549",
+        "SRR32849554",
+        "SRR32849556",
+        "SRR32849560",
+        "SRR32849562",
+        "SRR32849563",
+        "SRR32849567"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJNA987636",
+      "heading": "PRJNA987636",
+      "anchor": "prjna987636",
+      "title": "A role for vocal rhythm in speciation",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Sebastianelli M, Lukhele SM, Secomandi S, de Souza SG, Haase B, Moysi M, Nikiforou C, Hutfluss A, Mountcastle J, Balacco J, Pelan S, Chow W, Fedrigo O, Downs CT, Monadjem A, Dingemanse NJ, Jarvis ED, Brelsford A, vonHoldt BM, Kirschel ANG (2024) A genomic basis of vocal rhythm in birds. Nature Communications 15:3095",
+      "doi": "10.1038/s41467-024-47305-5",
+      "url": "https://doi.org/10.1038/s41467-024-47305-5",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN35984648",
+        "SAMN35984735",
+        "SAMN35984736",
+        "SAMN35984767",
+        "SAMN35984768",
+        "SAMN35984769",
+        "SAMN35984770",
+        "SAMN35984772",
+        "SAMN35984779",
+        "SAMN35984780"
+      ],
+      "runs": [
+        "SRR25101129",
+        "SRR25101130",
+        "SRR25101177",
+        "SRR25101240",
+        "SRR25101242",
+        "SRR25101258",
+        "SRR25101262",
+        "SRR25101264",
+        "SRR25101266",
+        "SRR25101268"
+      ],
+      "n_samples": 10
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling sites: southern P. p. pusillus in KwaZulu-Natal and Eswatini (genome sample at Mlawula, in the contact zone) and East African P. p. affinis-uropygialis from Ethiopia to Tanzania; t132482 (Marsabit) has no coordinates.",
+      "options": "",
+      "color_by": "population",
+      "note": "1 of 21 samples have no coordinates and are not shown (East Africa (P. p. affinis-uropygialis) 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 splits southern pusillus from East African affinis-uropygialis; PC2 separates the Ethiopian uropygialis. The hollow genome sample is projected as a flagged hybrid.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "20 fitted, 1 projected, 0 not in the PCA. 54,014 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against depth: KwaZulu-Natal birds are the least heterozygous and Big Bend birds about twice as heterozygous; the genome sample is low because of hybrid ancestry and uncalled reference genotypes. F uses pooled-cohort frequencies, so the north-south split raises every value.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "21 of 21 samples have filtered estimates. Pipeline F is available for 21 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: every sample passes the fixed criteria; the 10x genome sample has about 21% missing genotypes despite 56x depth (uncalled reference-only sites).",
+      "options": "",
+      "color_by": "population",
+      "note": "21 of 21 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 21,
+    "possible_pairs": 210,
+    "measured_pairs": 210,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "species": "balaenoptera-acutorostrata",
+  "scientific_name": "Balaenoptera acutorostrata",
+  "group": "mammals",
+  "assembly": "GCA_949987535.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b93",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b93"
+  ],
+  "counts": {
+    "sequenced": 10,
+    "individual_wgs": 8,
+    "pass_qc": 8,
+    "wild_pass": 8,
+    "eligible": 8,
+    "selected": 8,
+    "strict": 8,
+    "dna_quality": {
+      "pass": 8
+    }
+  },
+  "populations": [
+    {
+      "name": "North Pacific",
+      "assigned": 8,
+      "evidence": "North Pacific common minke whale (B. a. scammoni), the subspecies level of the complex's major structure: the common minke comprises three allopatric subspecies, North Atlantic, North Pacific and dwarf [P3:Background]. Direct assignment: Yim et al. identified their four Korean whales, including SAMN02192642, SAMN02192644 and SAMN02192670, as North Pacific minke whales by mitochondrial reads [P1:main text]. Extrapolation: the four Park et al. whales were bycaught on the same east coast of Korea [P2:Methods] and are genetically cohesive with the Yim whales (filtered KING -0.12 to 0.01 among all seven). SAMN37420689 (origin undocumented) is assigned on genetics alone: in investigations/pool_affinity.py its genotypes fit the documented western North Pacific pool of [P3:Table 2] far better than the North Atlantic pool, and better than any Korean whale does (calls.md, Pool affinity). Residual structure matters for analysis: SAMN37420689 is clearly differentiated from the seven Korean whales (PC1 of the report PCA, 23% of variance; filtered KING -0.13 to -0.27), so it likely comes from another part of the North Pacific; among the Korean whales, SAMN02192642 and SAMN02192644 separate weakly from SAMN02192670 and SAMN03339797 on PC2 (14%, near the noise level of an 8-sample fit). The two PRJNA335553 pools (North Atlantic and western North Pacific) are left unassigned: each is 36 animals in one sample.",
+      "pass_qc": 8,
+      "wild_pass": 8,
+      "selected": 8,
+      "strict": 8
+    },
+    {
+      "name": null,
+      "assigned": 2,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN05447714",
+      "label": "AT",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN05447716",
+      "label": "PA",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC5",
+      "question": "With no record, collection entry or paper giving its origin, is the minke whale genome Z 30011 wild (possible) or unknown?",
+      "interim": "interim: wild (possible), type_basis judgement. Nothing documents how the tissue was obtained, but a minke whale tissue held for a five-species mysticete comparative study is expected to come from a stranded, bycaught, biopsied or harvested wild animal, and no captive origin is credible. A literal reading of POLICY 54 (a provider with no documented context gives unknown) would make it unknown and remove it from the default subset (selected 8 would become 7).",
+      "affected_samples": 1
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA72723",
+      "heading": "PRJNA72723",
+      "anchor": "prjna72723",
+      "title": "Cetacea Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Yim HS, Cho YS, Guang X, Kang SG, Jeong JY, Cha SS, et al. (2014). Minke whale genome and aquatic adaptation in cetaceans. Nature Genetics 46(1):88-92",
+      "doi": "10.1038/ng.2835",
+      "url": "https://doi.org/10.1038/ng.2835",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN02192642",
+        "SAMN02192644",
+        "SAMN02192670"
+      ],
+      "runs": [
+        "SRR896642",
+        "SRR901891",
+        "SRR924087",
+        "SRR926179"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA274879",
+      "heading": "PRJNA274879",
+      "anchor": "prjna274879",
+      "title": "Cetacea Genome sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Park JY, An YR, Kanda N, An CM, An HS, Kang JH, et al. (2015). Cetaceans evolution: insights from the genome sequences of common minke whales. BMC Genomics 16:13",
+      "doi": "10.1186/s12864-015-1213-1",
+      "url": "https://doi.org/10.1186/s12864-015-1213-1",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN03339797",
+        "SAMN03339798",
+        "SAMN03339799",
+        "SAMN03339800"
+      ],
+      "runs": [
+        "SRR1802582",
+        "SRR1802583",
+        "SRR1802584",
+        "SRR1802585"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA335553",
+      "heading": "PRJNA335553",
+      "anchor": "prjna335553",
+      "title": "Pooled sequencing of minke populations for genetic marker development",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Malde K, Seliussen BB, Quintela M, Dahle G, Besnier F, Skaug HJ, et al. (2017). Whole genome resequencing reveals diagnostic markers for investigating global migration and hybridization between minke whale species. BMC Genomics 18:76",
+      "doi": "10.1186/s12864-016-3416-5",
+      "url": "https://doi.org/10.1186/s12864-016-3416-5",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN05447714",
+        "SAMN05447716"
+      ],
+      "runs": [
+        "SRR4011108",
+        "SRR4011112",
+        "SRR4011119",
+        "SRR4011121"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1018098",
+      "heading": "PRJNA1018098",
+      "anchor": "prjna1018098",
+      "title": "Highly amplified KRTAP hair genes have been repurposed as 'baleen genes' in filter-feeding mysticete whales",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN37420689"
+      ],
+      "runs": [
+        "SRR26078637"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "All eight individual genomes are North Pacific minke whales; PC axes separate the unpapered Z 30011 genome (PRJNA1018098) from the seven Korean bycatch whales, which show weaker substructure among themselves.",
+      "options": "1-2 1-3",
+      "color_by": "bioproject",
+      "note": "8 fitted, 0 projected, 2 not in the PCA. 48,706 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Z 30011 has negative filtered F because its variants are rare in a cohort of seven Korean whales (population structure); the shallow Park et al. genomes (PRJNA274879) keep fewer genotypes but similar F.",
+      "options": "filtered",
+      "color_by": "bioproject",
+      "note": "8 of 10 samples have filtered estimates."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "No pair approaches first-degree kinship; the highest filtered KING (0.012, two shallow Park et al. genomes) sits within the unrelated background, so no one is left out of the default subset.",
+      "options": "",
+      "color_by": "",
+      "note": "28 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 8,
+    "possible_pairs": 28,
+    "measured_pairs": 28,
+    "excluded_samples": 2,
+    "file": "kinship.tsv"
+  }
+}

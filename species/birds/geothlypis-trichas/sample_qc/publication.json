@@ -1,0 +1,378 @@
+{
+  "schema": 1,
+  "species": "geothlypis-trichas",
+  "scientific_name": "Geothlypis trichas",
+  "group": "birds",
+  "assembly": "GCA_009764595.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b58",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b58"
+  ],
+  "counts": {
+    "sequenced": 25,
+    "individual_wgs": 12,
+    "pass_qc": 12,
+    "wild_pass": 12,
+    "eligible": 11,
+    "selected": 11,
+    "strict": 11,
+    "dna_quality": {
+      "pass": 11,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "West",
+      "assigned": 9,
+      "evidence": "Western clade of the common yellowthroat. P4 finds \"the primary genetic division exists between the eastern and western clades\" of polyphyletic origin, with \"weaker and more clinal variation across the western migratory populations (AK, NV, AB, BC, MT, WY, NM)\" [P4:Discussion]; all nine birds are listed under Region West in P5 Table S1 (direct assignment) [P5:Table S1]. Our genetics agree: within-West filtered KING median -0.045 against -0.53 East-West, and PC1 of the report PCA separates them. Residual structure: the two Wyoming birds sit slightly toward the East on PC1 and lead PC4, consistent with P4's clinal western variation; the resident western populations (CA, AZ) that P4 finds distinct are not sampled here.",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 9,
+      "strict": 9
+    },
+    {
+      "name": "East",
+      "assigned": 3,
+      "evidence": "Eastern clade. P4 assigns the Quebec migrant and the Florida resident to Region East [P5:Table S1]; within the East P4 separates a southeastern resident cluster (FL, AL) from northern migrants with \"some admixture present in New York and Quebec\" [P4:Results], so this group holds internal structure. The Wisconsin reference female (not sampled by P4) is added by extrapolation: Wisconsin lies in the range of G. t. trichas, \"the most widespread eastern subspecies\" [P3:Abstract], and the reference groups with the two eastern birds on PC1 of the report PCA and in filtered KING (-0.025 and -0.037 against -0.27 to -0.71 with western birds). Only three birds: eastern diversity is thinly sampled.",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 2,
+      "strict": 2
+    },
+    {
+      "name": null,
+      "assigned": 13,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN12631222",
+      "label": "Common yellowthroat sample for G10K-VGP reference genome",
+      "population": "East",
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC5",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN43438091",
+      "label": "Common_yellowthroat_AZ_pool.bam",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43438092",
+      "label": "Common_yellowthroat_FL_pool.bam",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43438094",
+      "label": "Common_yellowthroat_NY_pool.bam",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43438096",
+      "label": "Common_yellowthroat_WI_female_pool.bam",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43438095",
+      "label": "Common_yellowthroat_WI_pool.bam",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678190",
+      "label": "NYHIBib",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678191",
+      "label": "NYHIMask",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678192",
+      "label": "NYLOBib",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678193",
+      "label": "NYLOMask",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678194",
+      "label": "WIHIBib",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678195",
+      "label": "WIHIMask",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678196",
+      "label": "WILOBib",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19678197",
+      "label": "WILOMask",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1320661",
+      "heading": "PRJNA1320661",
+      "anchor": "prjna1320661",
+      "title": "Geothlypis trichas (Common yellowthroat) genome, bGeoTri1, sequence data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN12631222"
+      ],
+      "runs": [
+        "SRR35270266",
+        "SRR35270268",
+        "SRR35270269",
+        "SRR35270270",
+        "SRR35270286",
+        "SRR35270301",
+        "SRR35270310",
+        "SRR35270312",
+        "SRR35270313"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA734331",
+      "heading": "PRJNA734331 1",
+      "anchor": "prjna734331-1",
+      "title": "Common yellowthroat Raw sequence reads",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Sly ND, Freeman-Gallant CR, Henschen AE, Minias P, Whittingham LA, Dunn PO. 2022. Molecular parallelism in signaling function across different sexually selected ornaments in a warbler. Proceedings of the National Academy of Sciences USA 119(8): e2120482119",
+      "doi": "10.1073/pnas.2120482119",
+      "url": "https://doi.org/10.1073/pnas.2120482119",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN19678190",
+        "SAMN19678191",
+        "SAMN19678192",
+        "SAMN19678193",
+        "SAMN19678194",
+        "SAMN19678195",
+        "SAMN19678196",
+        "SAMN19678197"
+      ],
+      "runs": [
+        "SRR14793407",
+        "SRR14793408",
+        "SRR14793410",
+        "SRR14793411",
+        "SRR14793412",
+        "SRR14793413",
+        "SRR14793414",
+        "SRR14793415"
+      ],
+      "n_samples": 8
+    },
+    {
+      "bioproject": "PRJNA734331",
+      "heading": "PRJNA734331 2",
+      "anchor": "prjna734331-2",
+      "title": "Common yellowthroat Raw sequence reads",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Dunn PO, Sly ND, Freeman-Gallant CR, Henschen AE, Bossu CM, Ruegg KC, Minias P, Whittingham LA. 2024. Sexually selected differences in warbler plumage are related to a putative inversion on the Z chromosome. Molecular Ecology 33(21): e17525",
+      "doi": "10.1111/mec.17525",
+      "url": "https://doi.org/10.1111/mec.17525",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMN43438091",
+        "SAMN43438092",
+        "SAMN43438094",
+        "SAMN43438095",
+        "SAMN43438096"
+      ],
+      "runs": [
+        "SRR30534044",
+        "SRR30534045",
+        "SRR30534046",
+        "SRR30534048",
+        "SRR30534049"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJNA1424374",
+      "heading": "PRJNA1424374",
+      "anchor": "prjna1424374",
+      "title": "WGS of Common Yellowthroat (Geothlypis trichas)",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Zamudio-Beltrán LE, Bossu CM, Bueno-Hernández AA, Dunn PO, Sly ND, Rayne C, Anderson EC, Hernández-Baños BE, Ruegg KC. 2024. Parallel and convergent evolution in genes underlying seasonal migration. Evolution Letters 9(2): 189-208",
+      "doi": "10.1093/evlett/qrae064",
+      "url": "https://doi.org/10.1093/evlett/qrae064",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN55383022",
+        "SAMN55383031",
+        "SAMN55383032",
+        "SAMN55383037",
+        "SAMN55383039",
+        "SAMN55383042",
+        "SAMN55383043",
+        "SAMN55383044",
+        "SAMN55383046",
+        "SAMN55383075",
+        "SAMN55383117"
+      ],
+      "runs": [
+        "SRR37248891",
+        "SRR37248892",
+        "SRR37248903",
+        "SRR37248904",
+        "SRR37249053",
+        "SRR37249098",
+        "SRR37249101",
+        "SRR37249104",
+        "SRR37249105",
+        "SRR37249106",
+        "SRR37249107",
+        "SRR37249201",
+        "SRR37249203",
+        "SRR37249207",
+        "SRR37249209",
+        "SRR37249210",
+        "SRR37249220",
+        "SRR37249221",
+        "SRR37249222",
+        "SRR37249223"
+      ],
+      "n_samples": 11
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Pools from New York, Wisconsin, Florida and Arizona fail as pool-seq; the 11 usable birds are nine western breeding birds (Alaska to California and Wyoming) and two eastern birds (Quebec, Florida).",
+      "options": "",
+      "color_by": "population",
+      "note": "4 of 25 samples have no coordinates and are not shown (unassigned 4). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (25%) separates the eastern birds, including the Wisconsin reference, from the western ones; the two Wyoming birds sit slightly toward the East. PC2 and PC3 each pick out one of the three eastern birds.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "12 fitted, 0 projected, 13 not in the PCA. 28,422 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Eastern birds look more heterozygous (negative F) because the SNP panel was ascertained in a VCF dominated by eastern pools: compare F within East or West, not across.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "12 of 25 samples have filtered estimates. Pipeline F is available for 12 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Every individual bird passes depth and missingness; the 10x reference has more missingness for its depth than the others, and the pools (crosses) fail as pool-seq whatever their metrics.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "25 of 25 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 12,
+    "possible_pairs": 66,
+    "measured_pairs": 66,
+    "excluded_samples": 13,
+    "file": "kinship.tsv"
+  }
+}

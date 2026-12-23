@@ -1,29 +1,29 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN04312208	fail	QC fail: missingness high for its depth (f_miss 0.17 at 9.0×)	wild			South Africa: KwaZulu-Natal, Hluhluwe-Imfolozi Park	
-SAMN04312209	fail	QC fail: missingness high for its depth (f_miss 0.24 at 10.4×)	wild			Kenya: Laikipia County	
-SAMN09917439	fail	QC fail: missingness high for its depth (f_miss 0.16 at 48.6×)	wild			Zimbabwe: Hwange National Park	10x; genome sample
-SAMN09917479	fail	QC fail: missingness high for its depth (f_miss 0.16 at 33.2×)	wild			Zimbabwe: Hwange National Park	10x; genome sample
-SAMN09917480	fail	QC fail: missingness high for its depth (f_miss 0.18 at 21.0×)	captive breeding			USA: Endangered Wolf Center, Eureka, Missouri	10x; genome sample
-SAMN09924608	pass		wild			South Africa: Kruger National Park	
-SAMN19522958	pass		unknown				
-SAMN19522959	pass		unknown				
-SAMN50885739	pass		wild			South Africa	
-SAMN50885740	pass		wild			South Africa	
-SAMN50885741	pass		wild			South Africa	
-SAMN50885742	pass		wild			South Africa	
-SAMN50885743	pass		wild			South Africa	
-SAMN50885744	pass		wild			South Africa	
-SAMN50885745	pass		wild			South Africa	
-SAMN50885746	pass		wild			South Africa	
-SAMN50885747	pass		wild			South Africa	
-SAMN50885748	pass		wild			South Africa	
-SAMN50885749	pass		wild			South Africa	
-SAMN50885750	pass		wild			South Africa	flag: low depth (6.1×)
-SAMN50885751	pass		wild			South Africa	
-SAMN50885752	pass		wild			South Africa	
-SAMN50885753	pass		wild			Zimbabwe	
-SAMN50885754	pass		wild			Zimbabwe	
-SAMN50885755	pass		wild			Zimbabwe	
-SAMN50885756	pass		wild			Zimbabwe	
-SAMN50885757	pass		wild			Zimbabwe	
-SAMN50885758	pass		wild			Zimbabwe	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN04312208	pass		pass with notes	wild			South Africa: KwaZulu-Natal, Hluhluwe-Imfolozi Park	Born in Hluhluwe-Imfolozi Park, a reintroduced population managed within the South African wild dog metapopulation, to parents translocated from Limpopo Province in 2003. Sampled October 2007.	reintroduced population (Hluhluwe-Imfolozi Park); DNA quality note: heterozygotes are under-called at above-median depth (same-site heterozygosity against a deep control 0.95 at DP 8-9, 0.67 at DP 13-17), so heterozygosity and F depend on the depth filter, and the raised missingness is coverage dropout; flag: anomalous pattern in QC review (missingness high for depth)
+SAMN04312209	pass		pass with notes	wild			Kenya: Laikipia County		DNA quality note: read depths are counted in pairs at many sites, so effective depth is below nominal, and heterozygotes are under-called at above-median depth (same-site heterozygosity against a deep control 0.95 at DP 8-9, 0.60 at DP 18-30), and the raised missingness is coverage dropout; flag: anomalous pattern in QC review (missingness high for depth)
+SAMN09917439	pass		pass with notes	wild			Zimbabwe: Hwange National Park		10x; DNA quality note: shares the 10x libraries' excess of private, allele-imbalanced heterozygotes at a lower level than Sister 2 (499 private transversion heterozygotes against at most 182 in non-10x libraries), with ordinary heterozygosity, allele-balance shift and kinship; flag: anomalous pattern in QC review (missingness high for depth)
+SAMN09917479	pass		pass with concern	wild			Zimbabwe: Hwange National Park		10x; flag: DNA quality concern (excess private low allele-fraction transversion heterozygotes). Check in the BAM whether the ALT reads at these sites come from 10x barcode or read-start artefacts before use; flag: anomalous pattern in QC review (missingness high for depth)
+SAMN09917480	pass		pass with notes	captive				Captive-born at the Endangered Wolf Center, Eureka, Missouri, USA. Its mother descended from a male wild-caught at Ellisras/Lephalale, Limpopo, South Africa, and a female wild-caught in Botswana. The father is not described, so there is no single wild origin.	captive facility; 10x; DNA quality note: shares the 10x libraries' excess of private, allele-imbalanced heterozygotes (811 private transversion heterozygotes against at most 182 in non-10x libraries) and an allele-balance shift near Sister 2's, and its heterozygosity, the cohort's highest, falls to ordinary without the 10x-private sites; flag: anomalous pattern in QC review (missingness high for depth)
+SAMN09924608	pass		pass	wild			South Africa: Kruger National Park		
+SAMN19522958	pass		pass	captive (possible)				Accessioned in the Rennes canine DNA collection (The Dog Genome Project, University of Rennes) in a series of French breed-dog samples. Holding place and wild origin are not recorded.	origin unknown: may be wild-born or captive-bred
+SAMN19522959	pass		pass	captive (possible)				Accessioned in the Rennes canine DNA collection (The Dog Genome Project, University of Rennes) in a series of French breed-dog samples. Holding place and wild origin are not recorded.	origin unknown: may be wild-born or captive-bred
+SAMN50885739	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885740	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885741	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885742	fail	duplicate of SAMN50885743	fail	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885743	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885744	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885745	pass		pass with concern	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves); flag: DNA quality concern (broadened heterozygote allele balance and raised allele-balance shift). Check for a second genome with read-level allele fractions at homozygous sites against batch peers
+SAMN50885746	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885747	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885748	pass		pass	wild			South Africa	Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained.	reintroduced population (managed metapopulation, South African private reserves)
+SAMN50885749	pass		pass	wild			South Africa	Free-roaming population of northern South Africa. The paper places South African FRM sampling in the Waterberg region and Limpopo; this animal's site is in the unobtained Table S1.	
+SAMN50885750	pass		pass	wild			South Africa	Free-roaming population of northern South Africa. The paper places South African FRM sampling in the Waterberg region and Limpopo; this animal's site is in the unobtained Table S1.	
+SAMN50885751	pass		pass	wild			South Africa	Free-roaming population of northern South Africa. The paper places South African FRM sampling in the Waterberg region and Limpopo; this animal's site is in the unobtained Table S1.	
+SAMN50885752	pass		pass	wild			South Africa	Free-roaming population of northern South Africa. The paper places South African FRM sampling in the Waterberg region and Limpopo; this animal's site is in the unobtained Table S1.	
+SAMN50885753	pass		pass	wild			Zimbabwe: Savé Valley Conservancy		
+SAMN50885754	pass		pass	wild			Zimbabwe: Savé Valley Conservancy		
+SAMN50885755	pass		pass	wild			Zimbabwe: Savé Valley Conservancy		
+SAMN50885756	pass		pass	wild			Zimbabwe: Savé Valley Conservancy		
+SAMN50885757	pass		pass	wild			Zimbabwe: Savé Valley Conservancy		
+SAMN50885758	pass		pass	wild			Zimbabwe: Savé Valley Conservancy		

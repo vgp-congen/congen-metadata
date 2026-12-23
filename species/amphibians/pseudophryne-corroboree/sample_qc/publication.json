@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "species": "pseudophryne-corroboree",
+  "scientific_name": "Pseudophryne corroboree",
+  "group": "amphibians",
+  "assembly": "GCA_028390025.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-r6",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-a3",
+    "v2-r6"
+  ],
+  "counts": {
+    "sequenced": 20,
+    "individual_wgs": 20,
+    "pass_qc": 20,
+    "wild_pass": 20,
+    "eligible": 20,
+    "selected": 19,
+    "strict": 19,
+    "dna_quality": {
+      "pass": 20
+    }
+  },
+  "populations": [
+    {
+      "name": "Manjar",
+      "assigned": 4,
+      "evidence": "The four Manjar founders form their own cluster on PC1 of the report PCA (scores -0.33 to -0.48 against -0.03 or higher for every other founder; 16.2% of variance) and are near KING 0 with each other but -0.18 to -0.56 with all other founders. Manjar is a documented founder population that an earlier SNP study found the most differentiated and most heterozygous of four studied [P3:Results 3.4]. Hudson FST to the other founders 0.106 (0.152 against the ten core non-Manjar founders on sites called in 80% of founders; investigations/group_fst.py), and each Manjar founder is about equally distant from every non-Manjar founder (mean allele difference 0.38-0.40). Contains one second-to-third-degree pair (SAMN40463431/SAMN40463432), recorded. Its negative F partly reflects private variation (DEC14).",
+      "pass_qc": 4,
+      "wild_pass": 4,
+      "selected": 4,
+      "strict": 4
+    },
+    {
+      "name": "Non-Manjar founders",
+      "assigned": 16,
+      "evidence": "All 16 founders not from Manjar: sites Snakey Plain, Ogilivies Quarry, Upper Ogilvies, Jugumba FT, Upper Jugumba, Far Dargals, Hell Hole, Dargals Saddle, Upper Cool Plains and two unknown. They share one side of PC1 of the report PCA (16% of variance; Manjar alone on the other) and are equally distant from Manjar (mean allele difference 0.387-0.394 each). The source paper reports low differentiation within and between founder subpopulations, which the breeding programme manages as one unit [P1:Discussion] (DEC13). Internal structure: a tight core of ten (SAMN40463422, SAMN40463424-SAMN40463430, SAMN40463434, SAMN40463435; Hudson F_ST of each against the other nine at most 0.002) with SAMN40463419 (09UJ12) and SAMN40463433 (B40302) at its edge (F_ST to the core 0.058 and 0.084), and four founders on separate branches set apart on PC2 and PC4: the Upper Cool Plains full siblings SAMN40463416/SAMN40463417, SAMN40463420 (09UO05, F 0.35) and SAMN40463423 (12HH32, F 0.30). These four do not form a group (09UO05 against 12HH32 F_ST 0.230) but are each nearer the core (0.335-0.343) than Manjar. Each branch is one animal or one sibling pair, and another Hell Hole founder (SAMN40463428) is in the core. Analysts may prefer to treat these four separately or leave them out of analyses that assume one homogeneous population (investigations/group_fst.py). The published split of Cool Plains, Jagumba and Snakey Plains [P3:Results 3.4] was assigned to other, egg-collected colony frogs and is not recovered here (Jugumba against Snakey Plain F_ST 0.045), so it is not used. The core holds one five-founder second-degree family and two second-degree pairs, all recorded (pairs.tsv).",
+      "pass_qc": 16,
+      "wild_pass": 16,
+      "selected": 15,
+      "strict": 15
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN40463417",
+      "label": "08UCPB11",
+      "population": "Non-Manjar founders",
+      "category": "relatedness",
+      "reason": "Close relative of 08UCPB10 (high confidence). 08UCPB10 was kept",
+      "retained": "SAMN40463416",
+      "decisions": [
+        "DEC10"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1088171",
+      "heading": "PRJNA1088171",
+      "anchor": "prjna1088171",
+      "title": "Pseudophryne corroboree whole genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Davidson MJ, Zenger KR, Keogh JS, Berger L, Skerratt LF, Kosch TA. 2026. Design and Application of a Genome-Wide SNP Array to Improve Conservation Outcomes in the Critically Endangered Southern Corroboree Frog. Molecular Ecology Resources 26(3): e70080 (PMC12981369, PMID 41818040). Cited with its Supplemental Information (Figure S1, Tables S1-S7)",
+      "doi": "10.1111/1755-0998.70080",
+      "url": "https://doi.org/10.1111/1755-0998.70080",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN40463416",
+        "SAMN40463417",
+        "SAMN40463418",
+        "SAMN40463419",
+        "SAMN40463420",
+        "SAMN40463421",
+        "SAMN40463422",
+        "SAMN40463423",
+        "SAMN40463424",
+        "SAMN40463425",
+        "SAMN40463426",
+        "SAMN40463427",
+        "SAMN40463428",
+        "SAMN40463429",
+        "SAMN40463430",
+        "SAMN40463431",
+        "SAMN40463432",
+        "SAMN40463433",
+        "SAMN40463434",
+        "SAMN40463435"
+      ],
+      "runs": [
+        "SRR28349094",
+        "SRR28349095",
+        "SRR28349096",
+        "SRR28349097",
+        "SRR28349098",
+        "SRR28349099",
+        "SRR28349100",
+        "SRR28349102",
+        "SRR28349103",
+        "SRR28349104",
+        "SRR28349105",
+        "SRR28349106",
+        "SRR28349107",
+        "SRR28349108",
+        "SRR28349109",
+        "SRR28349110",
+        "SRR28349111",
+        "SRR28349112",
+        "SRR28349113",
+        "SRR28349114"
+      ],
+      "n_samples": 20
+    }
+  ],
+  "figures": [
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0 for every founder pair: the Upper Cool Plains full siblings (KING 0.25), two second-degree pairs and a five-founder second-degree family (0.10-0.16) and one Manjar pair (0.08) stand clear of the background; only the full siblings cost a sample in the default subset.",
+      "options": "",
+      "color_by": "",
+      "note": "190 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (16%) separates the four Manjar founders and PC2 (8%) sets apart the Upper Cool Plains siblings, 09UO05 and 12HH32 within the non-Manjar founders; the hollow marker is a full sibling projected after fitting.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "19 fitted, 1 projected, 0 not in the PCA. 54,269 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Negative F in the Manjar founders and high F in 09UO05 and 12HH32 at ordinary depth reflect population structure against pooled allele frequencies, not genotype dropout; no founder looks unusual for its depth.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "20 of 20 samples have filtered estimates. Pipeline F is available for 20 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All 20 founders pass both fixed criteria (depth 11.5-27.2x, missingness 0.09-0.14); B00699 has about double the reads, which a reviewer noted but is not a QC problem.",
+      "options": "",
+      "color_by": "population",
+      "note": "20 of 20 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 20,
+    "possible_pairs": 190,
+    "measured_pairs": 190,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

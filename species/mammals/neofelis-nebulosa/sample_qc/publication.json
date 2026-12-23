@@ -1,0 +1,560 @@
+{
+  "schema": 1,
+  "species": "neofelis-nebulosa",
+  "scientific_name": "Neofelis nebulosa",
+  "group": "mammals",
+  "assembly": "GCA_028018385.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-6",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b50",
+    "v2-p56-6"
+  ],
+  "counts": {
+    "sequenced": 31,
+    "individual_wgs": 30,
+    "pass_qc": 23,
+    "wild_pass": 2,
+    "eligible": 2,
+    "selected": 2,
+    "strict": 2,
+    "dna_quality": {
+      "pass": 23
+    }
+  },
+  "populations": [],
+  "excluded": [
+    {
+      "sample_id": "SAMN40727539",
+      "label": "Hannibal",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN40727540",
+      "label": "Jao Chu",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN12307471",
+      "label": "Mainland Clouded Leopard",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: widespread false heterozygous calls absent from both parents (11% of filtered heterozygotes, all autosomes)",
+      "retained": null,
+      "decisions": [
+        "DEC13",
+        "DEC25",
+        "DEC26"
+      ]
+    },
+    {
+      "sample_id": "SAMN14352199",
+      "label": "Neofelis_nebulosa",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324407",
+      "label": "Neofelis_nebulosa_nebulosa-S1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324416",
+      "label": "Neofelis_nebulosa_nebulosa-S10",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324417",
+      "label": "Neofelis_nebulosa_nebulosa-S11",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324418",
+      "label": "Neofelis_nebulosa_nebulosa-S12",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324419",
+      "label": "Neofelis_nebulosa_nebulosa-S13",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324420",
+      "label": "Neofelis_nebulosa_nebulosa-S14",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324421",
+      "label": "Neofelis_nebulosa_nebulosa-S15",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN32324417",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324422",
+      "label": "Neofelis_nebulosa_nebulosa-S16",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324423",
+      "label": "Neofelis_nebulosa_nebulosa-S17",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324424",
+      "label": "Neofelis_nebulosa_nebulosa-S18",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324425",
+      "label": "Neofelis_nebulosa_nebulosa-S19",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324408",
+      "label": "Neofelis_nebulosa_nebulosa-S2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN32324409",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324426",
+      "label": "Neofelis_nebulosa_nebulosa-S20_genomic_2nd",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324410",
+      "label": "Neofelis_nebulosa_nebulosa-S4",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC20"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324412",
+      "label": "Neofelis_nebulosa_nebulosa-S6",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324413",
+      "label": "Neofelis_nebulosa_nebulosa-S7",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324414",
+      "label": "Neofelis_nebulosa_nebulosa-S8",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32324415",
+      "label": "Neofelis_nebulosa_nebulosa-S9",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMN32324429",
+      "label": "Neofelis_nebulosa_nebulosa-genomic_HIC",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC8",
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN38116531",
+      "label": "SB1181",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMN38116528",
+      "label": "SB1276",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN40727540",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN38116529",
+      "label": "SB1278",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN40727539",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN46900642",
+      "label": "SB1434",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN40727541",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN38116526",
+      "label": "SB1887",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN40727541",
+      "label": "Ta Moon",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC19",
+      "question": "Are the P1 animals sampled at Hekou (S3, with its copy S2) and Ruili (S5) wild-born?",
+      "interim": "interim: wild (possible) for all three, so SAMN32324409 and SAMN32324411 form the default cohort; the alternative reading, unknown, would leave the cohort empty",
+      "affected_samples": 3
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA555324",
+      "heading": "PRJNA555324",
+      "anchor": "prjna555324",
+      "title": "Neofelis nebulosa and Neofelis diardi Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Bursell MG, Dikow RB, Figueiró HV, Dudchenko O, Flanagan JP, Aiden EL, Goossens B, Nathan SK, Johnson WE, Koepfli KP, Frandsen PB (2022) Whole genome analysis of clouded leopard species reveals an ancient divergence and distinct demographic histories. iScience 25(12):105647",
+      "doi": "10.1016/j.isci.2022.105647",
+      "url": "https://doi.org/10.1016/j.isci.2022.105647",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12307471"
+      ],
+      "runs": [
+        "SRR13774416"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA611920",
+      "heading": "PRJNA611920",
+      "anchor": "prjna611920",
+      "title": "The evolutionary history of extinct and living lions",
+      "status": "matched",
+      "source": "P5",
+      "citation": "de Manuel M, Barnett R, Sandoval-Velasco M, Yamaguchi N, Garrett Vieira F, Zepeda Mendoza ML, Liu S, Martin MD, Sinding MHS, Mak SST, Carøe C, Liu S, Guo C, Zheng J, Zazula G, Baryshnikov G, Eizirik E, Koepfli KP, Johnson WE, Antunes A, Sicheritz-Ponten T, Gopalakrishnan S, Larson G, Yang H, O'Brien SJ, Hansen AJ, Zhang G, Marques-Bonet T, Gilbert MTP (2020) The evolutionary history of extinct and living lions. Proceedings of the National Academy of Sciences USA 117(20):10927-10934",
+      "doi": "10.1073/pnas.1919423117",
+      "url": "https://doi.org/10.1073/pnas.1919423117",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN14352199"
+      ],
+      "runs": [
+        "SRR11321048"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA914225",
+      "heading": "PRJNA914225",
+      "anchor": "prjna914225",
+      "title": "Neofelis",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Yuan J, Wang G, Zhao L, Kitchener AC, Sun T, Chen W, Huang C, Wang C, Xu X, Wang J, Lu H, Xu L, Jiangzuo Q, Murphy WJ, Wu D, Li G (2023) How genomic insights into the evolutionary history of clouded leopards inform their conservation. Science Advances 9(40):eadh9143",
+      "doi": "10.1126/sciadv.adh9143",
+      "url": "https://doi.org/10.1126/sciadv.adh9143",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN32324407",
+        "SAMN32324408",
+        "SAMN32324409",
+        "SAMN32324410",
+        "SAMN32324411",
+        "SAMN32324412",
+        "SAMN32324413",
+        "SAMN32324414",
+        "SAMN32324415",
+        "SAMN32324416",
+        "SAMN32324417",
+        "SAMN32324418",
+        "SAMN32324419",
+        "SAMN32324420",
+        "SAMN32324421",
+        "SAMN32324422",
+        "SAMN32324423",
+        "SAMN32324424",
+        "SAMN32324425",
+        "SAMN32324426",
+        "SAMN32324429"
+      ],
+      "runs": [
+        "SRR22827209",
+        "SRR22827210",
+        "SRR22827211",
+        "SRR22827212",
+        "SRR22827213",
+        "SRR22827214",
+        "SRR22827215",
+        "SRR22827217",
+        "SRR22827220",
+        "SRR22827221",
+        "SRR22827222",
+        "SRR22827223",
+        "SRR22827224",
+        "SRR22827225",
+        "SRR22827226",
+        "SRR22827227",
+        "SRR22827228",
+        "SRR22827229",
+        "SRR22827230",
+        "SRR22827231",
+        "SRR22827232"
+      ],
+      "n_samples": 21
+    },
+    {
+      "bioproject": "PRJNA1092733",
+      "heading": "PRJNA1092733",
+      "anchor": "prjna1092733",
+      "title": "Mutation rate of the Pantherinae",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Armstrong EE, Carey SB, Harkess A, Zenato Lazzari G, Solari KA, Maldonado JE, Fleischer RC, Aziz N, Walsh P, Koepfli KP, Eizirik E, Petrov DA, Campana MG (2025) Parameterizing Pantherinae: de novo mutation rate estimates from Panthera and Neofelis pedigrees. Genome Biology and Evolution 17(4):evaf060",
+      "doi": "10.1093/gbe/evaf060",
+      "url": "https://doi.org/10.1093/gbe/evaf060",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN40727539",
+        "SAMN40727540",
+        "SAMN40727541"
+      ],
+      "runs": [
+        "SRR28532989",
+        "SRR28532990",
+        "SRR28532997"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA1031634",
+      "heading": "PRJNA1031634 1",
+      "anchor": "prjna1031634-1",
+      "title": "Neofelis nebulosa Raw sequence reads",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Armstrong EE, Carey SB, Harkess A, Zenato Lazzari G, Solari KA, Maldonado JE, Fleischer RC, Aziz N, Walsh P, Koepfli KP, Eizirik E, Petrov DA, Campana MG (2025) Parameterizing Pantherinae: de novo mutation rate estimates from Panthera and Neofelis pedigrees. Genome Biology and Evolution 17(4):evaf060",
+      "doi": "10.1093/gbe/evaf060",
+      "url": "https://doi.org/10.1093/gbe/evaf060",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMN38116528",
+        "SAMN38116529",
+        "SAMN46900642"
+      ],
+      "runs": [
+        "SRR32042448",
+        "SRR32399100",
+        "SRR32709359"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA1031634",
+      "heading": "PRJNA1031634 2",
+      "anchor": "prjna1031634-2",
+      "title": "Neofelis nebulosa Raw sequence reads",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "samples",
+      "samples": [
+        "SAMN38116526",
+        "SAMN38116531"
+      ],
+      "runs": [
+        "SRR32782293",
+        "SRR33162470"
+      ],
+      "n_samples": 2
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Axes follow source collections and captive families, not geography: the P1 China-sampled animals (including the two default-cohort animals from Hekou and Ruili) cluster together, the NZCBI colony sits apart, and the museum (UK) animals split into family clusters; PC3 is driven by a single museum animal (SAMN32324420).",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "20 fitted, 3 projected, 8 not in the PCA. 58,560 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Documented relatives behave as expected: the NZCBI trio (parent-offspring near KING 0.24 with almost no opposite homozygotes), and same-genome copies at 0.5 (three course re-uploads, two pairs of P1 records and Sa Ming = CL1); no relative of either default-cohort animal is in the data.",
+      "options": "",
+      "color_by": "",
+      "note": "435 pairs plotted. Each panel has its own scales. Dotted lines in the within-group panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 17 within-group pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The museum (UK) animals are much more homozygous (filtered F 0.09-0.46) than the China-sampled and NZCBI animals (about 0.0-0.13) at similar depth, consistent with inbred captive stock; the strongly negative F of Sa Ming (SAMN12307471) comes from its mate-pair library, which fails QC.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "30 of 31 samples have filtered estimates. Pipeline F is available for 30 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All samples meet the depth and missingness criteria except CL1 (3.97x); Sa Ming fails on reviewer calls (PCA and heterozygosity) despite ordinary depth, and the Hi-C library of S20 fails as non-WGS.",
+      "options": "",
+      "color_by": "group",
+      "note": "31 of 31 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 30,
+    "possible_pairs": 435,
+    "measured_pairs": 435,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

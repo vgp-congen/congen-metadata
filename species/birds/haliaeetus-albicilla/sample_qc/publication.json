@@ -1,0 +1,787 @@
+{
+  "schema": 1,
+  "species": "haliaeetus-albicilla",
+  "scientific_name": "Haliaeetus albicilla",
+  "group": "birds",
+  "assembly": "GCA_947461875.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-3",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b22",
+    "v2-p56-3"
+  ],
+  "counts": {
+    "sequenced": 96,
+    "individual_wgs": 96,
+    "pass_qc": 61,
+    "wild_pass": 61,
+    "eligible": 57,
+    "selected": 52,
+    "strict": 46,
+    "dna_quality": {
+      "pass": 50,
+      "pass with concern": 4,
+      "pass with notes": 7
+    }
+  },
+  "populations": [
+    {
+      "name": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "assigned": 93,
+      "evidence": "All Scottish releases used nestlings from Norway (\"All three phases have used birds sourced from Norway\" [D2]); the East Scotland birds came from western Norway [P1:Methods 2.1]; the Isle of Wight birds come from Scottish nests [D4] and the Irish birds from Norway [D5] [D6]. Genetically the collections overlap: the report PCA (38,527 sites; PC1 4.7%, PC2 3.2% of variance) shows one continuous cloud with Norway, East Scotland, West Scotland, Isle of Wight and Kerry birds interleaved, and first-degree relatives link Norway with East Scotland, the Isle of Wight and Kerry (pairs.tsv). One population of recent common (western Norwegian) ancestry; internal family structure, and the mixed-DNA samples cannot be placed genetically (assigned by collection, DEC18).",
+      "pass_qc": 58,
+      "wild_pass": 58,
+      "selected": 49,
+      "strict": 43
+    },
+    {
+      "name": "East Asia",
+      "assigned": 2,
+      "evidence": "The Hokkaido bird and the Korean wintering bird separate together from all European birds on PC3 of the report PCA (scores about -0.48 and -0.52 against at most 0.19 for European birds) and both sit apart from Europe in KING ([KS(SAMD00156790):median_king=-0.1231], [KS(SAMN08398476):median_king=-0.1660] against about -0.02 for European birds). Two birds only; breeding origin of the Korean bird unknown (DEC18).",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
+    },
+    {
+      "name": "Greenland",
+      "assigned": 1,
+      "evidence": "The Greenland male is recorded by its providers as Haliaeetus albicilla groenlandicus [D1] and is the most distinct and homozygous bird ([KS(SAMN02333670):filtered_F=0.5816], [KS(SAMN02333670):median_king=-0.9953]), alone on PC4 of the report PCA (-0.85). One bird of an isolated island population (DEC18).",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA117070483",
+      "label": "95588",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070484",
+      "label": "95589",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070487",
+      "label": "95592",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070488",
+      "label": "95593",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (low-level mixed DNA: secondary allele-balance modes near 10-15% and 85-95% ALT and other-allele reads at homozygous calls). Check a read-based contamination estimate before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070489",
+      "label": "95594",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070490",
+      "label": "95595",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070491",
+      "label": "95596",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070492",
+      "label": "95597",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070494",
+      "label": "95599",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070495",
+      "label": "95600",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070498",
+      "label": "95603",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070499",
+      "label": "95604",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070501",
+      "label": "95606",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070502",
+      "label": "95607",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070503",
+      "label": "95608",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070506",
+      "label": "95611",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (1.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070507",
+      "label": "95612",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070512",
+      "label": "95617",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (heterozygote excess and excess W-chromosome calls in a male at 7x). Check a read-based contamination estimate against cohort allele frequencies and read depth at female-specific W positions",
+      "retained": null,
+      "decisions": [
+        "DEC9",
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117070513",
+      "label": "95618",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.84); depth below 5× (0.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070514",
+      "label": "95619",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.96); depth below 5× (0.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070516",
+      "label": "95621",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "relatedness",
+      "reason": "Close relative of 95644 (high confidence). 95644 was kept",
+      "retained": "SAMEA117070539",
+      "decisions": [
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117070517",
+      "label": "95622",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070519",
+      "label": "95624",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "relatedness",
+      "reason": "Close relative of 95650 (moderate confidence). 95650 was kept",
+      "retained": "SAMEA117070545",
+      "decisions": [
+        "DEC16"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117070522",
+      "label": "95627",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070525",
+      "label": "95630",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (low-level mixed DNA: secondary allele-balance modes near 10-15% and 85-95% ALT and other-allele reads at homozygous calls). Check a read-based contamination estimate before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070529",
+      "label": "95634",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (1.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070534",
+      "label": "95639",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070537",
+      "label": "95642",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "relatedness",
+      "reason": "Close relative of 95591 (high confidence). 95591 was kept",
+      "retained": "SAMEA117070486",
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117070544",
+      "label": "95649",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "relatedness",
+      "reason": "Possible relative of 95677 (moderate confidence). 95677 was kept",
+      "retained": "SAMEA117070572",
+      "decisions": [
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117070546",
+      "label": "95651",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070549",
+      "label": "95654",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070556",
+      "label": "95661",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070557",
+      "label": "95662",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070558",
+      "label": "95663",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070559",
+      "label": "95664",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "relatedness",
+      "reason": "Close relative of 95656 (high confidence). 95656 was kept",
+      "retained": "SAMEA117070551",
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117070560",
+      "label": "95665",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070561",
+      "label": "95666",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070565",
+      "label": "95670",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070566",
+      "label": "95671",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (low-level mixed DNA: secondary allele-balance modes near 10-15% and 85-95% ALT and other-allele reads at homozygous calls). Check a read-based contamination estimate before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070570",
+      "label": "95675",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070573",
+      "label": "95678",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070574",
+      "label": "95679",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117070575",
+      "label": "95680",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: mixed DNA (genome-wide allele-balance distortion)",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117070577",
+      "label": "95682",
+      "population": "Northwest Europe (Norway and reintroduced British and Irish birds)",
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.65); depth below 5× (1.1×)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJDB7806",
+      "heading": "PRJDB7806",
+      "anchor": "prjdb7806",
+      "title": "Draft genome sequence of White-tailed eagle",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMD00156790"
+      ],
+      "runs": [
+        "DRR191146"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB57283",
+      "heading": "PRJEB57283",
+      "anchor": "prjeb57283",
+      "title": "Haliaeetus albicilla (white-tailed eagle), genomic and transcriptomic data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA117070483",
+        "SAMEA117070484",
+        "SAMEA117070485",
+        "SAMEA117070486",
+        "SAMEA117070487",
+        "SAMEA117070488",
+        "SAMEA117070489",
+        "SAMEA117070490",
+        "SAMEA117070491",
+        "SAMEA117070492",
+        "SAMEA117070493",
+        "SAMEA117070494",
+        "SAMEA117070495",
+        "SAMEA117070496",
+        "SAMEA117070497",
+        "SAMEA117070498",
+        "SAMEA117070499",
+        "SAMEA117070500",
+        "SAMEA117070501",
+        "SAMEA117070502",
+        "SAMEA117070503",
+        "SAMEA117070504",
+        "SAMEA117070505",
+        "SAMEA117070506",
+        "SAMEA117070507",
+        "SAMEA117070508",
+        "SAMEA117070509",
+        "SAMEA117070510",
+        "SAMEA117070511",
+        "SAMEA117070512",
+        "SAMEA117070513",
+        "SAMEA117070514",
+        "SAMEA117070515",
+        "SAMEA117070516",
+        "SAMEA117070517",
+        "SAMEA117070518",
+        "SAMEA117070519",
+        "SAMEA117070520",
+        "SAMEA117070521",
+        "SAMEA117070522",
+        "SAMEA117070523",
+        "SAMEA117070525",
+        "SAMEA117070527",
+        "SAMEA117070528",
+        "SAMEA117070529",
+        "SAMEA117070530",
+        "SAMEA117070531",
+        "SAMEA117070532",
+        "SAMEA117070533",
+        "SAMEA117070534",
+        "SAMEA117070535",
+        "SAMEA117070536",
+        "SAMEA117070537",
+        "SAMEA117070538",
+        "SAMEA117070539",
+        "SAMEA117070540",
+        "SAMEA117070541",
+        "SAMEA117070542",
+        "SAMEA117070543",
+        "SAMEA117070544",
+        "SAMEA117070545",
+        "SAMEA117070546",
+        "SAMEA117070547",
+        "SAMEA117070548",
+        "SAMEA117070549",
+        "SAMEA117070551",
+        "SAMEA117070552",
+        "SAMEA117070553",
+        "SAMEA117070554",
+        "SAMEA117070555",
+        "SAMEA117070556",
+        "SAMEA117070557",
+        "SAMEA117070558",
+        "SAMEA117070559",
+        "SAMEA117070560",
+        "SAMEA117070561",
+        "SAMEA117070562",
+        "SAMEA117070563",
+        "SAMEA117070564",
+        "SAMEA117070565",
+        "SAMEA117070566",
+        "SAMEA117070567",
+        "SAMEA117070568",
+        "SAMEA117070569",
+        "SAMEA117070570",
+        "SAMEA117070571",
+        "SAMEA117070572",
+        "SAMEA117070573",
+        "SAMEA117070574",
+        "SAMEA117070575",
+        "SAMEA117070576",
+        "SAMEA117070577",
+        "SAMEA117070578"
+      ],
+      "runs": [
+        "ERR16057160",
+        "ERR16057161",
+        "ERR16057162",
+        "ERR16057163",
+        "ERR16057164",
+        "ERR16057165",
+        "ERR16057166",
+        "ERR16057167",
+        "ERR16057168",
+        "ERR16057169",
+        "ERR16057170",
+        "ERR16057171",
+        "ERR16057172",
+        "ERR16057173",
+        "ERR16057174",
+        "ERR16057175",
+        "ERR16057176",
+        "ERR16057177",
+        "ERR16057178",
+        "ERR16057179",
+        "ERR16057180",
+        "ERR16057181",
+        "ERR16057182",
+        "ERR16057183",
+        "ERR16057184",
+        "ERR16057185",
+        "ERR16057186",
+        "ERR16057187",
+        "ERR16057188",
+        "ERR16057189",
+        "ERR16057190",
+        "ERR16057191",
+        "ERR16057192",
+        "ERR16057193",
+        "ERR16057194",
+        "ERR16057195",
+        "ERR16057196",
+        "ERR16057197",
+        "ERR16057198",
+        "ERR16057200",
+        "ERR16057201",
+        "ERR16057202",
+        "ERR16057203",
+        "ERR16057204",
+        "ERR16057205",
+        "ERR16057206",
+        "ERR16057207",
+        "ERR16057208",
+        "ERR16057209",
+        "ERR16057210",
+        "ERR16057211",
+        "ERR16057212",
+        "ERR16057213",
+        "ERR16057214",
+        "ERR16057215",
+        "ERR16057216",
+        "ERR16057217",
+        "ERR16057218",
+        "ERR16057219",
+        "ERR16057220",
+        "ERR16057221",
+        "ERR16057222",
+        "ERR16057223",
+        "ERR16057224",
+        "ERR16057225",
+        "ERR16057226",
+        "ERR16057227",
+        "ERR16057228",
+        "ERR16057229",
+        "ERR16057230",
+        "ERR16057231",
+        "ERR16057232",
+        "ERR16057233",
+        "ERR16057234",
+        "ERR16057235",
+        "ERR16057236",
+        "ERR16057237",
+        "ERR16057238",
+        "ERR16057239",
+        "ERR16057240",
+        "ERR16057241",
+        "ERR16057242",
+        "ERR16057243",
+        "ERR16057244",
+        "ERR16057245",
+        "ERR16057246",
+        "ERR16057247",
+        "ERR16057248",
+        "ERR16057249",
+        "ERR16057250",
+        "ERR16057251",
+        "ERR16057252",
+        "ERR16057253"
+      ],
+      "n_samples": 93
+    },
+    {
+      "bioproject": "PRJNA212896",
+      "heading": "PRJNA212896",
+      "anchor": "prjna212896",
+      "title": "Haliaeetus albicilla Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Zhang G, Li B, Li C, Gilbert MTP, Jarvis ED, The Avian Genome Consortium, Wang J (2014) Comparative genomic data of the Avian Phylogenomics Project. GigaScience 3:26",
+      "doi": "10.1186/2047-217X-3-26",
+      "url": "https://doi.org/10.1186/2047-217X-3-26",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN02333670"
+      ],
+      "runs": [
+        "SRR956891",
+        "SRR956892"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA431699",
+      "heading": "PRJNA431699",
+      "anchor": "prjna431699",
+      "title": "Birds of prey genome",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Cho YS, Jun JH, Kim JA, Kim H-M, Chung O, Kang S-G, Park J-Y, Kim H-J, Kim S, Kim H-J, Jang J-h, Na K-J, et al. (2019) Raptor genomes reveal evolutionary signatures of predatory and nocturnal lifestyles. Genome Biology 20:181",
+      "doi": "10.1186/s13059-019-1793-1",
+      "url": "https://doi.org/10.1186/s13059-019-1793-1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08398476"
+      ],
+      "runs": [
+        "SRR6650836"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Mixed-DNA failures (crosses) sit far below everyone else in heterozygosity deficit at ordinary depth, in every collection; the Greenland bird is the most homozygous because its population is isolated, not because of DNA quality.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "91 of 96 samples have filtered estimates. Pipeline F is available for 91 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "The fixed criteria fail only six low-depth samples (three also above 0.50 missingness); the mixed-DNA failures pass both numerical criteria and were failed on genotype evidence (DEC2, DEC21), four of them with low mapping rates.",
+      "options": "",
+      "color_by": "group",
+      "note": "96 of 96 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "European birds form one continuous cloud with no split by collection; the two East Asian birds separate on PC3 and the Greenland bird on PC4.",
+      "options": "1-2 3-4",
+      "color_by": "population",
+      "note": "52 fitted, 5 projected, 39 not in the PCA. 36,408 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Four first-degree or likely first-degree pairs among passing wild birds; one of each is left out of the default cohort. Mixed-DNA samples raise KING with everyone and fail QC.",
+      "options": "",
+      "color_by": "",
+      "note": "4095 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 96,
+    "possible_pairs": 4560,
+    "measured_pairs": 4095,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

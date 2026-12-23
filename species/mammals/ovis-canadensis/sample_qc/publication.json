@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "species": "ovis-canadensis",
+  "scientific_name": "Ovis canadensis",
+  "group": "mammals",
+  "assembly": "GCA_042477335.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b71",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b71"
+  ],
+  "counts": {
+    "sequenced": 17,
+    "individual_wgs": 11,
+    "pass_qc": 11,
+    "wild_pass": 6,
+    "eligible": 6,
+    "selected": 6,
+    "strict": 6,
+    "dna_quality": {
+      "pass": 7,
+      "pass with notes": 4
+    }
+  },
+  "populations": [
+    {
+      "name": "Rocky Mountain bighorn",
+      "assigned": 15,
+      "evidence": "Major structure: PC1 of the report PCA (21% of variance) separates the two desert bighorns from all other individually genotyped animals, which group together (pca/pca.tsv). The six Montana-point bighorns of P1 and the three ISGC animals fall on this side; the six PRJNA277231 pools are assigned from their source study, which resequenced \"wild Rocky Mountain bighorn sheep\" from Montana and Wyoming herds [D1:abstract], and are not in the PCA. Residual structure that matters for analysis: herds are strongly differentiated; PC2 (13%) separates SAMN01000746, SAMN01000748 and SAMN21500165 from the other five P1 animals, and PC4 sets SAMN01000747 apart. Filtered KING between these subgroups is -0.17 to -0.34, against about 0 within the five P1 animals. The ISGC animals have no recorded origin, so their membership rests on genetics alone.",
+      "pass_qc": 9,
+      "wild_pass": 6,
+      "selected": 6,
+      "strict": 6
+    },
+    {
+      "name": "Desert bighorn",
+      "assigned": 2,
+      "evidence": "Both carry desert bighorn subspecies names, O. c. nelsoni in the record of SAMN37320017 and O. c. cremnobates for SAMN07678102 in its source study [P2:Supplementary Table 1], and both sit far from the Rocky Mountain group on PC1 of the report PCA (pca/pca.tsv). Limitations: only two animals, separated from each other on PC3, so structure within the desert lineage is unresolved; neither has a known origin.",
+      "pass_qc": 2,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN07678102",
+      "label": "OviCan_1_DISCOVAR",
+      "population": "Desert bighorn",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN37320017",
+      "label": "Sample2891",
+      "population": "Desert bighorn",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN03387930",
+      "label": "NT",
+      "population": "Rocky Mountain bighorn",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01000746",
+      "label": "OCAN_OCAN1",
+      "population": "Rocky Mountain bighorn",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01000748",
+      "label": "OCAN_OCAN2",
+      "population": "Rocky Mountain bighorn",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01000747",
+      "label": "OCAN_OCAN3",
+      "population": "Rocky Mountain bighorn",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03387929",
+      "label": "SRCR",
+      "population": "Rocky Mountain bighorn",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03387928",
+      "label": "SRGD",
+      "population": "Rocky Mountain bighorn",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03387931",
+      "label": "ST",
+      "population": "Rocky Mountain bighorn",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03387932",
+      "label": "WBN",
+      "population": "Rocky Mountain bighorn",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03387933",
+      "label": "WBO",
+      "population": "Rocky Mountain bighorn",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA160933",
+      "heading": "PRJNA160933",
+      "anchor": "prjna160933",
+      "title": "Ovis aries diversity study",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN01000746",
+        "SAMN01000747",
+        "SAMN01000748"
+      ],
+      "runs": [
+        "SRR501858",
+        "SRR501895",
+        "SRR501898"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA277231",
+      "heading": "PRJNA277231",
+      "anchor": "prjna277231",
+      "title": "Ovis canadensis Genome sequencing",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Kardos M, Luikart G, Bunch R, Dewey S, Edwards W, McWilliam S, Stephenson J, Allendorf FW, Hogg JT, Kijas J (2015) Whole-genome resequencing uncovers molecular signatures of natural and sexual selection in wild bighorn sheep. Molecular Ecology 24:5616-5632",
+      "doi": "10.1111/mec.13415",
+      "url": "https://doi.org/10.1111/mec.13415",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN03387928",
+        "SAMN03387929",
+        "SAMN03387930",
+        "SAMN03387931",
+        "SAMN03387932",
+        "SAMN03387933"
+      ],
+      "runs": [
+        "SRR1831819",
+        "SRR1831859",
+        "SRR1831860",
+        "SRR1831861",
+        "SRR1831862",
+        "SRR1831863",
+        "SRR2418286",
+        "SRR2418287",
+        "SRR2418288",
+        "SRR2418289",
+        "SRR2418290",
+        "SRR2418402"
+      ],
+      "n_samples": 6
+    },
+    {
+      "bioproject": "PRJNA399410",
+      "heading": "PRJNA399410",
+      "anchor": "prjna399410",
+      "title": "Ovis canadensis isolate:BS48 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Zoonomia Consortium (Genereux DP, Serres A, Armstrong J, et al.) (2020) A comparative genomics multitool for scientific discovery and conservation. Nature 587:240-245",
+      "doi": "10.1038/s41586-020-2876-6",
+      "url": "https://doi.org/10.1038/s41586-020-2876-6",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN07678102"
+      ],
+      "runs": [
+        "SRR11431894"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA512907",
+      "heading": "PRJNA512907",
+      "anchor": "prjna512907",
+      "title": "DNA Zoo",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN37320017"
+      ],
+      "runs": [
+        "SRR26062201",
+        "SRR26062202"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA764308",
+      "heading": "PRJNA764308",
+      "anchor": "prjna764308",
+      "title": "Ovis aries, Ovis ammon, Ovis canadensis, Ovis vignei, Ovis musimon, Ovis nivicola, Ovis dalli, Ovis orientalis Clean sequence reads",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Chen ZH, Xu YX, Xie XL, Wang DF, Aguilar-Gómez D, Liu GJ, et al., Coltman DW, Lenstra JA, Nielsen R, Li MH (2021) Whole-genome sequence analysis unveils different origins of European and Asiatic mouflon and domestication-related genes in sheep. Communications Biology 4:1307",
+      "doi": "10.1038/s42003-021-02817-4",
+      "url": "https://doi.org/10.1038/s42003-021-02817-4",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN21500164",
+        "SAMN21500165",
+        "SAMN21500166",
+        "SAMN21500167",
+        "SAMN21500168",
+        "SAMN21500169"
+      ],
+      "runs": [
+        "SRR16036485",
+        "SRR16036486",
+        "SRR16036487",
+        "SRR16036488",
+        "SRR16036489",
+        "SRR16036516"
+      ],
+      "n_samples": 6
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the two desert bighorns from the Rocky Mountain animals; PC2 separates the ISGC animals and bighorn11 from the other five Chen et al. bighorns, so the default cohort samples more than one herd but mostly one.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "11 fitted, 0 projected, 6 not in the PCA. 48,465 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Two weaker ties link bighorn4 to bighorn2 and bighorn3, well above the background of the other Chen et al. pairs; neither is first-degree, so all six stay in the default cohort.",
+      "options": "",
+      "color_by": "",
+      "note": "55 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F is near zero for five Chen et al. bighorns and higher for bighorn11, the ISGC animals and the desert bighorns, reflecting distance from the Montana-dominated allele frequencies rather than DNA quality; all are 9-25x.",
+      "options": "filtered",
+      "color_by": "group",
+      "note": "11 of 17 samples have filtered estimates."
+    },
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Only the six Chen et al. bighorns have coordinates, one point shared by all six in western Montana; the pools have site names only and the others have no recorded origin.",
+      "options": "",
+      "color_by": "type",
+      "note": "11 of 17 samples have no coordinates and are not shown. Marker size shows the number of samples at a site."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 11,
+    "possible_pairs": 55,
+    "measured_pairs": 55,
+    "excluded_samples": 6,
+    "file": "kinship.tsv"
+  }
+}

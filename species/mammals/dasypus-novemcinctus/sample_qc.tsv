@@ -1,12 +1,12 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN13390506	pass		wild				DNA pooled from one litter's monozygotic quadruplets
-SAMN13390507	pass		wild				DNA pooled from one litter's monozygotic quadruplets
-SAMN13390508	pass		wild				DNA pooled from one litter's monozygotic quadruplets
-SAMN13390509	pass		wild				DNA pooled from one litter's monozygotic quadruplets
-SAMN13390510	pass		wild				DNA pooled from one litter's monozygotic quadruplets
-SAMN51799584	fail	QC fail: low mapping rate (75%), PCA outlier	wild				
-SAMN51799585	pass		wild				
-SAMN51799586	pass		wild				
-SAMN51799587	pass		wild				
-SAMN51799588	pass		wild				
-SAMN51799589	pass		wild				
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN13390506	pass		pass	wild			USA	Mother captured pregnant from the wild in 2012 at an unreported site, probably in Arkansas or Louisiana; litter born in outdoor pens at the University of the Ozarks holding facility (Clarksville, Arkansas) and later kept at the National Hansen's Disease Program colony (Baton Rouge, Louisiana). Neither facility is the origin.	DNA pooled from four genetically identical quadruplet siblings (12D101, 12D102, 12D103, 12D104)
+SAMN13390507	pass		pass	wild			USA	Mother captured pregnant from the wild in 2015 at an unreported site, probably in Arkansas or Louisiana; litter born in outdoor pens at the University of the Ozarks holding facility (Clarksville, Arkansas) and later kept at the National Hansen's Disease Program colony (Baton Rouge, Louisiana). Neither facility is the origin.	DNA pooled from four genetically identical quadruplet siblings (15F501, 15F502, 15F503, 15F504)
+SAMN13390508	pass		pass	wild			USA	Mother captured pregnant from the wild in 2016 at an unreported site, probably in Arkansas or Louisiana; litter born in outdoor pens at the University of the Ozarks holding facility (Clarksville, Arkansas) and later kept at the National Hansen's Disease Program colony (Baton Rouge, Louisiana). Neither facility is the origin.	DNA pooled from four genetically identical quadruplet siblings (16-201, 16-202, 16-203, 16-204)
+SAMN13390509	pass		pass	wild			USA	Mother captured pregnant from the wild in 2016 at an unreported site, probably in Arkansas or Louisiana; litter born in outdoor pens at the University of the Ozarks holding facility (Clarksville, Arkansas) and later kept at the National Hansen's Disease Program colony (Baton Rouge, Louisiana). Neither facility is the origin.	DNA pooled from three genetically identical quadruplet siblings (16-302, 16-303, 16-304)
+SAMN13390510	pass		pass	wild			USA	Mother captured pregnant from the wild in 2016 at an unreported site, probably in Arkansas or Louisiana; litter born in outdoor pens at the University of the Ozarks holding facility (Clarksville, Arkansas) and later kept at the National Hansen's Disease Program colony (Baton Rouge, Louisiana). Neither facility is the origin.	DNA pooled from four genetically identical quadruplet siblings (16-901, 16-902, 16-903, 16-904)
+SAMN51799584	fail	QC fail: widespread allele-balance distortion with excess heterozygosity and many sample-only alleles	fail	wild (possible)				Origin not recorded; the source paper states that the origin of each sample was not known.	
+SAMN51799585	pass		pass	wild (possible)				Origin not recorded; the source paper states that the origin of each sample was not known.	
+SAMN51799586	pass		pass with concern	wild (possible)				Origin not recorded; the source paper states that the origin of each sample was not known.	flag: DNA quality concern (excess low-allele-fraction heterozygotes, many carrying alleles otherwise seen only in failed sample SAMN51799584). Check the contaminating fraction and its source in the reads before use
+SAMN51799587	pass		pass	wild (possible)				Origin not recorded; the source paper states that the origin of each sample was not known.	
+SAMN51799588	pass		pass	wild (possible)				Origin not recorded; the source paper states that the origin of each sample was not known.	
+SAMN51799589	pass		pass	wild (possible)				Origin not recorded; the source paper states that the origin of each sample was not known.	

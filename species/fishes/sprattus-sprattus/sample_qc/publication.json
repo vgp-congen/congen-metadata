@@ -1,0 +1,346 @@
+{
+  "schema": 1,
+  "species": "sprattus-sprattus",
+  "scientific_name": "Sprattus sprattus",
+  "group": "fishes",
+  "assembly": "GCA_963457725.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b69",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b69"
+  ],
+  "counts": {
+    "sequenced": 19,
+    "individual_wgs": 0,
+    "pass_qc": 0,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {}
+  },
+  "populations": [
+    {
+      "name": "Oceanic",
+      "assigned": 6,
+      "evidence": "Pettersson et al. place the North Sea (NS1, NS3), Bay of Biscay (BoB), Celtic Sea (CEL) and Kattegat (SK1, SK5) pools in one group: \"The “Oceanic” group consists of oceanic samples from Kattegat, North Sea, Celtic Sea, and Bay of Biscay\" [P1:Results, Overall Population Structure], with SNP-chip FST \"essentially null among population samples within Coastal, Oceanic, and Baltic sprat\" (0 to 0.006) [P1:Results]; table S1 genetic cluster \"NorthSea, Bay of Biscay, Kategatt-Skagerrak\" [P1:Table S1]. A study assignment of pools, not of individuals.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Coastal Norwegian fjords",
+      "assigned": 4,
+      "evidence": "The Nordfjord (NOR2, NOR3), Sognefjorden (SOG2) and Hardangerfjorden (HAR1) pools: \"the “Coastal” group represents Norwegian coastal waters and fjords\" [P1:Results, Overall Population Structure]; table S1 genetic cluster \"Norwegian fjords\" [P1:Table S1]. Separated from Oceanic by intermediate frequencies at six putative inversions [P1:Abstract]; the SNP-chip STRUCTURE runs call Coastal sprat admixed [P1:Results], so this group may grade into Oceanic.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Baltic",
+      "assigned": 4,
+      "evidence": "Arkona Basin, Bornholm Basin, Gdansk Deep and Gotland Basin pools (AB, BBS, GD, GOTB) form the Baltic part of the brackish clade and one homogeneous SNP-chip cluster (Puechmaille K = 5: \"Landvikvannet, Oceanic, Baltic, and Adriatic–Black Sea\") [P1:Results]; table S1 genetic cluster \"Baltic\" [P1:Table S1]. Kept apart from the Black Sea and Landvikvannet, which share inversion haplotypes with it but are disjunct water bodies with separate SNP-chip clusters.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Black Sea",
+      "assigned": 1,
+      "evidence": "The single Black Sea pool (BS), table S1 genetic cluster \"Black Sea/Mediterranean\" [P1:Table S1]; a separate SNP-chip cluster with the Adriatic sample (not sequenced) [P1:Results]. One pool.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Landvikvannet",
+      "assigned": 2,
+      "evidence": "The two Landvikvannet pools (LAND15, LAND19), a lake colonized about 150 years ago after a canal opened [P1:Discussion]; a separate SNP-chip cluster [P1:Results]; table S1 genetic cluster \"Landvik\" [P1:Table S1]. LAND19 is described as \"a mixed sample\" with some fish clustering with Coastal sprat [P1:Results].",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 2,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN37653120",
+      "label": "P25-AB",
+      "population": "Baltic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653121",
+      "label": "P26-BBS",
+      "population": "Baltic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653122",
+      "label": "P27-GD",
+      "population": "Baltic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653123",
+      "label": "P39-GOTB",
+      "population": "Baltic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653124",
+      "label": "P30-BS",
+      "population": "Black Sea",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653106",
+      "label": "P3-NOR2",
+      "population": "Coastal Norwegian fjords",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653107",
+      "label": "P37-NOR3",
+      "population": "Coastal Norwegian fjords",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN37653108",
+      "label": "P4-SOG2",
+      "population": "Coastal Norwegian fjords",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN37653109",
+      "label": "P5-HAR1",
+      "population": "Coastal Norwegian fjords",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN37653112",
+      "label": "P10-LAND19",
+      "population": "Landvikvannet",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN37653111",
+      "label": "P9-LAND15",
+      "population": "Landvikvannet",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN37653113",
+      "label": "P14-NS1",
+      "population": "Oceanic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653114",
+      "label": "P16-NS3",
+      "population": "Oceanic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653117",
+      "label": "P18-SK1",
+      "population": "Oceanic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653118",
+      "label": "P21-SK5",
+      "population": "Oceanic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653115",
+      "label": "P23-BoB",
+      "population": "Oceanic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653116",
+      "label": "P24-CEL",
+      "population": "Oceanic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653119",
+      "label": "P11-UV",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN37653110",
+      "label": "P32-HAN",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1023385",
+      "heading": "PRJNA1023385",
+      "anchor": "prjna1023385",
+      "title": "Short- and Long-read data from Sprattus sprattus populations",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Pettersson ME, Quintela M, Besnier F, Deng Q, Berg F, Kvamme C, Bekkevold D, Mosbech M-B, Bunikis I, Lille-Langøy R, Leonori I, Wallberg A, Glover KA, Andersson L. 2024. Limited Parallelism in Genetic Adaptation to Brackish Water Bodies in European Sprat and Atlantic Herring. Genome Biology and Evolution 16(7): evae133",
+      "doi": "10.1093/gbe/evae133",
+      "url": "https://doi.org/10.1093/gbe/evae133",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN37653106",
+        "SAMN37653107",
+        "SAMN37653108",
+        "SAMN37653109",
+        "SAMN37653110",
+        "SAMN37653111",
+        "SAMN37653112",
+        "SAMN37653113",
+        "SAMN37653114",
+        "SAMN37653115",
+        "SAMN37653116",
+        "SAMN37653117",
+        "SAMN37653118",
+        "SAMN37653119",
+        "SAMN37653120",
+        "SAMN37653121",
+        "SAMN37653122",
+        "SAMN37653123",
+        "SAMN37653124"
+      ],
+      "runs": [
+        "SRR26262402",
+        "SRR26262403",
+        "SRR26262404",
+        "SRR26262405",
+        "SRR26262406",
+        "SRR26262407",
+        "SRR26262408",
+        "SRR26262409",
+        "SRR26262410",
+        "SRR26262411",
+        "SRR26262412",
+        "SRR26262413",
+        "SRR26262414",
+        "SRR26262415",
+        "SRR26262416",
+        "SRR26262417",
+        "SRR26262418",
+        "SRR26262419",
+        "SRR26262420"
+      ],
+      "n_samples": 19
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling sites of the 19 pools, coloured by the paper’s population groups; every sample is a pool of many fish and fails QC, so none is usable as an individual genome (HAN and UV are unassigned admixed pools).",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 0,
+    "possible_pairs": 0,
+    "measured_pairs": 0,
+    "excluded_samples": 19,
+    "file": "kinship.tsv"
+  }
+}

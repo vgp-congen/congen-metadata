@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "species": "muntiacus-reevesi",
+  "scientific_name": "Muntiacus reevesi",
+  "group": "mammals",
+  "assembly": "GCA_963930625.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b33",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b33"
+  ],
+  "counts": {
+    "sequenced": 65,
+    "individual_wgs": 64,
+    "pass_qc": 63,
+    "wild_pass": 61,
+    "eligible": 61,
+    "selected": 61,
+    "strict": 55,
+    "dna_quality": {
+      "pass": 55,
+      "pass with notes": 8
+    }
+  },
+  "populations": [
+    {
+      "name": "Dabieshan (DB)",
+      "assigned": 9,
+      "evidence": "Eastern lineage population \"DB\" of the source paper, which places DB and WJW in the eastern lineage [D1:abstract]; the nine Dabieshan samples form their own cluster on the second axis of the pipeline PCA and have within-population kinship near zero (median filtered KING -0.025) but KING about -0.075 with the WJW samples. Includes DB-4, which fails QC.",
+      "pass_qc": 8,
+      "wild_pass": 8,
+      "selected": 8,
+      "strict": 6
+    },
+    {
+      "name": "Wannan-Jiulingshan-Wuyishan (WJW)",
+      "assigned": 27,
+      "evidence": "Eastern lineage population \"WJW\" of the source paper [D1:abstract]; reading WJW as the Wannan, Jiulingshan and Wuyishan samples is our inference from the acronym and the genetics: the 27 samples form one cluster in the pipeline PCA and KING between these sites (medians -0.030 to -0.046) is as high as within them (-0.015 to -0.039). Spans about 600 km of south-eastern China with no internal break. WN-1 belongs here by its population label and genotypes although its record coordinates conflict.",
+      "pass_qc": 27,
+      "wild_pass": 27,
+      "selected": 27,
+      "strict": 23
+    },
+    {
+      "name": "Wulingshan (WL)",
+      "assigned": 8,
+      "evidence": "Western lineage population \"WL\" of the source paper [D1:abstract]; a distinct cluster on the third pipeline PCA axis with internal structure (WL-1, WL-5 and WL-7 at its extreme; within-population KING median -0.075). WL-1 belongs here by label and genotypes although its record coordinates conflict.",
+      "pass_qc": 8,
+      "wild_pass": 8,
+      "selected": 8,
+      "strict": 8
+    },
+    {
+      "name": "Dabashan (BA)",
+      "assigned": 9,
+      "evidence": "Western lineage population \"BA\" of the source paper [D1:abstract], which also analyses Qinling and Dabashan together (\"the QL-BA population\") for local adaptation; the nine samples form their own cluster on the fourth pipeline PCA axis, closest to Qinling (KING with Qinling median -0.082, within Dabashan -0.022).",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 9,
+      "strict": 9
+    },
+    {
+      "name": "Qinling (QL)",
+      "assigned": 9,
+      "evidence": "Western lineage population \"QL\" of the source paper [D1:abstract]; a distinct cluster on the third and fourth pipeline PCA axes, closest to Dabashan. Qin-5 and Qin-7 are recorded as more distant relatives.",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 9,
+      "strict": 9
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 2,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN38047262",
+      "label": "DB-4",
+      "population": "Dabieshan (DB)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess heterozygosity",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN08714475",
+      "label": "Chinese muntjac",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC10",
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN15339013",
+      "label": "Chinese muntjac",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN11611988",
+      "label": "Muntiacus reevesi fibroblast cell line",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC8",
+        "DEC9"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1033834",
+      "heading": "PRJNA1033834",
+      "anchor": "prjna1033834",
+      "title": "Muntiacus reevesi whole genome resequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Chen G-T, Sun Z-L, Shi W-B, Wang H, Shi G-H, Hu Y-B, Fan H-Z, Wu Q, Zhang B-W (2024) Climatic fluctuations, geographic features, and evolutionary forces: Shaping high genomic diversity and local adaptation in Muntiacus reevesi. Diversity and Distributions 30(9): e13904",
+      "doi": "10.1111/ddi.13904",
+      "url": "https://doi.org/10.1111/ddi.13904",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN38047250",
+        "SAMN38047251",
+        "SAMN38047252",
+        "SAMN38047253",
+        "SAMN38047254",
+        "SAMN38047255",
+        "SAMN38047256",
+        "SAMN38047257",
+        "SAMN38047258",
+        "SAMN38047259",
+        "SAMN38047260",
+        "SAMN38047261",
+        "SAMN38047262",
+        "SAMN38047263",
+        "SAMN38047264",
+        "SAMN38047265",
+        "SAMN38047266",
+        "SAMN38047267",
+        "SAMN38047268",
+        "SAMN38047269",
+        "SAMN38047270",
+        "SAMN38047271",
+        "SAMN38047272",
+        "SAMN38047273",
+        "SAMN38047274",
+        "SAMN38047275",
+        "SAMN38047276",
+        "SAMN38047277",
+        "SAMN38047278",
+        "SAMN38047279",
+        "SAMN38047280",
+        "SAMN38047281",
+        "SAMN38047282",
+        "SAMN38047283",
+        "SAMN38047284",
+        "SAMN38047285",
+        "SAMN38047286",
+        "SAMN38047287",
+        "SAMN38047288",
+        "SAMN38047289",
+        "SAMN38047290",
+        "SAMN38047291",
+        "SAMN38047292",
+        "SAMN38047293",
+        "SAMN38047294",
+        "SAMN38047295",
+        "SAMN38047296",
+        "SAMN38047297",
+        "SAMN38047298",
+        "SAMN38047299",
+        "SAMN38047300",
+        "SAMN38047301",
+        "SAMN38047302",
+        "SAMN38047303",
+        "SAMN38047304",
+        "SAMN38047305",
+        "SAMN38047306",
+        "SAMN38047307",
+        "SAMN38047308",
+        "SAMN38047309",
+        "SAMN38047310",
+        "SAMN38047311"
+      ],
+      "runs": [
+        "SRR26787555",
+        "SRR26787556",
+        "SRR26787557",
+        "SRR26787558",
+        "SRR26787559",
+        "SRR26787560",
+        "SRR26787561",
+        "SRR26787562",
+        "SRR26787563",
+        "SRR26787564",
+        "SRR26787565",
+        "SRR26787566",
+        "SRR26787567",
+        "SRR26787568",
+        "SRR26787569",
+        "SRR26787570",
+        "SRR26787571",
+        "SRR26787572",
+        "SRR26787573",
+        "SRR26787574",
+        "SRR26787575",
+        "SRR26787576",
+        "SRR26787577",
+        "SRR26787578",
+        "SRR26787579",
+        "SRR26787580",
+        "SRR26787581",
+        "SRR26787582",
+        "SRR26787583",
+        "SRR26787584",
+        "SRR26787585",
+        "SRR26787586",
+        "SRR26787587",
+        "SRR26787588",
+        "SRR26787589",
+        "SRR26787590",
+        "SRR26787591",
+        "SRR26787592",
+        "SRR26787593",
+        "SRR26787594",
+        "SRR26787595",
+        "SRR26787596",
+        "SRR26787597",
+        "SRR26787598",
+        "SRR26787599",
+        "SRR26787600",
+        "SRR26787601",
+        "SRR26787602",
+        "SRR26787603",
+        "SRR26787604",
+        "SRR26787605",
+        "SRR26787606",
+        "SRR26787607",
+        "SRR26787608",
+        "SRR26787609",
+        "SRR26787610",
+        "SRR26787611",
+        "SRR26787612",
+        "SRR26787613",
+        "SRR26787614",
+        "SRR26787615",
+        "SRR26787616"
+      ],
+      "n_samples": 62
+    },
+    {
+      "bioproject": "PRJNA438286",
+      "heading": "PRJNA438286",
+      "anchor": "prjna438286",
+      "title": "Ruminant Genome Project",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Chen L, Qiu Q, Jiang Y, Wang K, Lin Z, Li Z, Bibi F, Yang Y, Wang J, Nie W, et al. (2019) Large-scale ruminant genome sequencing provides insights into their evolution and distinct traits. Science 364(6446): eaav6202",
+      "doi": "10.1126/science.aav6202",
+      "url": "https://doi.org/10.1126/science.aav6202",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN08714475"
+      ],
+      "runs": [
+        "SRR16944651",
+        "SRR16944660",
+        "SRR16944661",
+        "SRR16944662",
+        "SRR16944663"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA542137",
+      "heading": "PRJNA542137",
+      "anchor": "prjna542137",
+      "title": "Muntiacus reevesi isolate:UCam_UCB_Mr Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Mudd AB, Bredeson JV, Baum R, Hockemeyer D, Rokhsar DS (2020) Analysis of muntjac deer genome and chromatin architecture reveals rapid karyotype evolution. Communications Biology 3: 480",
+      "doi": "10.1038/s42003-020-1096-9",
+      "url": "https://doi.org/10.1038/s42003-020-1096-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN11611988"
+      ],
+      "runs": [
+        "SRR9037359"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA640966",
+      "heading": "PRJNA640966",
+      "anchor": "prjna640966",
+      "title": "chromosome evolution of muntjac deer",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Yin Y, Fan H, Zhou B, Hu Y, Fan G, Wang J, Zhou F, Nie W, Zhang C, Liu L, et al. (2021) Molecular mechanisms and topological consequences of drastic chromosomal rearrangements of muntjac deer. Nature Communications 12: 6858",
+      "doi": "10.1038/s41467-021-27091-0",
+      "url": "https://doi.org/10.1038/s41467-021-27091-0",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN15339013"
+      ],
+      "runs": [
+        "SRR12160930",
+        "SRR12160936",
+        "SRR12160937"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling points of the 62 wild animals, coloured by the five populations of the source paper; WL-1 and WN-1 have no point because their coordinates conflict with their population labels.",
+      "options": "",
+      "color_by": "population",
+      "note": "5 of 65 samples have no coordinates and are not shown (unassigned 3, Wannan-Jiulingshan-Wuyishan (WJW) 1, Wulingshan (WL) 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the eastern (Dabieshan, WJW) from the western (Wulingshan, Dabashan, Qinling) lineage; PC2 is driven by the two inbred non-project samples; PC3 and PC4 split Wulingshan from Qinling and Dabieshan from WJW.",
+      "options": "1-2 1-3 1-4",
+      "color_by": "population",
+      "note": "63 fitted, 0 projected, 2 not in the PCA. 54,206 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: every sample passes the fixed criteria; DB-4 fails by judgement and five samples with raised missingness carry DNA quality notes.",
+      "options": "",
+      "color_by": "population",
+      "note": "65 of 65 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against depth: wild samples cluster at F 0-0.17 by population; the two inbred non-project samples stand at about 0.5-0.6 and DB-4 below zero from excess heterozygotes.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "64 of 65 samples have filtered estimates. Pipeline F is available for 64 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 64,
+    "possible_pairs": 2016,
+    "measured_pairs": 2016,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

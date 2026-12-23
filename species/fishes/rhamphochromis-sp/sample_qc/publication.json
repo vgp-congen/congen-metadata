@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "species": "rhamphochromis-sp",
+  "scientific_name": "Rhamphochromis sp",
+  "group": "fishes",
+  "assembly": "GCA_963969265.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b90",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b90"
+  ],
+  "counts": {
+    "sequenced": 11,
+    "individual_wgs": 11,
+    "pass_qc": 11,
+    "wild_pass": 10,
+    "eligible": 10,
+    "selected": 10,
+    "strict": 10,
+    "dna_quality": {
+      "pass": 11
+    }
+  },
+  "populations": [
+    {
+      "name": "Lake Chilingali",
+      "assigned": 10,
+      "evidence": "The species' only known population, in one small satellite lake (about 5 km long) west of Nkhotakota, Malawi, now believed extinct in the wild [P3:MC858] [P4:Part 1]. The 2004 (Yang et al.) and 2009 (Blumer et al.) samples form one genetic group: filtered KING -0.015 to 0.036 across years and sequencing batches, report PCA nearly flat (PC1-PC4 each 10-11% of variance), the two 2004 fish sitting together at one edge, as expected of their separate, shallower batch rather than a population split, since their kinship with the 2009 fish matches that among 2009 fish. The single aquarium-strain fish (SAMEA117806297) is left unassigned: a captive, drifted stock (filtered KING -0.054 to -0.079 against all ten), not part of the wild population sample.",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 10
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA117806297",
+      "label": "ERS23795918",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC1",
+        "DEC9"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB21343",
+      "heading": "PRJEB21343",
+      "anchor": "prjeb21343",
+      "title": "Whole_genome_sequences_of_Lake_Malawi_haplochromine_cichlid_fish",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Blumer LM, Burskaia V, Artiushin I, Saha J, ... Turner GF, Durbin R, Svardal H. 2025. Introgression dynamics of sex-linked chromosomal inversions shape the Malawi cichlid radiation. Science 388(6752):eadr9961.",
+      "doi": "10.1126/science.adr9961",
+      "url": "https://doi.org/10.1126/science.adr9961",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA117806289",
+        "SAMEA117806290",
+        "SAMEA117806291",
+        "SAMEA117806292",
+        "SAMEA117806293",
+        "SAMEA117806294",
+        "SAMEA117806295",
+        "SAMEA117806296",
+        "SAMEA117806297"
+      ],
+      "runs": [
+        "ERR14733607",
+        "ERR14733608",
+        "ERR14733609",
+        "ERR14733610",
+        "ERR14733611",
+        "ERR14733612",
+        "ERR14733613",
+        "ERR14733718",
+        "ERR14733719"
+      ],
+      "n_samples": 9
+    },
+    {
+      "bioproject": "PRJNA1241418",
+      "heading": "PRJNA1241418",
+      "anchor": "prjna1241418",
+      "title": "Population sequencing of multiple species of the genus Rhamphochromis Raw sequence reads",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Yang L, Scott H, Ngatunga BP, Shechonge AH, Turner GF, Genner MJ. 2026. Dynamic body size evolution during speciation of predatory cichlid fishes in the Lake Malawi superradiation. Genome Research 36(5):949.",
+      "doi": "10.1101/gr.281193.125",
+      "url": "https://doi.org/10.1101/gr.281193.125",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN47584600",
+        "SAMN47584601"
+      ],
+      "runs": [
+        "SRR32893047",
+        "SRR32893048"
+      ],
+      "n_samples": 2
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Ten wild Lake Chilingali fish (2004 and 2009) and the one aquarium-strain fish (pink): look for whether the captive fish or either sequencing batch sits apart from the wild cluster.",
+      "options": "1-2 1-3",
+      "color_by": "type",
+      "note": "11 fitted, 0 projected, 0 not in the PCA. 49,342 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0 for all 55 pairs: no pair approaches second degree, so no wild sample is left out for kinship; the aquarium fish's pairs form the low-KING tail.",
+      "options": "",
+      "color_by": "",
+      "note": "55 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth, with pipeline F beside it: the two 9x Yang et al. fish look inbred in pipeline F only because of heterozygote dropout; after filtering they match the 2009 fish, while the captive fish keeps a real heterozygosity deficit.",
+      "options": "compare",
+      "color_by": "bioproject",
+      "note": "11 of 11 samples have filtered estimates. Pipeline F is available for 11 of them."
+    },
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "All samples trace to Lake Chilingali, Malawi (the two 2004 records misstate the country as Tanzania); the captive fish is placed at its founders' lake.",
+      "options": "",
+      "color_by": "type",
+      "note": "Marker size shows the number of samples at a site."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 11,
+    "possible_pairs": 55,
+    "measured_pairs": 55,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

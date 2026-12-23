@@ -1,0 +1,572 @@
+{
+  "schema": 1,
+  "species": "gasterosteus-aculeatus",
+  "scientific_name": "Gasterosteus aculeatus",
+  "group": "fishes",
+  "assembly": "GCA_964276395.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b49",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b49"
+  ],
+  "counts": {
+    "sequenced": 31,
+    "individual_wgs": 29,
+    "pass_qc": 28,
+    "wild_pass": 16,
+    "eligible": 15,
+    "selected": 15,
+    "strict": 15,
+    "dna_quality": {
+      "pass": 27,
+      "pass with concern": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "St. Lawrence Estuary",
+      "assigned": 8,
+      "evidence": "Anadromous and estuarine stickleback of one connected estuary: P2 sampled 12 sites along the St. Lawrence Estuary and found fluvial and saltwater groups that are only weakly differentiated (\"F ST fluvial—marine = 0.018\" against 0.0005-0.0025 within zones) with \"secondary contact with recent and weak gene flow\" [P2:Results]; P13 describes the Isle-Verte fish as \"a single panmictic population\" [P13:Sample collection and sequencing]. Kept as one population with internal structure: fluvial sites Lévis, Portneuf and Cap-Rouge (SAMN51294185, SAMN51294198, SAMN51294340, SAMN51294341, SAMN51294378) and saltwater sites Betsiamites and Isle-Verte (SAMN51294073, SAMN51294250, SAMN33323026). In our data the eight fish form one tight cluster in the diagnostic PCA and pairwise KING among them is about 0 (pairs.tsv). SAMN33323026 is assigned by extrapolation from its site (Isle-Verte, sampled by P2) and study region, not by P2 directly. Other wild fish are single representatives of distinct, strongly differentiated Pacific or Greenland populations and are left unassigned.",
+      "pass_qc": 8,
+      "wild_pass": 8,
+      "selected": 8,
+      "strict": 8
+    },
+    {
+      "name": null,
+      "assigned": 23,
+      "evidence": "",
+      "pass_qc": 20,
+      "wild_pass": 8,
+      "selected": 7,
+      "strict": 7
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN39611302",
+      "label": "FamilyX268_89",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623150",
+      "label": "FamilyX273_32",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623155",
+      "label": "FamilyX273_37",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39611773",
+      "label": "FamilyX294_82",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39622957",
+      "label": "FamilyX295a_30",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39622932",
+      "label": "FamilyX295a_FamilyX296b_Tank532_25",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess heterozygous calls",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623020",
+      "label": "FamilyX295b_88",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623047",
+      "label": "FamilyX296a_26",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39611410",
+      "label": "FamilyX350_14",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623543",
+      "label": "FamilyX389_45",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623595",
+      "label": "FamilyX389_92",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623619",
+      "label": "FamilyX391_27",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN39623347",
+      "label": "FamilyX800_37",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN02169068",
+      "label": "Goluboy",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN11077409",
+      "label": "NID, Threespine Stickleback (Atlantic freshwater)",
+      "population": null,
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion and low effective depth in a 10x linked-read library). Check genotypes called from all three runs of the library (SRR9087172, SRR9087175, SRR9087176) with barcode-aware duplicate marking",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC5",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN16552250",
+      "label": "RS-2009",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC6",
+      "question": "Which fish does run SRR9087176 (library A67643, registered to NID) come from, and what provenance should it carry?",
+      "interim": "interim: identity unresolved; the run probably belongs to one of the study's Vancouver Island fish (BAM, Bamfield Inlet, or BOT, Boot Lake) rather than the Swiss NID fish. Keep the sample ID and label, keep sample type wild (every plausible source was trapped in the wild), leave location and coordinates empty with both accounts in location_notes, flag identity uncertain, and assign no population. A human could confirm with the authors or by genotyping the other PRJNA525775 libraries",
+      "affected_samples": 1
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJDB18694",
+      "heading": "PRJDB18694",
+      "anchor": "prjdb18694",
+      "title": "WGS of Kelsey Creek threespine stickleback population",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMD00813974"
+      ],
+      "runs": [
+        "DRR591225"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB15181",
+      "heading": "PRJEB15181",
+      "anchor": "prjeb15181",
+      "title": "Region-wide and ecotype-specific differences in demographic histories of threespine stickleback populations, estimated from whole genome sequences",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Liu S, Hansen MM, Jacobsen MW (2016) Region-wide and ecotype-specific differences in demographic histories of threespine stickleback populations, estimated from whole genome sequences. Molecular Ecology 25:5187-5202",
+      "doi": "10.1111/mec.13827",
+      "url": "https://doi.org/10.1111/mec.13827",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMEA4385625"
+      ],
+      "runs": [
+        "ERR1599907"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB49185",
+      "heading": "PRJEB49185",
+      "anchor": "prjeb49185",
+      "title": "Evolution_of_meiotic_recombination_and_genomic_divergence_in_percomorph_fishes",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Malinsky M, Talbi M, Zhou C, Maurer N, Sacco S, Shapiro B, Peichel CL, Seehausen O, et al. (2026) Hi-reComb: constructing recombination maps from bulk gamete Hi-C sequencing. Genetics iyaf150",
+      "doi": "10.1093/genetics/iyaf150",
+      "url": "https://doi.org/10.1093/genetics/iyaf150",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA110143466",
+        "SAMEA110143491"
+      ],
+      "runs": [
+        "ERR11647141",
+        "ERR11647177"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1062151",
+      "heading": "PRJNA1062151",
+      "anchor": "prjna1062151",
+      "title": "Fine-scale Recombination Variation Stickleback Nuclear Families",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Venu V, Harjunmaa E, Dreau A, Brady S, Absher D, Kingsley DM, Jones FC (2024) Fine-scale contemporary recombination variation and its fitness consequences in adaptively diverging stickleback fish. Nature Ecology & Evolution 8:1337-1352",
+      "doi": "10.1038/s41559-024-02434-4",
+      "url": "https://doi.org/10.1038/s41559-024-02434-4",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN39611302",
+        "SAMN39611410",
+        "SAMN39611773",
+        "SAMN39622932",
+        "SAMN39622957",
+        "SAMN39623020",
+        "SAMN39623047",
+        "SAMN39623150",
+        "SAMN39623155",
+        "SAMN39623347",
+        "SAMN39623543",
+        "SAMN39623595",
+        "SAMN39623619"
+      ],
+      "runs": [
+        "SRR27745245",
+        "SRR27745316",
+        "SRR27745322",
+        "SRR27745351",
+        "SRR27745555",
+        "SRR27745567",
+        "SRR27745656",
+        "SRR27745839",
+        "SRR27745896",
+        "SRR27745931",
+        "SRR27746698",
+        "SRR27746724",
+        "SRR27747317"
+      ],
+      "n_samples": 13
+    },
+    {
+      "bioproject": "PRJNA1218656",
+      "heading": "PRJNA1218656",
+      "anchor": "prjna1218656",
+      "title": "Population genomic study of the threespine stickleback hybrid zone in the Misty Lake watershed (Vancouver Island, Canada)",
+      "status": "matched",
+      "source": "P14",
+      "citation": "Baebler M, Haenel Q, Oke KB, Hendry AP, Berner D (2026) Hybridization but Minimal Introgression: Ecologically-Based Divergent Selection Maintains a Steep Hybrid Zone in Parapatric Stickleback Fish. Molecular Ecology 35:e70510",
+      "doi": "10.1111/mec.70510",
+      "url": "https://doi.org/10.1111/mec.70510",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN46527619"
+      ],
+      "runs": [
+        "SRR32219473"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1327819",
+      "heading": "PRJNA1327819",
+      "anchor": "prjna1327819",
+      "title": "Population Genetic Structure of Three-Spined Sticklebacks in the St. Lawrence: A Gradient of Change",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Delaive S, Sylvestre F, Xuereb A, Lecomte L, Boyle B, Otis C, Bernatchez L, Derome N (2025) Population Genetic Structure of Three-Spined Sticklebacks in the St. Lawrence: A Gradient of Change. Ecology and Evolution 15:e71153",
+      "doi": "10.1002/ece3.71153",
+      "url": "https://doi.org/10.1002/ece3.71153",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN51294073",
+        "SAMN51294185",
+        "SAMN51294198",
+        "SAMN51294250",
+        "SAMN51294340",
+        "SAMN51294341",
+        "SAMN51294378"
+      ],
+      "runs": [
+        "SRR35364294",
+        "SRR35364309",
+        "SRR35364460",
+        "SRR35364484",
+        "SRR35364525",
+        "SRR35364621",
+        "SRR35364622"
+      ],
+      "n_samples": 7
+    },
+    {
+      "bioproject": "PRJNA1329683",
+      "heading": "PRJNA1329683",
+      "anchor": "prjna1329683",
+      "title": "Threespine stickleback from lakes with/without sculpin project",
+      "status": "matched",
+      "source": "P16",
+      "citation": "Roesti M, Groh JS, Jones FC, Peichel CL, Schluter D (2025) A species interaction kick-starts ecological speciation in allopatry. PNAS 122:e2506625122",
+      "doi": "10.1073/pnas.2506625122",
+      "url": "https://doi.org/10.1073/pnas.2506625122",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN51430865"
+      ],
+      "runs": [
+        "SRR35506395"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA204958",
+      "heading": "PRJNA204958",
+      "anchor": "prjna204958",
+      "title": "Gasterosteus aculeatus Genome sequencing",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Terekhanova NV, Logacheva MD, Penin AA, Neretina TV, Barmintseva AE, Bazykin GA, Kondrashov AS, Mugue NS (2014) Fast Evolution from Precast Bricks: Genomics of Young Freshwater Populations of Threespine Stickleback Gasterosteus aculeatus. PLoS Genetics 10:e1004696",
+      "doi": "10.1371/journal.pgen.1004696",
+      "url": "https://doi.org/10.1371/journal.pgen.1004696",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN02169068"
+      ],
+      "runs": [
+        "SRR868764"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA436966",
+      "heading": "PRJNA436966",
+      "anchor": "prjna436966",
+      "title": "Gasterosteus aculeatus Raw sequence reads",
+      "status": "matched",
+      "source": "P9",
+      "citation": "Shanfelter AF, Archambeault SL, White MA (2019) Divergent Fine-Scale Recombination Landscapes between a Freshwater and Marine Population of Threespine Stickleback Fish. Genome Biology and Evolution 11:1552-1572",
+      "doi": "10.1093/gbe/evz090",
+      "url": "https://doi.org/10.1093/gbe/evz090",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08636013"
+      ],
+      "runs": [
+        "SRR6954356"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA525775",
+      "heading": "PRJNA525775",
+      "anchor": "prjna525775",
+      "title": "Gasterosteus aculeatus Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P10",
+      "citation": "Berner D, Roesti M, Bilobram S, Chan SK, Kirk H, Pandoh P, Taylor GA, Zhao Y, Jones SJM, DeFaveri J (2019) De Novo Sequencing, Assembly, and Annotation of Four Threespine Stickleback Genomes Based on Microfluidic Partitioned DNA Libraries. Genes 10:426",
+      "doi": "10.3390/genes10060426",
+      "url": "https://doi.org/10.3390/genes10060426",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN11077409"
+      ],
+      "runs": [
+        "SRR9087176"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA671824",
+      "heading": "PRJNA671824",
+      "anchor": "prjna671824",
+      "title": "Contemporary Alaskan Threespine Stickleback whole genome Pool-Seq",
+      "status": "matched",
+      "source": "P11",
+      "citation": "Roberts Kingman GA, Vyas DN, Jones FC, Brady SD, Chen HI, Reid K, Milhaven M, Bertino TS, et al. (2021) Predicting future from past: The genomic basis of recurrent and rapid stickleback evolution. Science Advances 7:eabg5285",
+      "doi": "10.1126/sciadv.abg5285",
+      "url": "https://doi.org/10.1126/sciadv.abg5285",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16552250"
+      ],
+      "runs": [
+        "SRR12898651"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA935671",
+      "heading": "PRJNA935671",
+      "anchor": "prjna935671",
+      "title": "Intra-locus sexual conflict in the three-spined stickleback genome",
+      "status": "matched",
+      "source": "P12",
+      "citation": "Sylvestre F, Merot C, Normandeau E, Bernatchez L (2023) Searching for intra-locus sexual conflicts in the three-spined stickleback (Gasterosteus aculeatus) genome. Evolution 77:1667-1681",
+      "doi": "10.1093/evolut/qpad075",
+      "url": "https://doi.org/10.1093/evolut/qpad075",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN33323026"
+      ],
+      "runs": [
+        "SRR23495530"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Where the wild fish come from: one St. Lawrence cluster, single fish from Greenland and Pacific sites; the River Tyne lab stock has no coordinates and the 10x sample has no provenance (DEC6).",
+      "options": "",
+      "color_by": "group",
+      "note": "25 of 31 samples have no coordinates and are not shown (River Tyne lab families: offspring 12, St. Lawrence Estuary 2021 7, Alaskan lakes (population genetic data) 2, Four-genome Chromium study 1, Kelsey Creek 2007 1, Puget Sound marine 1 and 1 more groups). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates Pacific from Atlantic fish; PC2 separates the St. Lawrence cluster from the River Tyne lab families, which spread from marine to freshwater crosses; the Pacific fish are scattered, with only the two Alaskan fish together.",
+      "options": "1-2 1-3",
+      "color_by": "bioproject",
+      "note": "24 fitted, 3 projected, 4 not in the PCA. 28,236 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: only the 10x sample (circled flag) stands out on missingness; the two pools and the River Tyne female parent fail for reasons other than these axes.",
+      "options": "",
+      "color_by": "type",
+      "note": "31 of 31 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F is low for Pacific fish and high for Atlantic fish because allele frequencies come from a mixed-basin cohort; the River Tyne female parent stands out with excess heterozygosity against her own families.",
+      "options": "compare",
+      "color_by": "bioproject",
+      "note": "29 of 31 samples have filtered estimates. Pipeline F is available for 29 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Close relatives are confined to the captive River Tyne families; no pair of wild fish is related (highest wild KING 0.005).",
+      "options": "",
+      "color_by": "",
+      "note": "406 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 21 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 29,
+    "possible_pairs": 406,
+    "measured_pairs": 406,
+    "excluded_samples": 2,
+    "file": "kinship.tsv"
+  }
+}

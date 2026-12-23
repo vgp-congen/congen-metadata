@@ -1,11 +1,11 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA104378308	pass		wild			Sweden: Kristianstad, Trolle-Ljungby	
-SAMEA104378310	pass		wild				recorded subspecies: Tundra Bean Goose
-SAMEA6505024	pass		wild			Sweden	
-SAMEA6505025	pass		wild			Finland: Lokka Tekoallas	
-SAMEA6505026	pass		wild			Finland: Liminka	
-SAMEA6505027	pass		wild			Finland: Selänpää	
-SAMEA6505028	pass		wild			Finland: Kankaanpää	
-SAMEA6505029	pass		wild			Finland: Pudasjärvi	
-SAMEA6505030	pass		wild			Finland: Vaala	
-SAMEA6505031	pass		wild			Finland: Toholampi	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA104378308	pass		pass with notes	captive				Captive bird held in Collection Müskens; wild origin unknown. The Swedish museum locality listed for this sample name in a later study belongs to a different bird.	captive facility; DNA quality note: inbred genome (filtered F 0.26, runs of homozygosity up to 40 Mb) carrying whole-chromosome stretches identical to the reference assembly haplotype, so homozygous-ALT calls are about 40% below peers
+SAMEA104378310	pass		pass	captive (possible)				Captive bird held in Collection Müskens; wild origin unknown.	captive facility; origin unknown: may be wild-born or captive-bred; recorded as Anser serrirostris
+SAMEA6505024	pass		pass	wild (possible)				Museum specimen NRM 20006268, collected December 1996; the museum record gives no locality or country and the study lists locality NA. Wild origin unknown.	
+SAMEA6505025	fail	QC fail: low depth across most of the genome (chromosomes 1-7 at 3-5×, median genotype depth 6× despite mean 27.1×) with heterozygote dropout	fail	wild			Finland: Lokka Tekoallas	Hunted on migration; breeding origin unknown.	
+SAMEA6505026	pass		pass with notes	wild			Finland: Liminka	Hunted on migration; breeding origin unknown.	DNA quality note: GC-skewed coverage leaves chromosomes 1-7 at 7-10× (median genotype depth 11×), so standard depth filters keep 43% of panel genotypes, and its mapping rate is the lowest of the cohort
+SAMEA6505027	pass		pass	wild			Finland: Selänpää	Hunted on migration; breeding origin unknown.	
+SAMEA6505028	pass		pass	wild			Finland: Kankaanpää	Hunted on migration; breeding origin unknown.	
+SAMEA6505029	pass		pass	wild			Finland: Pudasjärvi	Hunted on migration; breeding origin unknown.	
+SAMEA6505030	pass		pass	wild			Finland: Vaala	Hunted on migration; breeding origin unknown.	
+SAMEA6505031	pass		pass with notes	wild			Finland: Toholampi	Hunted on migration; breeding origin unknown.	DNA quality note: GC-skewed coverage leaves chromosomes 1-7 at 6-8× (median genotype depth 9×), so standard depth filters keep 31% of panel genotypes and unfiltered calls lose heterozygotes

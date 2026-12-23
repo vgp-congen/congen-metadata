@@ -1,77 +1,77 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN03734925	pass		wild			Germany: Westerholz	flag: missingness low for its depth (f_miss 0.12 at 19.3×)
-SAMN21168617	pass		wild			Central Europe (one population)	10x
-SAMN21168618	pass		wild			Central Europe (one population)	10x
-SAMN21168619	pass		wild			Central Europe (one population)	10x
-SAMN21168620	pass		wild			Central Europe (one population)	10x
-SAMN21168621	pass		wild			Central Europe (one population)	10x
-SAMN21168622	pass		wild			Central Europe (one population)	10x
-SAMN21168623	pass		wild			Central Europe (one population)	10x
-SAMN21168624	pass		wild			Central Europe (one population)	10x
-SAMN21168625	pass		wild			Central Europe (one population)	10x; flag: missingness high for its depth (f_miss 0.25 at 50.2×)
-SAMN21168626	pass		wild			Central Europe (one population)	10x
-SAMN21168627	pass		wild			Central Europe (one population)	10x
-SAMN21168628	pass		wild			Central Europe (one population)	10x
-SAMN21168629	pass		wild			Central Europe (one population)	10x
-SAMN21168630	pass		wild			Central Europe (one population)	10x
-SAMN21168631	pass		wild			Central Europe (one population)	10x
-SAMN21168632	pass		wild			Central Europe (one population)	10x
-SAMN21168633	pass		wild			Central Europe (one population)	10x
-SAMN21168634	pass		wild			Central Europe (one population)	10x
-SAMN21168635	pass		wild			Central Europe (one population)	10x
-SAMN21168636	pass		wild			Central Europe (one population)	10x
-SAMN21168637	pass		wild			Central Europe (one population)	10x
-SAMN21168638	pass		wild			Central Europe (one population)	10x
-SAMN21168639	pass		wild			Central Europe (one population)	10x
-SAMN21168640	pass		wild			Central Europe (one population)	10x
-SAMN21168641	pass		wild			Central Europe (one population)	10x
-SAMN21168642	pass		wild			Central Europe (one population)	10x
-SAMN21168643	pass		wild			Central Europe (one population)	10x
-SAMN21168644	pass		wild			Central Europe (one population)	10x
-SAMN21168645	pass		wild			Central Europe (one population)	10x
-SAMN21168646	pass		wild			Central Europe (one population)	10x
-SAMN21168647	pass		wild			Central Europe (one population)	10x
-SAMN21168648	pass		wild			Central Europe (one population)	10x
-SAMN21168649	pass		wild			Central Europe (one population)	10x
-SAMN21168650	pass		wild			Central Europe (one population)	10x
-SAMN21168651	pass		wild			Central Europe (one population)	10x
-SAMN21168652	pass		wild			Central Europe (one population)	10x
-SAMN21168653	pass		wild			Central Europe (one population)	10x
-SAMN21168654	pass		wild			Central Europe (one population)	10x
-SAMN21168655	pass		wild			Central Europe (one population)	10x
-SAMN21168656	pass		wild			Central Europe (one population)	10x
-SAMN21168657	pass		wild			Central Europe (one population)	10x
-SAMN21168658	pass		wild			Central Europe (one population)	10x
-SAMN21168659	pass		wild			Central Europe (one population)	10x
-SAMN21168660	pass		wild			Central Europe (one population)	10x
-SAMN21168661	pass		wild			Central Europe (one population)	10x
-SAMN21168662	pass		wild			Central Europe (one population)	10x
-SAMN21168663	pass		wild			Central Europe (one population)	10x
-SAMN21168664	pass		wild			Central Europe (one population)	10x
-SAMN21168665	pass		wild			Central Europe (one population)	10x
-SAMN21168666	pass		wild			Central Europe (one population)	10x
-SAMN21168667	pass		wild			Central Europe (one population)	10x
-SAMN21168668	pass		wild			Central Europe (one population)	10x
-SAMN21168669	pass		wild			Central Europe (one population)	10x
-SAMN21168670	pass		wild			Central Europe (one population)	10x
-SAMN21168671	pass		wild			Central Europe (one population)	10x
-SAMN21168672	pass		wild			Central Europe (one population)	10x
-SAMN21168673	pass		wild			Central Europe (one population)	10x
-SAMN21168674	pass		wild			Central Europe (one population)	10x
-SAMN21168675	pass		wild			Central Europe (one population)	10x
-SAMN21168676	pass		wild			Central Europe (one population)	10x
-SAMN21168677	pass		wild			Central Europe (one population)	10x
-SAMN21168678	pass		wild			Central Europe (one population)	10x
-SAMN21168679	pass		wild			Central Europe (one population)	10x
-SAMN21168680	pass		wild			Central Europe (one population)	10x
-SAMN21168681	pass		wild			Central Europe (one population)	10x
-SAMN21168682	pass		wild			Central Europe (one population)	10x
-SAMN21168683	pass		wild			Central Europe (one population)	10x
-SAMN21168684	pass		wild			Central Europe (one population)	10x
-SAMN21168685	pass		wild			Central Europe (one population)	10x
-SAMN21168686	pass		wild			Central Europe (one population)	10x
-SAMN21168687	pass		wild			Central Europe (one population)	10x
-SAMN21168688	pass		wild			Central Europe (one population)	10x
-SAMN21168689	pass		wild			Central Europe (one population)	10x
-SAMN21168690	pass		wild			Central Europe (one population)	10x
-SAMN21168691	pass		wild			Central Europe (one population)	10x
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN03734925	pass		pass with notes	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest as given in the later studies of the same nestbox site (P1, P4); the exact capture point is unknown.	reference individual of an earlier blue tit assembly (BT333_1), not the mapped one; DNA quality note: lone conventional (non-10x) library, its F, missingness and KING against the 10x birds are not comparable across protocols
+SAMN21168617	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168618	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168619	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168620	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168621	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168622	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168623	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168624	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168625	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168626	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168627	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168628	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168629	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168630	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168631	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168632	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168633	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168634	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168635	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168636	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for low microsatellite homozygosity (lowHL)
+SAMN21168637	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168638	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168639	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168640	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168641	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168642	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168643	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168644	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168645	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168646	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168647	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168648	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168649	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168650	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168651	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168652	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168653	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168654	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168655	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168656	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168657	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168658	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168659	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168660	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168661	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168662	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168663	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168664	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168665	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168666	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168667	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168668	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168669	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168670	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168671	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168672	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults
+SAMN21168673	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168674	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168675	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168676	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168677	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168678	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168679	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168680	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168681	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168682	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168683	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168684	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168685	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168686	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168687	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168688	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168689	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL)
+SAMN21168690	pass		pass with notes	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: selected for high microsatellite homozygosity (highHL); DNA quality note: heterozygote deficit (filtered F 0.06) concentrated on chromosomes 10 and 11 with partial deficits on 2 and 3, ordinary elsewhere
+SAMN21168691	pass		pass	wild	48.1406	10.8914	Germany: Westerholz	Coordinates mark the Westerholz study forest given by the paper; the exact capture point is unknown.	10x; sampling category: random among genotyped adults

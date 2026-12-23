@@ -1,0 +1,496 @@
+{
+  "schema": 1,
+  "species": "phoxinus-phoxinus",
+  "scientific_name": "Phoxinus phoxinus",
+  "group": "fishes",
+  "assembly": "GCA_949152265.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b39",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b39"
+  ],
+  "counts": {
+    "sequenced": 54,
+    "individual_wgs": 54,
+    "pass_qc": 42,
+    "wild_pass": 42,
+    "eligible": 26,
+    "selected": 26,
+    "strict": 26,
+    "dna_quality": {
+      "pass": 42
+    }
+  },
+  "populations": [
+    {
+      "name": "Sieg system (Rhine)",
+      "assigned": 20,
+      "evidence": "P. phoxinus (mitogenome-confirmed [P2:Results]) from three Sieg tributaries (Agger, Naafbach, Sülz) within about 25 km [P2:Supplementary Table 1]. P2 found genome-wide clustering \"primarily by river drainage\" and a Rhine-specific sex-associated locus on chromosome 3 [P2:Results]; in the report PCA (fitted on all 26 PRJNA1288365 fish) PC1 separates these 20 fish (−0.26 to 0.02) from the Meuse fish (0.31 to 0.37). Differentiation from the Meuse is low (Hudson FST 0.012, investigations/divergence.py). Internal structure: the three Sülz fish spread on PC3; Agger and Naafbach fish overlap. Treated as one population because the tributaries are connected within one basin and no split beyond PC3 spread is seen.",
+      "pass_qc": 20,
+      "wild_pass": 20,
+      "selected": 20,
+      "strict": 20
+    },
+    {
+      "name": "Meuse (upper Meuse, France)",
+      "assigned": 6,
+      "evidence": "P. phoxinus (mitogenome-confirmed [P2:Results]) from the Anger and Mouzon in the Meuse drainage, France [P2:Supplementary Table 1]. Separate drainage with its own genome-wide cluster and a Meuse-specific sex-associated locus on chromosome 12 [P2:Results]; a tight group on PC1 of the report PCA (0.31 to 0.37). Low FST to the Sieg fish (0.012) but a separate drainage history; six fish from two neighbouring streams.",
+      "pass_qc": 6,
+      "wild_pass": 6,
+      "selected": 6,
+      "strict": 6
+    },
+    {
+      "name": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "assigned": 28,
+      "evidence": "The 16 PRJNA1166076 fish (28 samples including tissue copies of one fish) from the Hahnenbach (Nahe), Ruwer and Salm (Mosel) and Holzbach near Seifen (Westerwald) form one genetic group distinct from the PRJNA1288365 P. phoxinus: Hudson FST 0.09–0.21 to them against 0.026–0.041 among the four streams (investigations/divergence.py), first axis of the pipeline PCA, and P. csikii-type mitochondrial alleles in 15 of 16 fish [D6] (investigations/mito_alleles.py). Flagged genetically divergent; species status unresolved (calls.md, DEC4). Stream-level structure is present and the Holzbach fish are intermediate towards the PRJNA1288365 fish (hybrid index 0.26–0.43); P4, which may describe the lineages of these streams, was not obtained.",
+      "pass_qc": 16,
+      "wild_pass": 16,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN43956783",
+      "label": "AN02_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956784",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956784",
+      "label": "AN02_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956786",
+      "label": "AN05_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956788",
+      "label": "AN07_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956789",
+      "label": "AN09_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956790",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956790",
+      "label": "AN09_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956791",
+      "label": "AN10_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956792",
+      "label": "AN10_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956791",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956793",
+      "label": "AN11_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956794",
+      "label": "AN11_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956793",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956796",
+      "label": "AN14_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956797",
+      "label": "AN17_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956798",
+      "label": "AN17_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956797",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956799",
+      "label": "AN18_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956800",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956800",
+      "label": "AN18_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956801",
+      "label": "AN23_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956802",
+      "label": "AN23_gill",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956801",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956803",
+      "label": "AN23_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956801",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956804",
+      "label": "AN24_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956805",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956805",
+      "label": "AN24_gill",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956807",
+      "label": "AN25_gill",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956808",
+      "label": "AN25_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956807",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956809",
+      "label": "AN29_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956811",
+      "label": "AN30_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956813",
+      "label": "AN32_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956814",
+      "label": "AN32_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956813",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956815",
+      "label": "AN33_fin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN43956816",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43956816",
+      "label": "AN33_skin",
+      "population": "Rhenish Massif streams lineage (PRJNA1166076)",
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1166076",
+      "heading": "PRJNA1166076",
+      "anchor": "prjna1166076",
+      "title": "Comparison of whole genome sequencing performance from fish skin swabs and fin clips",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Macphee A, Oriowo TO, Sternberg N, Stange M (2025). Comparison of whole genome sequencing performance from fish swabs and fin clips. BMC Research Notes 18:15 (PMC11734550)",
+      "doi": "10.1186/s13104-024-07075-1",
+      "url": "https://doi.org/10.1186/s13104-024-07075-1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN43956783",
+        "SAMN43956784",
+        "SAMN43956786",
+        "SAMN43956788",
+        "SAMN43956789",
+        "SAMN43956790",
+        "SAMN43956791",
+        "SAMN43956792",
+        "SAMN43956793",
+        "SAMN43956794",
+        "SAMN43956796",
+        "SAMN43956797",
+        "SAMN43956798",
+        "SAMN43956799",
+        "SAMN43956800",
+        "SAMN43956801",
+        "SAMN43956802",
+        "SAMN43956803",
+        "SAMN43956804",
+        "SAMN43956805",
+        "SAMN43956807",
+        "SAMN43956808",
+        "SAMN43956809",
+        "SAMN43956811",
+        "SAMN43956813",
+        "SAMN43956814",
+        "SAMN43956815",
+        "SAMN43956816"
+      ],
+      "runs": [
+        "SRR30862822",
+        "SRR30862823",
+        "SRR30862824",
+        "SRR30862825",
+        "SRR30862826",
+        "SRR30862828",
+        "SRR30862829",
+        "SRR30862830",
+        "SRR30862831",
+        "SRR30862832",
+        "SRR30862834",
+        "SRR30862836",
+        "SRR30862837",
+        "SRR30862838",
+        "SRR30862840",
+        "SRR30862841",
+        "SRR30862842",
+        "SRR30862844",
+        "SRR30862845",
+        "SRR30862846",
+        "SRR30862847",
+        "SRR30862848",
+        "SRR30862849",
+        "SRR30862850",
+        "SRR30862852",
+        "SRR30862853",
+        "SRR30862854",
+        "SRR30862855"
+      ],
+      "n_samples": 28
+    },
+    {
+      "bioproject": "PRJNA1288365",
+      "heading": "PRJNA1288365",
+      "anchor": "prjna1288365",
+      "title": "Different sex determination systems in two closely related Eurasian minnow (Phoxinus) species",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Oriowo TO, Smith SH, Thorman J, Sternberg N, Böhne A, Stange M (2026). Different sex determination systems in two closely related Eurasian minnow (Phoxinus) species. Heredity 135(4):259-270 (PMC13102953)",
+      "doi": "10.1038/s41437-026-00827-8",
+      "url": "https://doi.org/10.1038/s41437-026-00827-8",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN49844448",
+        "SAMN49844449",
+        "SAMN49844450",
+        "SAMN49844451",
+        "SAMN49844452",
+        "SAMN49844453",
+        "SAMN49844454",
+        "SAMN49844455",
+        "SAMN49844456",
+        "SAMN49844457",
+        "SAMN49844458",
+        "SAMN49844459",
+        "SAMN49844460",
+        "SAMN49844461",
+        "SAMN49844462",
+        "SAMN49844463",
+        "SAMN49844464",
+        "SAMN49844465",
+        "SAMN49844466",
+        "SAMN49844467",
+        "SAMN49844476",
+        "SAMN49844477",
+        "SAMN49844478",
+        "SAMN49844479",
+        "SAMN49844480",
+        "SAMN49844481"
+      ],
+      "runs": [
+        "SRR34432893",
+        "SRR34432894",
+        "SRR34432895",
+        "SRR34432896",
+        "SRR34432901",
+        "SRR34432902",
+        "SRR34432903",
+        "SRR34432904",
+        "SRR34432905",
+        "SRR34432906",
+        "SRR34432916",
+        "SRR34432917",
+        "SRR34432918",
+        "SRR34432919",
+        "SRR34432920",
+        "SRR34432921",
+        "SRR34432923",
+        "SRR34432924",
+        "SRR34432925",
+        "SRR34432926",
+        "SRR34432927",
+        "SRR34432928",
+        "SRR34432929",
+        "SRR34432930",
+        "SRR34432931",
+        "SRR34432932"
+      ],
+      "n_samples": 26
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Axes fitted on the 26 PRJNA1288365 P. phoxinus: PC1 separates the Meuse fish from the Sieg-system fish; the 16 genetically divergent PRJNA1166076 fish are projected (hollow) and carry little information on these within-P. phoxinus axes.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "26 fitted, 16 projected, 12 not in the PCA. 33,325 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: the 13 same-fish tissue copies sit at KING 0.49 with no opposite homozygotes; every other pair is at or below 0.02, so no relatives are left out of the default cohort.",
+      "options": "",
+      "color_by": "population",
+      "note": "1431 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Coordinates exist only for the PRJNA1288365 fish (Sieg tributaries and upper Meuse); the PRJNA1166076 streams are named in the records without coordinates and appear in the table only.",
+      "options": "",
+      "color_by": "population",
+      "note": "28 of 54 samples have no coordinates and are not shown (Rhenish Massif streams lineage (PRJNA1166076) 28). Marker size shows the number of samples at a site."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 54,
+    "possible_pairs": 1431,
+    "measured_pairs": 1431,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

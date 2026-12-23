@@ -1,0 +1,510 @@
+{
+  "schema": 1,
+  "species": "mastacembelus-armatus",
+  "scientific_name": "Mastacembelus armatus",
+  "group": "fishes",
+  "assembly": "GCA_900324485.3",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-9",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b52",
+    "v2-p56-9"
+  ],
+  "counts": {
+    "sequenced": 28,
+    "individual_wgs": 27,
+    "pass_qc": 27,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 24,
+      "pass with notes": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "fujian_stock",
+      "assigned": 20,
+      "evidence": "The 20 resequenced fish of P1 [P1:Methods, Analyses of sex-linked regions] form one tight cluster on report PC2 (10.7% of variance; scores -0.11 to -0.07; PC1 is ZCF7 and ZCF6, calls.md) and are uniformly less heterozygous than the Zengcheng fish; unrelated members cluster as tightly as relatives, so the split from Zengcheng is not family sampling alone. Likely one hatchery stock (five full-sib-like pairs, DEC1) of unknown founder origin; it is a different sequencing batch (HiSeq X Ten) from Zengcheng. The Hi-C genome individual SAMN14858006 is left unassigned (non-WGS genotypes)",
+      "pass_qc": 20,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "zengcheng",
+      "assigned": 4,
+      "evidence": "One Guangzhou University submission with [R(SAMN31779408):isolate=\"zengcheng\"]; these four sit together on report PC2 (0.33-0.49, Fujian fish -0.11 to -0.07), every pair with a Fujian fish has strongly negative KING (median -0.67), indicating differentiation rather than batch, and they have no relatives among them. ZCF7 (SAMN31779409) and ZCF6 (SAMN31779410) of the same submission are left unassigned: they share many alleles absent from these four and from the Fujian fish, are about three times as distant from the four (IBS0 0.028-0.036) as the four are from the Fujian fish (0.009-0.013), and alone define report PC1 (28.1%), so grouping them with the four is not supported, while two possibly related fish of unknown source are too few to define their own group (calls.md, ZCF7 and ZCF6: POLICY 56 reassessment). Wild or cultured origin unresolved (DEC15); a different sequencing batch (NovaSeq 6000)",
+      "pass_qc": 4,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 4,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN14857997",
+      "label": "C1",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14857996",
+      "label": "C10",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14857998",
+      "label": "C2",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14857999",
+      "label": "C3",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14858000",
+      "label": "C4",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14858001",
+      "label": "C5",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14858002",
+      "label": "C6",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14858003",
+      "label": "C7",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14858004",
+      "label": "C8",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14858005",
+      "label": "C9",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14857994",
+      "label": "X1",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14857995",
+      "label": "X10",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14857992",
+      "label": "X2",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14857993",
+      "label": "X3",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14857986",
+      "label": "X4",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14857987",
+      "label": "X5",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14857988",
+      "label": "X6",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14857989",
+      "label": "X7",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14857990",
+      "label": "X8",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN14857991",
+      "label": "X9",
+      "population": "fujian_stock",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9",
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN31779408",
+      "label": "ZCF5",
+      "population": "zengcheng",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN31779412",
+      "label": "ZCM12",
+      "population": "zengcheng",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN31779413",
+      "label": "ZCM15",
+      "population": "zengcheng",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN31779411",
+      "label": "ZCM7",
+      "population": "zengcheng",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN31779410",
+      "label": "ZCF6",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN31779409",
+      "label": "ZCF7",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMEA104026378",
+      "label": "fMasArm1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC6",
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN14858006",
+      "label": "zig-zag eel blood",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC15",
+      "question": "Are the PRJNA902934 fish (isolate \"zengcheng\", age one year) wild-caught or from a cultured stock?",
+      "interim": "interim: unknown. Neither origin is better supported: the exact age, the group's aquaculture work and its use of farm-company fish point to cultured stock; the source paper's validation in Pearl River populations, the group's use of wild Tanjiang River fish and the four fish other than ZCF7 and ZCF6 being unrelated and more diverse than the Fujian group point the other way. ZCF7 and ZCF6 share ancestry absent from the other four, so the six need not share one source. The Methods of P2 (not obtained) should settle it. Restated from DEC4 after the POLICY 56 reassessment: wild would now make all six candidates (ZCF5, ZCF7, ZCF6, ZCM7, ZCM12, ZCM15), the ZCF7-ZCF6 pair being recorded without exclusion (DEC13, DEC14)",
+      "affected_samples": 6
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJEB19273",
+      "heading": "PRJEB19273",
+      "anchor": "prjeb19273",
+      "title": "Vertebrate_Genome_Project_FISH",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Rhie A, McCarthy SA, Fedrigo O, et al. 2021. Towards complete and error-free genome assemblies of all vertebrate species. Nature 592:737-746",
+      "doi": "10.1038/s41586-021-03451-0",
+      "url": "https://doi.org/10.1038/s41586-021-03451-0",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMEA104026378"
+      ],
+      "runs": [
+        "ERR2204259"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA608290",
+      "heading": "PRJNA608290",
+      "anchor": "prjna608290",
+      "title": "Mastacembelus armatus breed:fujian Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Xue L, Gao Y, Wu M, Tian T, Fan H, Huang Y, Huang Z, Li D, Xu L. 2021. Telomere-to-telomere assembly of a fish Y chromosome reveals the origin of a young sex chromosome pair. Genome Biology 22:203",
+      "doi": "10.1186/s13059-021-02430-y",
+      "url": "https://doi.org/10.1186/s13059-021-02430-y",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN14857986",
+        "SAMN14857987",
+        "SAMN14857988",
+        "SAMN14857989",
+        "SAMN14857990",
+        "SAMN14857991",
+        "SAMN14857992",
+        "SAMN14857993",
+        "SAMN14857994",
+        "SAMN14857995",
+        "SAMN14857996",
+        "SAMN14857997",
+        "SAMN14857998",
+        "SAMN14857999",
+        "SAMN14858000",
+        "SAMN14858001",
+        "SAMN14858002",
+        "SAMN14858003",
+        "SAMN14858004",
+        "SAMN14858005",
+        "SAMN14858006"
+      ],
+      "runs": [
+        "SRR11741512",
+        "SRR11741513",
+        "SRR11741514",
+        "SRR11741515",
+        "SRR11741516",
+        "SRR11741517",
+        "SRR11741518",
+        "SRR11741519",
+        "SRR11741520",
+        "SRR11741521",
+        "SRR11741522",
+        "SRR11741523",
+        "SRR11741524",
+        "SRR11741525",
+        "SRR11741526",
+        "SRR11741527",
+        "SRR11741528",
+        "SRR11741529",
+        "SRR11741530",
+        "SRR11741531",
+        "SRR11741532"
+      ],
+      "n_samples": 21
+    },
+    {
+      "bioproject": "PRJNA902934",
+      "heading": "PRJNA902934",
+      "anchor": "prjna902934",
+      "title": "genome sequencing of zig-zag eel",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Qin W, Han C, Yang J, Yu Z, Feng Y, Wu Y, Lu B, Cui M, Shu H. 2023. Development of genetic sex markers of zig-zag eel (Mastacembelus armatus) by a NGS method. Aquaculture 571:739498",
+      "doi": "10.1016/j.aquaculture.2023.739498",
+      "url": "https://doi.org/10.1016/j.aquaculture.2023.739498",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN31779408",
+        "SAMN31779409",
+        "SAMN31779410",
+        "SAMN31779411",
+        "SAMN31779412",
+        "SAMN31779413"
+      ],
+      "runs": [
+        "SRR22329045",
+        "SRR22329046",
+        "SRR22329047",
+        "SRR22329048",
+        "SRR22329049",
+        "SRR22329050"
+      ],
+      "n_samples": 6
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of the QC-passing Chinese fish: ZCF7 and ZCF6 separate from all other fish on PC1, and the Fujian institute fish and the other four Zengcheng fish form separate clusters on PC2; the divergent reference individual fMasArm1 is projected (hollow)",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "21 fitted, 6 projected, 1 not in the PCA. 12,059 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: five full-sib-like pairs and a half-sib web among the 20 Fujian fish point to a hatchery cohort; no wild samples are usable, so none are left out of a default subset for kinship",
+      "options": "",
+      "color_by": "",
+      "note": "351 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: ZCF7 and ZCF6 have high missingness for their depth from uneven coverage but pass (DEC13); the 10x reference individual's missingness reflects its linked-read library",
+      "options": "",
+      "color_by": "group",
+      "note": "28 of 28 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth: the Fujian fish are uniformly less heterozygous than the Zengcheng fish at similar depth; the reference individual is off-scale because the panel was ascertained in a divergent lineage",
+      "options": "compare",
+      "color_by": "group",
+      "note": "27 of 28 samples have filtered estimates. Pipeline F is available for 27 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 27,
+    "possible_pairs": 351,
+    "measured_pairs": 351,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

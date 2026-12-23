@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "species": "serinus-canaria",
+  "scientific_name": "Serinus canaria",
+  "group": "birds",
+  "assembly": "GCA_055764355.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b75",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b75"
+  ],
+  "counts": {
+    "sequenced": 15,
+    "individual_wgs": 6,
+    "pass_qc": 6,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 6
+    }
+  },
+  "populations": [
+    {
+      "name": "Belgian Waterslager (domestic breed)",
+      "assigned": 4,
+      "evidence": "A closed domestic song breed sequenced as one strain by one study [BP(PRJNA602931)]. Genetically the four birds form one group: positive KING within the breed (0.048-0.206) and negative KING with the two VGP trio parents (-0.165 to -0.362) in kinship/pairs_stats.tsv. A breed, not a natural population; the two trio parents (one bird farm, breed unrecorded) and the pools are left unassigned",
+      "pass_qc": 4,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 11,
+      "evidence": "",
+      "pass_qc": 2,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN13911125",
+      "label": "W23-1",
+      "population": "Belgian Waterslager (domestic breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911128",
+      "label": "W41-10",
+      "population": "Belgian Waterslager (domestic breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN13911127",
+      "label": "W53-7",
+      "population": "Belgian Waterslager (domestic breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911126",
+      "label": "W85-4",
+      "population": "Belgian Waterslager (domestic breed)",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN04225734",
+      "label": "BRI",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN04225736",
+      "label": "GIB",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN04225732",
+      "label": "RED",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN40544623",
+      "label": "SerCan_Pearl",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12532845",
+      "label": "Urucum_pool_wgs",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN13380175",
+      "label": "WGS_MosaicRed",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13380176",
+      "label": "WGS_MosaicYellow",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN04225733",
+      "label": "WILD",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN04225737",
+      "label": "WR",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN55378694",
+      "label": "bSerCaa1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN55378695",
+      "label": "bSerCaa2",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA300534",
+      "heading": "PRJNA300534",
+      "anchor": "prjna300534",
+      "title": "Red coloration in Birds",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Lopes RJ, Johnson JD, Toomey MB, Ferreira MS, Araujo PM, Melo-Ferreira J, Andersson L, Hill GE, Corbo JC, Carneiro M. 2016. Genetic basis for red coloration in birds. Current Biology 26(11):1427-1434",
+      "doi": "10.1016/j.cub.2016.03.076",
+      "url": "https://doi.org/10.1016/j.cub.2016.03.076",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN04225732",
+        "SAMN04225733",
+        "SAMN04225734",
+        "SAMN04225736",
+        "SAMN04225737"
+      ],
+      "runs": [
+        "SRR2895768",
+        "SRR2895901",
+        "SRR2895902",
+        "SRR2895919",
+        "SRR2896023"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJNA559291",
+      "heading": "PRJNA559291",
+      "anchor": "prjna559291",
+      "title": "Urucum canary pool-seq",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Gazda MA, Toomey MB, Araujo PM, Lopes RJ, Afonso S, Myers CA, Serres K, Kiser PD, Hill GE, Corbo JC, Carneiro M. 2020. Genetic basis of de novo appearance of carotenoid ornamentation in bare parts of canaries. Molecular Biology and Evolution 37(5):1317-1328",
+      "doi": "10.1093/molbev/msaa006",
+      "url": "https://doi.org/10.1093/molbev/msaa006",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12532845"
+      ],
+      "runs": [
+        "SRR9929983"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA591356",
+      "heading": "PRJNA591356",
+      "anchor": "prjna591356",
+      "title": "A GENETIC MECHANISM FOR SEXUAL DICHROMATISM IN BIRDS",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Gazda MA, Araujo PM, Lopes RJ, Toomey MB, Andrade P, Afonso S, Marques C, Nunes L, Pereira P, Trigo S, Hill GE, Corbo JC, Carneiro M. 2020. A genetic mechanism for sexual dichromatism in birds. Science 368(6496):1270-1274",
+      "doi": "10.1126/science.aba0803",
+      "url": "https://doi.org/10.1126/science.aba0803",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN13380175",
+        "SAMN13380176"
+      ],
+      "runs": [
+        "SRR10526854",
+        "SRR10526855"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1089087",
+      "heading": "PRJNA1089087",
+      "anchor": "prjna1089087",
+      "title": "The genetics of acromelanism in domestic canaries",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Guimaraes-Moreira M, Marques CI, Afonso S, Lacerda B, Carneiro M, Araujo PM. 2024. A missense mutation in the tyrosinase gene explains acromelanism in domesticated canaries. Animal Genetics 55(6):838-842",
+      "doi": "10.1111/age.13481",
+      "url": "https://doi.org/10.1111/age.13481",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN40544623"
+      ],
+      "runs": [
+        "SRR28388884"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA602931",
+      "heading": "PRJNA602931",
+      "anchor": "prjna602931",
+      "title": "Genetic Basis of Auditory Pathology in the Belgian Waterslager Canary",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Madison FN, Conte MA, Brown JA, Carleton KL, Dooling RJ. 2025. Whole genome sequencing identifies genetic candidates for high-frequency hearing loss in canaries (Serinus canaria). Journal of the Acoustical Society of America 157(4):2330-2335",
+      "doi": "10.1121/10.0036218",
+      "url": "https://doi.org/10.1121/10.0036218",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN13911125",
+        "SAMN13911126",
+        "SAMN13911127",
+        "SAMN13911128"
+      ],
+      "runs": [
+        "SRR10959379",
+        "SRR10959380",
+        "SRR10959386",
+        "SRR10959387"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA1435549",
+      "heading": "PRJNA1435549",
+      "anchor": "prjna1435549",
+      "title": "Serinus canaria (canary) genome, bSerCaa2, sequence data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN55378695"
+      ],
+      "runs": [
+        "SRR37569946"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1435550",
+      "heading": "PRJNA1435550",
+      "anchor": "prjna1435550",
+      "title": "Serinus canaria (canary) genome, bSerCaa3, sequence data",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN55378694"
+      ],
+      "runs": [
+        "SRR37570040"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Pipeline depth against missingness: all fifteen samples pass the numerical criteria, but the nine pools (crosses) fail as pool-seq and the six individuals are all bred line, so no wild sample is usable.",
+      "options": "",
+      "color_by": "type",
+      "note": "15 of 15 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0 for the six individually sequenced birds: the four Belgian Waterslager birds share elevated background kinship, the closest pair is uncertain (leaning second-degree), and the trio parents are unrelated.",
+      "options": "",
+      "color_by": "",
+      "note": "15 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 2 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Report PCA of the six individually sequenced (all bred line) birds: PC1 separates the Belgian Waterslager breed from the two bird-farm trio parents; no wild individual is available to fit.",
+      "options": "1-2 1-3",
+      "color_by": "bioproject",
+      "note": "6 fitted, 0 projected, 9 not in the PCA. 38,496 SNPs on the autosomal panel. Percentages show variance in the fit."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 6,
+    "possible_pairs": 15,
+    "measured_pairs": 15,
+    "excluded_samples": 9,
+    "file": "kinship.tsv"
+  }
+}

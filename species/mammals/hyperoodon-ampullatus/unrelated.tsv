@@ -1,0 +1,36 @@
+sample_id	candidate	in_set	reason
+SAMN26138163	yes	yes	selected by default
+SAMN26138164	yes	yes	selected by default
+SAMN26138165	yes	yes	selected by default
+SAMN26138166	no	no	fails QC; same genome (separate) with SAMN26138173
+SAMN26138168	yes	yes	selected by default
+SAMN26138169	yes	yes	selected by default
+SAMN26138170	yes	yes	selected by default
+SAMN26138171	yes	yes	selected by default
+SAMN26138172	no	no	fails QC
+SAMN26138173	yes	yes	selected by default
+SAMN26138174	yes	yes	selected by default
+SAMN26138175	yes	yes	selected by default
+SAMN26138176	yes	yes	selected by default
+SAMN26138178	yes	yes	selected by default
+SAMN26138182	yes	yes	selected by default
+SAMN26138184	no	no	fails QC
+SAMN26138188	no	no	fails QC; same genome (separate) with SAMN26138192
+SAMN26138189	yes	yes	selected by default
+SAMN26138192	yes	yes	selected by default
+SAMN26138193	yes	yes	selected by default
+SAMN26138194	yes	yes	selected by default
+SAMN26138195	yes	yes	selected by default
+SAMN26138197	yes	yes	selected by default
+SAMN26138198	yes	yes	selected by default
+SAMN26138199	yes	yes	selected by default
+SAMN26138201	yes	yes	selected by default
+SAMN26138202	yes	yes	selected by default
+SAMN26138203	yes	yes	selected by default
+SAMN26138205	yes	yes	selected by default
+SAMN26138206	yes	yes	selected by default
+SAMN26138207	no	no	fails QC; same genome (separate) with SAMN26138195
+SAMN26138208	yes	yes	selected by default
+SAMN26138209	no	no	genome individual (mapped assembly animal)
+SAMN26138210	yes	yes	selected by default
+SAMN26263697	no	no	flag: DNA quality concern (excess heterozygous calls, many private, allele-imbalanced and transversion-rich, in the only linked-read library). Check heterozygosity and PCA position after re-calling with linked-read barcodes trimmed, against the NovaSeq samples
