@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "species": "phocoena-sinus",
+  "scientific_name": "Phocoena sinus",
+  "group": "mammals",
+  "assembly": "GCA_008692025.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b66",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b66"
+  ],
+  "counts": {
+    "sequenced": 20,
+    "individual_wgs": 20,
+    "pass_qc": 15,
+    "wild_pass": 15,
+    "eligible": 14,
+    "selected": 12,
+    "strict": 11,
+    "dna_quality": {
+      "pass": 13,
+      "pass with concern": 1,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Northern Gulf of California",
+      "assigned": 20,
+      "evidence": "The vaquita exists as a single small population: it \"exists only in a single isolated location in the far northern Gulf of California\" [BP(PRJNA751981)] and is \"found only in the northernmost Gulf of California, Mexico\" [P1:main text]; P1 found uniformly low heterozygosity and a single demographic history across 1985-2017 samples [P1:main text]. The report PCA of the samples without DNA-quality problems shows no separated groups (pca/pca.tsv). The only structure is family (two mother-fetus and two other first-degree pairs) and sampling period.",
+      "pass_qc": 15,
+      "wild_pass": 15,
+      "selected": 12,
+      "strict": 11
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN20563462",
+      "label": "SWFSC_1654",
+      "population": "Northern Gulf of California",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-imbalanced shared heterozygotes and reduced homozygous-ALT calls). Check other-allele read fractions at cohort-common homozygous sites in the BAM against same-depth controls",
+      "retained": null,
+      "decisions": [
+        "DEC9",
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN20563464",
+      "label": "SWFSC_1663",
+      "population": "Northern Gulf of California",
+      "category": "QC failure",
+      "reason": "QC fail: widespread spurious heterozygous calls (3.2x peer heterozygotes, mostly private and allele-imbalanced)",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN20563475",
+      "label": "SWFSC_185383",
+      "population": "Northern Gulf of California",
+      "category": "QC failure",
+      "reason": "QC fail: widespread spurious heterozygous calls (2.1x peer heterozygotes, mostly private and allele-imbalanced)",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN20563476",
+      "label": "SWFSC_185384",
+      "population": "Northern Gulf of California",
+      "category": "QC failure",
+      "reason": "QC fail: widespread spurious heterozygous calls (2.6x peer heterozygotes, mostly private and allele-imbalanced)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20563466",
+      "label": "SWFSC_4380",
+      "population": "Northern Gulf of California",
+      "category": "relatedness",
+      "reason": "Close relative of SWFSC_4393 (high confidence). SWFSC_4393 was kept",
+      "retained": "SAMN20563470",
+      "decisions": [
+        "DEC11",
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN20563468",
+      "label": "SWFSC_4382",
+      "population": "Northern Gulf of California",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with loss of homozygous calls and inflated kinship to all partners",
+      "retained": null,
+      "decisions": [
+        "DEC8",
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN20563471",
+      "label": "SWFSC_4394",
+      "population": "Northern Gulf of California",
+      "category": "relatedness",
+      "reason": "Close relative of SWFSC_4390 (high confidence). SWFSC_4390 was kept",
+      "retained": "SAMN20563469",
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN12325353",
+      "label": "mPhoSin1 Vaquita tissue for G10K-VGP reference genome",
+      "population": "Northern Gulf of California",
+      "category": "QC failure",
+      "reason": "QC fail: widespread spurious heterozygous calls (2.7x peer heterozygotes, mostly private and allele-imbalanced)",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA751981",
+      "heading": "PRJNA751981 1",
+      "anchor": "prjna751981-1",
+      "title": "Phocoena sinus whole genome raw sequence reads",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Robinson JA, Kyriazis CC, Nigenda-Morales SF, Beichman AC, Rojas-Bracho L, Robertson KM, Fontaine MC, Wayne RK, Lohmueller KE, Taylor BL, Morin PA (2022). The critically endangered vaquita is not doomed to extinction by inbreeding depression. Science 376: 635-639 (PMC9881057, NIH author manuscript NIHMS1864134, PMID 35511971)",
+      "doi": "10.1126/science.abm1742",
+      "url": "https://doi.org/10.1126/science.abm1742",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN20563460",
+        "SAMN20563461",
+        "SAMN20563462",
+        "SAMN20563463",
+        "SAMN20563464",
+        "SAMN20563465",
+        "SAMN20563466",
+        "SAMN20563467",
+        "SAMN20563468",
+        "SAMN20563469",
+        "SAMN20563470",
+        "SAMN20563471",
+        "SAMN20563472",
+        "SAMN20563473",
+        "SAMN20563474",
+        "SAMN20563475",
+        "SAMN20563476",
+        "SAMN20563477",
+        "SAMN20563478"
+      ],
+      "runs": [
+        "SRR15435895",
+        "SRR15435897",
+        "SRR15435898",
+        "SRR15435899",
+        "SRR15435902",
+        "SRR15435906",
+        "SRR15435907",
+        "SRR15435909",
+        "SRR15435910",
+        "SRR15435912",
+        "SRR15435913",
+        "SRR15435914",
+        "SRR15435916",
+        "SRR15435917",
+        "SRR15435918",
+        "SRR15435920",
+        "SRR15435921",
+        "SRR15435922",
+        "SRR15435925"
+      ],
+      "n_samples": 19
+    },
+    {
+      "bioproject": "PRJNA751981",
+      "heading": "PRJNA751981 2",
+      "anchor": "prjna751981-2",
+      "title": "Phocoena sinus whole genome raw sequence reads",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Morin PA, Archer FI, Avila CD, Balacco JR, Bukhman YV, Chow W, Fedrigo O, Formenti G, Fronczek JA, Fungtammasan A, Gulland FMD, Haase B, Heide-Jorgensen MP, Houck ML, Howe K, Misuraca AC, Mountcastle J, Musser W, Paez S, Pelan S, Phillippy A, Rhie A, Robinson J, Rojas-Bracho L, Rowles TK, Ryder OA, Smith CR, Stevenson S, Taylor BL, Teilmann J, Torrance J, Wells RS, Westgate AJ, Jarvis ED (2021). Reference genome and demographic history of the most endangered marine mammal, the vaquita. Molecular Ecology Resources 21: 1008-1020 (PMC8247363, PMID 33089966)",
+      "doi": "10.1111/1755-0998.13284",
+      "url": "https://doi.org/10.1111/1755-0998.13284",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMN12325353"
+      ],
+      "runs": [
+        "SRR15435901"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1008625",
+      "heading": "PRJNA1008625",
+      "anchor": "prjna1008625",
+      "title": "Phocoena sinus (Vaquita) genome, mPhoSin1, sequence data",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Morin PA, Archer FI, Avila CD, Balacco JR, Bukhman YV, Chow W, Fedrigo O, Formenti G, Fronczek JA, Fungtammasan A, Gulland FMD, Haase B, Heide-Jorgensen MP, Houck ML, Howe K, Misuraca AC, Mountcastle J, Musser W, Paez S, Pelan S, Phillippy A, Rhie A, Robinson J, Rojas-Bracho L, Rowles TK, Ryder OA, Smith CR, Stevenson S, Taylor BL, Teilmann J, Torrance J, Wells RS, Westgate AJ, Jarvis ED (2021). Reference genome and demographic history of the most endangered marine mammal, the vaquita. Molecular Ecology Resources 21: 1008-1020 (PMC8247363, PMID 33089966)",
+      "doi": "10.1111/1755-0998.13284",
+      "url": "https://doi.org/10.1111/1755-0998.13284",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN12325353"
+      ],
+      "runs": [
+        "SRR25743144"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: no sample fails the fixed criteria; the six failures are DNA-quality judgements (crosses), not depth or missingness problems.",
+      "options": "",
+      "color_by": "type",
+      "note": "20 of 20 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth: four failed samples sit far below the cohort (spurious heterozygotes), SAMN20563468 sits lower than the rest, and the pipeline F (right) shows the same samples.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "20 of 20 samples have filtered estimates. Pipeline F is available for 20 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: two documented mother-fetus pairs and two other parent-offspring pairs separate cleanly from the background; one member of each pair is left out of the default cohort.",
+      "options": "",
+      "color_by": "",
+      "note": "190 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 14 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Report PCA of samples without DNA-quality problems: no population structure; positions reflect individuals and families rather than places or sampling periods.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "12 fitted, 2 projected, 6 not in the PCA. 17,016 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Recorded origins: all in the far northern Gulf of California; one record point outside the range (SAMN20563460) is not used.",
+      "options": "",
+      "color_by": "group",
+      "note": "4 of 20 samples have no coordinates and are not shown (Beach-cast and bycaught vaquitas 1985-2017 3, Live-caught calf 2017 1). Marker size shows the number of samples at a site."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 20,
+    "possible_pairs": 190,
+    "measured_pairs": 190,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

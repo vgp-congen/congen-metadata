@@ -1,13 +1,13 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA7524436	pass		wild	50.9016	-1.4408	United Kingdom: Southampton Water	genome sample
-SAMN34252018	fail	pool-seq	wild	54.4200	-10.6200	Ireland: west	
-SAMN34252019	fail	pool-seq	wild	52.7600	-11.0000	Ireland: west	
-SAMN34252020	fail	pool-seq	wild	54.1500	3.3000	North Sea: south	
-SAMN34252021	fail	pool-seq	wild	54.0700	2.8500	North Sea: south	flag: excess heterozygosity (het_f -0.47)
-SAMN34252022	fail	pool-seq	wild	39.8300	-9.2000	Portugal: northern	
-SAMN34252023	fail	pool-seq	wild	37.2600	-8.9200	Portugal: southern	
-SAMN34252024	fail	pool-seq	wild	41.1400	-9.0300	Portugal: northern	
-SAMN34252025	fail	pool-seq	wild	36.8400	-8.3800	Portugal: southern	
-SAMN34252026	fail	pool-seq	wild	20.2000	-17.5000	Mauritania	
-SAMN34252027	fail	pool-seq	wild	43.5900	-2.7800	Spain: northern	
-SAMN34252028	fail	pool-seq	wild	36.4900	-4.4200	Spain: southern	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA7524436	pass		pass	wild	50.9016	-1.4408	United Kingdom: Southampton Water		10x; genome sample; flag: insufficient kinship information; sequenced muscle carried a myxozoan parasite (Kudoa sp.)
+SAMN34252018	fail	pool-seq	fail	wild	54.4200	-10.6200	Ireland: west		pool of 51 fish
+SAMN34252019	fail	pool-seq	fail	wild	52.7600	-11.0000	Ireland: west	Pooled DNA of 62 fish from two hauls in 2017: 2a, 46 fish at 50.20, -10.79 (Southwest of Ireland) and 2b, 16 fish at 53.93, -11.09 (West of Ireland) (P1 Table S1). The coordinates are the single position the record and P1 Table 1 give for the pool, not one capture point.	pool of 62 fish
+SAMN34252020	fail	pool-seq	fail	wild	54.1500	3.3000	North Sea: south		pool of 96 fish
+SAMN34252021	fail	pool-seq	fail	wild	54.0700	2.8500	North Sea: south	Pooled DNA of 70 fish from three hauls in 2017: 4a, 18 fish at 54.07, 2.85; 4b, 21 fish at 54.03, 2.90; 4c, 31 fish at 53.93, 2.55 (P1 Table S1). The coordinates are the single position the record and P1 Table 1 give for the pool, not one capture point.	pool of 70 fish
+SAMN34252022	fail	pool-seq	fail	wild	39.8300	-9.2000	Portugal: northern		pool of 64 fish
+SAMN34252023	fail	pool-seq	fail	wild	37.2600	-8.9200	Portugal: southern		pool of 30 fish
+SAMN34252024	fail	pool-seq	fail	wild	41.1400	-9.0300	Portugal: northern		pool of 47 fish; excluded from analyses by the source study: Chelex extraction and SPLAT library, with unusual coverage and insert size
+SAMN34252025	fail	pool-seq	fail	wild	36.8400	-8.3800	Portugal: southern	Pooled DNA of 48 fish from two hauls in 2017: 6b, 23 fish at 36.84, -8.38 and 6c, 25 fish at 36.84, -8.10 (P1 Table S1). The coordinates are the single position the record and P1 Table 1 give for the pool, not one capture point.	pool of 48 fish; excluded from analyses by the source study: Chelex extraction and SPLAT library, with unusual coverage and insert size
+SAMN34252026	fail	pool-seq	fail	wild	20.2000	-17.5000	Mauritania	Pooled DNA of 57 fish from ten hauls (7a-7k) off Mauritania in 2016 between 17.10 and 20.50 N and 16.60 and 17.70 W, the largest 9 fish (7h); 7a (4 fish) is at 20.20, -17.50 (P1 Table S1). The coordinates are the single position the record and P1 Table 1 give for the pool, not one capture point.	pool of 57 fish
+SAMN34252027	fail	pool-seq	fail	wild	43.5900	-2.7800	Spain: northern	Pooled DNA of 96 fish from five hauls (8a-8e) in 2016 between 43.20 and 43.31 N and 3.46 and 2.10 W (22, 23, 3, 44 and 4 fish) (P1 Table S1). The coordinates are the single position the record and P1 Table 1 give for the pool, not one capture point.	pool of 96 fish
+SAMN34252028	fail	pool-seq	fail	wild	36.4900	-4.4200	Spain: southern	Pooled DNA of 49 fish from five hauls (9a-P9e) in 2018 of 10 fish each between 36.36 and 36.70 N and 5.12 and 3.56 W; P9c is at 36.49, -4.42 (P1 Table S1). The coordinates are the single position the record and P1 Table 1 give for the pool, not one capture point.	pool of 49 fish

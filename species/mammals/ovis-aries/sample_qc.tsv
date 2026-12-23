@@ -1,27 +1,27 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA112160742	fail	non-WGS: methylation; QC fail: high missingness (f_miss 0.24)	domesticated				flag: low mapping rate (72%)
-SAMEA112775188	pass		domesticated				
-SAMEA5239890	pass		domesticated				
-SAMEA8492257	pass		domesticated				
-SAMN05285148	fail	QC fail: low depth (4.0×)	domesticated			New Zealand	
-SAMN05285224	pass		domesticated			New Zealand	
-SAMN06909321	fail	QC fail: genotype missingness above the pipeline limit (f_miss 0.60)	unknown				European mouflon
-SAMN07344165	pass		domesticated			Australia	
-SAMN11022558	pass		domesticated			CM16	
-SAMN11022721	pass		domesticated			ET100	
-SAMN15575712	pass		domesticated				
-SAMN15575730	pass		domesticated				
-SAMN21500175	pass		wild	61.4770	21.3520	Finland	European mouflon
-SAMN21500176	pass		wild	61.4770	21.3520	Finland	European mouflon
-SAMN21500177	pass		wild	61.4770	21.3520	Finland	European mouflon
-SAMN23487767	pass		domesticated				
-SAMN25524948	pass		domesticated			Lanping, Nujiang, Yunnan, China	
-SAMN25524982	pass		domesticated			Shangri-la, Yunnan, China	
-SAMN27647613	pass		domesticated				
-SAMN28099837	pass		cross/hybrid				argali x domestic sheep hybrid
-SAMN43821053	pass		domesticated			Iraq	
-SAMN43821096	pass		domesticated			Turkey	
-SAMN44414226	pass		domesticated			China: XinJiang	
-SAMN44414283	pass		domesticated			China: XinJiang	
-SAMN44773879	pass		domesticated			China: Gansu	
-SAMN47932393	pass		domesticated			Gansu	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA112160742	fail	non-WGS: methylation	fail	bred line				Assaf dairy ewe from a single flock in north-west Castilla y León, Spain, kept at the IGM facilities in León for a feeding trial (P6). Domestic breed; no wild origin.	
+SAMEA112775188	pass		pass	bred line				Aborted crossbred lamb (Charollais sire) submitted to the Animal and Plant Health Agency, UK, as an osteogenesis imperfecta case (P8). Domestic cross; no wild origin.	flag: crossbred lamb (Charollais x (Lleyn x Romney)); disease case: osteogenesis imperfecta, heterozygous COL1A1 p.Gly397Ser
+SAMEA5239890	pass		pass	bred line				Valais Blacknose sheep (Swiss breed) in the University of Bern genome collection; holding and sampling place not stated. Domestic breed; no wild origin.	
+SAMEA8492257	pass		pass	bred line				North Country Cheviot sheep in the University of Bern genome collection; holding and sampling place not stated. Domestic breed; no wild origin.	
+SAMN05285148	fail	QC fail: depth below 5× (4.0×)	fail	bred line				Coopworth ram from New Zealand in the AgResearch sheep genome collection (record). Domestic breed; no wild origin.	
+SAMN05285224	pass		pass	bred line				Composite-breed ram from New Zealand in the AgResearch sheep genome collection (record). Domestic breed; no wild origin.	
+SAMN06909321	fail	QC fail: missingness above 0.50 (f_miss 0.60)	fail	captive (possible)				Held at Daqingshan Wild Animal Park, Hohhot, Inner Mongolia, China (P4); wild origin unknown.	recorded subspecies: musimon; zoo animal; origin unknown: may be wild-born or captive-bred
+SAMN07344165	pass		pass	bred line				Border Leicester ram (semen with a stud book number) from the Australian SheepCRC collection; born in Australia (record). Domestic breed; no wild origin.	
+SAMN11022558	pass		pass	bred line				Village sheep sampled at Ngolla 20, Yokadouma subdivision, Boumba et Ngoko, Cameroon, on 2017-04-19 (P11, animal NGO17). Domestic breed; no wild origin.	
+SAMN11022721	pass		pass	bred line				Indigenous Ethiopian sheep of the Arabo population (code AKR); P12 Table 1 gives one point for the population (11.0904 N, 39.5425 E, 2,610 m), not for this animal. Domestic population; no wild origin.	
+SAMN15575712	pass		pass	bred line				Hu sheep (Chinese breed) from Gansu Agriculture University; holding and sampling place not stated. Domestic breed; no wild origin.	
+SAMN15575730	pass		pass	bred line				Hu sheep (Chinese breed) from Gansu Agriculture University; holding and sampling place not stated. Domestic breed; no wild origin.	
+SAMN21500175	pass		pass	wild	61.4770	21.3520	Finland: Satakunta, Säppi	One point given for all three mouflon (P1); it lies on Säppi island off Luvia, home of an introduced mouflon population of Sardinian descent sampled by the same research group (P18, P19).	recorded subspecies: musimon; introduced population (Säppi, Finland)
+SAMN21500176	pass		pass	wild	61.4770	21.3520	Finland: Satakunta, Säppi	One point given for all three mouflon (P1); it lies on Säppi island off Luvia, home of an introduced mouflon population of Sardinian descent sampled by the same research group (P18, P19).	recorded subspecies: musimon; introduced population (Säppi, Finland)
+SAMN21500177	pass		pass	wild	61.4770	21.3520	Finland: Satakunta, Säppi	One point given for all three mouflon (P1); it lies on Säppi island off Luvia, home of an introduced mouflon population of Sardinian descent sampled by the same research group (P18, P19).	recorded subspecies: musimon; introduced population (Säppi, Finland)
+SAMN23487767	pass		pass	bred line				Suffolk ewe used for a reference assembly at Northwest A&F University; holding not stated. Domestic breed; no wild origin.	
+SAMN25524948	pass		pass	bred line				Yunnan sheep born at Lanping, Nujiang, Yunnan, China (record birth location). Domestic breed; no wild origin.	
+SAMN25524982	pass		pass with notes	bred line				Yunnan sheep born at Shangri-la, Yunnan, China (record birth location). Domestic breed; no wild origin.	DNA quality note: heterozygote allele balance more dispersed than in depth-matched peers; no excess other-allele reads at homozygotes
+SAMN27647613	pass		pass	bred line				Ujimqin sheep slaughtered in Inner Mongolia, China (P14). Domestic breed; no wild origin.	
+SAMN28099837	pass		pass	bred line				Tibetan sheep sampled with farmers in Gannan Tibetan Autonomous Prefecture, Gansu, China, alongside an argali x Tibetan sheep hybrid programme (P5). Domestic breed; no wild origin.	
+SAMN43821053	pass		pass	bred line				Kharadi sheep sampled in Iraq (record). Domestic breed; no wild origin.	
+SAMN43821096	pass		pass	bred line				Red Karaman sheep sampled in Turkey (record). Domestic breed; no wild origin.	
+SAMN44414226	pass		pass	bred line				Duolang ewe from the Stock Breeding Farm in Maigaiti County, Kashi Prefecture, Xinjiang, China (P13). Domestic breed; no wild origin.	
+SAMN44414283	pass		pass	bred line				Duolang ewe from the Stock Breeding Farm in Maigaiti County, Kashi Prefecture, Xinjiang, China (P13). Domestic breed; no wild origin.	
+SAMN44773879	pass		pass	bred line				Tianhua mutton sheep sampled in Gansu, China, in 2024 (record). Domestic breed; no wild origin.	
+SAMN47932393	pass		pass	bred line				Tianhua mutton sheep born in Gansu, China (record). Domestic breed; no wild origin.	

@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 35 *Panthera onca* samples ([NCBI taxon 9690](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9690)), produced by snpArcher against `GCA_046562875.2` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_046562875.2`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 35 *Panthera onca* samples ([NCBI taxon 969
 | Reference assembly | [`GCA_046562875.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_046562875.2/) — mPanOnc1 haplotype 2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 35 across 36 sheet rows, all from SRA runs |
-| Pass sample QC | **32** of 35 · 3 fail: QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 23 wild · 9 captive breeding |
-| Location, passing | 19 with coordinates · 12 with a place name only · 1 with none |
+| Pass sample QC | **32** of 35 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **18** of 35 · strict subset 17 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 28,088,735 |
 
 <details>
@@ -39,11 +41,47 @@ Population-genomic variant calls for 35 *Panthera onca* samples ([NCBI taxon 969
 
 ## Sample QC
 
-The 32 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**18 of 35** samples in the default cohort across 2 populations; **32 of 35** pass QC; **17** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| South America | 25 | 24 | 22 | 18 | 17 |
+| Central America | 2 | 0 | 0 | 0 | 0 |
+| *Unassigned* | 8 | 8 | 0 | 0 | 0 |
+| **Total** | 35 | 32 | 22 | 18 | 17 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (17):** 10 sample type · 3 QC failure · 3 relatedness · 1 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!WARNING]
+> **2 open decisions.** They must be resolved before this species can be accepted; until then the interim decision applies.
+>
+> - [DEC4](sample_qc/decisions.md#dec4) · Where was BS21 (San Diego Zoo Frozen Zoo KB17055, "MDAZ" in P4) born? *interim: captive (possible), origin unknown note; no location. Revisit with P2, which may document MDAZ as a wild jaguar from the Mexico-Arizona borderlands.* (1 sample)
+> - [DEC11](sample_qc/decisions.md#dec11) · Which of father bPon249 (wild-born, Corumba Pantanal) and son bPon264 (born in the reintroduced Ibera population) should represent this parent-offspring pair in the default cohort? *interim: keep bPon264 by the deterministic tie-break (higher depth); a reviewer may prefer bPon249 as the natural-population animal (selection.tsv include with a settled POLICY 41 decision).* (2 samples)
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 30 pass · 1 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [595 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [46 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 32 samples that pass QC</summary>
 
 **Mean depth 19.8×** (IQR 16.9–23.3), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 4 | █████████ |
 | 15–20× | 13 | ██████████████████████████████ |
@@ -52,7 +90,7 @@ The 32 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 40–60× | 1 | ██ |
 | 60–100× | 1 | ██ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 19.8× | 10.4× `SAMN05907657` – 66.1× `SAMN14122073` |
 | Reads mapped | 99.8% | 57.4% `SAMN45989857` – 99.9% `SAMN29795437` |
@@ -60,32 +98,30 @@ The 32 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.032 | 0.020 `SAMN14122073` – 0.240 `SAMN05907657` |
 | Inbreeding coefficient F | 0.129 | -0.071 `SAMN05907657` – 0.542 `SAMN07678103` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 496 pairs, 479 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 2 | ████████████ |  |
-| 0.088–0.133 | 4 | ████████████████████████ | second degree from here |
-| 0.133–0.177 | 2 | ████████████ |  |
-| 0.177–0.221 | 5 | ██████████████████████████████ | first degree from here |
-| 0.221–0.265 | 4 | ████████████████████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_046562875.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_046562875.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 35 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 34 of 35 samples (4 of 5 BioProjects).
 
 - **[PRJNA348348](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA348348)** · 29 samples · Jaguar Genome Project
-  - *citation not yet reviewed*
+  - Figueiró HV, Li G, Trindade FJ, Assis J, Pais F, et al. (2017) Genome-wide signatures of complex introgression and adaptive evolution in the big cats. Science Advances 3:e1700299 [doi:10.1126/sciadv.1700299](https://doi.org/10.1126/sciadv.1700299) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna348348-1)
+  - Lorenzana GP, Figueiró HV, Kaelin CB, Barsh GS, Johnson J, Karlsson E, Morato RG, Sana DA, Cullen L, May JA, Moraes EA, Kantek DLZ, Silveira L, Murphy WJ, Ryder OA, Eizirik E (2022) Whole-genome sequences shed light on the demographic history and contemporary genetic erosion of free-ranging jaguar (Panthera onca) populations. Journal of Genetics and Genomics 49(1):77-80 [doi:10.1016/j.jgg.2021.10.006](https://doi.org/10.1016/j.jgg.2021.10.006) · 10 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna348348-2)
+  - Zenato Lazzari G, Figueiró HV, Sartor CC, Donadio E, Di Martino S, Draheim HM, Eizirik E (2025) Development of a SNP Panel for Geographic Assignment and Population Monitoring of Jaguars (Panthera onca). Ecology and Evolution 15:e71465 [doi:10.1002/ece3.71465](https://doi.org/10.1002/ece3.71465) · 18 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna348348-3)
 - **[PRJNA1105330](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1105330)** · 3 samples · Immunome and genome-wide diversity of the jaguar.
-  - *citation not yet reviewed*
+  - Meißner R, Winter S, Elbers JP, Plášil M, Futas J, Mohandesan E, Sharif M, Horin P, Prost S, Burger PA (2025) Unraveling genome- and immunome-wide genetic diversity in modern and historical Jaguars. Genome Biology [doi:10.1186/s13059-025-03868-0](https://doi.org/10.1186/s13059-025-03868-0) · [evidence](sample_qc/papers.md#prjna1105330)
 - **[PRJEB86104](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB86104)** · 1 sample · Panthera onca (Jaguar), genomic data.
-  - *citation not yet reviewed*
+  - Cruz F, Gómez-Garrido J, Vlasova A, Tarifa-Rieschle I, Campos M, Pisciottano F, Gut M, Alioto TS, et al., Gabaldón T (2026) Chromosome-level assembly and annotation of the Jaguar (Panthera onca) genome. BMC Genomic Data 27:73 [doi:10.1186/s12863-026-01455-1](https://doi.org/10.1186/s12863-026-01455-1) · [evidence](sample_qc/papers.md#prjeb86104)
 - **[PRJNA399411](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399411)** · 1 sample · Panthera onca isolate:BS21 Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Zoonomia Consortium (2020) A comparative genomics multitool for scientific discovery and conservation. Nature 587:240-245 [doi:10.1038/s41586-020-2876-6](https://doi.org/10.1038/s41586-020-2876-6) · [evidence](sample_qc/papers.md#prjna399411)
 - **[PRJNA512907](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA512907)** · 1 sample · DNA Zoo
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna512907)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -93,22 +129,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (32 of 35):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/panthera-onca/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/panthera-onca
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 7.1 GiB file
-bcftools view -S pass.txt -Oz -o panthera-onca.pass.vcf.gz \
+# the default cohort (18 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (17 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (32 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (22 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 7.1 GiB file
+bcftools view -S default.txt -Oz -o panthera-onca.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/vcfs/raw.vcf.gz
 
-# their alignments, 747.3 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 389.8 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_046562875.2/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

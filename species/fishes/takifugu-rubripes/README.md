@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 62 *Takifugu rubripes* samples ([NCBI taxon 31033](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=31033)), produced by snpArcher against `GCA_901000725.3` and published on GenomeArk.
 
-> [!NOTE]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_901000725.3`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · fewer than half of the passing samples are wild (29 of 61). See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +20,9 @@ Population-genomic variant calls for 62 *Takifugu rubripes* samples ([NCBI taxon
 | Reference assembly | [`GCA_901000725.3`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_901000725.3/) — fTakRub1.3, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 62, all from SRA runs |
-| Pass sample QC | **61** of 62 · 1 fail: duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 29 wild · 26 hatchery/farmed stock · 2 lab strain/research colony · 4 unknown |
-| Location, passing | 59 with coordinates · 2 with none |
+| Pass sample QC | **61** of 62 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **25** of 62 · strict subset 23 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 8,574,981 |
 
 <details>
@@ -41,11 +41,46 @@ Population-genomic variant calls for 62 *Takifugu rubripes* samples ([NCBI taxon
 
 ## Sample QC
 
-The 61 of 62 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**25 of 62** samples in the default cohort across 2 populations; **61 of 62** pass QC; **23** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Japan | 26 | 25 | 19 | 19 | 19 |
+| China | 36 | 36 | 10 | 6 | 4 |
+| **Total** | 62 | 61 | 29 | 25 | 23 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (37):** 32 sample type · 4 relatedness · 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!WARNING]
+> **2 open decisions.** They must be resolved before this species can be accepted; until then the interim decision applies.
+>
+> - [DEC8](sample_qc/decisions.md#dec8) · Is the record prefecture and shared point (Japan:Fukui 35.74 N 136.02 E; Japan:Aichi 34.59 N 137.03 E) of the commercially wild-caught fish their biological provenance? *interim: yes at the prefecture and shared point, location_basis record, with location_notes that the point marks the source area (possibly a landing area) and not a capture site.* (20 samples)
+> - [DEC14](sample_qc/decisions.md#dec14) · What is the sample type of the market-bought WT-Torafugu, WT-Torafugu-2 and WT-Torafugu-3, and so of the doubled haploids of WT-1? *interim: bred line (possible) for all five; the doubled haploids follow WT-1 and would be captive if WT-1 was wild-caught.* (5 samples)
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 55 pass · 6 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [1,891 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [94 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 61 samples that pass QC</summary>
 
 **Mean depth 11.9×** (IQR 10.6–13.3), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 8 | ██████ |
 | 10–15× | 43 | ██████████████████████████████ |
@@ -54,7 +89,7 @@ The 61 of 62 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 30–40× | 1 | █ |
 | 40–60× | 5 | ███ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 11.9× | 8.2× `SAMN10928628` – 54.0× `SAMD00108306` |
 | Reads mapped | 99.2% | 97.2% `SAMD00019986` – 99.4% `SAMN10928628` |
@@ -62,34 +97,30 @@ The 61 of 62 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.120 | 0.079 `SAMD00108306` – 0.192 `SAMEA104384834` |
 | Inbreeding coefficient F | 0.063 | -0.187 `SAMEA104384834` – 0.891 `SAMD00019953` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,830 pairs, 1,779 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 23 | ██████████████████████████████ |  |
-| 0.088–0.133 | 14 | ██████████████████ | second degree from here |
-| 0.133–0.177 | 5 | ███████ |  |
-| 0.177–0.221 | 7 | █████████ | first degree from here |
-| 0.221–0.265 | 2 | ███ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_901000725.3`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_901000725.3`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 62 samples (0 of 6 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 61 of 62 samples (5 of 6 BioProjects).
 
 - **[PRJNA522329](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA522329)** · 26 samples · There are five species in this project, including T.rubripes, T.flavidus, T.bimaculatus, T.niphobles, and T.obscurus.
-  - *citation not yet reviewed*
+  - Zhang H, Hou J, Liu H, Zhu H, Xu G, Xu J (2020). Adaptive evolution of low-salinity tolerance and hypoosmotic regulation in a euryhaline teleost, Takifugu obscurus. Marine Biology 167:90 [doi:10.1007/s00227-020-03705-x](https://doi.org/10.1007/s00227-020-03705-x) · [evidence](sample_qc/papers.md#prjna522329)
 - **[PRJDB7538](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB7538)** · 19 samples · Application of highly multiplexed amplicon sequencing in torafugu, Takifugu rubripes.
-  - *citation not yet reviewed*
+  - Sato M, Hosoya S, Yoshikawa S, Ohki S, Kobayashi Y, Itou T, Kikuchi K (2019). A highly flexible and repeatable genotyping method for aquaculture studies based on target amplicon sequencing using next-generation sequencing technology. Scientific Reports 9:6904 [doi:10.1038/s41598-019-43336-x](https://doi.org/10.1038/s41598-019-43336-x) · [evidence](sample_qc/papers.md#prjdb7538)
 - **[PRJNA638440](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA638440)** · 10 samples · Genome Resequencing of nine Takifugu species
-  - *citation not yet reviewed*
+  - Liu B, Zhou Z, Bai Y, Yang J, Shi Y, Pu F, Xu P (2021). Genome-scale phylogenetic and population genetic studies provide insight into introgression and adaptive evolution of Takifugu species in East Asia. Frontiers in Genetics 12:625600 [doi:10.3389/fgene.2021.625600](https://doi.org/10.3389/fgene.2021.625600) · [evidence](sample_qc/papers.md#prjna638440)
 - **[PRJDB3068](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB3068)** · 5 samples · Dramatic improvement in genome assembly by using doubled-haploid individuals
-  - *citation not yet reviewed*
+  - Zhang H, Tan E, Suzuki Y, Hirose Y, Kinoshita S, Okano H, Kudoh J, Shimizu A, Saito K, Watabe S, Asakawa S (2014). Dramatic improvement in genome assembly achieved using doubled-haploid genomes. Scientific Reports 4:6780 [doi:10.1038/srep06780](https://doi.org/10.1038/srep06780) · [evidence](sample_qc/papers.md#prjdb3068)
 - **[PRJDB6607](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB6607)** · 1 sample · Simultaneous and highly efficient construction of two independent sets of high-density linkage maps and draft sequences using an artificially generated hybrid organism
-  - *citation not yet reviewed*
+  - Yoshitake K, Igarashi Y, Mizukoshi M, Kinoshita S, Mitsuyama S, Suzuki Y, Saito K, Watabe S, Asakawa S (2018). Artificially designed hybrids facilitate efficient generation of high-resolution linkage maps. Scientific Reports 8:16104 [doi:10.1038/s41598-018-34431-6](https://doi.org/10.1038/s41598-018-34431-6) · [evidence](sample_qc/papers.md#prjdb6607)
 - **[PRJEB19273](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB19273)** · 1 sample · Vertebrate_Genome_Project_FISH
-  - *citation not yet reviewed*
+  - *unpublished: the BioProject describes the data as unpublished, and no paper was found* · [evidence](sample_qc/papers.md#prjeb19273)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -97,22 +128,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (61 of 62):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/takifugu-rubripes/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/takifugu-rubripes
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 3.2 GiB file
-bcftools view -S pass.txt -Oz -o takifugu-rubripes.pass.vcf.gz \
+# the default cohort (25 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (23 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (61 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (29 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 3.2 GiB file
+bcftools view -S default.txt -Oz -o takifugu-rubripes.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/vcfs/raw.vcf.gz
 
-# their alignments, 202.0 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/bams/$s.bam.bai ./bams/
-done < pass.txt
+# alignments for the default cohort, 75.9 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_901000725.3/bams/$s.bam.bai" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

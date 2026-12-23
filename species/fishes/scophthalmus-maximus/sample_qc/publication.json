@@ -1,0 +1,374 @@
+{
+  "schema": 1,
+  "species": "scophthalmus-maximus",
+  "scientific_name": "Scophthalmus maximus",
+  "group": "fishes",
+  "assembly": "GCA_963854745.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b74",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b74"
+  ],
+  "counts": {
+    "sequenced": 15,
+    "individual_wgs": 14,
+    "pass_qc": 13,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 13
+    }
+  },
+  "populations": [
+    {
+      "name": "Spanish breeding stock",
+      "assigned": 10,
+      "evidence": "One closed farm breeding population: P5 describes the ten as coming \"from the breeding program of a turbot company\" whose \"population has been selectively bred for five generations\" from NE Atlantic founders [P5:Methods]. Genetically they form one group, apart from the three Chinese institute fish and the 2016 genome fish on PC1-PC2 of the report PCA, with elevated background kinship among all pairs (filtered KING 0.01-0.11) and four probable full-sib pairs (pairs.tsv). Limitations: a farm stock, not a wild population; family structure within it; P3, which may describe how the families were made, was not obtained. The other fish are singletons from different studies with no shared population and stay unassigned.",
+      "pass_qc": 10,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 5,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN15907221",
+      "label": "TurbotUSC-F1",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN15907222",
+      "label": "TurbotUSC-F2",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN15907223",
+      "label": "TurbotUSC-F3",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15907224",
+      "label": "TurbotUSC-F4",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN15907225",
+      "label": "TurbotUSC-F5",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN15907216",
+      "label": "TurbotUSC-M1",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN15907217",
+      "label": "TurbotUSC-M2",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15907218",
+      "label": "TurbotUSC-M3",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN15907219",
+      "label": "TurbotUSC-M4",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN15907220",
+      "label": "TurbotUSC-M5",
+      "population": "Spanish breeding stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMEA3673148",
+      "label": "SMAX1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN15667284",
+      "label": "USC-Turbot-SR",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN11618026",
+      "label": "turbot_female",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN24443466",
+      "label": "turbot_illumina",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN11618027",
+      "label": "turbot_male",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: genotype-dependent missingness: missing calls concentrated where the alternative allele is rare, inflating heterozygosity (f_miss 0.19, F -0.22)",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC6",
+        "DEC10"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB11743",
+      "heading": "PRJEB11743",
+      "anchor": "prjeb11743",
+      "title": "WHOLE GENOME SEQUENCING OF TURBOT: A FISH ADAPTED TO DEMERSAL LIFE",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Figueras A, Robledo D, Corvelo A, Hermida M, Pereiro P, Rubiolo JA, et al. (31 authors, last Martínez P) 2016. Whole genome sequencing of turbot (Scophthalmus maximus; Pleuronectiformes): a fish adapted to demersal life. DNA Research 23(3):181-192",
+      "doi": "10.1093/dnares/dsw007",
+      "url": "https://doi.org/10.1093/dnares/dsw007",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA3673148"
+      ],
+      "runs": [
+        "ERR1145051",
+        "ERR1145058",
+        "ERR1145076",
+        "ERR1145077",
+        "ERR1145081",
+        "ERR1145083",
+        "ERR1145100"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA542243",
+      "heading": "PRJNA542243",
+      "anchor": "prjna542243",
+      "title": "Draft genomes of female and male turbot (Scophthalmus maximus)",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Xu X-W, Shao C-W, Xu H, Zhou Q, You F, Wang N, Li W-L, Li M, Chen S-L 2020. Draft genomes of female and male turbot Scophthalmus maximus. Scientific Data 7:90",
+      "doi": "10.1038/s41597-020-0426-6",
+      "url": "https://doi.org/10.1038/s41597-020-0426-6",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN11618026",
+        "SAMN11618027"
+      ],
+      "runs": [
+        "SRR9039890",
+        "SRR9039891",
+        "SRR9039892",
+        "SRR9039898"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA649485",
+      "heading": "PRJNA649485",
+      "anchor": "prjna649485",
+      "title": "Chromosome differentiaion between Z and W potentially involved in sex determination in turbot",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Martínez P, Robledo D, Taboada X, Blanco A, Moser M, Maroso F, Hermida M, Gómez-Tato A, Álvarez-Blázquez B, Cabaleiro S, Piferrer F, Bouza C, Lien S, Viñas AM 2021. A genome-wide association study, supported by a new chromosome-level genome assembly, suggests sox2 as a main driver of the undifferentiatiated ZZ/ZW sex determination of turbot (Scophthalmus maximus). Genomics 113(4):1705-1718",
+      "doi": "10.1016/j.ygeno.2021.04.007",
+      "url": "https://doi.org/10.1016/j.ygeno.2021.04.007",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN15667284",
+        "SAMN15907216",
+        "SAMN15907217",
+        "SAMN15907218",
+        "SAMN15907219",
+        "SAMN15907220",
+        "SAMN15907221",
+        "SAMN15907222",
+        "SAMN15907223",
+        "SAMN15907224",
+        "SAMN15907225"
+      ],
+      "runs": [
+        "SRR12344049",
+        "SRR12519218",
+        "SRR12519219",
+        "SRR12519220",
+        "SRR12519221",
+        "SRR12519222",
+        "SRR12519223",
+        "SRR12519224",
+        "SRR12519225",
+        "SRR12519226",
+        "SRR12519227"
+      ],
+      "n_samples": 11
+    },
+    {
+      "bioproject": "PRJNA792617",
+      "heading": "PRJNA792617",
+      "anchor": "prjna792617",
+      "title": "Identification of stress-related genes by co-expression network analysis based on the improved turbot genome",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Xu X-W, Zheng W, Meng Z, Xu W, Liu Y, Chen S 2022. Identification of stress-related genes by co-expression network analysis based on the improved turbot genome. Scientific Data 9:374",
+      "doi": "10.1038/s41597-022-01458-4",
+      "url": "https://doi.org/10.1038/s41597-022-01458-4",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN24443466"
+      ],
+      "runs": [
+        "SRR17338368"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: the mate-pair male (SAMN11618027) stands out with missingness three times its peers', and the combined ten-fish sample is the 140x point that fails as pool-seq.",
+      "options": "",
+      "color_by": "group",
+      "note": "15 of 15 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against genotype depth: the WW super-female is almost completely homozygous, the mate-pair male's excess heterozygosity comes from genotype-dependent missingness (failed), and the farm fish sit together.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "14 of 15 samples have filtered estimates. Pipeline F is available for 14 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Four male-female pairs of farm fish are likely full siblings, well clear of a continuous within-farm background; no sample is wild, so no default cohort is drawn.",
+      "options": "",
+      "color_by": "",
+      "note": "91 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 4 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure: the Spanish breeding-programme fish cluster apart from the Chinese institute fish and the 2016 genome fish; projected points are one of each sibling pair and the homozygous super-female.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "8 fitted, 5 projected, 2 not in the PCA. 50,064 SNPs on the nuclear panel. Percentages show variance in the fit."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 14,
+    "possible_pairs": 91,
+    "measured_pairs": 91,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

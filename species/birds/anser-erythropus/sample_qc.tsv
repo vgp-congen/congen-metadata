@@ -1,25 +1,25 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA112262532	pass		wild (possible)			Sweden	
-SAMEA112262533	pass		captive, origin unknown				
-SAMEA112262534	pass		wild			Sweden: Hälsingland	
-SAMEA104378304	pass		wild (possible)				
-SAMEA7456484	pass		wild			Sweden	
-SAMEA7456485	pass		wild			Sweden	
-SAMEA7456486	pass		wild			Sweden	
-SAMEA7456487	pass		wild			Sweden	
-SAMEA7456488	pass		wild			Sweden	
-SAMEA7456489	pass		wild			Sweden	
-SAMEA7456490	pass		wild			Sweden	
-SAMEA7456491	pass		wild			Sweden	
-SAMEA7456492	pass		wild			Sweden	
-SAMEA7456493	pass		wild			Sweden	flag: excess heterozygosity (het_f -0.46)
-SAMEA7456494	pass		wild			Sweden	
-SAMEA7456495	pass		wild			Sweden	
-SAMEA7456496	pass		wild			Russia: Nenets Autonomous Okrug	
-SAMEA7456497	pass		wild			Russia: Nenets Autonomous Okrug	
-SAMEA7456498	pass		wild			Russia: Nenets Autonomous Okrug	
-SAMEA7456499	pass		wild			Russia: Nenets Autonomous Okrug	
-SAMEA7456500	pass		wild			Russia: Nenets Autonomous Okrug	
-SAMEA7456501	pass		wild			Norway	
-SAMEA7456502	pass		wild			Norway	
-SAMEA7456503	pass		wild			Norway	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA104378304	pass		pass	captive (possible)				Held in a private collection ("Collection Müskens"); birthplace not recorded.	captive facility; origin unknown: may be wild-born or captive-bred
+SAMEA112262532	pass		pass	unknown				Museum specimen NRM 20036732 recorded from Sweden without locality or date; wild or captive origin not recorded.	
+SAMEA112262533	pass		pass	captive (possible)				Captive bird (NRM 996391, collected 1999-02-25); holding facility and birthplace not recorded.	origin unknown: may be wild-born or captive-bred
+SAMEA112262534	pass		pass	wild			Sweden: Hälsingland, Hudiksvall	Museum specimen collected at Hudiksvall, a moulting and staging site of the Swedish breeding population.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456484	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456485	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456486	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456487	pass		pass with notes	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999); DNA quality note: slight allele-balance shift toward other Swedish birds and raised other-allele reads at homozygous sites, while heterozygosity and genotype balance are ordinary
+SAMEA7456488	pass		pass with notes	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999); DNA quality note: heterozygote allele balance is shifted toward other Swedish birds and other-allele reads at homozygous sites rise with allele frequency, consistent with a low level of foreign DNA, while heterozygosity and genotype balance are ordinary
+SAMEA7456489	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456490	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456491	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456492	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456493	fail	QC fail: genotypes combine two birds (runs of lab IDs P7752_110 and P7752_111 merged)	fail	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456494	pass		pass	wild			Sweden: Hudiksvall	Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded.	reinforced population (Sweden: captive-bred birds released 1981-1999)
+SAMEA7456495	pass		pass	wild			Russia: Nenets Autonomous Okrug	Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme. Submitted under lab ID P7752_112 (SWE12, Sweden: Hudiksvall), but its run is the file of P7752_113 (RUS13); origin follows the file (DEC3).	
+SAMEA7456496	pass		pass	wild			Russia: Nenets Autonomous Okrug	Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme.	
+SAMEA7456497	pass		pass	wild			Russia: Nenets Autonomous Okrug	Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme.	
+SAMEA7456498	pass		pass	wild			Russia: Nenets Autonomous Okrug	Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme.	
+SAMEA7456499	pass		pass	wild			Russia: Nenets Autonomous Okrug	Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme.	
+SAMEA7456500	pass		pass	wild			Norway: Finnmark	BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row. Submitted under lab ID P7752_117 (RUS17, Russia: Nenets Autonomous Okrug), but its run is the file of P7752_119 (NOR19); origin follows the file (DEC3).	
+SAMEA7456501	pass		pass	wild			Norway: Finnmark	BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row.	
+SAMEA7456502	pass		pass	wild			Norway: Finnmark	BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row.	
+SAMEA7456503	pass		pass	wild			Norway: Finnmark	BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row.	

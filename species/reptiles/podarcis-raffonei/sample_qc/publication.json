@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "species": "podarcis-raffonei",
+  "scientific_name": "Podarcis raffonei",
+  "group": "reptiles",
+  "assembly": "GCA_027172205.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-r3",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-a4",
+    "v2-r3"
+  ],
+  "counts": {
+    "sequenced": 21,
+    "individual_wgs": 21,
+    "pass_qc": 21,
+    "wild_pass": 21,
+    "eligible": 18,
+    "selected": 18,
+    "strict": 17,
+    "dna_quality": {
+      "pass": 19,
+      "pass with concern": 1,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "La Canna",
+      "assigned": 10,
+      "evidence": "The source study separates La Canna from Strombolicchio as distinct clades with no mixed ancestry [P1:Results]; in these data all ten share near-identical, almost fully homozygous genomes (filtered F about 0.99) and every pair with a Strombolicchio animal has KING far below zero (kinship/pairs_stats.tsv). The islets are about 70 km apart and have independent demographic histories (FROH about 0.98 here against 0.48 on Strombolicchio [P1:Results]), so they are not merged; PC1 of the report PCA (92% of variance) is this split. Residual structure: one likely first-degree pair and one possible pair among the ten (calls.md, DEC11).",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 8,
+      "strict": 8
+    },
+    {
+      "name": "Strombolicchio",
+      "assigned": 11,
+      "evidence": "Ten animals from the source study [P1:Table S1] plus DB26218, which the reusing study places in the Strombolicchio population [P1:Table S5]; all eleven share positive filtered KING (about 0.0-0.23) with one another and strongly negative values with La Canna (kinship/pairs_stats.tsv). Residual structure, not separate populations: a core of seven animals with mutual KING about 0.15 to 0.22 against about 0.05 to 0.10 for the other four, spanning the 2015 and 2020 collections, and a heterozygous chromosome 10 haplotype in five animals that also carries PC2 of the report PCA (calls.md).",
+      "pass_qc": 11,
+      "wild_pass": 11,
+      "selected": 10,
+      "strict": 9
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN40540463",
+      "label": "LC11",
+      "population": "La Canna",
+      "category": "relatedness",
+      "reason": "Possible relative of LC08 (low confidence). LC08 was kept. Excluded by review",
+      "retained": "SAMN40540461",
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN40540465",
+      "label": "LC13",
+      "population": "La Canna",
+      "category": "relatedness",
+      "reason": "Close relative of LC03 (moderate confidence). LC03 was kept. Excluded by review",
+      "retained": "SAMN40540458",
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN40540468",
+      "label": "ST03",
+      "population": "Strombolicchio",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess private low-allele-fraction heterozygotes). Check base and mapping quality of the ALT reads at its private sites against ST01 and ST05",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC13"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1089471",
+      "heading": "PRJNA1089471",
+      "anchor": "prjna1089471",
+      "title": "Population genomics of the critically endangered Aeolian wall lizard (Podarcis raffonei)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Gabrielli M, Benazzo A, Biello R, Iannucci A, Salvi D, Ficetola GF, Ciofi C, Trucchi E, Bertorelle G (2026) The relationship between genomic variation and genetic load: insights from small island populations. Heredity",
+      "doi": "10.1038/s41437-026-00835-8",
+      "url": "https://doi.org/10.1038/s41437-026-00835-8",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN40540456",
+        "SAMN40540457",
+        "SAMN40540458",
+        "SAMN40540459",
+        "SAMN40540460",
+        "SAMN40540461",
+        "SAMN40540462",
+        "SAMN40540463",
+        "SAMN40540464",
+        "SAMN40540465",
+        "SAMN40540466",
+        "SAMN40540467",
+        "SAMN40540468",
+        "SAMN40540469",
+        "SAMN40540470",
+        "SAMN40540471",
+        "SAMN40540472",
+        "SAMN40540473",
+        "SAMN40540474",
+        "SAMN40540475"
+      ],
+      "runs": [
+        "SRR28384826",
+        "SRR28384827",
+        "SRR28384828",
+        "SRR28384829",
+        "SRR28384830",
+        "SRR28384831",
+        "SRR28384834",
+        "SRR28384845",
+        "SRR28384846",
+        "SRR28384847",
+        "SRR28384848",
+        "SRR28384849",
+        "SRR28384850",
+        "SRR28384851",
+        "SRR28384852",
+        "SRR28384853",
+        "SRR28384854",
+        "SRR28384855",
+        "SRR28384856",
+        "SRR28384857"
+      ],
+      "n_samples": 20
+    },
+    {
+      "bioproject": "PRJNA715201",
+      "heading": "PRJNA715201",
+      "anchor": "prjna715201",
+      "title": "Wall lizards (genus Podarcis) Genome Sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Yang W, Feiner N, Pinho C, While GM, Kaliontzopoulou A, Harris DJ, Salvi D, Uller T (2021) Extensive introgression and mosaic genomes of Mediterranean endemic lizards. Nature Communications 12:2762",
+      "doi": "10.1038/s41467-021-22949-9",
+      "url": "https://doi.org/10.1038/s41467-021-22949-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN18355762"
+      ],
+      "runs": [
+        "SRR14009404"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Two islets: La Canna off Filicudi (10 animals, at the published site) and Strombolicchio off Stromboli (11 animals).",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "La Canna animals are almost fully homozygous (F about 0.99), the natural near-clonality of the islet, reviewed and admitted under POLICY 43; among Strombolicchio animals ST03 stands out with excess heterozygosity at low depth, the basis of its DNA quality concern.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "21 of 21 samples have filtered estimates. Pipeline F is available for 21 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Within Strombolicchio KING forms a continuum around 0.10 with no first-degree class; the three top pairs are recorded at no cost. La Canna and cross-islet pairs are off this scale: La Canna relationships come from the sites that segregate within the islet (calls.md), which give one likely and one possible first-degree pair, each kept apart.",
+      "options": "",
+      "color_by": "",
+      "note": "210 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Ten Strombolicchio and eight La Canna animals fit the axes; LC11 and LC13, the separate partners of LC08 and LC03, are projected and sit on the La Canna cluster, and ST03 is left out (DNA quality concern). PC1 (92%) is the islet split. The small remaining axes lie within Strombolicchio: PC2 sets the chromosome-10 carriers (DB26218, ST02, DB26087, DB26056) against the two ~10x animals ST04 and ST05.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "18 fitted, 2 projected, 1 not in the PCA. 58,537 SNPs on the autosomal panel. Percentages show variance in the fit."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 21,
+    "possible_pairs": 210,
+    "measured_pairs": 210,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

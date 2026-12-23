@@ -1,0 +1,611 @@
+{
+  "schema": 1,
+  "species": "balaenoptera-physalus",
+  "scientific_name": "Balaenoptera physalus",
+  "group": "mammals",
+  "assembly": "GCA_965194825.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b21",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b21"
+  ],
+  "counts": {
+    "sequenced": 99,
+    "individual_wgs": 99,
+    "pass_qc": 86,
+    "wild_pass": 86,
+    "eligible": 85,
+    "selected": 84,
+    "strict": 82,
+    "dna_quality": {
+      "pass": 83,
+      "pass with concern": 1,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "North Pacific (outside the Gulf of California)",
+      "assigned": 32,
+      "evidence": "P2 \"Eastern North Pacific\" (ENP) population: all 30 ENP biopsies form one cluster at ADMIXTURE K = 2 [P2:Sampling, population structure, and differentiation], with some Alaska differentiation within it; filtered KING here near 0 within the group (median -0.010) against about -0.46 with the Gulf of California. The stranded US west coast whale (P4), the Korean accidentally killed whale (P5) and the DNA Zoo stranding sample join it by genetics alone (KING near 0 with ENP whales, kinship/pairs_stats.tsv); their own localities are unknown or unstated, and the Korean whale may come from the western North Pacific. ENPCA01 carries over 25% Gulf of California ancestry (P2) and is kept here as P2 does. ENPCA09 (about 50% admixed) is left unassigned.",
+      "pass_qc": 32,
+      "wild_pass": 32,
+      "selected": 32,
+      "strict": 31
+    },
+    {
+      "name": "Gulf of California",
+      "assigned": 20,
+      "evidence": "P2 \"Gulf of California, Mexico (GOC)\" population, \"a naturally small population\" separated from ENP at K = 2 [P2:Sampling, population structure, and differentiation]; here within-GOC KING median -0.009 against about -0.46 with ENP, and much lower heterozygosity (filtered F about 0.42 against 0.09 for ENP). SOC01, sampled in Bahía de La Paz in 2018 [P3:Table S2], has the same genetic profile (KING near 0 with GOC whales). P3 found one of its Sea of Cortez animals clustering with the North Pacific; SOC01 is not that animal. Several GOC whales are related (DEC19, DEC20). GOC010 (about 50% admixed) is left unassigned.",
+      "pass_qc": 20,
+      "wild_pass": 20,
+      "selected": 19,
+      "strict": 19
+    },
+    {
+      "name": "Iceland (North Atlantic)",
+      "assigned": 38,
+      "evidence": "P1 whaling catches from Icelandic waters, analysed by P1 as one North Atlantic population sampled in 1989, 2009 and 2018 [P1:Sampling, DNA Isolation, and Sequencing]; within-Iceland KING median 0.000 among samples with ordinary DNA. Membership is independent of QC: the failing 1989 samples are listed because their records place them here. P3 separates Iceland from Svalbard and the Mediterranean in its North Atlantic PCA [P3:Population Structure].",
+      "pass_qc": 26,
+      "wild_pass": 26,
+      "selected": 25,
+      "strict": 24
+    },
+    {
+      "name": "Mediterranean",
+      "assigned": 6,
+      "evidence": "P3: \"Mediterranean fin whales form a distinct genetic cluster, they are not completely isolated from North Atlantic populations\" [BP(PRJNA1268741)], with a resident subpopulation and a separate demographic history [P3:Population Structure]. Here the Mediterranean and Icelandic whales are close (between-group KING median -0.013 against 0.000 within Iceland), so the split rests on P3's larger sample. MED11 is one of P3's three admixed MED animals.",
+      "pass_qc": 6,
+      "wild_pass": 6,
+      "selected": 6,
+      "strict": 6
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN33439379",
+      "label": "SC950095 Bp",
+      "population": "Gulf of California",
+      "category": "relatedness",
+      "reason": "Close relative of BGC070605-08 Bp (high confidence). BGC070605-08 Bp was kept",
+      "retained": "SAMN33439369",
+      "decisions": [
+        "DEC19"
+      ]
+    },
+    {
+      "sample_id": "SAMN20133646",
+      "label": "F8901",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "duplicate with conflicting metadata: SAMN20193013",
+      "retained": null,
+      "decisions": [
+        "DEC16",
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMN20133633",
+      "label": "F89018",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": [
+        "DEC18"
+      ]
+    },
+    {
+      "sample_id": "SAMN20133632",
+      "label": "F89019",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20193013",
+      "label": "F8902",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "duplicate with conflicting metadata: SAMN20133646",
+      "retained": null,
+      "decisions": [
+        "DEC16",
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMN20192972",
+      "label": "F89020",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20193070",
+      "label": "F89030",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20193124",
+      "label": "F89031",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20322173",
+      "label": "F89032",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20322261",
+      "label": "F89033",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20322297",
+      "label": "F89035",
+      "population": "Iceland (North Atlantic)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess low-fraction heterozygotes and minority-allele reads at homozygous sites, as in its failed high-volume batch). Check a read-level contamination estimate before use",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN20325795",
+      "label": "F89036",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20516725",
+      "label": "F89038",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20858611",
+      "label": "F8908",
+      "population": "Iceland (North Atlantic)",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN07201755",
+      "label": "Bph_4966_PE300_1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "long-term cell line",
+      "retained": null,
+      "decisions": [
+        "DEC10",
+        "DEC11"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC17",
+      "question": "Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)?",
+      "interim": "interim: no; both stay dropped under SPEC 7.4 until a human decides that the shared facts are enough",
+      "affected_samples": 2
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA740292",
+      "heading": "PRJNA740292",
+      "anchor": "prjna740292",
+      "title": "Genomic impact of whaling in North Atlantic fin whales.",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Wolf M, de Jong M, Halldórsson SD, Árnason Ú, Janke A. 2022. Genomic impact of whaling in North Atlantic fin whales. Molecular Biology and Evolution 39(5):msac094",
+      "doi": "10.1093/molbev/msac094",
+      "url": "https://doi.org/10.1093/molbev/msac094",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN19876165",
+        "SAMN19931247",
+        "SAMN19931250",
+        "SAMN19945396",
+        "SAMN19945405",
+        "SAMN19945452",
+        "SAMN19945453",
+        "SAMN19986687",
+        "SAMN19986730",
+        "SAMN19986731",
+        "SAMN20060781",
+        "SAMN20061546",
+        "SAMN20061548",
+        "SAMN20078045",
+        "SAMN20133549",
+        "SAMN20133632",
+        "SAMN20133633",
+        "SAMN20133646",
+        "SAMN20192972",
+        "SAMN20193013",
+        "SAMN20193070",
+        "SAMN20193124",
+        "SAMN20322173",
+        "SAMN20322261",
+        "SAMN20322297",
+        "SAMN20325795",
+        "SAMN20516725",
+        "SAMN20516737",
+        "SAMN20516739",
+        "SAMN20858610",
+        "SAMN20858611",
+        "SAMN26364551",
+        "SAMN27397966",
+        "SAMN27397976",
+        "SAMN27397977",
+        "SAMN27397978",
+        "SAMN27398037",
+        "SAMN27398039"
+      ],
+      "runs": [
+        "SRR14921293",
+        "SRR14949167",
+        "SRR14949244",
+        "SRR14979159",
+        "SRR14982019",
+        "SRR14986187",
+        "SRR14989541",
+        "SRR15013013",
+        "SRR15013014",
+        "SRR15013053",
+        "SRR15042059",
+        "SRR15042062",
+        "SRR15042063",
+        "SRR15048183",
+        "SRR15082441",
+        "SRR15082454",
+        "SRR15082561",
+        "SRR15082562",
+        "SRR15116538",
+        "SRR15116553",
+        "SRR15116715",
+        "SRR15116716",
+        "SRR15197161",
+        "SRR15197162",
+        "SRR15197267",
+        "SRR15197618",
+        "SRR15319946",
+        "SRR15319948",
+        "SRR15319962",
+        "SRR15525328",
+        "SRR15525329",
+        "SRR18190603",
+        "SRR18671187",
+        "SRR18671190",
+        "SRR18671192",
+        "SRR18671246",
+        "SRR18671248",
+        "SRR18671250"
+      ],
+      "n_samples": 38
+    },
+    {
+      "bioproject": "PRJNA938516",
+      "heading": "PRJNA938516",
+      "anchor": "prjna938516",
+      "title": "Fin whale whole genome resequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Nigenda-Morales SF, Lin M, Nuñez-Valencia PG, Kyriazis CC, Beichman AC, Robinson JA, Ragsdale AP, Urbán R. J, Archer FI, Viloria-Gómora L, Pérez-Álvarez MJ, Poulin E, Lohmueller KE, Moreno-Estrada A, Wayne RK. 2023. The genomic footprint of whaling and isolation in fin whale populations. Nature Communications 14:5465",
+      "doi": "10.1038/s41467-023-40052-z",
+      "url": "https://doi.org/10.1038/s41467-023-40052-z",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN33439338",
+        "SAMN33439339",
+        "SAMN33439340",
+        "SAMN33439341",
+        "SAMN33439342",
+        "SAMN33439343",
+        "SAMN33439344",
+        "SAMN33439345",
+        "SAMN33439346",
+        "SAMN33439347",
+        "SAMN33439348",
+        "SAMN33439349",
+        "SAMN33439350",
+        "SAMN33439351",
+        "SAMN33439352",
+        "SAMN33439353",
+        "SAMN33439354",
+        "SAMN33439355",
+        "SAMN33439356",
+        "SAMN33439357",
+        "SAMN33439358",
+        "SAMN33439359",
+        "SAMN33439360",
+        "SAMN33439361",
+        "SAMN33439362",
+        "SAMN33439363",
+        "SAMN33439364",
+        "SAMN33439365",
+        "SAMN33439366",
+        "SAMN33439367",
+        "SAMN33439368",
+        "SAMN33439369",
+        "SAMN33439370",
+        "SAMN33439371",
+        "SAMN33439372",
+        "SAMN33439373",
+        "SAMN33439374",
+        "SAMN33439375",
+        "SAMN33439376",
+        "SAMN33439377",
+        "SAMN33439378",
+        "SAMN33439379",
+        "SAMN33439380",
+        "SAMN33439381",
+        "SAMN33439382",
+        "SAMN33439383",
+        "SAMN33439384",
+        "SAMN33439385",
+        "SAMN33439386",
+        "SAMN33439387"
+      ],
+      "runs": [
+        "SRR23615109",
+        "SRR23615110",
+        "SRR23615111",
+        "SRR23615112",
+        "SRR23615113",
+        "SRR23615114",
+        "SRR23615115",
+        "SRR23615116",
+        "SRR23615117",
+        "SRR23615118",
+        "SRR23615119",
+        "SRR23615120",
+        "SRR23615121",
+        "SRR23615122",
+        "SRR23615123",
+        "SRR23615124",
+        "SRR23615125",
+        "SRR23615126",
+        "SRR23615127",
+        "SRR23615128",
+        "SRR23615129",
+        "SRR23615130",
+        "SRR23615131",
+        "SRR23615132",
+        "SRR23615133",
+        "SRR23615134",
+        "SRR23615135",
+        "SRR23615136",
+        "SRR23615137",
+        "SRR23615138",
+        "SRR23615139",
+        "SRR23615140",
+        "SRR23615141",
+        "SRR23615142",
+        "SRR23615143",
+        "SRR23615144",
+        "SRR23615145",
+        "SRR23615146",
+        "SRR23615147",
+        "SRR23615148",
+        "SRR23615149",
+        "SRR23615150",
+        "SRR23615151",
+        "SRR23615152",
+        "SRR23615153",
+        "SRR23615154",
+        "SRR23615155",
+        "SRR23615156",
+        "SRR23615157",
+        "SRR23615158"
+      ],
+      "n_samples": 50
+    },
+    {
+      "bioproject": "PRJNA1268741",
+      "heading": "PRJNA1268741",
+      "anchor": "prjna1268741",
+      "title": "Balaenoptera physalus Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Biello R, Iannucci A, Fuselli S, Desiato E, Urbán R. J, Fossi MC, Panti C, Mancia A. 2026. One sea, different whales: genomics sheds light on a small population of fin whales. Genome Biology and Evolution 18:evag084",
+      "doi": "10.1093/gbe/evag084",
+      "url": "https://doi.org/10.1093/gbe/evag084",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN48763556",
+        "SAMN48763557",
+        "SAMN48763559",
+        "SAMN48763562",
+        "SAMN48763564",
+        "SAMN48763565",
+        "SAMN48763568"
+      ],
+      "runs": [
+        "SRR33837884",
+        "SRR33837886",
+        "SRR33837889",
+        "SRR33837891",
+        "SRR33837898",
+        "SRR33837901",
+        "SRR33837902"
+      ],
+      "n_samples": 7
+    },
+    {
+      "bioproject": "PRJNA72723",
+      "heading": "PRJNA72723 1",
+      "anchor": "prjna72723-1",
+      "title": "Cetacea Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Yim HS, Cho YS, Guang X, Kang SG, Jeong JY, Cha SS, Oh HM, Lee JH, Yang EC, Kwon KK, et al. 2014. Minke whale genome and aquatic adaptation in cetaceans. Nature Genetics 46:88-92",
+      "doi": "10.1038/ng.2835",
+      "url": "https://doi.org/10.1038/ng.2835",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN02192672"
+      ],
+      "runs": [
+        "SRR935201"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA72723",
+      "heading": "PRJNA72723 2",
+      "anchor": "prjna72723-2",
+      "title": "Cetacea Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Nam K, Lee KW, Chung O, Yim HS, Cha SS, Lee SW, Jun J, Cho YS, Bhak J, de Magalhães JP, Lee JH, Jeong JY. 2017. Analysis of the FGF gene family provides insights into aquatic adaptation in cetaceans. Scientific Reports 7:40233",
+      "doi": "10.1038/srep40233",
+      "url": "https://doi.org/10.1038/srep40233",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN04486080"
+      ],
+      "runs": [
+        "SRR3161874"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA389516",
+      "heading": "PRJNA389516",
+      "anchor": "prjna389516",
+      "title": "Baleen whale resequencing",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Árnason Ú, Lammers F, Kumar V, Nilsson MA, Janke A. 2018. Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4):eaap9873",
+      "doi": "10.1126/sciadv.aap9873",
+      "url": "https://doi.org/10.1126/sciadv.aap9873",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07201755"
+      ],
+      "runs": [
+        "SRR5665643"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA512907",
+      "heading": "PRJNA512907",
+      "anchor": "prjna512907",
+      "title": "DNA Zoo",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN23245407"
+      ],
+      "runs": [
+        "SRR16970345"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling positions of the biopsied and caught whales: Iceland, the Eastern North Pacific coast and the Gulf of California have coordinates; Mediterranean, stranded and cultured samples have none.",
+      "options": "",
+      "color_by": "population",
+      "note": "14 of 99 samples have no coordinates and are not shown (Mediterranean 6, Gulf of California 4, North Pacific (outside the Gulf of California) 3, unassigned 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (21% of variance) separates the North Atlantic (Iceland, Mediterranean) from the North Pacific; PC2 (9%) separates the Gulf of California from the Eastern North Pacific, with the two about 50% admixed whales between. PC3 and PC4 (about 1% each) each pick out one recorded third-degree ENP pair. Hollow markers are projected.",
+      "options": "1-2",
+      "color_by": "population",
+      "note": "84 fitted, 1 projected, 14 not in the PCA. 39,507 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One same-genome pair (F8901/F8902, both dropped) and one Gulf of California parent-offspring pair; a few weaker GOC links are recorded only. High-KING leads with F8908 and the failed 1989 runs come from their distorted genotypes.",
+      "options": "",
+      "color_by": "",
+      "note": "4851 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against genotype depth: the Gulf of California whales are far more homozygous than the rest (a small isolated population); the failed 1989 high-volume runs and F8908 sit below the Icelandic cluster because of excess, distorted heterozygosity.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "99 of 99 samples have filtered estimates. Pipeline F is available for 99 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 99,
+    "possible_pairs": 4851,
+    "measured_pairs": 4851,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

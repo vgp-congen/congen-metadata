@@ -1,0 +1,352 @@
+{
+  "schema": 1,
+  "species": "scatophagus-argus",
+  "scientific_name": "Scatophagus argus",
+  "group": "fishes",
+  "assembly": "GCA_020382885.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-14",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b84",
+    "v2-p56-14"
+  ],
+  "counts": {
+    "sequenced": 12,
+    "individual_wgs": 11,
+    "pass_qc": 10,
+    "wild_pass": 1,
+    "eligible": 1,
+    "selected": 1,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 9,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "South China",
+      "assigned": 10,
+      "evidence": "One genetic cluster: every unrelated pair among these ten has filtered IBS0 0.020-0.022 and KING -0.022 to -0.005 (kinship/pairs_stats.tsv; the Hi-C library SAMN15158754 by opposite homozygotes at DP >= 8, investigations/hic_identity.py), including the wild Beibu Bay fish SAMN17189441 against the Guangdong Ocean University farm fish, while the Singapore reference and SAMN33355758 lie far outside it (IBS0 0.15-0.29). Limitations: nine of the ten are farm stock of unknown wild origin (the group's broodstock has included wild fish from offshore Zhuhai and the Taiwan Strait [P5:Methods, Mapping family and phenotypic data]), with two full-sib sets; only one wild fish; finer structure along the South China coast cannot be tested with these samples. SAMN12623616 and SAMN33355758 are left unassigned (single divergent samples of unknown origin).",
+      "pass_qc": 9,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 2,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN15158754",
+      "label": "Scatophagus argus muscle for genome seqeuncing and Hic",
+      "population": "South China",
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN16236978",
+      "label": "WGS of Scatophagus argus:adult female_1 blood Illumina",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN16242204",
+      "label": "WGS of Scatophagus argus:adult female_2 blood Illumina",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN16253045",
+      "label": "WGS of Scatophagus argus:adult female_3 blood Illumina",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN16268311",
+      "label": "WGS of Scatophagus argus:adult male_1 blood Illumina",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16287476",
+      "label": "WGS of Scatophagus argus:adult male_2 blood Illumina",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN16361240",
+      "label": "WGS of Scatophagus argus:adult male_3 blood Illumina",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN12541485",
+      "label": "female Scatophagus argus",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN12541486",
+      "label": "male Scatophagus argus",
+      "population": "South China",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN33355758",
+      "label": "Scatophagus argus",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion (minority reads at about 14% in half of heterozygous calls)",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN12623616",
+      "label": "Spotted scat sample for G10K-VGP reference genome",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC8",
+        "DEC12"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA559409",
+      "heading": "PRJNA559409",
+      "anchor": "prjna559409",
+      "title": "Genome survey sequencing of Scatophagus argus",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Huang Y, Jiang D, Li M, Mustapha UF, Tian C, Chen H, Huang Y, Deng S, Wu T, Zhu C, Li G (2019). Genome Survey of Male and Female Spotted Scat (Scatophagus argus). Animals 9(12):1117",
+      "doi": "10.3390/ani9121117",
+      "url": "https://doi.org/10.3390/ani9121117",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12541485",
+        "SAMN12541486"
+      ],
+      "runs": [
+        "SRR9936858",
+        "SRR9936859"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA637812",
+      "heading": "PRJNA637812 1",
+      "anchor": "prjna637812-1",
+      "title": "Scatophagus argus Genome sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Huang Y, Mustapha UF, Huang Y, Tian C, Yang W, Chen H, Deng S, Zhu C, Jiang D, Li G (2021). A Chromosome-Level Genome Assembly of the Spotted Scat (Scatophagus argus). Genome Biology and Evolution 13(6):evab092",
+      "doi": "10.1093/gbe/evab092",
+      "url": "https://doi.org/10.1093/gbe/evab092",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN15158754"
+      ],
+      "runs": [
+        "SRR11943050"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA637812",
+      "heading": "PRJNA637812 2",
+      "anchor": "prjna637812-2",
+      "title": "Scatophagus argus Genome sequencing",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "samples",
+      "samples": [
+        "SAMN16236978",
+        "SAMN16242204",
+        "SAMN16253045",
+        "SAMN16268311",
+        "SAMN16287476",
+        "SAMN16361240"
+      ],
+      "runs": [
+        "SRR12690250",
+        "SRR12695714",
+        "SRR12702713",
+        "SRR12717128",
+        "SRR12736687",
+        "SRR12768831"
+      ],
+      "n_samples": 6
+    },
+    {
+      "bioproject": "PRJNA688809",
+      "heading": "PRJNA688809",
+      "anchor": "prjna688809",
+      "title": "Scatophagus argus mitochondrion seqrencing",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Pan C, Gao C, Chen T, Yang C, Zeng D, Feng P, Jiang W, Chen X, Peng M (2021). The complete mitochondrial genome of Scatophagus argus (Perciformes, Scatophagidae) from Beibu Bay and phylogenetic analysis. Mitochondrial DNA Part B 6(9):2544-2545",
+      "doi": "10.1080/23802359.2021.1959445",
+      "url": "https://doi.org/10.1080/23802359.2021.1959445",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN17189441"
+      ],
+      "runs": [
+        "SRR13336106"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA936574",
+      "heading": "PRJNA936574",
+      "anchor": "prjna936574",
+      "title": "Scatophagus argus",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN33355758"
+      ],
+      "runs": [
+        "SRR23524814"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1008551",
+      "heading": "PRJNA1008551",
+      "anchor": "prjna1008551",
+      "title": "Scatophagus argus (Spotted scat) genome, fScaArg1, sequence data.",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN12623616"
+      ],
+      "runs": [
+        "SRR25739879"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Six unrelated QC-passing South China fish fit the axes and their eigenvalues are nearly equal (PC1-PC4 20-21% each), so no shared structure appears: PC1 only sets the shallow wild Beibu Bay fish apart from the farm fish; full siblings and the divergent Singapore reference are projected, the reference near the centre because these axes are fitted within the cluster.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "6 fitted, 4 projected, 2 not in the PCA. 26,869 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Within the South China cluster, four pairs among the blood fish are full siblings (one trio, one pair) and every other pair is unrelated; pairs with the two divergent samples have strongly negative KING.",
+      "options": "",
+      "color_by": "",
+      "note": "55 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 2 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth and missingness are ordinary except the Hi-C library (high missingness, fails as non-WGS) and the shallow reference and Beibu Bay fish; SAMN33355758 passes both numerical criteria but fails by judgement for widespread allele-balance distortion (DEC14).",
+      "options": "",
+      "color_by": "type",
+      "note": "12 of 12 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The Chinese fish share a positive F because the cohort mixes them with two divergent samples; the reference's negative F reflects its own private variation, and SAMN33355758's pipeline F of -0.70 (right) becomes +0.32 once the allele-balance filter removes its skewed heterozygotes (left).",
+      "options": "compare",
+      "color_by": "type",
+      "note": "11 of 12 samples have filtered estimates. Pipeline F is available for 11 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 11,
+    "possible_pairs": 55,
+    "measured_pairs": 55,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

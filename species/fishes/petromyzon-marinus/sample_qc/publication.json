@@ -1,0 +1,308 @@
+{
+  "schema": 1,
+  "species": "petromyzon-marinus",
+  "scientific_name": "Petromyzon marinus",
+  "group": "fishes",
+  "assembly": "GCA_048934315.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b78",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 14,
+    "individual_wgs": 14,
+    "pass_qc": 9,
+    "wild_pass": 9,
+    "eligible": 9,
+    "selected": 9,
+    "strict": 9,
+    "dna_quality": {
+      "pass": 9
+    }
+  },
+  "populations": [
+    {
+      "name": "Great Lakes (landlocked, introduced)",
+      "assigned": 4,
+      "evidence": "Genetic cluster: distinct animals score filtered KING -0.016 to 0.003 with each other and -0.84 to -0.92 with the European samples, -0.24 to -0.30 with the native Atlantic larva (kinship/pairs_stats.tsv). Three members are recorded from the Great Lakes, a population founded by invasion in the 1930s [P3:Introduction], with an independent recent history. SAMN08109817 is placed here by genotype only: its paper lists it from the Rhine (open decision DEC4); its provenance is left empty.",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": "Europe",
+      "assigned": 5,
+      "evidence": "Genetic cluster of the four Oir river adults (France) and larva #144 listed from the Rhine [P2:SI Table S1]: filtered KING -0.028 to -0.001 within the group and -0.75 to -0.92 with all North American samples (kinship/pairs_stats.tsv). Only two European river systems are represented.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "Native North American Atlantic",
+      "assigned": 4,
+      "evidence": "The Maryland larva is distinct from both other clusters (filtered KING -0.24 to -0.30 with Great Lakes samples, -0.75 to -0.83 with European samples). The three USNM genome skims with scorable partners, recorded from Maryland and the northeastern US shelf, score highest with it (-0.042 to -0.079) and far lower with the other clusters, on only 1,669-2,792 joint sites each (kinship/pairs_stats.tsv). SAMN55037059 (Choptank River) has no scorable partner and is left unassigned.",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN23067069",
+      "label": "Blood DNA Male7219",
+      "population": "Great Lakes (landlocked, introduced)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN44282437",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN55037060",
+      "label": "Genome skim of Petromyzon marinus USNM:FISH:423829",
+      "population": "Native North American Atlantic",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN57239938",
+      "label": "Genome skim of Petromyzon marinus USNM:FISH:483638",
+      "population": "Native North American Atlantic",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN52826238",
+      "label": "Petromyzon_marinus_USNM:FISH:477833",
+      "population": "Native North American Atlantic",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN55037059",
+      "label": "Genome skim of Petromyzon marinus USNM:FISH:423959",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.4×)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC4",
+      "question": "Where did larva Pm#1 come from, given that P2 lists it from the River Rhine but its genotypes group with the Great Lakes samples?",
+      "interim": "interim: wild (possible); location left empty with both accounts in location_notes; stays a default-cohort candidate. Only the authors (or a human with access to their sample records) can settle the source.",
+      "affected_samples": 1
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA385973",
+      "heading": "PRJNA385973",
+      "anchor": "prjna385973",
+      "title": "Petromyzon marinus strain:Wild | isolate:Male1.2015 | breed:Great Lakes Raw sequence reads",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Smith JJ, Timoshevskaya N, Ye C, Holt C, Keinath MC, Parker HJ, et al. (2018) The sea lamprey germline genome provides insights into programmed genome rearrangement and vertebrate evolution. Nature Genetics 50:270-277",
+      "doi": "10.1038/s41588-017-0036-1",
+      "url": "https://doi.org/10.1038/s41588-017-0036-1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN06921184"
+      ],
+      "runs": [
+        "SRR5535434"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA420358",
+      "heading": "PRJNA420358",
+      "anchor": "prjna420358",
+      "title": "Lamprey WGS and RNA-Seq",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Holland SJ, Berghuis LM, King JJ, Iyer LM, Sikora K, Fifield H, et al. (2018) Expansions, diversification, and interindividual copy number variations of AID/APOBEC family cytidine deaminase genes in lampreys. Proceedings of the National Academy of Sciences USA 115:E3211-E3220",
+      "doi": "10.1073/pnas.1720871115",
+      "url": "https://doi.org/10.1073/pnas.1720871115",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08109816",
+        "SAMN08109817"
+      ],
+      "runs": [
+        "SRR6329400",
+        "SRR6329401"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA779416",
+      "heading": "PRJNA779416 1",
+      "anchor": "prjna779416-1",
+      "title": "Petromyzon marinus comparative sequencing of DNA from different tissues",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Timoshevskaya N, Eskut KI, Timoshevskiy VA, Robb SMC, Holt C, Hess JE, et al. (2023) An improved germline genome assembly for the sea lamprey Petromyzon marinus illuminates the evolution of germline-specific chromosomes. Cell Reports 42:112263",
+      "doi": "10.1016/j.celrep.2023.112263",
+      "url": "https://doi.org/10.1016/j.celrep.2023.112263",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN23067069"
+      ],
+      "runs": [
+        "SRR16928913"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA779416",
+      "heading": "PRJNA779416 2",
+      "anchor": "prjna779416-2",
+      "title": "Petromyzon marinus comparative sequencing of DNA from different tissues",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Timoshevskiy VA, Timoshevskaya N, Eskut KI, Rajandran K, Smith JJ (2025) Biparental inheritance of germline-specific chromosomes in the sea lamprey and their roles in oocytes. Proceedings of the National Academy of Sciences USA 122:e2421883122",
+      "doi": "10.1073/pnas.2421883122",
+      "url": "https://doi.org/10.1073/pnas.2421883122",
+      "link": "accession_in_text",
+      "scope": "samples",
+      "samples": [
+        "SAMN44282437"
+      ],
+      "runs": [
+        "SRR30991392"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1024071",
+      "heading": "PRJNA1024071",
+      "anchor": "prjna1024071",
+      "title": "Cyclostome phylogeny",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN37687925",
+        "SAMN37687927",
+        "SAMN37687929",
+        "SAMN37687931",
+        "SAMN37687933"
+      ],
+      "runs": [
+        "SRR26284181",
+        "SRR26284183",
+        "SRR26284188",
+        "SRR26284210",
+        "SRR26284222"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJNA720393",
+      "heading": "PRJNA720393",
+      "anchor": "prjna720393",
+      "title": "NOAA Genome Skimming of Marine animals inhabiting the US Exclusive Economic Zone",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN52826238",
+        "SAMN55037059",
+        "SAMN55037060",
+        "SAMN57239938"
+      ],
+      "runs": [
+        "SRR36182835",
+        "SRR37083673",
+        "SRR37083676",
+        "SRR38066845"
+      ],
+      "n_samples": 4
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "The nine passing samples split into three groups: PC1 (35%) separates European from North American samples and PC2 (21%) the native Atlantic larva from the Great Lakes samples; larva Pm#1, listed from the Rhine, sits with the Great Lakes samples.",
+      "options": "1-2",
+      "color_by": "population",
+      "note": "9 fitted, 0 projected, 5 not in the PCA. 61,938 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Within each genetic group distinct animals sit near KING 0 and between groups far below it; the only high pair is blood and liver of one male (Male7219), whose blood copy fails as a duplicate.",
+      "options": "",
+      "color_by": "",
+      "note": "78 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "The four NOAA/USNM genome skims (2.4-2.9x) fail on depth; every other sample has 12-119x and missingness near 0.1.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "14 of 14 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "F differs by group, not by sample quality: the European samples and the 13x Rhine larva show about 0.4, the Great Lakes samples about 0.13 and the native Atlantic larva below 0, because allele frequencies come from a cohort of three differentiated groups.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "13 of 14 samples have filtered estimates. Pipeline F is available for 13 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 14,
+    "possible_pairs": 91,
+    "measured_pairs": 78,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,418 @@
+{
+  "schema": 1,
+  "species": "neovison-vison",
+  "scientific_name": "Neovison vison",
+  "group": "mammals",
+  "assembly": "GCA_964106545.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b68",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 19,
+    "individual_wgs": 16,
+    "pass_qc": 15,
+    "wild_pass": 6,
+    "eligible": 6,
+    "selected": 6,
+    "strict": 6,
+    "dna_quality": {
+      "pass": 15
+    }
+  },
+  "populations": [
+    {
+      "name": "Maine",
+      "assigned": 7,
+      "evidence": "Field-collected Maine mink of PRJNA1164432. In the report PCA, PC1 (17.7% of variance) puts all six fitted Maine samples (+0.26 to +0.32) apart from every farm mink (-0.12 to -0.38); SAMN43901137 (QC fail, so not in the report PCA) sits with them on PC1 of the pipeline PCA (archive plink.eigenvec). Within Maine, PC3 and PC4 each pick out single animals (SAMN43901136, SAMN43901130, SAMN43901138) that have markedly lower heterozygosity on a few whole chromosomes (kinship/chromosome_stats.tsv), a sign of individual inbreeding, not of subgroups. Coastal island and inland localities are combined; seven animals cannot test finer structure",
+      "pass_qc": 6,
+      "wild_pass": 6,
+      "selected": 6,
+      "strict": 6
+    },
+    {
+      "name": "Farm mink",
+      "assigned": 9,
+      "evidence": "Domestic fur-farm stock from Denmark (P1) and Russia (Novosibirsk and Tver, P2), together on PC1 of the report PCA and apart from Maine. PC2 (10.9%) separates the four Novosibirsk Royal pastel mink (SAMN38466837-SAMN38466840), which are related to each other (pairs.tsv), from the other farm mink: family sampling within farm stock, not a separate population. Farms and colour lines may differ in ways nine animals cannot show. Bred line: no default-cohort role",
+      "pass_qc": 9,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA4493343",
+      "label": "PE_165",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMEA4516831",
+      "label": "liver",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN22819223",
+      "label": "mink_4-523",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38466837",
+      "label": "mink_5-534",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38466838",
+      "label": "mink_6-318",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38466839",
+      "label": "mink_6-319",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38466840",
+      "label": "mink_6-355",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15959011",
+      "label": "mink_7-317",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38466841",
+      "label": "mink_rp3",
+      "population": "Farm mink",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43901137",
+      "label": "ME.NV.17T.19",
+      "population": "Maine",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN17132131",
+      "label": "GSM4983788",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: other: multiplexed reduced representation; QC fail: missingness above 0.50 (f_miss 0.92); depth below 5× (0.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17132130",
+      "label": "GSM4983789",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: other: multiplexed reduced representation; QC fail: missingness above 0.50 (f_miss 0.94); depth below 5× (0.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19764019",
+      "label": "M4711",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB15663",
+      "heading": "PRJEB15663",
+      "anchor": "prjeb15663",
+      "title": "The first draft reference genome of the American mink (Neovison vison)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Cai Z, Petersen B, Sahana G, Madsen LB, Larsen K, Thomsen B, Bendixen C, Lund MS et al. 2017. The first draft reference genome of the American mink (Neovison vison). Scientific Reports 7:14564",
+      "doi": "10.1038/s41598-017-15169-z",
+      "url": "https://doi.org/10.1038/s41598-017-15169-z",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA4493343"
+      ],
+      "runs": [
+        "ERR1676595",
+        "ERR1676596"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB16307",
+      "heading": "PRJEB16307",
+      "anchor": "prjeb16307",
+      "title": "American mink genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Cai Z, Petersen B, Sahana G, Madsen LB, Larsen K, Thomsen B, Bendixen C, Lund MS et al. 2017. The first draft reference genome of the American mink (Neovison vison). Scientific Reports 7:14564",
+      "doi": "10.1038/s41598-017-15169-z",
+      "url": "https://doi.org/10.1038/s41598-017-15169-z",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA4516831"
+      ],
+      "runs": [
+        "ERR1697188",
+        "ERR1697189"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA660737",
+      "heading": "PRJNA660737 1",
+      "anchor": "prjna660737-1",
+      "title": "Genome analysis of American mink fur colour variations",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Manakhov AD, Mintseva MY, Andreev IA, Uralsky LI, Andreeva TV, Trapezov OV, Rogaev EI. 2020. Genome analysis of American minks reveals link of mutations in Ras-related protein-38 gene to Moyle brown coat phenotype. Scientific Reports 10:15876",
+      "doi": "10.1038/s41598-020-72239-5",
+      "url": "https://doi.org/10.1038/s41598-020-72239-5",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN15959011"
+      ],
+      "runs": [
+        "SRR12564099"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA660737",
+      "heading": "PRJNA660737 2",
+      "anchor": "prjna660737-2",
+      "title": "Genome analysis of American mink fur colour variations",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Manakhov AD, Mintseva MY, Andreeva TV, Trapezov OV, Rogaev EI. 2022. Shadow coat colour in American mink associated with a missense mutation in the KIT gene. Animal Genetics",
+      "doi": "10.1111/age.13202",
+      "url": "https://doi.org/10.1111/age.13202",
+      "link": "bioproject_link",
+      "scope": "samples",
+      "samples": [
+        "SAMN22819223"
+      ],
+      "runs": [
+        "SRR16676757",
+        "SRR16676758"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA660737",
+      "heading": "PRJNA660737 3",
+      "anchor": "prjna660737-3",
+      "title": "Genome analysis of American mink fur colour variations",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Manakhov AD, Aarakelyan NA, Lapteacru AV, Andreeva TV, Trapezov OV, Rogaev EI. 2024. Genomic analysis links the American mink Royal pastel coat phenotype to retroviral element type 1 insertion in the HPS3 gene. Animal Genetics",
+      "doi": "10.1111/age.13461",
+      "url": "https://doi.org/10.1111/age.13461",
+      "link": "bioproject_link",
+      "scope": "samples",
+      "samples": [
+        "SAMN38466837",
+        "SAMN38466838",
+        "SAMN38466839",
+        "SAMN38466840",
+        "SAMN38466841"
+      ],
+      "runs": [
+        "SRR27018820",
+        "SRR27018823",
+        "SRR27018824",
+        "SRR27018826",
+        "SRR27018827",
+        "SRR27018828"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJNA687044",
+      "heading": "PRJNA687044",
+      "anchor": "prjna687044",
+      "title": "Genes enhancing disease resistance in Aleutian disease virus (ADV) infected American mink (Neovison vison)",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN17132130",
+        "SAMN17132131"
+      ],
+      "runs": [
+        "SRR13283621",
+        "SRR13283622"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA741394",
+      "heading": "PRJNA741394",
+      "anchor": "prjna741394",
+      "title": "Neogale vison isolate:M4711 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Karimi K, Do DN, Wang J, Easley J, Borzouie S, Sargolzaei M, Plastow G, Wang Z et al. 2022. A chromosome-level genome assembly reveals genomic characteristics of the American mink (Neogale vison). Communications Biology 5:1381",
+      "doi": "10.1038/s42003-022-04341-5",
+      "url": "https://doi.org/10.1038/s42003-022-04341-5",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN19764019"
+      ],
+      "runs": [
+        "SRR15058516"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1164432",
+      "heading": "PRJNA1164432",
+      "anchor": "prjna1164432",
+      "title": "Fur Trade Project",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN43901130",
+        "SAMN43901134",
+        "SAMN43901136",
+        "SAMN43901137",
+        "SAMN43901138",
+        "SAMN43901139",
+        "SAMN43901140"
+      ],
+      "runs": [
+        "SRR30781042",
+        "SRR30781043",
+        "SRR30781045",
+        "SRR30781049",
+        "SRR30781056",
+        "SRR30781057",
+        "SRR30781058"
+      ],
+      "n_samples": 7
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the Maine field mink from all farm mink; PC2 is the related Novosibirsk Royal pastel family; Maine samples spread individually on PC3 (the hollow point is a Royal pastel relative projected under the separate rule)",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "14 fitted, 1 projected, 4 not in the PCA. 55,182 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: the two pooled Aleutian-disease groups fail the fixed criteria; SAMN43901137 (lowest-depth Maine sample) passes them but fails DNA quality by judgement",
+      "options": "",
+      "color_by": "group",
+      "note": "19 of 19 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth: SAMN43901137 has the lowest F of the cohort despite the lowest depth, from excess allele-imbalanced heterozygotes; Maine SAMN43901136 has the highest F (much lower heterozygosity on several chromosomes), which is biology, not a quality problem",
+      "options": "compare",
+      "color_by": "group",
+      "note": "16 of 19 samples have filtered estimates. Pipeline F is available for 16 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: the Novosibirsk Royal pastel farm family stands apart; no Maine pair is above the Maine background, so all six passing Maine mink are kept",
+      "options": "",
+      "color_by": "",
+      "note": "120 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 16,
+    "possible_pairs": 120,
+    "measured_pairs": 120,
+    "excluded_samples": 3,
+    "file": "kinship.tsv"
+  }
+}

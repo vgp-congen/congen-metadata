@@ -1,23 +1,23 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA6517822	pass		wild	54.3000	11.3500	Belt Sea	genome sample
-SAMEA6519818	pass		wild	56.6203	11.7313	Kattegat	
-SAMEA6519822	pass		wild	54.4411	10.6708	Belt Sea	
-SAMEA6519827	pass		wild	54.2441	11.3440	Belt Sea	
-SAMEA6519828	pass		wild	54.2441	11.3440	Belt Sea	
-SAMEA6519829	pass		wild	54.4961	10.6891	Belt Sea	
-SAMEA6519833	pass		wild	54.6116	15.4583	Bornholm Basin	
-SAMEA6519835	pass		wild	54.6116	15.4583	Bornholm Basin	
-SAMEA6519836	pass		wild	56.6916	3.1882	North Sea	
-SAMEA6519839	pass		wild	56.5111	2.9645	North Sea	
-SAMEA6519841	pass		wild	56.0865	7.1305	North Sea	
-SAMEA6519843	pass		wild	58.1745	-3.1761	North Sea	
-SAMEA6519853	pass		wild	55.2301	18.5910	Gdansk Deep	
-SAMEA6519857	pass		wild			Iceland	
-SAMEA6519858	pass		wild			Iceland	
-SAMEA6519860	pass		wild			Iceland	
-SAMEA6519861	pass		wild			Iceland	
-SAMEA6519862	pass		wild			Iceland	
-SAMEA6519863	pass		wild			Iceland	
-SAMEA6519864	pass		wild			Iceland	
-SAMEA6519865	pass		wild			Iceland	
-SAMEA6519866	pass		wild			Iceland	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA6517822	pass		pass	wild	54.3000	11.3500	Belt Sea		individual of the Weist et al. 2022 draft assembly, not of the mapped assembly; library differs from the cohort (PCR-free 550 bp insert, 2x250 bp, HiSeq 2500, about 45x)
+SAMEA6519818	pass		pass	wild	56.6203	11.7313	Kattegat		
+SAMEA6519822	pass		pass	wild	54.4411	10.6708	Belt Sea		
+SAMEA6519827	pass		pass	wild	54.2441	11.3440	Belt Sea		
+SAMEA6519828	pass		pass	wild	54.2441	11.3440	Belt Sea		
+SAMEA6519829	pass		pass	wild	54.4961	10.6891	Belt Sea		
+SAMEA6519833	pass		pass with notes	wild	54.6116	15.4583	Bornholm Basin		DNA quality note: a quarter of reads failed read filtering (the source reports 79% mapped), leaving the lowest depth in the cohort, but retained genotypes are ordinary once filtered for depth
+SAMEA6519835	pass		pass	wild	54.6116	15.4583	Bornholm Basin		
+SAMEA6519836	pass		pass	wild	56.6916	3.1882	North Sea		
+SAMEA6519839	pass		pass	wild	56.5111	2.9645	North Sea		
+SAMEA6519841	pass		pass	wild	56.0865	7.1305	North Sea		
+SAMEA6519843	pass		pass	wild	58.1745	-3.1761	North Sea		
+SAMEA6519853	pass		pass	wild	55.2301	18.5910	Gdansk Deep		
+SAMEA6519857	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519858	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519860	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519861	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519862	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519863	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519864	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519865	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	
+SAMEA6519866	pass		pass	wild			Iceland	Sampled in Iceland in November 2018; site and coordinates not reported.	

@@ -1,0 +1,1052 @@
+{
+  "schema": 1,
+  "species": "sparus-aurata",
+  "scientific_name": "Sparus aurata",
+  "group": "fishes",
+  "assembly": "GCA_900880675.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b28",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b28"
+  ],
+  "counts": {
+    "sequenced": 75,
+    "individual_wgs": 18,
+    "pass_qc": 3,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "Atlantic (wild)",
+      "assigned": 6,
+      "evidence": "P4 genotyped individuals of the same wild populations on the array: \"Wild individuals segregate into two closely bound Mediterranean and Atlantic clusters, which is consistent with previous findings indicating a low genetic differentiation between regions\" [P4:Discussion 4.2]. These pools come from the Atlantic populations Sbr_wild_1-3 (France, Spain) of P4 Table 1 [P4:Table 1]. Assignment is by the study's population, not by our genotypes (all are pools, excluded from kinship and PCA). Differentiation from the Mediterranean group is low; analysts may combine the two",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Mediterranean (wild)",
+      "assigned": 24,
+      "evidence": "P4 genotyped individuals of the same wild populations on the array: \"Wild individuals segregate into two closely bound Mediterranean and Atlantic clusters, which is consistent with previous findings indicating a low genetic differentiation between regions\" [P4:Discussion 4.2]. These pools come from the Mediterranean populations Sbr_wild_4-15 (Spain, Tunisia, Italy, Greece, Turkey) of P4 Table 1 [P4:Table 1]. Internal structure was not resolved by P4; a few escapees may be included. Farmed pools are left unassigned (farm stocks, not natural populations)",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 45,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA7325180",
+      "label": "Sbr_wild_1_pool1",
+      "population": "Atlantic (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325181",
+      "label": "Sbr_wild_1_pool2",
+      "population": "Atlantic (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325182",
+      "label": "Sbr_wild_2_pool1",
+      "population": "Atlantic (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325183",
+      "label": "Sbr_wild_2_pool2",
+      "population": "Atlantic (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325184",
+      "label": "Sbr_wild_3_pool1",
+      "population": "Atlantic (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325185",
+      "label": "Sbr_wild_3_pool2",
+      "population": "Atlantic (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325198",
+      "label": "Sbr_wild_10_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325199",
+      "label": "Sbr_wild_10_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325200",
+      "label": "Sbr_wild_11_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325201",
+      "label": "Sbr_wild_11_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325202",
+      "label": "Sbr_wild_12_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325203",
+      "label": "Sbr_wild_12_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325204",
+      "label": "Sbr_wild_13_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325205",
+      "label": "Sbr_wild_13_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325206",
+      "label": "Sbr_wild_14_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325207",
+      "label": "Sbr_wild_14_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325208",
+      "label": "Sbr_wild_15_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325209",
+      "label": "Sbr_wild_15_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325186",
+      "label": "Sbr_wild_4_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325187",
+      "label": "Sbr_wild_4_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325188",
+      "label": "Sbr_wild_5_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325189",
+      "label": "Sbr_wild_5_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325190",
+      "label": "Sbr_wild_6_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325191",
+      "label": "Sbr_wild_6_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325192",
+      "label": "Sbr_wild_7_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325193",
+      "label": "Sbr_wild_7_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325194",
+      "label": "Sbr_wild_8_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325195",
+      "label": "Sbr_wild_8_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325196",
+      "label": "Sbr_wild_9_pool1",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325197",
+      "label": "Sbr_wild_9_pool2",
+      "population": "Mediterranean (wild)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA8065503",
+      "label": "Disop1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172394",
+      "label": "Dorada-G_3_S2_L001",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN12172395",
+      "label": "Dorada-G_3_S2_L002",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172396",
+      "label": "Dorada-G_3_S2_L003",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172397",
+      "label": "Dorada-G_3_S2_L004",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172398",
+      "label": "Dorada-G_S2_L001",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172399",
+      "label": "Dorada-G_S2_L002",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172400",
+      "label": "Dorada-G_S2_L003",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172401",
+      "label": "Dorada-G_S2_L004",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172406",
+      "label": "Dorada_P_3_S1_L001",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172407",
+      "label": "Dorada_P_3_S1_L002",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172408",
+      "label": "Dorada_P_3_S1_L003",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172409",
+      "label": "Dorada_P_3_S1_L004",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172410",
+      "label": "Dorada_P_S1_L001",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172411",
+      "label": "Dorada_P_S1_L002",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172412",
+      "label": "Dorada_P_S1_L003",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12172413",
+      "label": "Dorada_P_S1_L004",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN12172412",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA6240470",
+      "label": "Pool B1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38739610",
+      "label": "SAFR1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38739612",
+      "label": "SANF1F",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38739614",
+      "label": "SANF2F",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN38739616",
+      "label": "SAPH1F",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325158",
+      "label": "Sbr_farm_10_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325159",
+      "label": "Sbr_farm_10_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325160",
+      "label": "Sbr_farm_11_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325161",
+      "label": "Sbr_farm_11_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325162",
+      "label": "Sbr_farm_12_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325142",
+      "label": "Sbr_farm_1_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325143",
+      "label": "Sbr_farm_1_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325144",
+      "label": "Sbr_farm_2_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325145",
+      "label": "Sbr_farm_2_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325146",
+      "label": "Sbr_farm_3_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325147",
+      "label": "Sbr_farm_3_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325149",
+      "label": "Sbr_farm_4_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325150",
+      "label": "Sbr_farm_5_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325151",
+      "label": "Sbr_farm_5_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325152",
+      "label": "Sbr_farm_6_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325153",
+      "label": "Sbr_farm_7_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325154",
+      "label": "Sbr_farm_8_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325155",
+      "label": "Sbr_farm_8_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325156",
+      "label": "Sbr_farm_9_pool1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7325157",
+      "label": "Sbr_farm_9_pool2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA104384835",
+      "label": "fSpaAur1",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN07965931",
+      "label": "larva_199",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA6240348",
+      "label": "pool A1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB19273",
+      "heading": "PRJEB19273",
+      "anchor": "prjeb19273",
+      "title": "Vertebrate_Genome_Project_FISH",
+      "status": "unpublished",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA104384835"
+      ],
+      "runs": [
+        "ERR3332423"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB40423",
+      "heading": "PRJEB40423",
+      "anchor": "prjeb40423",
+      "title": "European seabass and gilthead seabream population pools used for SNP discovery for the development of the 60K combined-species MedFish SNP array",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Peñaloza C, Manousaki T, Franch R, Tsakogiannis A, Sonesson AK, Aslam ML, Allal F, Bargelloni L, Houston RD, Tsigenopoulos CS 2021. Development and testing of a combined species SNP array for the European seabass (Dicentrarchus labrax) and gilthead seabream (Sparus aurata). Genomics 113:2096-2107",
+      "doi": "10.1016/j.ygeno.2021.04.038",
+      "url": "https://doi.org/10.1016/j.ygeno.2021.04.038",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA7325142",
+        "SAMEA7325143",
+        "SAMEA7325144",
+        "SAMEA7325145",
+        "SAMEA7325146",
+        "SAMEA7325147",
+        "SAMEA7325149",
+        "SAMEA7325150",
+        "SAMEA7325151",
+        "SAMEA7325152",
+        "SAMEA7325153",
+        "SAMEA7325154",
+        "SAMEA7325155",
+        "SAMEA7325156",
+        "SAMEA7325157",
+        "SAMEA7325158",
+        "SAMEA7325159",
+        "SAMEA7325160",
+        "SAMEA7325161",
+        "SAMEA7325162",
+        "SAMEA7325180",
+        "SAMEA7325181",
+        "SAMEA7325182",
+        "SAMEA7325183",
+        "SAMEA7325184",
+        "SAMEA7325185",
+        "SAMEA7325186",
+        "SAMEA7325187",
+        "SAMEA7325188",
+        "SAMEA7325189",
+        "SAMEA7325190",
+        "SAMEA7325191",
+        "SAMEA7325192",
+        "SAMEA7325193",
+        "SAMEA7325194",
+        "SAMEA7325195",
+        "SAMEA7325196",
+        "SAMEA7325197",
+        "SAMEA7325198",
+        "SAMEA7325199",
+        "SAMEA7325200",
+        "SAMEA7325201",
+        "SAMEA7325202",
+        "SAMEA7325203",
+        "SAMEA7325204",
+        "SAMEA7325205",
+        "SAMEA7325206",
+        "SAMEA7325207",
+        "SAMEA7325208",
+        "SAMEA7325209"
+      ],
+      "runs": [
+        "ERR4832643",
+        "ERR4832645",
+        "ERR4832646",
+        "ERR4832647",
+        "ERR4832650",
+        "ERR4832651",
+        "ERR4832652",
+        "ERR4832653",
+        "ERR4832659",
+        "ERR4832660",
+        "ERR4832664",
+        "ERR4832665",
+        "ERR4832666",
+        "ERR4832669",
+        "ERR4832670",
+        "ERR4832672",
+        "ERR4832674",
+        "ERR4832679",
+        "ERR4832963",
+        "ERR4832964",
+        "ERR4832965",
+        "ERR4832966",
+        "ERR4833219",
+        "ERR4833221",
+        "ERR4833223",
+        "ERR4833248",
+        "ERR4833251",
+        "ERR4833353",
+        "ERR4833529",
+        "ERR4833530",
+        "ERR4833588",
+        "ERR4833629",
+        "ERR4833630",
+        "ERR4833642",
+        "ERR4833643",
+        "ERR4833646",
+        "ERR4833659",
+        "ERR4833674",
+        "ERR4835430",
+        "ERR4835432",
+        "ERR4835439",
+        "ERR4835444",
+        "ERR4835450",
+        "ERR4835452",
+        "ERR4835456",
+        "ERR4835458",
+        "ERR4835479",
+        "ERR4836137",
+        "ERR4836200",
+        "ERR4878543"
+      ],
+      "n_samples": 50
+    },
+    {
+      "bioproject": "PRJNA551969",
+      "heading": "PRJNA551969",
+      "anchor": "prjna551969",
+      "title": "Gilthead sea bream (Sparus aurata) Sequencing data",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Pérez-Sánchez J, Naya-Català F, Soriano B, Piazzon MC, Hafez A, Gabaldón T, Llorens C, Sitjà-Bobadilla A, Calduch-Giner JA 2019. Genome sequencing and transcriptome analysis reveal recent species-specific gene duplications in the plastic gilthead sea bream (Sparus aurata). Frontiers in Marine Science 6:760",
+      "doi": "10.3389/fmars.2019.00760",
+      "url": "https://doi.org/10.3389/fmars.2019.00760",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12172394",
+        "SAMN12172395",
+        "SAMN12172396",
+        "SAMN12172397",
+        "SAMN12172398",
+        "SAMN12172399",
+        "SAMN12172400",
+        "SAMN12172401",
+        "SAMN12172406",
+        "SAMN12172407",
+        "SAMN12172408",
+        "SAMN12172409",
+        "SAMN12172410",
+        "SAMN12172411",
+        "SAMN12172412",
+        "SAMN12172413"
+      ],
+      "runs": [
+        "SRR9615483",
+        "SRR9615484",
+        "SRR9615491",
+        "SRR9615492",
+        "SRR9615493",
+        "SRR9615494",
+        "SRR9615501",
+        "SRR9615502",
+        "SRR9615503",
+        "SRR9615504",
+        "SRR9615521",
+        "SRR9615522",
+        "SRR9615523",
+        "SRR9615524",
+        "SRR9615525",
+        "SRR9615526"
+      ],
+      "n_samples": 16
+    },
+    {
+      "bioproject": "PRJNA1050571",
+      "heading": "PRJNA1050571",
+      "anchor": "prjna1050571",
+      "title": "Sparus aurata genomic resources",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Tsipourlianos A, Cardoso JCR, Angelakopoulos R, Kotoula A, Power DM, Mamuris Z, Moutou KA 2026. Evolution and retention of oxidative phosphorylation paralogues in euteleosts: insights from gilthead seabream and European seabass. BMC Genomics 27:1011",
+      "doi": "10.1186/s12864-026-13338-x",
+      "url": "https://doi.org/10.1186/s12864-026-13338-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN38739610",
+        "SAMN38739612",
+        "SAMN38739614",
+        "SAMN38739616"
+      ],
+      "runs": [
+        "SRR27173940",
+        "SRR27173941",
+        "SRR27173942",
+        "SRR27173945"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJEB33627",
+      "heading": "PRJEB33627 1",
+      "anchor": "prjeb33627-1",
+      "title": "Genomics of pigmentation and lack of operculum defects in cultivated gilthead seabream (Sparus aurata)",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Bertolini F, Ribani A, Capoccioni F, Buttazzoni L, Utzeri VJ, Bovo S, Schiavo G, Caggiano M, Fontanesi L, Rothschild MF 2020. Identification of a major locus determining a pigmentation defect in cultivated gilthead seabream (Sparus aurata). Animal Genetics 51:319-323",
+      "doi": "10.1111/age.12890",
+      "url": "https://doi.org/10.1111/age.12890",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMEA6240348",
+        "SAMEA6240470"
+      ],
+      "runs": [
+        "ERR3674774",
+        "ERR3674775",
+        "ERR3675332",
+        "ERR3675334"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJEB33627",
+      "heading": "PRJEB33627 2",
+      "anchor": "prjeb33627-2",
+      "title": "Genomics of pigmentation and lack of operculum defects in cultivated gilthead seabream (Sparus aurata)",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Bertolini F, Ribani A, Capoccioni F, Buttazzoni L, Utzeri VJ, Bovo S, Schiavo G, Caggiano M, Rothschild MF, Fontanesi L 2021. A comparative whole genome sequencing analysis identified a candidate locus for lack of operculum in cultivated gilthead seabream (Sparus aurata). Animal Genetics 52:365-370",
+      "doi": "10.1111/age.13049",
+      "url": "https://doi.org/10.1111/age.13049",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMEA8065503"
+      ],
+      "runs": [
+        "ERR5296643",
+        "ERR5296644"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA416845",
+      "heading": "PRJNA416845",
+      "anchor": "prjna416845",
+      "title": "Sparus aurata genome assembly",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Pauletto M, Manousaki T, Ferraresso S, Babbucci M, Tsakogiannis A, Louro B, Vitulo N, Quoc VH, Carraro R, Bertotto D, Franch R, Maroso F, et al. (25 authors) 2018. Genomic analysis of Sparus aurata reveals the evolutionary dynamics of sex-biased genes in a sequential hermaphrodite fish. Communications Biology 1:119",
+      "doi": "10.1038/s42003-018-0122-7",
+      "url": "https://doi.org/10.1038/s42003-018-0122-7",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07965931"
+      ],
+      "runs": [
+        "SRR6244981"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness for all 75 samples: the 57 pools (crosses, failing as pool-seq) sit at high depth and low missingness; the 18 individual-genome records are the reference fish, a doubled-haploid larva and 16 lane files of one IATS male, none of them wild",
+      "options": "",
+      "color_by": "type",
+      "note": "75 of 75 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0 for the 18 individual-genome records: the 16 lane files of the IATS male have almost no opposite homozygotes (one genome); KING itself is depressed by this composition and meaningless for the doubled haploid",
+      "options": "",
+      "color_by": "",
+      "note": "153 pairs plotted. Each panel has its own scales. 18 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 18,
+    "possible_pairs": 153,
+    "measured_pairs": 153,
+    "excluded_samples": 57,
+    "file": "kinship.tsv"
+  }
+}

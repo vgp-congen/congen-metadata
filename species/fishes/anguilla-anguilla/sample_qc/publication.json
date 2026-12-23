@@ -1,0 +1,441 @@
+{
+  "schema": 1,
+  "species": "anguilla-anguilla",
+  "scientific_name": "Anguilla anguilla",
+  "group": "fishes",
+  "assembly": "GCA_013347855.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b37",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 58,
+    "individual_wgs": 57,
+    "pass_qc": 53,
+    "wild_pass": 53,
+    "eligible": 49,
+    "selected": 49,
+    "strict": 47,
+    "dna_quality": {
+      "pass": 50,
+      "pass with notes": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "European eel (panmictic)",
+      "assigned": 55,
+      "evidence": "One panmictic species: P2 finds \"virtually no divergence between the majority of individuals, consistent with the assumption of panmixia\" across seven sites from Iceland to Morocco [P2:Results, Genetic variation], and P3 shows \"that European eels belong to one panmictic population\" across ten sites [P3:Abstract]. The report PCA agrees: no axis explains more than 2.3% of variance and each is driven by single low-depth fish, not by site. Direct study assignment covers the PRJNA812038 and PRJNA668259 fish; the Lake Veere, Elbe, Grand-Lieu, Ringhals (EU_1) and Sargasso (EU_2) eels are included by extrapolation from these species-wide findings. The three American-eel hybrids (DEC4) are left unassigned. Includes failing samples (membership is independent of QC).",
+      "pass_qc": 50,
+      "wild_pass": 50,
+      "selected": 49,
+      "strict": 47
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN12623627",
+      "label": "European eel sample for G10K-VGP reference genome",
+      "population": "European eel (panmictic)",
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN26366602",
+      "label": "Seb_03",
+      "population": "European eel (panmictic)",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26366604",
+      "label": "Seb_05",
+      "population": "European eel (panmictic)",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26366605",
+      "label": "Seb_06",
+      "population": "European eel (panmictic)",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26366606",
+      "label": "Seb_07",
+      "population": "European eel (panmictic)",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygosity with widespread allele-balance distortion (cross-sample contamination reported by the source study)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17394405",
+      "label": "YG-23Dec2018",
+      "population": "European eel (panmictic)",
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago; QC fail: missingness above 0.50 (f_miss 0.99); depth below 5× (0.4×)",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN26366577",
+      "label": "Bur_05",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: hybrid between Anguilla anguilla and Anguilla rostrata",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26366608",
+      "label": "Sto_02",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: hybrid between Anguilla anguilla and Anguilla rostrata",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26366609",
+      "label": "Sto_03",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: hybrid between Anguilla anguilla and Anguilla rostrata",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1007610",
+      "heading": "PRJNA1007610",
+      "anchor": "prjna1007610",
+      "title": "Anguilla anguilla (European eel) genome, fAngAng1, sequence data.",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN12623627"
+      ],
+      "runs": [
+        "SRR25709964",
+        "SRR25709965"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA554219",
+      "heading": "PRJNA554219",
+      "anchor": "prjna554219",
+      "title": "Study of speciation history of the Atlantic eels",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Nikolic N, Liu S, Jacobsen MW, Jónsson B, Bernatchez L, Gagnaire P-A, Hansen MM (2020) Speciation history of European (Anguilla anguilla) and American eel (A. rostrata), analysed using genomic data. Molecular Ecology 29(3): 565-577",
+      "doi": "10.1111/mec.15342",
+      "url": "https://doi.org/10.1111/mec.15342",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12257743",
+        "SAMN12257744"
+      ],
+      "runs": [
+        "SRR9688782",
+        "SRR9688783"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA668259",
+      "heading": "PRJNA668259",
+      "anchor": "prjna668259",
+      "title": "Low-coverage re-sequencing of European eel and American eel individuals",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Enbody ED, Pettersson ME, Sprehn CG, Palm S, Wickström H, Andersson L (2021) Ecological adaptation in European eels is based on phenotypic plasticity. Proceedings of the National Academy of Sciences USA 118(4): e2022620118",
+      "doi": "10.1073/pnas.2022620118",
+      "url": "https://doi.org/10.1073/pnas.2022620118",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16492506",
+        "SAMN16492519",
+        "SAMN16492742"
+      ],
+      "runs": [
+        "SRR12854721",
+        "SRR12854892",
+        "SRR12854969"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA693699",
+      "heading": "PRJNA693699",
+      "anchor": "prjna693699",
+      "title": "Anguilla anguilla isolate:tag_6206 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Parey E, Louis A, Montfort J, Bouchez O, Roques C, Iampietro C, Lluch J, Castinel A, Donnadieu C, Desvignes T, Floi Bucao C, Jouanno E, Wen M, Mejri S, Dirks R, Jansen H, Henkel C, Chen W-J, Zahm M, Cabau C, Klopp C, Thompson AW, Robinson-Rechavi M, Braasch I, Lecointre G, Bobe J, Postlethwait JH, Berthelot C, Roest Crollius H, Guiguen Y (2023) Genome structures resolve the early diversification of teleost fishes. Science 379(6632): 572-575",
+      "doi": "10.1126/science.abq4257",
+      "url": "https://doi.org/10.1126/science.abq4257",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN17394405"
+      ],
+      "runs": [
+        "SRR13496138"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA73577",
+      "heading": "PRJNA73577 1",
+      "anchor": "prjna73577-1",
+      "title": "Anguilla anguilla Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Henkel CV, Burgerhout E, de Wijze DL, Dirks RP, Minegishi Y, Jansen HJ, Spaink HP, Dufour S, Weltzien F-A, Tsukamoto K, van den Thillart GEEJM (2012) Primitive duplicate Hox clusters in the European eel's genome. PLoS ONE 7(2): e32231",
+      "doi": "10.1371/journal.pone.0032231",
+      "url": "https://doi.org/10.1371/journal.pone.0032231",
+      "link": "sample_match",
+      "scope": "runs",
+      "samples": [
+        "SAMN02777865"
+      ],
+      "runs": [
+        "SRR5235522",
+        "SRR5235523"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA73577",
+      "heading": "PRJNA73577 2",
+      "anchor": "prjna73577-2",
+      "title": "Anguilla anguilla Genome sequencing and assembly",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "runs",
+      "samples": [
+        "SAMN02777865"
+      ],
+      "runs": [
+        "SRR5235521"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA812038",
+      "heading": "PRJNA812038",
+      "anchor": "prjna812038",
+      "title": "Genome-wide methylation in the panmictic European eel (Anguilla anguilla)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Liu S, Tengstedt ANB, Jacobsen MW, Pujolar JM, Jónsson B, Lobón-Cervià J, Bernatchez L, Hansen MM (2022) Genome-wide methylation in the panmictic European eel (Anguilla anguilla). Molecular Ecology 31(16): 4286-4306",
+      "doi": "10.1111/mec.16586",
+      "url": "https://doi.org/10.1111/mec.16586",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN26366573",
+        "SAMN26366574",
+        "SAMN26366575",
+        "SAMN26366576",
+        "SAMN26366577",
+        "SAMN26366578",
+        "SAMN26366579",
+        "SAMN26366580",
+        "SAMN26366581",
+        "SAMN26366582",
+        "SAMN26366583",
+        "SAMN26366584",
+        "SAMN26366585",
+        "SAMN26366586",
+        "SAMN26366587",
+        "SAMN26366588",
+        "SAMN26366589",
+        "SAMN26366590",
+        "SAMN26366591",
+        "SAMN26366592",
+        "SAMN26366593",
+        "SAMN26366594",
+        "SAMN26366595",
+        "SAMN26366596",
+        "SAMN26366597",
+        "SAMN26366598",
+        "SAMN26366599",
+        "SAMN26366600",
+        "SAMN26366601",
+        "SAMN26366602",
+        "SAMN26366603",
+        "SAMN26366604",
+        "SAMN26366605",
+        "SAMN26366606",
+        "SAMN26366607",
+        "SAMN26366608",
+        "SAMN26366609",
+        "SAMN26366610",
+        "SAMN26366611",
+        "SAMN26366612",
+        "SAMN26366613",
+        "SAMN26366614",
+        "SAMN26366615",
+        "SAMN26366616",
+        "SAMN26366617",
+        "SAMN26366618",
+        "SAMN26366619",
+        "SAMN26366620",
+        "SAMN26366621",
+        "SAMN26366622"
+      ],
+      "runs": [
+        "SRR18207019",
+        "SRR18207030",
+        "SRR18207041",
+        "SRR18207052",
+        "SRR18207063",
+        "SRR18207064",
+        "SRR18207065",
+        "SRR18207066",
+        "SRR18207067",
+        "SRR18207068",
+        "SRR18207069",
+        "SRR18207070",
+        "SRR18207071",
+        "SRR18207072",
+        "SRR18207073",
+        "SRR18207074",
+        "SRR18207075",
+        "SRR18207076",
+        "SRR18207077",
+        "SRR18207078",
+        "SRR18207079",
+        "SRR18207080",
+        "SRR18207081",
+        "SRR18207082",
+        "SRR18207083",
+        "SRR18207084",
+        "SRR18207085",
+        "SRR18207086",
+        "SRR18207087",
+        "SRR18207088",
+        "SRR18207089",
+        "SRR18207090",
+        "SRR18207091",
+        "SRR18207092",
+        "SRR18207093",
+        "SRR18207094",
+        "SRR18207095",
+        "SRR18207096",
+        "SRR18207097",
+        "SRR18207098",
+        "SRR18207099",
+        "SRR18207100",
+        "SRR18207101",
+        "SRR18207102",
+        "SRR18207103",
+        "SRR18207104",
+        "SRR18207105",
+        "SRR18207106",
+        "SRR18207107",
+        "SRR18207108"
+      ],
+      "n_samples": 50
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Glass eels and silver eels from Iceland to Morocco, plus single eels from the Netherlands, the Czech Elbe, France, Sweden and (corrected point) the Sargasso spawning area; all wild-born, since the species cannot be bred in captivity.",
+      "options": "",
+      "color_by": "group",
+      "note": "2 of 58 samples have no coordinates and are not shown (Grand-Lieu lake Hi-C eel 1, Lake Veere eel (AZBK draft genome) 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "No geographic structure in this panmictic species: each axis explains about 2% of variance and is driven by single low-depth fish, not by site. The three projected American-eel hybrids sit at the centre of these axes; in the pipeline PCA, which includes them, they alone separate on PC1.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "50 fitted, 3 projected, 5 not in the PCA. 29,939 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The three hybrids (Sto_02, Sto_03, Bur_05) and the four contaminated Oved Sebou fish fall below their depth peers in filtered F (excess heterozygous calls); the genome individual does too, from sites where it alone carries the reference allele.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "57 of 58 samples have filtered estimates. Pipeline F is available for 57 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All WGS samples sit at 8-54x and under 20% missing; the Hi-C library fails the fixed criteria and the four Oved Sebou fish fail by judgement for contamination.",
+      "options": "",
+      "color_by": "group",
+      "note": "58 of 58 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "No relatives: the highest KING values (0.04-0.07) are among the contaminated Oved Sebou fish and among the three hybrids, from shared artefactual or foreign-ancestry heterozygosity; ordinary pairs stay between -0.06 and 0.02.",
+      "options": "",
+      "color_by": "",
+      "note": "1596 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 57,
+    "possible_pairs": 1596,
+    "measured_pairs": 1596,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

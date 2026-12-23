@@ -8,7 +8,9 @@ Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · only 1 of 10 passing samples are wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 1 sample is in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon
 | Reference assembly | [`GCA_020382885.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020382885.1/) — fScaArg1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 12, all from SRA runs |
-| Pass sample QC | **10** of 12 · 2 fail: non-WGS 1, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 1 wild (possible) · 8 hatchery/farmed stock (possible) · 1 unknown |
-| Location, passing | 2 with coordinates · 8 with none |
+| Pass sample QC | **10** of 12 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **1** of 12 · strict subset 0 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 24,443,300 |
 
 <details>
@@ -41,11 +43,40 @@ Population-genomic variant calls for 12 *Scatophagus argus* samples ([NCBI taxon
 
 ## Sample QC
 
-The 10 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**1 of 12** samples in the default cohort across 1 population; **10 of 12** pass QC; **0** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| South China | 10 | 9 | 1 | 1 | 0 |
+| *Unassigned* | 2 | 1 | 0 | 0 | 0 |
+| **Total** | 12 | 10 | 1 | 1 | 0 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (11):** 9 sample type · 2 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 9 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [55 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [15 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 10 samples that pass QC</summary>
 
 **Mean depth 100.2×** (IQR 76.1–104.5), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 1 | ██████ |
 | 15–20× | 0 |  |
@@ -55,7 +86,7 @@ The 10 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 60–100× | 3 | ██████████████████ |
 | 100×+ | 5 | ██████████████████████████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 100.2× | 11.0× `SAMN17189441` – 119.3× `SAMN16361240` |
 | Reads mapped | 99.3% | 98.1% `SAMN12623616` – 99.3% `SAMN16287476` |
@@ -63,33 +94,29 @@ The 10 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.021 | 0.020 `SAMN16361240` – 0.184 `SAMN12623616` |
 | Inbreeding coefficient F | 0.367 | -0.027 `SAMN12623616` – 0.377 `SAMN17189441` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 45 pairs, 41 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 0 |  |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 0 |  | first degree from here |
-| 0.221–0.265 | 3 | ██████████████████████████████ |  |
-| 0.265–0.309 | 1 | ██████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020382885.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020382885.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 12 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 4 of 12 samples (3 of 5 BioProjects).
 
 - **[PRJNA637812](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA637812)** · 7 samples · Scatophagus argus Genome sequencing
-  - *citation not yet reviewed*
+  - Huang Y, Mustapha UF, Huang Y, Tian C, Yang W, Chen H, Deng S, Zhu C, Jiang D, Li G (2021). A Chromosome-Level Genome Assembly of the Spotted Scat (Scatophagus argus). Genome Biology and Evolution 13(6):evab092 [doi:10.1093/gbe/evab092](https://doi.org/10.1093/gbe/evab092) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna637812-1)
+  - *no publication found* · 6 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna637812-2)
 - **[PRJNA559409](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA559409)** · 2 samples · Genome survey sequencing of Scatophagus argus
-  - *citation not yet reviewed*
+  - Huang Y, Jiang D, Li M, Mustapha UF, Tian C, Chen H, Huang Y, Deng S, Wu T, Zhu C, Li G (2019). Genome Survey of Male and Female Spotted Scat (Scatophagus argus). Animals 9(12):1117 [doi:10.3390/ani9121117](https://doi.org/10.3390/ani9121117) · [evidence](sample_qc/papers.md#prjna559409)
 - **[PRJNA1008551](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008551)** · 1 sample · Scatophagus argus (Spotted scat) genome, fScaArg1, sequence data.
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1008551)
 - **[PRJNA688809](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688809)** · 1 sample · Scatophagus argus mitochondrion seqrencing
-  - *citation not yet reviewed*
+  - Pan C, Gao C, Chen T, Yang C, Zeng D, Feng P, Jiang W, Chen X, Peng M (2021). The complete mitochondrial genome of Scatophagus argus (Perciformes, Scatophagidae) from Beibu Bay and phylogenetic analysis. Mitochondrial DNA Part B 6(9):2544-2545 [doi:10.1080/23802359.2021.1959445](https://doi.org/10.1080/23802359.2021.1959445) · [evidence](sample_qc/papers.md#prjna688809)
 - **[PRJNA936574](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA936574)** · 1 sample · Scatophagus argus
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna936574)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -97,22 +124,32 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (10 of 12):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/scatophagus-argus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/scatophagus-argus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 3.0 GiB file
-bcftools view -S pass.txt -Oz -o scatophagus-argus.pass.vcf.gz \
+# the default cohort (1 sample)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# every sample that passes QC (10 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (1 sample)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 3.0 GiB file
+bcftools view -S default.txt -Oz -o scatophagus-argus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/vcfs/raw.vcf.gz
 
-# their alignments, 200.7 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 3.2 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020382885.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

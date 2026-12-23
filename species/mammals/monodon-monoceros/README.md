@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 65 *Monodon monoceros* samples ([NCBI taxon 40151](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=40151)), produced by snpArcher against `GCA_005190385.4` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_005190385.4`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 65 *Monodon monoceros* samples ([NCBI taxon
 | Reference assembly | [`GCA_005190385.4`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_005190385.4/) — mMonMon2.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 65 across 67 sheet rows, all from SRA runs |
-| Pass sample QC | **62** of 65 · 3 fail: non-WGS 1, QC problem 1, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 62 wild |
-| Location, passing | 60 with coordinates · 1 with a place name only · 1 with none |
+| Pass sample QC | **61** of 65 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **60** of 65 · strict subset 57 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 15,785,487 |
 
 <details>
@@ -38,55 +40,81 @@ Population-genomic variant calls for 65 *Monodon monoceros* samples ([NCBI taxon
 
 ## Sample QC
 
-The 62 of 65 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 19.4×** (IQR 16.9–23.2), over mapped reads.
+**60 of 65** samples in the default cohort across 2 populations; **61 of 65** pass QC; **57** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Baffin Bay | 51 | 49 | 49 | 48 | 48 |
+| Northern Hudson Bay | 11 | 11 | 11 | 11 | 9 |
+| *Unassigned* | 3 | 1 | 1 | 1 | 0 |
+| **Total** | 65 | 61 | 61 | 60 | 57 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (5):** 4 QC failure · 1 relatedness. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 58 pass · 3 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [1,953 measured pairs](sample_qc/kinship.tsv) of 2,016 possible; an unmeasured pair is not evidence of unrelatedness · [plot](sample_qc/figures/relatedness.png) · [92 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 61 samples that pass QC</summary>
+
+**Mean depth 19.2×** (IQR 16.8–23.2), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 2 | ██ |
 | 10–15× | 5 | █████ |
 | 15–20× | 28 | ██████████████████████████████ |
-| 20–30× | 25 | ███████████████████████████ |
+| 20–30× | 24 | ██████████████████████████ |
 | 30–40× | 0 |  |
 | 40–60× | 1 | █ |
 | 60–100× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 19.4× | 9.1× `SAMN37748572` – 61.1× `SAMN29855413` |
+| Mean depth | 19.2× | 9.1× `SAMN37748572` – 61.1× `SAMN29855413` |
 | Reads mapped | 99.6% | 97.8% `SAMN29855413` – 99.7% `SAMN37748585` |
 | Properly paired | 97.8% | 96.4% `SAMN29855413` – 98.2% `SAMN37748527` |
-| Missingness F_MISS | 0.056 | 0.032 `SAMN07678023` – 0.078 `SAMN37748572` |
+| Missingness F_MISS | 0.055 | 0.032 `SAMN07678023` – 0.078 `SAMN37748572` |
 | Inbreeding coefficient F | -0.042 | -0.082 `SAMN37748524` – 0.151 `SAMN07678023` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,891 pairs, 1,656 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 234 | ██████████████████████████████ |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 0 |  | first degree from here |
-| 0.221–0.265 | 0 |  |  |
-| 0.265–0.309 | 1 | █ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_005190385.4`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_005190385.4`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 65 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 63 of 65 samples (4 of 5 BioProjects).
 
 - **[PRJNA1026538](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1026538)** · 60 samples · Narwhal resequencing
-  - *citation not yet reviewed*
+  - de Greef E, Müller C, Thorstensen MJ, Ferguson SH, Watt CA, Marcoux M, Petersen SD, Garroway CJ. 2024. Unraveling the Genetic Legacy of Commercial Whaling and Population Dynamics in Arctic Bowhead Whales and Narwhals. Global Change Biology 30(10): e17528. [doi:10.1111/gcb.17528](https://doi.org/10.1111/gcb.17528) · [evidence](sample_qc/papers.md#prjna1026538)
 - **[PRJNA520934](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA520934)** · 2 samples · Monodon monoceros isolate:NGI Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - *no publication found* · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna520934-1)
+  - *no publication found* · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna520934-2)
 - **[PRJNA399349](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399349)** · 1 sample · Monodon monoceros Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Zoonomia Consortium. 2020. A comparative genomics multitool for scientific discovery and conservation. Nature 587: 240-245. [doi:10.1038/s41586-020-2876-6](https://doi.org/10.1038/s41586-020-2876-6) · [evidence](sample_qc/papers.md#prjna399349)
 - **[PRJNA508363](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA508363)** · 1 sample · Monodon monoceros isolate:MVW Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Westbury MV, Petersen B, Garde E, Heide-Jørgensen MP, Lorenzen ED. 2019. Narwhal Genome Reveals Long-Term Low Genetic Diversity despite Current Large Abundance Size. iScience 15: 592-599. [doi:10.1016/j.isci.2019.03.023](https://doi.org/10.1016/j.isci.2019.03.023) · [evidence](sample_qc/papers.md#prjna508363)
 - **[PRJNA925093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA925093)** · 1 sample · Genome sequence of Beluga and Narwhal
-  - *citation not yet reviewed*
+  - Bringloe TT, Parent GJ. 2023. Contrasting new and available reference genomes to highlight uncertainties in assemblies and areas for future improvement: an example with monodontid species. BMC Genomics 24: 693. [doi:10.1186/s12864-023-09779-3](https://doi.org/10.1186/s12864-023-09779-3) · [evidence](sample_qc/papers.md#prjna925093)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -94,22 +122,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_005190385.4/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (62 of 65):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/monodon-monoceros/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/monodon-monoceros
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 8.7 GiB file
-bcftools view -S pass.txt -Oz -o monodon-monoceros.pass.vcf.gz \
+# the default cohort (60 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (57 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (61 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (61 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 8.7 GiB file
+bcftools view -S default.txt -Oz -o monodon-monoceros.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_005190385.4/vcfs/filtered.vcf.gz
 
-# their alignments, 1016.9 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_005190385.4/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_005190385.4/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 987.4 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_005190385.4/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_005190385.4/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

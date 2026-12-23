@@ -8,7 +8,9 @@ Population-genomic variant calls for 14 *Petromyzon marinus* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · only 9 of 14 samples pass (QC problem 4, duplicate 1). See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 9 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 14 *Petromyzon marinus* samples ([NCBI taxo
 | Reference assembly | [`GCA_048934315.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048934315.1/) — UKy_Petmar_22M1.pri1.0, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 14, all from SRA runs |
-| Pass sample QC | **9** of 14 · 5 fail: QC problem 4, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 9 wild |
-| Location, passing | 6 with a place name only · 3 with none |
+| Pass sample QC | **9** of 14 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **9** of 14 · strict subset 9 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 32,564,742 |
 
 <details>
@@ -41,11 +43,42 @@ Population-genomic variant calls for 14 *Petromyzon marinus* samples ([NCBI taxo
 
 ## Sample QC
 
-The 9 of 14 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**9 of 14** samples in the default cohort across 3 populations; **9 of 14** pass QC; **9** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Great Lakes (landlocked, introduced) | 4 | 3 | 3 | 3 | 3 |
+| Europe | 5 | 5 | 5 | 5 | 5 |
+| Native North American Atlantic | 4 | 1 | 1 | 1 | 1 |
+| *Unassigned* | 1 | 0 | 0 | 0 | 0 |
+| **Total** | 14 | 9 | 9 | 9 | 9 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (5):** 5 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!WARNING]
+> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
+>
+> - [DEC4](sample_qc/decisions.md#dec4) · Where did larva Pm#1 come from, given that P2 lists it from the River Rhine but its genotypes group with the Great Lakes samples? *interim: wild (possible); location left empty with both accounts in location_notes; stays a default-cohort candidate. Only the authors (or a human with access to their sample records) can settle the source.* (1 sample)
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [78 measured pairs](sample_qc/kinship.tsv) of 91 possible; an unmeasured pair is not evidence of unrelatedness · [plot](sample_qc/figures/relatedness.png) · [14 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 9 samples that pass QC</summary>
 
 **Mean depth 81.2×** (IQR 57.2–94.7), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 1 | ████████ |
 | 15–20× | 1 | ████████ |
@@ -55,7 +88,7 @@ The 9 of 14 samples that pass sample QC. Per-sample values are in [`qc_report.ts
 | 60–100× | 4 | ██████████████████████████████ |
 | 100×+ | 2 | ███████████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 81.2× | 12.6× `SAMN08109816` – 119.0× `SAMN37687927` |
 | Reads mapped | 99.8% | 99.6% `SAMN08109817` – 99.9% `SAMN44282437` |
@@ -63,24 +96,29 @@ The 9 of 14 samples that pass sample QC. Per-sample values are in [`qc_report.ts
 | Missingness F_MISS | 0.101 | 0.093 `SAMN37687933` – 0.194 `SAMN08109816` |
 | Inbreeding coefficient F | 0.339 | -0.054 `SAMN37687933` – 0.442 `SAMN08109816` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 36 pairs, 36 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_048934315.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_048934315.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 14 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 5 of 14 samples (3 of 5 BioProjects).
 
 - **[PRJNA1024071](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1024071)** · 5 samples · Cyclostome phylogeny
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1024071)
 - **[PRJNA720393](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA720393)** · 4 samples · NOAA Genome Skimming of Marine animals inhabiting the US Exclusive Economic Zone
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna720393)
 - **[PRJNA420358](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA420358)** · 2 samples · Lamprey WGS and RNA-Seq
-  - *citation not yet reviewed*
+  - Holland SJ, Berghuis LM, King JJ, Iyer LM, Sikora K, Fifield H, et al. (2018) Expansions, diversification, and interindividual copy number variations of AID/APOBEC family cytidine deaminase genes in lampreys. Proceedings of the National Academy of Sciences USA 115:E3211-E3220 [doi:10.1073/pnas.1720871115](https://doi.org/10.1073/pnas.1720871115) · [evidence](sample_qc/papers.md#prjna420358)
 - **[PRJNA779416](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA779416)** · 2 samples · Petromyzon marinus comparative sequencing of DNA from different tissues
-  - *citation not yet reviewed*
+  - Timoshevskaya N, Eskut KI, Timoshevskiy VA, Robb SMC, Holt C, Hess JE, et al. (2023) An improved germline genome assembly for the sea lamprey Petromyzon marinus illuminates the evolution of germline-specific chromosomes. Cell Reports 42:112263 [doi:10.1016/j.celrep.2023.112263](https://doi.org/10.1016/j.celrep.2023.112263) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna779416-1)
+  - Timoshevskiy VA, Timoshevskaya N, Eskut KI, Rajandran K, Smith JJ (2025) Biparental inheritance of germline-specific chromosomes in the sea lamprey and their roles in oocytes. Proceedings of the National Academy of Sciences USA 122:e2421883122 [doi:10.1073/pnas.2421883122](https://doi.org/10.1073/pnas.2421883122) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna779416-2)
 - **[PRJNA385973](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA385973)** · 1 sample · Petromyzon marinus strain:Wild | isolate:Male1.2015 | breed:Great Lakes Raw sequence reads
-  - *citation not yet reviewed*
+  - Smith JJ, Timoshevskaya N, Ye C, Holt C, Keinath MC, Parker HJ, et al. (2018) The sea lamprey germline genome provides insights into programmed genome rearrangement and vertebrate evolution. Nature Genetics 50:270-277 [doi:10.1038/s41588-017-0036-1](https://doi.org/10.1038/s41588-017-0036-1) · [evidence](sample_qc/papers.md#prjna385973)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -88,22 +126,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (9 of 14):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/petromyzon-marinus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/petromyzon-marinus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 5.3 GiB file
-bcftools view -S pass.txt -Oz -o petromyzon-marinus.pass.vcf.gz \
+# the default cohort (9 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (9 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (9 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (9 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 5.3 GiB file
+bcftools view -S default.txt -Oz -o petromyzon-marinus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/vcfs/filtered.vcf.gz
 
-# their alignments, 481.3 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 481.3 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048934315.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

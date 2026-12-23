@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "species": "archocentrus-centrarchus",
+  "scientific_name": "Archocentrus centrarchus",
+  "group": "fishes",
+  "assembly": "GCA_007364275.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b60",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b60"
+  ],
+  "counts": {
+    "sequenced": 24,
+    "individual_wgs": 21,
+    "pass_qc": 21,
+    "wild_pass": 20,
+    "eligible": 20,
+    "selected": 20,
+    "strict": 19,
+    "dna_quality": {
+      "pass": 19,
+      "pass with concern": 1,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Lake Managua",
+      "assigned": 10,
+      "evidence": "Source-lake population of the great Lake Managua. P2 found \"allopatric interlake genetic divergence\" between Lake Managua and crater Lake Xiloá but no sympatric structure within either lake [P2:Abstract], and P1 models Managua as the source from which Xiloá was colonised about 5,000 generations ago, with later admixture [P1:Results]. Here the ten Managua fish are uniform (within-lake filtered KING -0.011 to 0.007) and separate clearly from Xiloá (between-lake KING -0.155 to -0.097, DEC1) and in the PCA. Membership from BioSample name and run title, confirmed by the genetics.",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 9
+    },
+    {
+      "name": "Lake Xiloá",
+      "assigned": 10,
+      "evidence": "Crater-lake population of Lake Xiloá, founded from Lake Managua with a bottleneck (P1 Table S7 estimates about 900 founders) and later admixture [P1:Table S7]; P2 found it genetically distinct from Managua with no within-lake clusters [P2:Abstract]. Here the ten Xiloá fish have lower heterozygosity (filtered rate about 0.20 vs 0.23 in Managua) and slightly higher background kinship (KING -0.028 to 0.024) than Managua, as a founder population would, and separate from Managua in the PCA. Only ten fish from one lake; isolation from the source is partial (P1 admixture proportion 0.524).",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 10
+    },
+    {
+      "name": null,
+      "assigned": 4,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN16988351",
+      "label": "Flyer cichlid",
+      "population": null,
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (genome-wide excess heterozygosity on a mate-pair library, filtered F -0.50). Check heterozygosity in the same female's paired-end runs SRR13192256-SRR13192260 against these calls",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC5",
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN06379698",
+      "label": "pool_2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.90); depth below 5× (0.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN06379700",
+      "label": "pool_4",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.91); depth below 5× (0.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN06379701",
+      "label": "pool_5",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.93); depth below 5× (0.4×)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA376394",
+      "heading": "PRJNA376394",
+      "anchor": "prjna376394",
+      "title": "quaddRAD protocol",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Franchini P, Monné Parera D, Kautt AF, Meyer A. 2017. quaddRAD: a new high-multiplexing and PCR duplicate removal ddRAD protocol produces novel evolutionary insights in a nonradiating cichlid lineage. Molecular Ecology 26(10):2783-2795",
+      "doi": "10.1111/mec.14077",
+      "url": "https://doi.org/10.1111/mec.14077",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN06379698",
+        "SAMN06379700",
+        "SAMN06379701"
+      ],
+      "runs": [
+        "SRR5278303",
+        "SRR5278305",
+        "SRR5278309"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA682377",
+      "heading": "PRJNA682377",
+      "anchor": "prjna682377",
+      "title": "Amphilophus citrinellus and Archocentrus centrarchus de novo genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Xiong P, Hulsey CD, Fruciano C, Wong WY, Nater A, Kautt AF, Simakov O, Pippel M, Kuraku S, Meyer A, Franchini P. 2021. The comparative genomic landscape of adaptive radiation in crater lake cichlid fishes. Molecular Ecology 30(4):955-972. Supporting information MEC-30-955-s002.xlsx (Tables S1-S15) cited as P1:Table S1 etc.",
+      "doi": "10.1111/mec.15774",
+      "url": "https://doi.org/10.1111/mec.15774",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16988351"
+      ],
+      "runs": [
+        "SRR13192255"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA682530",
+      "heading": "PRJNA682530",
+      "anchor": "prjna682530",
+      "title": "Archocentrus centrarchus demographic analysis",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Xiong P, Hulsey CD, Fruciano C, Wong WY, Nater A, Kautt AF, Simakov O, Pippel M, Kuraku S, Meyer A, Franchini P. 2021. The comparative genomic landscape of adaptive radiation in crater lake cichlid fishes. Molecular Ecology 30(4):955-972. Supporting information MEC-30-955-s002.xlsx (Tables S1-S15) cited as P1:Table S1 etc.",
+      "doi": "10.1111/mec.15774",
+      "url": "https://doi.org/10.1111/mec.15774",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16993257",
+        "SAMN16993258",
+        "SAMN16993259",
+        "SAMN16993260",
+        "SAMN16993261",
+        "SAMN16993262",
+        "SAMN16993263",
+        "SAMN16993264",
+        "SAMN16993265",
+        "SAMN16993266",
+        "SAMN16993267",
+        "SAMN16993268",
+        "SAMN16993269",
+        "SAMN16993270",
+        "SAMN16993271",
+        "SAMN16993272",
+        "SAMN16993273",
+        "SAMN16993274",
+        "SAMN16993275",
+        "SAMN16993276"
+      ],
+      "runs": [
+        "SRR13197352",
+        "SRR13197353",
+        "SRR13197354",
+        "SRR13197355",
+        "SRR13197356",
+        "SRR13197357",
+        "SRR13197358",
+        "SRR13197359",
+        "SRR13197360",
+        "SRR13197361",
+        "SRR13197362",
+        "SRR13197363",
+        "SRR13197364",
+        "SRR13197365",
+        "SRR13197366",
+        "SRR13197367",
+        "SRR13197368",
+        "SRR13197369",
+        "SRR13197370",
+        "SRR13197371"
+      ],
+      "n_samples": 20
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (11%) separates the Lake Managua and Lake Xiloá fish completely, as the published interlake divergence predicts; PC2 splits Managua five against five but is barely stronger than the noise axes (see calls.md). The F1 female is left out because of its DNA quality concern.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "20 fitted, 0 projected, 4 not in the PCA. 47,988 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The F1 assembly female (mate-pair library, about 10x) stands far below every lake fish at filtered F -0.50, the basis of its DNA quality concern; Xiloá fish sit above Managua fish, as a founder population scored against both lakes' allele frequencies should.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "21 of 24 samples have filtered estimates. Pipeline F is available for 21 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Within-lake pairs cluster at KING near zero and between-lake pairs far below it; no pair approaches first or second degree, so the default cohort loses no one to kinship.",
+      "options": "",
+      "color_by": "population",
+      "note": "210 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "The three quaddRAD pools fail on depth (0.4x) and missingness (about 0.9) as well as being pooled RAD data; all 20 lake fish and the F1 female pass the fixed criteria.",
+      "options": "",
+      "color_by": "type",
+      "note": "24 of 24 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 21,
+    "possible_pairs": 210,
+    "measured_pairs": 210,
+    "excluded_samples": 3,
+    "file": "kinship.tsv"
+  }
+}

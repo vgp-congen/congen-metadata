@@ -1,0 +1,665 @@
+{
+  "schema": 1,
+  "species": "grus-americana",
+  "scientific_name": "Grus americana",
+  "group": "birds",
+  "assembly": "GCA_028858705.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b38",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b38"
+  ],
+  "counts": {
+    "sequenced": 57,
+    "individual_wgs": 57,
+    "pass_qc": 39,
+    "wild_pass": 29,
+    "eligible": 26,
+    "selected": 25,
+    "strict": 25,
+    "dna_quality": {
+      "pass": 37,
+      "pass with concern": 1,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "modern (post-bottleneck)",
+      "assigned": 41,
+      "evidence": "All birds sampled 2002-2020: the wild Aransas–Wood Buffalo population grew from about 16 birds in 1941, the captive flock was founded from its eggs, and the reintroduced EMP and Florida birds come from captive breeding [P1:Introduction] [P1:Methods 2.2.1]. In the report PCA (7,968 sites) wild, founder, captive-bred and EMP birds intermix with no axis above 6% of variance; residual structure is family sampling (captive families, the trio). Captive and wild groups carry some private variation [P1:Results], so analysts may split wild AWBP from captive-derived birds.",
+      "pass_qc": 39,
+      "wild_pass": 29,
+      "selected": 25,
+      "strict": 25
+    },
+    {
+      "name": "historical (pre-bottleneck, 1867–1893)",
+      "assigned": 16,
+      "evidence": "Museum toe pads from Kansas, South Dakota, Illinois, Indiana, Texas and Florida that P1 treats as \"representing the pre‐20th‐century bottleneck population\" [P1:Methods 2.2.2], before the collapse to about 20 birds; assigned from the study, not from our genetics, because their QC-VCF genotypes fail on DNA damage (DEC8).",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA116096730",
+      "label": "Grus27863",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096731",
+      "label": "Grus29585",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096732",
+      "label": "Grus71441",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096733",
+      "label": "Grus71442",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096734",
+      "label": "MCZ-110714",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096735",
+      "label": "MCZ-205536",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096736",
+      "label": "MCZ-220028",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096737",
+      "label": "MCZ-301262",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096738",
+      "label": "MCZ-301263",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096739",
+      "label": "MCZ-35730",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096740",
+      "label": "MCZ-42510",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096741",
+      "label": "MCZ-42511",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096742",
+      "label": "MCZ-4456",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096743",
+      "label": "MCZ-46872",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096744",
+      "label": "MCZ-46873",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096745",
+      "label": "MCZ-72973",
+      "population": "historical (pre-bottleneck, 1867–1893)",
+      "category": "QC failure",
+      "reason": "QC fail: pervasive spurious transition heterozygotes consistent with DNA damage",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN32775697",
+      "label": "Animal sample from Grus americana (whooping crane) for VGP genome, bGruAme1",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN12253918",
+      "label": "B10K-DU-012-65",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMEA116096700",
+      "label": "EB18_S91",
+      "population": "modern (post-bottleneck)",
+      "category": "relatedness",
+      "reason": "Close relative of EB16_S89 (moderate confidence). EB16_S89 was kept",
+      "retained": "SAMEA116096698",
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMEA116096706",
+      "label": "EB24_S96",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096708",
+      "label": "EB26_S98",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096709",
+      "label": "EB27_S99",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096710",
+      "label": "EB28_S100",
+      "population": "modern (post-bottleneck)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN32775745",
+      "retained": null,
+      "decisions": [
+        "DEC13",
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMEA116096711",
+      "label": "EB29_S101",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096714",
+      "label": "EB31_S103",
+      "population": "modern (post-bottleneck)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele depths suggest a small share of reads from another whooping crane). Check a read-based contamination estimate on the BAM before use",
+      "retained": null,
+      "decisions": [
+        "DEC9",
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMEA116096716",
+      "label": "EB33_S105",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096717",
+      "label": "EB34_S106",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096719",
+      "label": "EB37_S108",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096725",
+      "label": "EB42_S113",
+      "population": "modern (post-bottleneck)",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA116096727",
+      "label": "EB7_S118",
+      "population": "modern (post-bottleneck)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA116096695",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN32775744",
+      "label": "Maternal sample from Grus americana (whooping crane) for VGP genome, bGruAme1",
+      "population": "modern (post-bottleneck)",
+      "category": "reference animal",
+      "reason": "parent of the genome individual (trio parent)",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN32775745",
+      "label": "Paternal sample from Grus americana (whooping crane) for VGP genome, bGruAme1",
+      "population": "modern (post-bottleneck)",
+      "category": "reference animal",
+      "reason": "parent of the genome individual (trio parent)",
+      "retained": null,
+      "decisions": [
+        "DEC13",
+        "DEC15"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB80530",
+      "heading": "PRJEB80530",
+      "anchor": "prjeb80530",
+      "title": "Persistent genomic erosion in whooping cranes despite demographic recovery",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088",
+      "doi": "10.1111/mec.70088",
+      "url": "https://doi.org/10.1111/mec.70088",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA116096693",
+        "SAMEA116096694",
+        "SAMEA116096695",
+        "SAMEA116096696",
+        "SAMEA116096697",
+        "SAMEA116096698",
+        "SAMEA116096699",
+        "SAMEA116096700",
+        "SAMEA116096701",
+        "SAMEA116096702",
+        "SAMEA116096703",
+        "SAMEA116096704",
+        "SAMEA116096705",
+        "SAMEA116096706",
+        "SAMEA116096707",
+        "SAMEA116096708",
+        "SAMEA116096709",
+        "SAMEA116096710",
+        "SAMEA116096711",
+        "SAMEA116096712",
+        "SAMEA116096713",
+        "SAMEA116096714",
+        "SAMEA116096715",
+        "SAMEA116096716",
+        "SAMEA116096717",
+        "SAMEA116096718",
+        "SAMEA116096719",
+        "SAMEA116096720",
+        "SAMEA116096721",
+        "SAMEA116096722",
+        "SAMEA116096723",
+        "SAMEA116096724",
+        "SAMEA116096725",
+        "SAMEA116096726",
+        "SAMEA116096727",
+        "SAMEA116096728",
+        "SAMEA116096729",
+        "SAMEA116096730",
+        "SAMEA116096731",
+        "SAMEA116096732",
+        "SAMEA116096733",
+        "SAMEA116096734",
+        "SAMEA116096735",
+        "SAMEA116096736",
+        "SAMEA116096737",
+        "SAMEA116096738",
+        "SAMEA116096739",
+        "SAMEA116096740",
+        "SAMEA116096741",
+        "SAMEA116096742",
+        "SAMEA116096743",
+        "SAMEA116096744",
+        "SAMEA116096745"
+      ],
+      "runs": [
+        "ERR13719913",
+        "ERR13719914",
+        "ERR13719915",
+        "ERR13719916",
+        "ERR13719917",
+        "ERR13719918",
+        "ERR13719919",
+        "ERR13719920",
+        "ERR13719921",
+        "ERR13719922",
+        "ERR13719923",
+        "ERR13719924",
+        "ERR13719925",
+        "ERR13719926",
+        "ERR13719927",
+        "ERR13719928",
+        "ERR13719929",
+        "ERR13719930",
+        "ERR13719931",
+        "ERR13719932",
+        "ERR13719933",
+        "ERR13719934",
+        "ERR13719935",
+        "ERR13719936",
+        "ERR13719937",
+        "ERR13719938",
+        "ERR13719939",
+        "ERR13719940",
+        "ERR13719941",
+        "ERR13719942",
+        "ERR13719943",
+        "ERR13719944",
+        "ERR13719945",
+        "ERR13719946",
+        "ERR13719947",
+        "ERR13719948",
+        "ERR13719949",
+        "ERR13719950",
+        "ERR13719951",
+        "ERR13719952",
+        "ERR13719953",
+        "ERR13719954",
+        "ERR13719955",
+        "ERR13719956",
+        "ERR13719957",
+        "ERR13719958",
+        "ERR13719959",
+        "ERR13719960",
+        "ERR13719961",
+        "ERR13719962",
+        "ERR13719963",
+        "ERR13719964",
+        "ERR13719965",
+        "ERR13719966",
+        "ERR13719967",
+        "ERR13719968",
+        "ERR13719969",
+        "ERR13719970",
+        "ERR13719971",
+        "ERR13719972",
+        "ERR13719973",
+        "ERR13719974",
+        "ERR13719975",
+        "ERR13719976",
+        "ERR13719977",
+        "ERR13719978",
+        "ERR13719979",
+        "ERR13719980",
+        "ERR13719981",
+        "ERR13719982",
+        "ERR13719983",
+        "ERR13719984",
+        "ERR13719985",
+        "ERR13719986",
+        "ERR13719987",
+        "ERR13719988",
+        "ERR13719989",
+        "ERR13719990",
+        "ERR13719991",
+        "ERR13719992",
+        "ERR13719993",
+        "ERR13719994",
+        "ERR13719995",
+        "ERR13719996",
+        "ERR13719997",
+        "ERR13719998",
+        "ERR13719999",
+        "ERR13720000",
+        "ERR13720001",
+        "ERR13720002",
+        "ERR13720003",
+        "ERR13720004",
+        "ERR13720005",
+        "ERR13720006",
+        "ERR13720007"
+      ],
+      "n_samples": 53
+    },
+    {
+      "bioproject": "PRJNA545868",
+      "heading": "PRJNA545868",
+      "anchor": "prjna545868",
+      "title": "Bird 10,000 Genomes (B10K) Project - Family phase",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Feng S, Stiller J, Deng Y, Armstrong J, Fang Q, Reeve AH, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587:252-257",
+      "doi": "10.1038/s41586-020-2873-9",
+      "url": "https://doi.org/10.1038/s41586-020-2873-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12253918"
+      ],
+      "runs": [
+        "SRR9946407",
+        "SRR9946476",
+        "SRR9946602",
+        "SRR9947097"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1008089",
+      "heading": "PRJNA1008089",
+      "anchor": "prjna1008089",
+      "title": "Grus americana (whooping crane) genome, bGruAme1, sequence data.",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088",
+      "doi": "10.1111/mec.70088",
+      "url": "https://doi.org/10.1111/mec.70088",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN32775697"
+      ],
+      "runs": [
+        "SRR25728127"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1219299",
+      "heading": "PRJNA1219299",
+      "anchor": "prjna1219299",
+      "title": "Grus americana (whooping crane) genome, bGruAme2, sequence data",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088",
+      "doi": "10.1111/mec.70088",
+      "url": "https://doi.org/10.1111/mec.70088",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN32775744"
+      ],
+      "runs": [
+        "SRR32233569"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1219300",
+      "heading": "PRJNA1219300",
+      "anchor": "prjna1219300",
+      "title": "Grus americana (whooping crane) genome, bGruAme3, sequence data",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088",
+      "doi": "10.1111/mec.70088",
+      "url": "https://doi.org/10.1111/mec.70088",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN32775745"
+      ],
+      "runs": [
+        "SRR32233568"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Where the birds came from: wild AWBP birds at Aransas NWR or Wood Buffalo NP, founders and captive-bred birds placed at the WBNP founder origin, EMP birds at Necedah NWR, and the 1867–1893 museum specimens across the former range (these fail QC on DNA damage).",
+      "options": "",
+      "color_by": "group",
+      "note": "38 of 57 samples have no coordinates and are not shown (AWBP wild birds 19, ICF captive-bred birds 8, ICF founders hatched from wild eggs 6, EMP eggs from Necedah NWR 4, B10K Florida released bird 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of the passing modern birds: wild AWBP, wild-egg founders, captive-bred and EMP birds intermix and no axis explains more than 6% of variance, so the modern birds form one population; parent–offspring and sibling sets are projected (hollow).",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "32 fitted, 6 projected, 19 not in the PCA. 7,968 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: two same-genome pairs (0 opposite homozygotes), the recorded trio and captive families at parent–offspring level, and one wild full-sibling pair (EB16/EB18, one left out). The EB30/EB31 tie (KING 0.18) is recorded only; EB31 has a DNA quality concern.",
+      "options": "",
+      "color_by": "",
+      "note": "1596 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against genotype depth: modern birds cluster near F 0.5 at 9–25x, while the museum specimens sit far below (negative F) because damage creates spurious transition heterozygotes; that is why they fail, not higher real diversity. The 10x reference bird sits lower than its parents.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "57 of 57 samples have filtered estimates. Pipeline F is available for 57 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: every bird passes the fixed criteria; the 16 museum specimens fail by judgement on DNA damage and two modern copies fail as duplicates.",
+      "options": "",
+      "color_by": "group",
+      "note": "57 of 57 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 57,
+    "possible_pairs": 1596,
+    "measured_pairs": 1596,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

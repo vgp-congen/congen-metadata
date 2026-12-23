@@ -1,25 +1,25 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN19821493	pass		wild			China: Anhui province	
-SAMN19821494	pass		wild			China: Anhui province	
-SAMN36405434	pass		wild	25.0546	103.3813	China: Yunnan province	
-SAMN41257752	pass		wild				
-SAMN41257753	pass		wild				
-SAMN41257754	pass		wild				
-SAMN41257755	fail	duplicate of SAMN19821493 (KING 0.498)	wild				
-SAMN41257756	fail	duplicate of SAMN19821494 (KING 0.498)	wild				
-SAMN41257757	pass		wild			China: Hainan	
-SAMN41257758	pass		wild			China: Hainan	
-SAMN41257759	pass		wild			China: Hainan	
-SAMN41257760	pass		wild			China: Hainan	
-SAMN41257761	pass		wild			China: Hainan	
-SAMN41257762	pass		wild				
-SAMN41257763	pass		wild				
-SAMN41257764	pass		wild				
-SAMN41257765	pass		wild				
-SAMN41257766	pass		wild				
-SAMN41257767	pass		wild				
-SAMN41257768	pass		wild				
-SAMN41257769	pass		wild				
-SAMN41257770	pass		wild				
-SAMN41257771	pass		wild				
-SAMN41257772	pass		wild				
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN19821493	pass		pass	wild			China: Anhui	Captured in one cave in Anhui province in 2019; the cave is not named.	subspecies R. a. himalayanus (nuclear genome, per P2); mitochondrial genome introgressed from R. a. macrurus (mitonuclear mismatched)
+SAMN19821494	pass		pass	wild			China: Anhui	Captured in one cave in Anhui province in 2019; the cave is not named.	subspecies R. a. himalayanus (nuclear genome, per P2)
+SAMN36405434	pass		pass	wild	25.0546	103.3813	China: Yunnan	Coordinates are the cave where the bat was mist-netted, from the paper text. The paper's Figure 1A star for the genome bat is drawn in southern Guangxi instead.	
+SAMN41257752	pass		pass	wild			China: Anhui	Inferred: P1's original name 190103 matches Him-03, one of the ten bats P2 captured in one Anhui cave in 2019; the cave is not named.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257753	pass		pass	wild			China: Anhui	Inferred: P1's original name 190108 matches Him-08, one of the ten bats P2 captured in one Anhui cave in 2019; the cave is not named.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257754	pass		pass	wild			China: Anhui	Inferred: P1's original name 190112 matches Him-12, one of the ten bats P2 captured in one Anhui cave in 2019; the cave is not named.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257755	fail	duplicate of SAMN19821493	fail	wild			China: Anhui	Captured in one cave in Anhui province in 2019 (as its other record); the cave is not named.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number); mitochondrial genome introgressed from R. a. macrurus (mitonuclear mismatched)
+SAMN41257756	fail	duplicate of SAMN19821494	fail	wild			China: Anhui	Captured in one cave in Anhui province in 2019 (as its other record); the cave is not named.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257757	pass		pass	wild			China: Hainan	Inferred from the subspecies: R. a. hainanus is endemic to Hainan Island, where the paper maps its hainanus samples; the site is not published.	subspecies R. a. hainanus (P1 Table S1, matched by sample number)
+SAMN41257758	pass		pass	wild			China: Hainan	Inferred from the subspecies: R. a. hainanus is endemic to Hainan Island, where the paper maps its hainanus samples; the site is not published.	subspecies R. a. hainanus (P1 Table S1, matched by sample number)
+SAMN41257759	pass		pass	wild			China: Hainan	Inferred from the subspecies: R. a. hainanus is endemic to Hainan Island, where the paper maps its hainanus samples; the site is not published.	subspecies R. a. hainanus (P1 Table S1, matched by sample number)
+SAMN41257760	pass		pass	wild			China: Hainan	Inferred from the subspecies: R. a. hainanus is endemic to Hainan Island, where the paper maps its hainanus samples; the site is not published.	subspecies R. a. hainanus (P1 Table S1, matched by sample number)
+SAMN41257761	pass		pass	wild			China: Hainan	Inferred from the subspecies: R. a. hainanus is endemic to Hainan Island, where the paper maps its hainanus samples; the site is not published.	subspecies R. a. hainanus (P1 Table S1, matched by sample number)
+SAMN41257762	pass		pass	wild			China	Paper maps its R. a. macrurus site in southern China near Guangxi; the site of each bat is not published.	subspecies R. a. macrurus (P1 Table S1, matched by sample number)
+SAMN41257763	pass		pass	wild			China	Paper maps its R. a. macrurus site in southern China near Guangxi; the site of each bat is not published.	subspecies R. a. macrurus (P1 Table S1, matched by sample number)
+SAMN41257764	pass		pass	wild			China	Paper maps R. a. himalayanus sites in Yunnan and in eastern China (Anhui area); the site of each bat is not published.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257765	pass		pass	wild			China	Paper maps R. a. himalayanus sites in Yunnan and in eastern China (Anhui area); the site of each bat is not published.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257766	pass		pass	wild			China	Paper maps its R. a. macrurus site in southern China near Guangxi; the site of each bat is not published.	subspecies R. a. macrurus (P1 Table S1, matched by sample number)
+SAMN41257767	pass		pass	wild			China	Paper maps its R. a. macrurus site in southern China near Guangxi; the site of each bat is not published.	subspecies R. a. macrurus (P1 Table S1, matched by sample number)
+SAMN41257768	pass		pass	wild			China	Paper maps R. a. himalayanus sites in Yunnan and in eastern China (Anhui area); the site of each bat is not published.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257769	pass		pass	wild			China	Paper maps R. a. himalayanus sites in Yunnan and in eastern China (Anhui area); the site of each bat is not published.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257770	pass		pass	wild			China	Paper maps R. a. himalayanus sites in Yunnan and in eastern China (Anhui area); the site of each bat is not published.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257771	pass		pass	wild			China	Paper maps R. a. himalayanus sites in Yunnan and in eastern China (Anhui area); the site of each bat is not published.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)
+SAMN41257772	pass		pass	wild			China	Paper maps R. a. himalayanus sites in Yunnan and in eastern China (Anhui area); the site of each bat is not published.	subspecies R. a. himalayanus (P1 Table S1, matched by sample number)

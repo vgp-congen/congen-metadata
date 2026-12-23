@@ -8,7 +8,9 @@ Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 89
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · none of the 222 passing samples is wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 3 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 89
 | Reference assembly | [`GCA_036013475.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036013475.2/) — bColLiv1.pat.W.v2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 227 across 229 sheet rows, all from SRA runs |
-| Pass sample QC | **222** of 227 · 5 fail: duplicate 5 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 218 domesticated · 2 introduced/feral · 1 cross/hybrid · 1 other species |
-| Location, passing | 2 with coordinates · 17 with a place name only · 203 with none |
+| Pass sample QC | **220** of 227 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **3** of 227 · strict subset 3 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 53,747,450 |
 
 <details>
@@ -41,67 +43,92 @@ Population-genomic variant calls for 227 *Columba livia* samples ([NCBI taxon 89
 
 ## Sample QC
 
-The 222 of 227 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 12.1×** (IQR 10.5–14.7), over mapped reads.
+**3 of 227** samples in the default cohort across 1 population; **220 of 227** pass QC; **3** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| domestic and feral rock pigeon | 226 | 220 | 3 | 3 | 3 |
+| *Unassigned* | 1 | 0 | 0 | 0 | 0 |
+| **Total** | 227 | 220 | 3 | 3 | 3 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (224):** 215 sample type · 7 QC failure · 2 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 217 pass · 1 pass with notes · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [25,425 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [254 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 220 samples that pass QC</summary>
+
+**Mean depth 12.1×** (IQR 10.4–14.5), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 40 | █████████ |
 | 10–15× | 135 | ██████████████████████████████ |
-| 15–20× | 39 | █████████ |
+| 15–20× | 37 | ████████ |
 | 20–30× | 4 | █ |
 | 30–40× | 2 | █ |
 | 40–60× | 2 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 12.1× | 8.3× `SAMN17005677` – 49.8× `SAMN11518949` |
 | Reads mapped | 99.6% | 95.2% `SAMN17005675` – 99.9% `SAMN01057539` |
 | Properly paired | 97.3% | 89.8% `SAMN16912507` – 98.8% `SAMN17005632` |
 | Missingness F_MISS | 0.183 | 0.052 `SAMN43039853` – 0.282 `SAMN17005676` |
-| Inbreeding coefficient F | 0.228 | -0.407 `SAMN17005618` – 0.761 `SAMN10715662` |
+| Inbreeding coefficient F | 0.228 | 0.009 `SAMN16912498` – 0.761 `SAMN10715662` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 24,531 pairs, 24,518 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 10 | ██████████████████████████████ |  |
-| 0.088–0.133 | 1 | ███ | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 1 | ███ | first degree from here |
-| 0.221–0.265 | 1 | ███ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_036013475.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_036013475.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 227 samples (0 of 12 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 225 of 227 samples (10 of 12 BioProjects).
 
 - **[PRJNA682513](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA682513)** · 81 samples · The genetics of eye color in domestic pigeons
-  - *citation not yet reviewed*
+  - Si S, Xu X, Zhuang Y, Gao X, Zhang H, Zou Z, Luo SJ (2021). The genetics and evolution of eye color in domestic pigeons (Columba livia). PLoS Genetics 17(8):e1009770 [doi:10.1371/journal.pgen.1009770](https://doi.org/10.1371/journal.pgen.1009770) · [evidence](sample_qc/papers.md#prjna682513)
 - **[PRJNA680754](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA680754)** · 54 samples · Genetics of craniofacial variation in domestic pigeon
-  - *citation not yet reviewed*
+  - Boer EF, Van Hollebeke HF, Maclary ET, Holt C, Yandell M, Shapiro MD (2021). A ROR2 coding variant is associated with craniofacial variation in domestic pigeons. Current Biology 31(22):5069-5076.e5 [doi:10.1016/j.cub.2021.08.068](https://doi.org/10.1016/j.cub.2021.08.068) · [evidence](sample_qc/papers.md#prjna680754)
 - **[PRJNA167554](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA167554)** · 38 samples · Columba livia Genome sequencing and assembly
-  - *citation not yet reviewed*
-- **[PRJNA513877](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA513877)** · 18 samples · C.  livia genome resquencing
-  - *citation not yet reviewed*
+  - Shapiro MD, Kronenberg Z, Li C, Domyan ET, Pan H, Campbell M, Tan H, Huff CD, Hu H, Vickrey AI, Nielsen SC, Stringham SA, et al. (2013). Genomic diversity and evolution of the head crest in the rock pigeon. Science 339(6123):1063-1067 [doi:10.1126/science.1230422](https://doi.org/10.1126/science.1230422) · [evidence](sample_qc/papers.md#prjna167554)
+- **[PRJNA513877](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA513877)** · 18 samples · C. livia genome resquencing
+  - Bruders R, Van Hollebeke H, Osborne EJ, Kronenberg Z, Maclary E, Yandell M, Shapiro MD (2020). A copy number variant is associated with a spectrum of pigmentation patterns in the rock pigeon (Columba livia). PLoS Genetics 16(5):e1008274 [doi:10.1371/journal.pgen.1008274](https://doi.org/10.1371/journal.pgen.1008274) · [evidence](sample_qc/papers.md#prjna513877)
 - **[PRJNA986561](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA986561)** · 13 samples · Genetics of piebald patterning in domestic pigeons
-  - *citation not yet reviewed*
+  - Maclary ET, Wauer R, Phillips B, Brown A, Boer EF, Samani AM, Shapiro MD (2023). An allelic series at the EDNRB2 locus controls diverse piebalding patterns in the domestic pigeon. PLoS Genetics 19(10):e1010880 [doi:10.1371/journal.pgen.1010880](https://doi.org/10.1371/journal.pgen.1010880) · [evidence](sample_qc/papers.md#prjna986561)
 - **[PRJNA428271](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA428271)** · 9 samples · Genetics of wing pigment patterning in rock pigeon
-  - *citation not yet reviewed*
+  - Vickrey AI, Bruders R, Kronenberg Z, Mackey E, Bohlender RJ, Maclary ET, Maynez R, Osborne EJ, Johnson KP, Huff CD, Yandell M, Shapiro MD (2018). Introgression of regulatory alleles and a missense coding mutation drive plumage pattern diversity in the rock pigeon. eLife 7:e34803 [doi:10.7554/eLife.34803](https://doi.org/10.7554/eLife.34803) · [evidence](sample_qc/papers.md#prjna428271)
 - **[PRJNA427400](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA427400)** · 6 samples · Racing Pigeons Genome and Transcriptome sequencing
-  - *citation not yet reviewed*
+  - Gazda MA, Andrade P, Afonso S, Dilyte J, Archer JP, Lopes RJ, Faria R, Carneiro M (2018). Signatures of selection on standing genetic variation underlie athletic and navigational performance in racing pigeons. Molecular Biology and Evolution 35(5):1176-1189 [doi:10.1093/molbev/msy030](https://doi.org/10.1093/molbev/msy030) · [evidence](sample_qc/papers.md#prjna427400)
 - **[PRJNA532675](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA532675)** · 4 samples · Columba livia Genome sequencing
-  - *citation not yet reviewed*
+  - Shao Y, Tian HY, Zhang JJ, Kharrati-Koopaee H, Guo X, Zhuang XL, Li ML, Nanaie HA, Dehghani Tafti E, Shojaei B, Reza Namavar M, Sotoudeh N, Oluwakemi Ayoola A, Li JL, Liang B, Esmailizadeh A, Wang S, Wu DD (2020). Genomic and phenotypic analyses reveal mechanisms underlying homing ability in pigeon. Molecular Biology and Evolution 37(1):134-148 [doi:10.1093/molbev/msz208](https://doi.org/10.1093/molbev/msz208) · [evidence](sample_qc/papers.md#prjna532675)
 - **[PRJNA1003477](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1003477)** · 1 sample · Columba livia isolate:18282X1_RAH_MDS_004_M | breed:Homer Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Maclary ET, Holt C, Concepcion GT, Sovic I, Vickrey AI, Yandell M, Kronenberg Z, Shapiro MD (2024). Assembly and annotation of 2 high-quality columbid reference genomes from sequencing of a Columba livia x Columba guinea F1 hybrid. G3: Genes, Genomes, Genetics 14(2):jkad280 [doi:10.1093/g3journal/jkad280](https://doi.org/10.1093/g3journal/jkad280) · [evidence](sample_qc/papers.md#prjna1003477)
 - **[PRJNA1145944](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1145944)** · 1 sample · Columba livia (rock pigeon) genome, bColLiv3, sequence data
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1145944)
 - **[PRJNA1145953](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1145953)** · 1 sample · Columba livia (rock pigeon) genome, bColLiv2, sequence data
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1145953)
 - **[PRJNA837397](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA837397)** · 1 sample · Korean Columbidae family genome variation
-  - *citation not yet reviewed*
+  - Kim JA, Choi BS, Kim NS, Kang SG, Park JY, Yeo YG, Bae JH, Lee JH, Um T, Choi IY, An J (2022). Whole-genome sequencing revealed different demographic histories among the Korean endemic hill pigeon (Columba rupestris), rock pigeon (Columba livia var. domestica) and oriental turtle dove (Streptopelia orientalis). Genes & Genomics 44(10):1231-1242 [doi:10.1007/s13258-022-01288-z](https://doi.org/10.1007/s13258-022-01288-z) · [evidence](sample_qc/papers.md#prjna837397)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -109,22 +136,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (222 of 227):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/columba-livia/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/columba-livia
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 74.6 GiB file
-bcftools view -S pass.txt -Oz -o columba-livia.pass.vcf.gz \
+# the default cohort (3 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (3 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (220 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (3 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 74.6 GiB file
+bcftools view -S default.txt -Oz -o columba-livia.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/vcfs/filtered.vcf.gz
 
-# their alignments, 2020.4 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 35.6 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

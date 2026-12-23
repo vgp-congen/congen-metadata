@@ -1,18 +1,18 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN01000746	pass		unknown				data use: pre-publication release
-SAMN01000747	pass		unknown				data use: pre-publication release
-SAMN01000748	pass		unknown				data use: pre-publication release
-SAMN03387928	fail	pool-seq	wild			USA: Sun River Gibson Dam Montana	
-SAMN03387929	fail	pool-seq	wild			USA: Sun River Castle Rock Montana	
-SAMN03387930	fail	pool-seq	wild			USA: Grand Teton National Park North Wyoming	flag: excess heterozygosity (het_f -0.52)
-SAMN03387931	fail	pool-seq	wild			USA: Grand Teton National Park South Wyoming	
-SAMN03387932	fail	pool-seq	wild			USA: Whiskey Basin Wyoming	
-SAMN03387933	fail	pool-seq	wild			USA: Whiskey Basin Wyoming	
-SAMN07678102	pass		unknown				genome sample
-SAMN21500164	pass		wild	47.3700	-114.2600	USA: western Montana	
-SAMN21500165	pass		wild	47.3700	-114.2600	USA: western Montana	
-SAMN21500166	pass		wild	47.3700	-114.2600	USA: western Montana	
-SAMN21500167	pass		wild	47.3700	-114.2600	USA: western Montana	
-SAMN21500168	pass		wild	47.3700	-114.2600	USA: western Montana	
-SAMN21500169	pass		wild	47.3700	-114.2600	USA: western Montana	
-SAMN37320017	pass		lab strain/research colony				genome sample; fibroblast cell line, 1977
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN01000746	pass		pass with notes	unknown					DNA quality note: heterozygote allele balance at typical depth is broader and skewed toward the reference allele compared with the PRJNA764308 bighorns, as in all three 2012 ISGC libraries (about 10x, 100-bp reads), while homozygote other-allele reads are ordinary
+SAMN01000747	pass		pass with notes	unknown					DNA quality note: heterozygote allele balance at typical depth is broader and skewed toward the reference allele compared with the PRJNA764308 bighorns, as in all three 2012 ISGC libraries (about 10x, 100-bp reads), while homozygote other-allele reads are ordinary
+SAMN01000748	pass		pass with notes	unknown					DNA quality note: heterozygote allele balance at typical depth is broader and skewed toward the reference allele compared with the PRJNA764308 bighorns, as in all three 2012 ISGC libraries (about 10x, 100-bp reads), while homozygote other-allele reads are ordinary
+SAMN03387928	fail	pool-seq	fail	wild			USA: Montana, Sun River Gibson Dam		
+SAMN03387929	fail	pool-seq	fail	wild			USA: Montana, Sun River Castle Rock		
+SAMN03387930	fail	pool-seq	fail	wild			USA: Wyoming, Grand Teton National Park North		
+SAMN03387931	fail	pool-seq	fail	wild			USA: Wyoming, Grand Teton National Park South		
+SAMN03387932	fail	pool-seq	fail	wild			USA: Wyoming, Whiskey Basin		
+SAMN03387933	fail	pool-seq	fail	wild			USA: Wyoming, Whiskey Basin		
+SAMN07678102	pass		pass with notes	unknown				Sample provided by the San Diego Zoo Institute for Conservation Research (Frozen Zoo KB11339); birth origin unknown.	subspecies given by source paper: cremnobates (Peninsular bighorn sheep); DNA quality note: heterozygote allele balance is broader than in the other individually sequenced bighorns at similar or higher depth (2x250 PCR-free library), while homozygote other-allele reads are ordinary
+SAMN21500164	pass		pass	wild (possible)	47.3700	-114.2600	USA	Point from the source paper's sample table, shared by all six bighorns of the study and given without a place name; it lies in western Montana and may mark a sampling area rather than this animal's capture site.	
+SAMN21500165	pass		pass	wild (possible)	47.3700	-114.2600	USA	Point from the source paper's sample table, shared by all six bighorns of the study and given without a place name; it lies in western Montana and may mark a sampling area rather than this animal's capture site.	
+SAMN21500166	pass		pass	wild (possible)	47.3700	-114.2600	USA	Point from the source paper's sample table, shared by all six bighorns of the study and given without a place name; it lies in western Montana and may mark a sampling area rather than this animal's capture site.	
+SAMN21500167	pass		pass	wild (possible)	47.3700	-114.2600	USA	Point from the source paper's sample table, shared by all six bighorns of the study and given without a place name; it lies in western Montana and may mark a sampling area rather than this animal's capture site.	
+SAMN21500168	pass		pass	wild (possible)	47.3700	-114.2600	USA	Point from the source paper's sample table, shared by all six bighorns of the study and given without a place name; it lies in western Montana and may mark a sampling area rather than this animal's capture site.	
+SAMN21500169	pass		pass	wild (possible)	47.3700	-114.2600	USA	Point from the source paper's sample table, shared by all six bighorns of the study and given without a place name; it lies in western Montana and may mark a sampling area rather than this animal's capture site.	
+SAMN37320017	pass		pass	unknown				Primary fibroblast culture in the T.C. Hsu Cryo-Zoo collection, collected in 1977; origin of the animal not recorded.	recorded subspecies: nelsoni; flag: DNA from cultured cells

@@ -1,0 +1,437 @@
+{
+  "schema": 1,
+  "species": "arvicola-amphibius",
+  "scientific_name": "Arvicola amphibius",
+  "group": "mammals",
+  "assembly": "GCA_903992535.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b51",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b51"
+  ],
+  "counts": {
+    "sequenced": 29,
+    "individual_wgs": 29,
+    "pass_qc": 15,
+    "wild_pass": 10,
+    "eligible": 9,
+    "selected": 7,
+    "strict": 7,
+    "dna_quality": {
+      "pass": 13,
+      "pass with concern": 1,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Scotland (Aberdeen)",
+      "assigned": 10,
+      "evidence": "The ten Aberdeen animals form one genetic cluster: filtered KING among them -0.20 to 0.21 (median -0.03 with Aberdeen frequencies) against -1.5 to -2.0 to every English animal (kinship/pairs_stats.tsv), and they separate from the English animals on PC1 of the report PCA. British water voles fall into a Scottish and an English/Welsh mtDNA clade from two colonisations [P2:Introduction]. Internal structure: AV1822 is the most differentiated Aberdeen animal, and six animals form an extended family (DEC7, DEC15). Retained copies only; the PRJEB94947 copies are the same animals",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 7,
+      "strict": 7
+    },
+    {
+      "name": "England (south-east captive stocks)",
+      "assigned": 5,
+      "evidence": "The five English genomes (Wildwood Trust WW_M, WW_F and the genome individual; Coombeshead stock of Ashford and Isle of Grain, Kent, origin) are all far from Aberdeen (filtered KING -1.5 to -2.0) and nearer each other, the English and Welsh lineage to which all Wildwood captive voles belong [P2:Discussion]. Strong substructure: DG_Ash (Ashford) is distant from the rest (KING -0.5 to -0.65) and less heterozygous (filtered F 0.30), likely a small, separately founded line; captive origins limit how far this group stands for wild English water voles. Retained copies only",
+      "pass_qc": 5,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 14,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA117818188",
+      "label": "Sample_1-WW_M",
+      "population": "England (south-east captive stocks)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117818197",
+      "label": "Sample_10-WW_F",
+      "population": "England (south-east captive stocks)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117818198",
+      "label": "Sample_11-DG_IOG",
+      "population": "England (south-east captive stocks)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA117818201",
+      "label": "Sample_14-DG_Ash",
+      "population": "England (south-east captive stocks)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA994740",
+      "label": "mArvAmp1",
+      "population": "England (south-east captive stocks)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC9",
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117818190",
+      "label": "Sample_3-AV1853",
+      "population": "Scotland (Aberdeen)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (low-level reads carrying alleles otherwise seen only in the English animals). Check a contamination estimate from the BAM, or recompute heterozygosity and F without allele-imbalanced heterozygotes",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117818191",
+      "label": "Sample_4-AV1846",
+      "population": "Scotland (Aberdeen)",
+      "category": "relatedness",
+      "reason": "Close relative of Sample_12-AV1848 (moderate confidence). Sample_12-AV1848 was kept",
+      "retained": "SAMEA117818199",
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117818195",
+      "label": "Sample_8-AV1845",
+      "population": "Scotland (Aberdeen)",
+      "category": "relatedness",
+      "reason": "Close relative of Sample_12-AV1848 (high confidence). Sample_12-AV1848 was kept",
+      "retained": "SAMEA117818199",
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMEA118840308",
+      "label": "PRJEB94947-AV1822",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818196",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840316",
+      "label": "PRJEB94947-AV1830",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818194",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840314",
+      "label": "PRJEB94947-AV1838",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818193",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840309",
+      "label": "PRJEB94947-AV1844",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818200",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840315",
+      "label": "PRJEB94947-AV1845",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818195",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840320",
+      "label": "PRJEB94947-AV1846",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818191",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840319",
+      "label": "PRJEB94947-AV1848",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818199",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840307",
+      "label": "PRJEB94947-AV1849",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818189",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840317",
+      "label": "PRJEB94947-AV1852",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818192",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840312",
+      "label": "PRJEB94947-AV1853",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818190",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMEA118840310",
+      "label": "PRJEB94947-DG_Ash",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818201",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840318",
+      "label": "PRJEB94947-DG_IOG",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818198",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA118840311",
+      "label": "PRJEB94947-WW_F",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818197",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMEA118840313",
+      "label": "PRJEB94947-WW_M",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA117818188",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC6",
+      "question": "Were DG_Ash and DG_IOG wild-born (caught at Ashford and Isle of Grain, Kent) or bred at Coombeshead from stock of those places?",
+      "interim": "interim: captive (possible), type_basis judgement, notes captive facility and origin unknown: may be wild-born or captive-bred; location United Kingdom: England, Kent, Ashford and United Kingdom: England, Kent, Isle of Grain (record: wild origin of the animal or of its line); not default-cohort candidates. If the submitters confirm wild capture, both become wild with the same places and enter the candidate pool as the only English wild-origin animals (with a possible relationship check against each other: filtered KING -0.60)",
+      "affected_samples": 4
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJEB22206",
+      "heading": "PRJEB22206",
+      "anchor": "prjeb22206",
+      "title": "25_Genomes_for_25_Years_of_Genomics",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Carpenter AI, Smith M, Corton C, Oliver K, Skelton J, Betteridge E, Doulcan J, Quail MA, McCarthy SA, Uliano Da Silva M, Howe K, Torrance J, Wood J, Pelan S, Sims Y, Tricomi FF, Challis R, Threlfall J, Mead D, Blaxter M (2021). The genome sequence of the European water vole, Arvicola amphibius Linnaeus 1758. Wellcome Open Research 6:162",
+      "doi": "10.12688/wellcomeopenres.16753.1",
+      "url": "https://doi.org/10.12688/wellcomeopenres.16753.1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA994740"
+      ],
+      "runs": [
+        "ERR3133889",
+        "ERR3316031",
+        "ERR3316035"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB86998",
+      "heading": "PRJEB86998",
+      "anchor": "prjeb86998",
+      "title": "Water vole SNP discovery",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA117818188",
+        "SAMEA117818189",
+        "SAMEA117818190",
+        "SAMEA117818191",
+        "SAMEA117818192",
+        "SAMEA117818193",
+        "SAMEA117818194",
+        "SAMEA117818195",
+        "SAMEA117818196",
+        "SAMEA117818197",
+        "SAMEA117818198",
+        "SAMEA117818199",
+        "SAMEA117818200",
+        "SAMEA117818201"
+      ],
+      "runs": [
+        "ERR14743584",
+        "ERR14743585",
+        "ERR14743586",
+        "ERR14743587",
+        "ERR14743588",
+        "ERR14743589",
+        "ERR14743590",
+        "ERR14743591",
+        "ERR14743592",
+        "ERR14743593",
+        "ERR14743594",
+        "ERR14743595",
+        "ERR14743596",
+        "ERR14743597"
+      ],
+      "n_samples": 14
+    },
+    {
+      "bioproject": "PRJEB94947",
+      "heading": "PRJEB94947",
+      "anchor": "prjeb94947",
+      "title": "European water vole Arvicola amphibius conservation genetics",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA118840307",
+        "SAMEA118840308",
+        "SAMEA118840309",
+        "SAMEA118840310",
+        "SAMEA118840311",
+        "SAMEA118840312",
+        "SAMEA118840313",
+        "SAMEA118840314",
+        "SAMEA118840315",
+        "SAMEA118840316",
+        "SAMEA118840317",
+        "SAMEA118840318",
+        "SAMEA118840319",
+        "SAMEA118840320"
+      ],
+      "runs": [
+        "ERR15374991",
+        "ERR15374993",
+        "ERR15374996",
+        "ERR15374997",
+        "ERR15374998",
+        "ERR15375002",
+        "ERR15375003",
+        "ERR15380938",
+        "ERR15380939",
+        "ERR15380940",
+        "ERR15380941",
+        "ERR15380942",
+        "ERR15380943",
+        "ERR15380944"
+      ],
+      "n_samples": 14
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (46%) separates the Aberdeen wild voles from the English captive stocks, matching the Scottish and English lineages; PC2 separates the Ashford-origin Coombeshead vole from the other English animals. Two Aberdeen siblings are projected (hollow); the PRJEB94947 duplicate copies are not plotted.",
+      "options": "1-2",
+      "color_by": "population",
+      "note": "12 fitted, 2 projected, 15 not in the PCA. 64,978 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Each PRJEB94947 copy is the same genome as its PRJEB86998 copy (KING near 0.5); among the Aberdeen animals one sibship of three (AV1845, AV1846, AV1848) is pruned to one, and weaker second-degree ties are recorded but kept.",
+      "options": "",
+      "color_by": "",
+      "note": "406 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 14 measured samples are assigned to no population; their pairs are shown separately. 4 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The Aberdeen animals look homozygous (filtered F about 0.43-0.56) only because F is measured against allele frequencies pooled with the divergent English animals; the genome individual's negative F comes from missing homozygous calls in its 10x library, not from extra heterozygotes.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "29 of 29 samples have filtered estimates. Pipeline F is available for 29 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 29,
+    "possible_pairs": 406,
+    "measured_pairs": 406,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

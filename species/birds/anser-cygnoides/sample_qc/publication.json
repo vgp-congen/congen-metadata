@@ -1,0 +1,3829 @@
+{
+  "schema": 1,
+  "species": "anser-cygnoides",
+  "scientific_name": "Anser cygnoides",
+  "group": "birds",
+  "assembly": "GCA_040182565.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b4",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 302,
+    "individual_wgs": 229,
+    "pass_qc": 222,
+    "wild_pass": 9,
+    "eligible": 9,
+    "selected": 7,
+    "strict": 7,
+    "dna_quality": {
+      "pass": 219,
+      "pass with concern": 1,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Swan goose (undomesticated)",
+      "assigned": 10,
+      "evidence": "Genetic cluster: the ten undomesticated swan geese (five recorded \"Wild swan goose\", four swan geese of P2, one zoo-held swan goose of P10) are mutually unrelated apart from one family (filtered KING about 0 to each other, about -0.27 to domestic geese), separate from every domestic breed on report PC4 and pipeline PC2, and carry more heterozygosity than the domestic breeds. Origins (wild or captive) are unrecorded, so this is a lineage grouping; sampling places are unknown. P2 treats its swan geese as a wild population.",
+      "pass_qc": 10,
+      "wild_pass": 9,
+      "selected": 7,
+      "strict": 7
+    },
+    {
+      "name": "Chinese domestic geese",
+      "assigned": 211,
+      "evidence": "Domestic breeds derived from the swan goose ([P2:Results] \"most Chinese domestic goose breeds originated from the swan goose\"; [P1:Introduction] \"Chinese geese (except for the Yili goose breed) descended from the swan goose\"). One broad group for the bred animals, with strong internal breed structure: a north-south gradient on report PC1 (Zi and Huoyan geese against the Guangdong breeds) and separate Lion-head and Magang/Wuzong clusters on PC2 ([P3:Results] Huoyan and southern breeds separate at K = 2). Analyses of variation should treat breeds as strata. Duplicate copies, the two greylag hybrids, pools and non-WGS samples are unassigned; the Landes geese are another species.",
+      "pass_qc": 210,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 81,
+      "evidence": "",
+      "pass_qc": 2,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN19666339",
+      "label": "ASM202101V1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN01830643",
+      "label": "BGI_Goose",
+      "population": "Chinese domestic geese",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion of unknown cause). Check genotypes and allele balance separately in the 2013 and 2015 library sets",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN16538651",
+      "label": "CB02",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538652",
+      "label": "CB03",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538653",
+      "label": "CB04",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538654",
+      "label": "CB05",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538655",
+      "label": "CB06",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175422",
+      "label": "CL2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175433",
+      "label": "DA1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073406",
+      "label": "DZ1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073407",
+      "label": "DZ2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073408",
+      "label": "DZ3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813906",
+      "label": "FC01",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813907",
+      "label": "FC02",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813908",
+      "label": "FC03",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813909",
+      "label": "FC04",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813910",
+      "label": "FC05",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813911",
+      "label": "FC06",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813912",
+      "label": "FC07",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813913",
+      "label": "FC09",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073391",
+      "label": "FC1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073392",
+      "label": "FC2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073393",
+      "label": "FC3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813935",
+      "label": "FC31",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813939",
+      "label": "FC35",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813940",
+      "label": "FC36",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813942",
+      "label": "FC38",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813943",
+      "label": "FC39",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813944",
+      "label": "FC40",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813946",
+      "label": "FC42",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813947",
+      "label": "FC43",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813950",
+      "label": "FC46",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813952",
+      "label": "FC48",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813953",
+      "label": "FC49",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813956",
+      "label": "FC8",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175417",
+      "label": "GE2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813962",
+      "label": "GF06",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813965",
+      "label": "GF09",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813969",
+      "label": "GF13",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813971",
+      "label": "GF15",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813974",
+      "label": "GF18",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813975",
+      "label": "GF19",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813976",
+      "label": "GF20",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813977",
+      "label": "GF21",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813983",
+      "label": "GF27",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813994",
+      "label": "GF38",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813995",
+      "label": "GF39",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813996",
+      "label": "GF40",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16813997",
+      "label": "GF41",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814002",
+      "label": "GF46",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814003",
+      "label": "GF47",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814004",
+      "label": "GF48",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814005",
+      "label": "GF49",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533447",
+      "label": "G_GE_1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533448",
+      "label": "G_GE_2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533449",
+      "label": "G_GE_3",
+      "population": "Chinese domestic geese",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion and other-allele reads at homozygous sites (mixed DNA)",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN26533450",
+      "label": "G_GE_4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533451",
+      "label": "G_GE_5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533461",
+      "label": "G_HY_1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533462",
+      "label": "G_HY_2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533463",
+      "label": "G_HY_3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533464",
+      "label": "G_HY_4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533465",
+      "label": "G_HY_5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533466",
+      "label": "G_HY_6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533452",
+      "label": "G_WX_1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533453",
+      "label": "G_WX_2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533454",
+      "label": "G_WX_3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533441",
+      "label": "G_WZ_1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533442",
+      "label": "G_WZ_2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533443",
+      "label": "G_WZ_3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533444",
+      "label": "G_WZ_4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533445",
+      "label": "G_WZ_5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533446",
+      "label": "G_WZ_6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533455",
+      "label": "G_ZD_1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533456",
+      "label": "G_ZD_2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533457",
+      "label": "G_ZD_3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533458",
+      "label": "G_ZD_4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533459",
+      "label": "G_ZD_5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533460",
+      "label": "G_ZD_6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533467",
+      "label": "G_ZE_1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533468",
+      "label": "G_ZE_2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533469",
+      "label": "G_ZE_3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533470",
+      "label": "G_ZE_4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533471",
+      "label": "G_ZE_5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26533472",
+      "label": "G_ZE_6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175382",
+      "label": "HY01",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175383",
+      "label": "HY02",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175384",
+      "label": "HY03",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175385",
+      "label": "HY04",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175386",
+      "label": "HY05",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175387",
+      "label": "HY06",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175388",
+      "label": "HY07",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175389",
+      "label": "HY08",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175390",
+      "label": "HY09",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175391",
+      "label": "HY10",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175392",
+      "label": "HY11",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175393",
+      "label": "HY12",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175394",
+      "label": "HY13",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36176104",
+      "label": "HY14",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175395",
+      "label": "HY15",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175396",
+      "label": "HY16",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175397",
+      "label": "HY17",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175398",
+      "label": "HY18",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175399",
+      "label": "HY19",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175689",
+      "label": "HY20",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175400",
+      "label": "HY21",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175401",
+      "label": "HY22",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175402",
+      "label": "HY23",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175403",
+      "label": "HY24",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175404",
+      "label": "HY25",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175405",
+      "label": "HY26",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175406",
+      "label": "HY27",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175407",
+      "label": "HY28",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175408",
+      "label": "HY29",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175409",
+      "label": "HY30",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175366",
+      "label": "HY_B1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN36175367",
+      "label": "HY_B2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175368",
+      "label": "HY_B3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175369",
+      "label": "HY_B4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN36175370",
+      "label": "HY_B5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175371",
+      "label": "HY_B6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175372",
+      "label": "HY_B7",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175373",
+      "label": "HY_B8",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175374",
+      "label": "HY_Y1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175375",
+      "label": "HY_Y2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN36175376",
+      "label": "HY_Y3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175377",
+      "label": "HY_Y4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175378",
+      "label": "HY_Y5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175379",
+      "label": "HY_Y6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175380",
+      "label": "HY_Y7",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175381",
+      "label": "HY_Y8",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744273",
+      "label": "HZ1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744282",
+      "label": "HZ10",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744274",
+      "label": "HZ2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744275",
+      "label": "HZ3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744276",
+      "label": "HZ4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744277",
+      "label": "HZ5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744278",
+      "label": "HZ6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744279",
+      "label": "HZ7",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744280",
+      "label": "HZ8",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744281",
+      "label": "HZ9",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814070",
+      "label": "LH04",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814071",
+      "label": "LH05",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814075",
+      "label": "LH09",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073394",
+      "label": "LH1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073395",
+      "label": "LH2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073396",
+      "label": "LH3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814082",
+      "label": "LX05",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN16814086",
+      "label": "LX09",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN16073397",
+      "label": "LX1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814090",
+      "label": "LX13",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814091",
+      "label": "LX14",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814092",
+      "label": "LX16",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814093",
+      "label": "LX17",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073398",
+      "label": "LX2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814097",
+      "label": "LX21",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814098",
+      "label": "LX22",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814104",
+      "label": "LX28",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814105",
+      "label": "LX29",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073399",
+      "label": "LX3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814112",
+      "label": "LX36",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814113",
+      "label": "LX37",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814120",
+      "label": "LX45",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814121",
+      "label": "LX46",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814122",
+      "label": "LX47",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814123",
+      "label": "LX48",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814124",
+      "label": "LX49",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814125",
+      "label": "LX50",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744263",
+      "label": "MG1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744264",
+      "label": "MG2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175414",
+      "label": "MG2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744265",
+      "label": "MG3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175415",
+      "label": "MG3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744266",
+      "label": "MG4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744267",
+      "label": "MG5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744268",
+      "label": "MG6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744269",
+      "label": "MG7",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744270",
+      "label": "MG8",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744271",
+      "label": "MG9",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538656",
+      "label": "ST01",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175430",
+      "label": "ST01",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN16538657",
+      "label": "ST02",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538658",
+      "label": "ST03",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538659",
+      "label": "ST04",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538660",
+      "label": "ST05",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538661",
+      "label": "ST06",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744256",
+      "label": "ST1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744257",
+      "label": "ST2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744258",
+      "label": "ST3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744259",
+      "label": "ST4",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744260",
+      "label": "ST5",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744261",
+      "label": "ST6",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN18744262",
+      "label": "ST7",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073400",
+      "label": "TH1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073401",
+      "label": "TH2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073402",
+      "label": "TH3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN36175410",
+      "label": "WZ1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073403",
+      "label": "YK1",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073404",
+      "label": "YK2",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16073405",
+      "label": "YK3",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053238",
+      "label": "ZJ05",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053267",
+      "label": "ZJ07",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053465",
+      "label": "ZJ08",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053476",
+      "label": "ZJ09",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053482",
+      "label": "ZJ10",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053484",
+      "label": "ZJ12",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053486",
+      "label": "ZJ13",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053579",
+      "label": "ZJ14",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053598",
+      "label": "ZJ15",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41053599",
+      "label": "ZJ16",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15770947",
+      "label": "lion-head goose",
+      "population": "Chinese domestic geese",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12257601",
+      "label": "Anser cygnoides",
+      "population": "Swan goose (undomesticated)",
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN21928433",
+      "label": "SG1",
+      "population": "Swan goose (undomesticated)",
+      "category": "relatedness",
+      "reason": "Close relative of SG2 (high confidence). SG2 was kept",
+      "retained": "SAMN21928434",
+      "decisions": [
+        "DEC5",
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN21928435",
+      "label": "SG3",
+      "population": "Swan goose (undomesticated)",
+      "category": "relatedness",
+      "reason": "Close relative of SG2 (high confidence). SG2 was kept",
+      "retained": "SAMN21928434",
+      "decisions": [
+        "DEC5",
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN04562602",
+      "label": "95-108taihugoose",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159902",
+      "label": "A_13_6",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159903",
+      "label": "A_13_8",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159904",
+      "label": "A_17_3",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159905",
+      "label": "A_17_5",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159906",
+      "label": "A_17_7",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159907",
+      "label": "A_20_1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159908",
+      "label": "A_20_2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159909",
+      "label": "A_20_4",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159899",
+      "label": "A_9_4",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159900",
+      "label": "A_9_5",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28159901",
+      "label": "A_9_6",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, ATAC/chromatin",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538650",
+      "label": "CB01",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN13281505",
+      "label": "Goose assembly",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN12896863",
+      "label": "HLTG_B0181",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896850",
+      "label": "HLTG_B0244",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896860",
+      "label": "HLTG_B0362",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896862",
+      "label": "HLTG_B2913",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896852",
+      "label": "HLTG_B3150",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896849",
+      "label": "HLTG_B3206",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896845",
+      "label": "HLTG_B3260",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896853",
+      "label": "HLTG_B3269",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896855",
+      "label": "HLTG_B3484",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896865",
+      "label": "HLTG_B4639",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896857",
+      "label": "HLTG_B4739",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896856",
+      "label": "HLTG_B5000",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896858",
+      "label": "HLTG_B5008",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896859",
+      "label": "HLTG_B5014",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896861",
+      "label": "HLTG_B5015",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896844",
+      "label": "HLTG_B5016",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896848",
+      "label": "HLTG_B5039",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896847",
+      "label": "HLTG_B5042",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896851",
+      "label": "HLTG_B5051",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896864",
+      "label": "HLTG_B5074",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896846",
+      "label": "HLTG_B5092new",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12896854",
+      "label": "HLTG_B5110new",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26740350",
+      "label": "HY1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN36175366",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN26740351",
+      "label": "HY2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN36175369",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN26740352",
+      "label": "HY3",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN36175375",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN12886253",
+      "label": "LD-H-LVR-1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12886255",
+      "label": "LD-H-LVR-10",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12886252",
+      "label": "LD-H-LVR-2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12886257",
+      "label": "LD-H-LVR-4",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12886256",
+      "label": "LD-H-LVR-5",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12886258",
+      "label": "LD-H-LVR-6-LD-H-TG-13",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12886251",
+      "label": "LD-H-LVR-8-LD-H-TG-14",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12886254",
+      "label": "LD-H-LVR-9",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538662",
+      "label": "LD01",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538663",
+      "label": "LD02",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538664",
+      "label": "LD03",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538665",
+      "label": "LD04",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538666",
+      "label": "LD05",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16538667",
+      "label": "LD06",
+      "population": null,
+      "category": "QC failure",
+      "reason": "other species: Anser anser",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN16814083",
+      "label": "LX06",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN16814086",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN16814087",
+      "label": "LX10",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN16814082",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN30246266",
+      "label": "Male biological replicate 1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN30246267",
+      "label": "Male biological replicate 2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN30246268",
+      "label": "Male biological replicate 3",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26740341",
+      "label": "ST1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "duplicate of SAMN36175430",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN43452793",
+      "label": "WB1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452794",
+      "label": "WB2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452795",
+      "label": "WB3",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452796",
+      "label": "WB4",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452797",
+      "label": "WB5",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452798",
+      "label": "WW1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452799",
+      "label": "WW2",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452800",
+      "label": "WW3",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452801",
+      "label": "WW4",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43452802",
+      "label": "WW5",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097507",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097508",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097509",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097510",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation; QC fail: missingness above 0.50 (f_miss 0.51)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097511",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097512",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097513",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation; QC fail: missingness above 0.50 (f_miss 0.51)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097514",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation; QC fail: missingness above 0.50 (f_miss 0.51)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097515",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation; QC fail: missingness above 0.50 (f_miss 0.51)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097516",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation; QC fail: missingness above 0.50 (f_miss 0.51)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097517",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation; QC fail: missingness above 0.50 (f_miss 0.52)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28097518",
+      "label": "chongqing",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: RNA-seq, methylation; QC fail: missingness above 0.50 (f_miss 0.51)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1103430",
+      "heading": "PRJNA1103430",
+      "anchor": "prjna1103430",
+      "title": "Anser cygnoides breed:Zhijin white goose Raw sequence reads",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN41053238",
+        "SAMN41053267",
+        "SAMN41053465",
+        "SAMN41053476",
+        "SAMN41053482",
+        "SAMN41053484",
+        "SAMN41053486",
+        "SAMN41053579",
+        "SAMN41053598",
+        "SAMN41053599"
+      ],
+      "runs": [
+        "SRR28886718",
+        "SRR28886719",
+        "SRR28886720",
+        "SRR28886721",
+        "SRR28886722",
+        "SRR28886723",
+        "SRR28886724",
+        "SRR28886725",
+        "SRR28886726",
+        "SRR28886727"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJNA1152750",
+      "heading": "PRJNA1152750",
+      "anchor": "prjna1152750",
+      "title": "Pooling sequencing among WugangTong goose breed",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Yang Y, Wang H, Liu Y, et al. (2024) A novel codominant plumage color pattern of white breast patches in WugangTong geese was controlled by EDNRB2. Poultry Science 103:104324",
+      "doi": "10.1016/j.psj.2024.104324",
+      "url": "https://doi.org/10.1016/j.psj.2024.104324",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN43452793",
+        "SAMN43452794",
+        "SAMN43452795",
+        "SAMN43452796",
+        "SAMN43452797",
+        "SAMN43452798",
+        "SAMN43452799",
+        "SAMN43452800",
+        "SAMN43452801",
+        "SAMN43452802"
+      ],
+      "runs": [
+        "SRR30505137",
+        "SRR30505138",
+        "SRR30505139",
+        "SRR30505140",
+        "SRR30505141",
+        "SRR30505181",
+        "SRR30505182",
+        "SRR30505183",
+        "SRR30505184",
+        "SRR30505185"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJNA183603",
+      "heading": "PRJNA183603",
+      "anchor": "prjna183603",
+      "title": "Anser cygnoides breed:Zhedong Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P9",
+      "citation": "Lu L, Chen Y, Wang Z, et al. (2015) The goose genome sequence leads to insights into the evolution of waterfowl and susceptibility to fatty liver. Genome Biology 16:89",
+      "doi": "10.1186/s13059-015-0652-y",
+      "url": "https://doi.org/10.1186/s13059-015-0652-y",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN01830643"
+      ],
+      "runs": [
+        "SRR1963906",
+        "SRR1963907",
+        "SRR630149",
+        "SRR630150"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA313495",
+      "heading": "PRJNA313495",
+      "anchor": "prjna313495",
+      "title": "Anas platyrhynchos Raw sequence reads",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN04562602"
+      ],
+      "runs": [
+        "SRR3234674"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA554206",
+      "heading": "PRJNA554206",
+      "anchor": "prjna554206",
+      "title": "one wild goose genome re-sequencing",
+      "status": "matched",
+      "source": "P10",
+      "citation": "Gao G, Zhao X, Li Q, et al. (2016) Genome and metagenome analyses reveal adaptive evolution of the host and interaction with the gut microbiota in the goose. Scientific Reports 6:32961",
+      "doi": "10.1038/srep32961",
+      "url": "https://doi.org/10.1038/srep32961",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN12257601"
+      ],
+      "runs": [
+        "SRR9673283"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA575114",
+      "heading": "PRJNA575114",
+      "anchor": "prjna575114",
+      "title": "IIB/RAD sequencing of overfed Landes Geese",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279",
+      "doi": "10.1038/s41598-020-71210-8",
+      "url": "https://doi.org/10.1038/s41598-020-71210-8",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12886251",
+        "SAMN12886252",
+        "SAMN12886253",
+        "SAMN12886254",
+        "SAMN12886255",
+        "SAMN12886256",
+        "SAMN12886257",
+        "SAMN12886258"
+      ],
+      "runs": [
+        "SRR10214701",
+        "SRR10214702",
+        "SRR10214703",
+        "SRR10214704",
+        "SRR10214705",
+        "SRR10214706",
+        "SRR10214707",
+        "SRR10214708"
+      ],
+      "n_samples": 8
+    },
+    {
+      "bioproject": "PRJNA575503",
+      "heading": "PRJNA575503",
+      "anchor": "prjna575503",
+      "title": "Resequencing of 24 overfed Landes geese",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279",
+      "doi": "10.1038/s41598-020-71210-8",
+      "url": "https://doi.org/10.1038/s41598-020-71210-8",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12896844",
+        "SAMN12896845",
+        "SAMN12896846",
+        "SAMN12896847",
+        "SAMN12896848",
+        "SAMN12896849",
+        "SAMN12896850",
+        "SAMN12896851",
+        "SAMN12896852",
+        "SAMN12896853",
+        "SAMN12896854",
+        "SAMN12896855",
+        "SAMN12896856",
+        "SAMN12896857",
+        "SAMN12896858",
+        "SAMN12896859",
+        "SAMN12896860",
+        "SAMN12896861",
+        "SAMN12896862",
+        "SAMN12896863",
+        "SAMN12896864",
+        "SAMN12896865"
+      ],
+      "runs": [
+        "SRR10216487",
+        "SRR10216488",
+        "SRR10216489",
+        "SRR10216490",
+        "SRR10216491",
+        "SRR10216492",
+        "SRR10216493",
+        "SRR10216494",
+        "SRR10216495",
+        "SRR10216496",
+        "SRR10216497",
+        "SRR10216498",
+        "SRR10216499",
+        "SRR10216500",
+        "SRR10216501",
+        "SRR10216502",
+        "SRR10216503",
+        "SRR10216504",
+        "SRR10216505",
+        "SRR10216506",
+        "SRR10216507",
+        "SRR10216508"
+      ],
+      "n_samples": 22
+    },
+    {
+      "bioproject": "PRJNA589208",
+      "heading": "PRJNA589208",
+      "anchor": "prjna589208",
+      "title": "Anser cygnoides isolate:Tianfu Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P11",
+      "citation": "Li Y, Gao G, Lin Y, et al. (2020) Pacific Biosciences assembly with Hi-C mapping generates an improved, chromosome-level goose genome. GigaScience 9(10):giaa114",
+      "doi": "10.1093/gigascience/giaa114",
+      "url": "https://doi.org/10.1093/gigascience/giaa114",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN13281505"
+      ],
+      "runs": [
+        "SRR10483517"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA656093",
+      "heading": "PRJNA656093",
+      "anchor": "prjna656093",
+      "title": "The genome sequencing of Lion-head Goose",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN15770947"
+      ],
+      "runs": [
+        "SRR12418404"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA662026",
+      "heading": "PRJNA662026",
+      "anchor": "prjna662026",
+      "title": "Whole Genome Sequencing of Chinese goose",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26",
+      "doi": "10.1186/s40104-022-00826-9",
+      "url": "https://doi.org/10.1186/s40104-022-00826-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16073391",
+        "SAMN16073392",
+        "SAMN16073393",
+        "SAMN16073394",
+        "SAMN16073395",
+        "SAMN16073396",
+        "SAMN16073397",
+        "SAMN16073398",
+        "SAMN16073399",
+        "SAMN16073400",
+        "SAMN16073401",
+        "SAMN16073402",
+        "SAMN16073403",
+        "SAMN16073404",
+        "SAMN16073405",
+        "SAMN16073406",
+        "SAMN16073407",
+        "SAMN16073408"
+      ],
+      "runs": [
+        "SRR12603893",
+        "SRR12603894",
+        "SRR12603895",
+        "SRR12603896",
+        "SRR12603897",
+        "SRR12603898",
+        "SRR12603899",
+        "SRR12603900",
+        "SRR12603901",
+        "SRR12603902",
+        "SRR12603903",
+        "SRR12603904",
+        "SRR12603905",
+        "SRR12603906",
+        "SRR12603907",
+        "SRR12603908",
+        "SRR12603909",
+        "SRR12603910"
+      ],
+      "n_samples": 18
+    },
+    {
+      "bioproject": "PRJNA671609",
+      "heading": "PRJNA671609",
+      "anchor": "prjna671609",
+      "title": "The whole genome re-sequencing data of Lion head geese, Sichuan white geese and Landes geese",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Deng Y, Hu S, Luo C, et al. (2021) Integrative analysis of histomorphology, transcriptome and whole genome resequencing identified DIO2 gene as a crucial gene for the protuberant knob located on forehead in geese. BMC Genomics 22:487",
+      "doi": "10.1186/s12864-021-07822-9",
+      "url": "https://doi.org/10.1186/s12864-021-07822-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16538650",
+        "SAMN16538651",
+        "SAMN16538652",
+        "SAMN16538653",
+        "SAMN16538654",
+        "SAMN16538655",
+        "SAMN16538656",
+        "SAMN16538657",
+        "SAMN16538658",
+        "SAMN16538659",
+        "SAMN16538660",
+        "SAMN16538661",
+        "SAMN16538662",
+        "SAMN16538663",
+        "SAMN16538664",
+        "SAMN16538665",
+        "SAMN16538666",
+        "SAMN16538667"
+      ],
+      "runs": [
+        "SRR12904685",
+        "SRR12904686",
+        "SRR12904687",
+        "SRR12904688",
+        "SRR12904689",
+        "SRR12904690",
+        "SRR12904691",
+        "SRR12904692",
+        "SRR12904693",
+        "SRR12904694",
+        "SRR12904695",
+        "SRR12904696",
+        "SRR12904697",
+        "SRR12904698",
+        "SRR12904699",
+        "SRR12904700",
+        "SRR12904701",
+        "SRR12904702"
+      ],
+      "n_samples": 18
+    },
+    {
+      "bioproject": "PRJNA678815",
+      "heading": "PRJNA678815",
+      "anchor": "prjna678815",
+      "title": "Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Ouyang J, Zheng S, Huang M, et al. (2022) Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese. Communications Biology 5:1191",
+      "doi": "10.1038/s42003-022-04125-x",
+      "url": "https://doi.org/10.1038/s42003-022-04125-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN16813906",
+        "SAMN16813907",
+        "SAMN16813908",
+        "SAMN16813909",
+        "SAMN16813910",
+        "SAMN16813911",
+        "SAMN16813912",
+        "SAMN16813913",
+        "SAMN16813935",
+        "SAMN16813939",
+        "SAMN16813940",
+        "SAMN16813942",
+        "SAMN16813943",
+        "SAMN16813944",
+        "SAMN16813946",
+        "SAMN16813947",
+        "SAMN16813950",
+        "SAMN16813952",
+        "SAMN16813953",
+        "SAMN16813956",
+        "SAMN16813962",
+        "SAMN16813965",
+        "SAMN16813969",
+        "SAMN16813971",
+        "SAMN16813974",
+        "SAMN16813975",
+        "SAMN16813976",
+        "SAMN16813977",
+        "SAMN16813983",
+        "SAMN16813994",
+        "SAMN16813995",
+        "SAMN16813996",
+        "SAMN16813997",
+        "SAMN16814002",
+        "SAMN16814003",
+        "SAMN16814004",
+        "SAMN16814005",
+        "SAMN16814070",
+        "SAMN16814071",
+        "SAMN16814075",
+        "SAMN16814082",
+        "SAMN16814083",
+        "SAMN16814086",
+        "SAMN16814087",
+        "SAMN16814090",
+        "SAMN16814091",
+        "SAMN16814092",
+        "SAMN16814093",
+        "SAMN16814097",
+        "SAMN16814098",
+        "SAMN16814104",
+        "SAMN16814105",
+        "SAMN16814112",
+        "SAMN16814113",
+        "SAMN16814120",
+        "SAMN16814121",
+        "SAMN16814122",
+        "SAMN16814123",
+        "SAMN16814124",
+        "SAMN16814125"
+      ],
+      "runs": [
+        "SRR13119202",
+        "SRR13119203",
+        "SRR13119204",
+        "SRR13119205",
+        "SRR13119206",
+        "SRR13119207",
+        "SRR13119208",
+        "SRR13119209",
+        "SRR13119582",
+        "SRR13119583",
+        "SRR13119585",
+        "SRR13119586",
+        "SRR13119587",
+        "SRR13119588",
+        "SRR13119596",
+        "SRR13119597",
+        "SRR13119604",
+        "SRR13119605",
+        "SRR13119612",
+        "SRR13119613",
+        "SRR13119618",
+        "SRR13119619",
+        "SRR13119620",
+        "SRR13119621",
+        "SRR13119624",
+        "SRR13119625",
+        "SRR13119629",
+        "SRR13119630",
+        "SRR13119637",
+        "SRR13119642",
+        "SRR13119643",
+        "SRR13119715",
+        "SRR13119716",
+        "SRR13119718",
+        "SRR13119719",
+        "SRR13119724",
+        "SRR13119725",
+        "SRR13119726",
+        "SRR13119727",
+        "SRR13119740",
+        "SRR13119746",
+        "SRR13119747",
+        "SRR13119748",
+        "SRR13119749",
+        "SRR13119753",
+        "SRR13119755",
+        "SRR13119759",
+        "SRR13119763",
+        "SRR13119769",
+        "SRR13119773",
+        "SRR13119774",
+        "SRR13119776",
+        "SRR13119779",
+        "SRR13119780",
+        "SRR13119782",
+        "SRR13119784",
+        "SRR13119785",
+        "SRR13119787",
+        "SRR13119788",
+        "SRR13119792"
+      ],
+      "n_samples": 60
+    },
+    {
+      "bioproject": "PRJNA722049",
+      "heading": "PRJNA722049",
+      "anchor": "prjna722049",
+      "title": "Selective signature associated with coat colour in swan and greylag geese",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Yang Y, Wang H, Li G, Liu Y, Wang C, Qiu S, Wang X, Yao J, Zhu L, He D (2022) Using comparative genomics to detect mutations regulating plumage variations in graylag (A. anser) and swan geese (A. cygnoides). Gene 834:146612",
+      "doi": "10.1016/j.gene.2022.146612",
+      "url": "https://doi.org/10.1016/j.gene.2022.146612",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN18744256",
+        "SAMN18744257",
+        "SAMN18744258",
+        "SAMN18744259",
+        "SAMN18744260",
+        "SAMN18744261",
+        "SAMN18744262",
+        "SAMN18744263",
+        "SAMN18744264",
+        "SAMN18744265",
+        "SAMN18744266",
+        "SAMN18744267",
+        "SAMN18744268",
+        "SAMN18744269",
+        "SAMN18744270",
+        "SAMN18744271",
+        "SAMN18744273",
+        "SAMN18744274",
+        "SAMN18744275",
+        "SAMN18744276",
+        "SAMN18744277",
+        "SAMN18744278",
+        "SAMN18744279",
+        "SAMN18744280",
+        "SAMN18744281",
+        "SAMN18744282"
+      ],
+      "runs": [
+        "SRR14534354",
+        "SRR14534355",
+        "SRR14534356",
+        "SRR14534357",
+        "SRR14534358",
+        "SRR14534366",
+        "SRR14534377",
+        "SRR14534381",
+        "SRR14534382",
+        "SRR14534383",
+        "SRR14534384",
+        "SRR14534385",
+        "SRR14534386",
+        "SRR14534387",
+        "SRR14534388",
+        "SRR14534389",
+        "SRR14534390",
+        "SRR14534391",
+        "SRR14534393",
+        "SRR14534394",
+        "SRR14534395",
+        "SRR14534396",
+        "SRR14534397",
+        "SRR14534398",
+        "SRR14534399",
+        "SRR14534400"
+      ],
+      "n_samples": 26
+    },
+    {
+      "bioproject": "PRJNA736831",
+      "heading": "PRJNA736831",
+      "anchor": "prjna736831",
+      "title": "Anser cygnoides isolate:ASM202101V1 | breed:Lion-head goose Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P12",
+      "citation": "Zhao Q, Lin Z, Chen J, et al. (2023) Chromosome-level genome assembly of goose provides insight into the adaptation and growth of local goose breeds. GigaScience 12:giad003",
+      "doi": "10.1093/gigascience/giad003",
+      "url": "https://doi.org/10.1093/gigascience/giad003",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN19666339"
+      ],
+      "runs": [
+        "SRR15011189"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA767757",
+      "heading": "PRJNA767757",
+      "anchor": "prjna767757",
+      "title": "Whole Genome Sequencing of goose",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26",
+      "doi": "10.1186/s40104-022-00826-9",
+      "url": "https://doi.org/10.1186/s40104-022-00826-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN21928433",
+        "SAMN21928434",
+        "SAMN21928435",
+        "SAMN21928436"
+      ],
+      "runs": [
+        "SRR16146144",
+        "SRR16146145",
+        "SRR16146146",
+        "SRR16146147"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA813978",
+      "heading": "PRJNA813978",
+      "anchor": "prjna813978",
+      "title": "Whole-genome resequencing of 37 wild and domestic goose individuals",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN26533436",
+        "SAMN26533437",
+        "SAMN26533438",
+        "SAMN26533439",
+        "SAMN26533440",
+        "SAMN26533441",
+        "SAMN26533442",
+        "SAMN26533443",
+        "SAMN26533444",
+        "SAMN26533445",
+        "SAMN26533446",
+        "SAMN26533447",
+        "SAMN26533448",
+        "SAMN26533449",
+        "SAMN26533450",
+        "SAMN26533451",
+        "SAMN26533452",
+        "SAMN26533453",
+        "SAMN26533454",
+        "SAMN26533455",
+        "SAMN26533456",
+        "SAMN26533457",
+        "SAMN26533458",
+        "SAMN26533459",
+        "SAMN26533460",
+        "SAMN26533461",
+        "SAMN26533462",
+        "SAMN26533463",
+        "SAMN26533464",
+        "SAMN26533465",
+        "SAMN26533466",
+        "SAMN26533467",
+        "SAMN26533468",
+        "SAMN26533469",
+        "SAMN26533470",
+        "SAMN26533471",
+        "SAMN26533472"
+      ],
+      "runs": [
+        "SRR18273682",
+        "SRR18273683",
+        "SRR18273684",
+        "SRR18273685",
+        "SRR18273686",
+        "SRR18273687",
+        "SRR18273688",
+        "SRR18273689",
+        "SRR18273690",
+        "SRR18273691",
+        "SRR18273692",
+        "SRR18273693",
+        "SRR18273694",
+        "SRR18273695",
+        "SRR18273696",
+        "SRR18273697",
+        "SRR18273698",
+        "SRR18273699",
+        "SRR18273700",
+        "SRR18273701",
+        "SRR18273702",
+        "SRR18273703",
+        "SRR18273704",
+        "SRR18273705",
+        "SRR18273706",
+        "SRR18273707",
+        "SRR18273708",
+        "SRR18273709",
+        "SRR18273710",
+        "SRR18273711",
+        "SRR18273712",
+        "SRR18273713",
+        "SRR18273714",
+        "SRR18273715",
+        "SRR18273716",
+        "SRR18273717",
+        "SRR18273718"
+      ],
+      "n_samples": 37
+    },
+    {
+      "bioproject": "PRJNA817006",
+      "heading": "PRJNA817006",
+      "anchor": "prjna817006",
+      "title": "Whole Genome Sequencing of goose",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26",
+      "doi": "10.1186/s40104-022-00826-9",
+      "url": "https://doi.org/10.1186/s40104-022-00826-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN26740341",
+        "SAMN26740350",
+        "SAMN26740351",
+        "SAMN26740352"
+      ],
+      "runs": [
+        "SRR18355644",
+        "SRR18355645",
+        "SRR18355647",
+        "SRR18355648"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA835238",
+      "heading": "PRJNA835238",
+      "anchor": "prjna835238",
+      "title": "Anser cygnoides strain:Chinese local goose | breed:Sichuan White Goose Raw sequence reads",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN28097507",
+        "SAMN28097508",
+        "SAMN28097509",
+        "SAMN28097510",
+        "SAMN28097511",
+        "SAMN28097512",
+        "SAMN28097513",
+        "SAMN28097514",
+        "SAMN28097515",
+        "SAMN28097516",
+        "SAMN28097517",
+        "SAMN28097518"
+      ],
+      "runs": [
+        "SRR19142540",
+        "SRR19142541",
+        "SRR19142542",
+        "SRR19142543",
+        "SRR19142544",
+        "SRR19142545",
+        "SRR19142546",
+        "SRR19142547",
+        "SRR19142548",
+        "SRR19142549",
+        "SRR19142550",
+        "SRR19142551"
+      ],
+      "n_samples": 12
+    },
+    {
+      "bioproject": "PRJNA835242",
+      "heading": "PRJNA835242",
+      "anchor": "prjna835242",
+      "title": "Anser cygnoides strain:Chinese local goose | breed:Sichuan White Goose Raw sequence reads",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN28097507",
+        "SAMN28097508",
+        "SAMN28097509",
+        "SAMN28097510",
+        "SAMN28097511",
+        "SAMN28097512",
+        "SAMN28097513",
+        "SAMN28097514",
+        "SAMN28097515",
+        "SAMN28097516",
+        "SAMN28097517",
+        "SAMN28097518",
+        "SAMN28159899",
+        "SAMN28159900",
+        "SAMN28159901",
+        "SAMN28159902",
+        "SAMN28159903",
+        "SAMN28159904",
+        "SAMN28159905",
+        "SAMN28159906",
+        "SAMN28159907",
+        "SAMN28159908",
+        "SAMN28159909"
+      ],
+      "runs": [
+        "SRR19091382",
+        "SRR19091383",
+        "SRR19091384",
+        "SRR19091385",
+        "SRR19091386",
+        "SRR19091387",
+        "SRR19091388",
+        "SRR19091389",
+        "SRR19091390",
+        "SRR19091391",
+        "SRR19091392",
+        "SRR19091393",
+        "SRR19142624",
+        "SRR19142625",
+        "SRR19142626",
+        "SRR19142627",
+        "SRR19142628",
+        "SRR19142629",
+        "SRR19142630",
+        "SRR19142635",
+        "SRR19142636",
+        "SRR19142637",
+        "SRR19142638",
+        "SRR19142639",
+        "SRR19142640",
+        "SRR19142641",
+        "SRR19142642",
+        "SRR19142643",
+        "SRR19142644",
+        "SRR19142645",
+        "SRR19142646",
+        "SRR19142647",
+        "SRR19142648",
+        "SRR19142649"
+      ],
+      "n_samples": 23
+    },
+    {
+      "bioproject": "PRJNA868424",
+      "heading": "PRJNA868424",
+      "anchor": "prjna868424",
+      "title": "Transcriptome atlas of 34 goose tissues",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Huang M, Sun J, Wang J, et al. (2025) Goose multi-omics database: a comprehensive multi-omics database for goose genomics. Poultry Science 104(3):104842",
+      "doi": "10.1016/j.psj.2025.104842",
+      "url": "https://doi.org/10.1016/j.psj.2025.104842",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN30246266",
+        "SAMN30246267",
+        "SAMN30246268"
+      ],
+      "runs": [
+        "SRR21057644",
+        "SRR21057645",
+        "SRR21057646",
+        "SRR21057647",
+        "SRR21057741",
+        "SRR21057742"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA989585",
+      "heading": "PRJNA989585",
+      "anchor": "prjna989585",
+      "title": "Whole genome resequencing of Chinese local geese",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Wen J, Yu J, Zhang L, et al. (2023) Genomic analysis reveals candidate genes underlying sex-linked eyelid coloboma, feather color traits, and climatic adaptation in Huoyan geese. Animals 13(23):3608",
+      "doi": "10.3390/ani13233608",
+      "url": "https://doi.org/10.3390/ani13233608",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN36175366",
+        "SAMN36175367",
+        "SAMN36175368",
+        "SAMN36175369",
+        "SAMN36175370",
+        "SAMN36175371",
+        "SAMN36175372",
+        "SAMN36175373",
+        "SAMN36175374",
+        "SAMN36175375",
+        "SAMN36175376",
+        "SAMN36175377",
+        "SAMN36175378",
+        "SAMN36175379",
+        "SAMN36175380",
+        "SAMN36175381",
+        "SAMN36175382",
+        "SAMN36175383",
+        "SAMN36175384",
+        "SAMN36175385",
+        "SAMN36175386",
+        "SAMN36175387",
+        "SAMN36175388",
+        "SAMN36175389",
+        "SAMN36175390",
+        "SAMN36175391",
+        "SAMN36175392",
+        "SAMN36175393",
+        "SAMN36175394",
+        "SAMN36175395",
+        "SAMN36175396",
+        "SAMN36175397",
+        "SAMN36175398",
+        "SAMN36175399",
+        "SAMN36175400",
+        "SAMN36175401",
+        "SAMN36175402",
+        "SAMN36175403",
+        "SAMN36175404",
+        "SAMN36175405",
+        "SAMN36175406",
+        "SAMN36175407",
+        "SAMN36175408",
+        "SAMN36175409",
+        "SAMN36175410",
+        "SAMN36175414",
+        "SAMN36175415",
+        "SAMN36175417",
+        "SAMN36175422",
+        "SAMN36175430",
+        "SAMN36175433",
+        "SAMN36175689",
+        "SAMN36176104"
+      ],
+      "runs": [
+        "SRR25097993",
+        "SRR25097994",
+        "SRR25097995",
+        "SRR25097998",
+        "SRR25098001",
+        "SRR25098006",
+        "SRR25098010",
+        "SRR25098015",
+        "SRR25098017",
+        "SRR25098018",
+        "SRR25098019",
+        "SRR25098023",
+        "SRR25098024",
+        "SRR25098025",
+        "SRR25098026",
+        "SRR25098027",
+        "SRR25098028",
+        "SRR25098029",
+        "SRR25098030",
+        "SRR25098031",
+        "SRR25098032",
+        "SRR25098033",
+        "SRR25098034",
+        "SRR25098035",
+        "SRR25098036",
+        "SRR25098037",
+        "SRR25098038",
+        "SRR25098039",
+        "SRR25098040",
+        "SRR25098041",
+        "SRR25098042",
+        "SRR25098043",
+        "SRR25098044",
+        "SRR25098045",
+        "SRR25098046",
+        "SRR25098047",
+        "SRR25098048",
+        "SRR25098049",
+        "SRR25098050",
+        "SRR25098051",
+        "SRR25098052",
+        "SRR25098053",
+        "SRR25098054",
+        "SRR25098055",
+        "SRR25098056",
+        "SRR25098057",
+        "SRR25098058",
+        "SRR25098059",
+        "SRR25098060",
+        "SRR25098061",
+        "SRR25098062",
+        "SRR25098609",
+        "SRR25098988"
+      ],
+      "n_samples": 53
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Domestic breeds spread along a north-south axis (PC1) and breed clusters (PC2); the ten undomesticated swan geese (highlighted) separate on PC4. Landes geese are excluded as another species; the two greylag hybrids are projected.",
+      "options": "1-2 1-4",
+      "color_by": "group:Wild-labelled swan geese (PRJNA813978)|Swan geese (Wen 2023a)|Zoo swan goose (Gao 2016)",
+      "note": "213 fitted, 8 projected, 81 not in the PCA. 17,449 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Most leads are background; one family among the Wen 2023 swan geese (a parent and two offspring) costs two of the nine wild candidates.",
+      "options": "",
+      "color_by": "",
+      "note": "26106 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 8 measured samples are assigned to no population; their pairs are shown separately. 420 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All candidate swan geese pass depth and missingness; failures are other-species Landes, non-WGS embryos and tissues, pools and duplicates.",
+      "options": "",
+      "color_by": "type",
+      "note": "302 of 302 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The undomesticated swan geese carry more heterozygosity than the domestic breeds at any depth; two inbred Lianhua white geese and the hybrid Sichuan White goose stand out among domestic animals.",
+      "options": "",
+      "color_by": "type",
+      "note": "229 of 302 samples have filtered estimates."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 229,
+    "possible_pairs": 26106,
+    "measured_pairs": 26106,
+    "excluded_samples": 73,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,316 @@
+{
+  "schema": 1,
+  "species": "mustela-erminea",
+  "scientific_name": "Mustela erminea",
+  "group": "mammals",
+  "assembly": "GCA_009829155.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b80",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b80"
+  ],
+  "counts": {
+    "sequenced": 13,
+    "individual_wgs": 6,
+    "pass_qc": 6,
+    "wild_pass": 6,
+    "eligible": 3,
+    "selected": 3,
+    "strict": 3,
+    "dna_quality": {
+      "pass": 5,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Asian M. erminea (Beringian lineage)",
+      "assigned": 3,
+      "evidence": "P1 places MON in the Beringia clade [P1:Supplementary Table 9]; P2 groups T136, E26 (Yakutia) and MON (Mongolia) as the M. erminea cluster [P2:Table ST12; Supplementary Results]. In our data they share the lowest opposite-homozygote rates (IBS0 0.020-0.024). Thinly sampled: two regions 2,500 km apart.",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": "East lineage (M. richardsonii under DEC1)",
+      "assigned": 5,
+      "evidence": "P1 East clade [P1:Supplementary Table 9], from British Columbia, Vermont and southeast Alaska islands; P1 reports further substructure centred on Vermont [P1:Results]. Within-group IBS0 0.029-0.043 against 0.10-0.14 to the Asian M. erminea (exploratory run). All fail as other species under the DEC1 interim.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "West lineage (M. richardsonii under DEC1)",
+      "assigned": 1,
+      "evidence": "P1 West clade, \"a highly distinctive West clade\" [P1:Supplementary Table 9; Results]; the most divergent sample in our data (IBS0 0.12-0.20 to all others). A study grouping represented by one sample.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "North Pacific Coast island lineage (M. haidarum under DEC1)",
+      "assigned": 1,
+      "evidence": "P1 NPC island clade, \"NPC Island stoats, subspecies: M. e. haidarum\" [P1:Supplementary Table 9; Discussion]; distinct from both East and Asian samples in our data. A study grouping represented by one sample.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN08874299",
+      "label": "MSB148962",
+      "population": "East lineage (M. richardsonii under DEC1)",
+      "category": "QC failure",
+      "reason": "other species: Mustela richardsonii",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08874300",
+      "label": "MSB149365",
+      "population": "East lineage (M. richardsonii under DEC1)",
+      "category": "QC failure",
+      "reason": "other species: Mustela richardsonii",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08874294",
+      "label": "MSB152905",
+      "population": "East lineage (M. richardsonii under DEC1)",
+      "category": "QC failure",
+      "reason": "other species: Mustela richardsonii",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08874296",
+      "label": "MSB199855",
+      "population": "East lineage (M. richardsonii under DEC1)",
+      "category": "QC failure",
+      "reason": "other species: Mustela richardsonii",
+      "retained": null,
+      "decisions": [
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN08874297",
+      "label": "MSB43333",
+      "population": "East lineage (M. richardsonii under DEC1)",
+      "category": "QC failure",
+      "reason": "other species: Mustela richardsonii",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08874295",
+      "label": "MSB221783",
+      "population": "North Pacific Coast island lineage (M. haidarum under DEC1)",
+      "category": "QC failure",
+      "reason": "other species: Mustela haidarum",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08874301",
+      "label": "MSB144524",
+      "population": "West lineage (M. richardsonii under DEC1)",
+      "category": "QC failure",
+      "reason": "other species: Mustela richardsonii",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08874298",
+      "label": "MSB145234",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: hybrid between Mustela erminea and Mustela richardsonii",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN08874302",
+      "label": "MSB215111",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: hybrid between Mustela erminea and Mustela richardsonii",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN12611999",
+      "label": "Stoat sample for G10K-VGP reference genome",
+      "population": null,
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC4"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC1",
+      "question": "Should this review follow the split of Mustela erminea sensu lato into M. erminea, M. richardsonii and M. haidarum, failing the North American samples identified as the latter two as other species?",
+      "interim": "interim: yes. BC, REV, VT, ANN, KUP and NM fail as other species: Mustela richardsonii and POW as other species: Mustela haidarum (direct identification by voucher-matched GenBank records and P2, NCBI Taxonomy names, genome-wide separation from the Eurasian M. erminea); SYT and YTAK, admixed between the East and Beringian lineages, pass QC with the named hybrid flag (DEC2) and stay out of the default cohort. If the dataset is meant as M. erminea sensu lato, all nine would pass with lineage notes and the default cohort would be rebuilt.",
+      "affected_samples": 9
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA448954",
+      "heading": "PRJNA448954",
+      "anchor": "prjna448954",
+      "title": "Whole-genome analysis of Mustela erminea finds that pulsed hybridization impacts evolution at high-latitudes",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Colella JP, Lan T, Schuster SC, Talbot SL, Cook JA, Lindqvist C (2018). Whole-genome analysis of Mustela erminea finds that pulsed hybridization impacts evolution at high-latitudes. Communications Biology 1:51",
+      "doi": "10.1038/s42003-018-0058-y",
+      "url": "https://doi.org/10.1038/s42003-018-0058-y",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08874294",
+        "SAMN08874295",
+        "SAMN08874296",
+        "SAMN08874297",
+        "SAMN08874298",
+        "SAMN08874299",
+        "SAMN08874300",
+        "SAMN08874301",
+        "SAMN08874302",
+        "SAMN08874303"
+      ],
+      "runs": [
+        "SRR6963880",
+        "SRR6963881",
+        "SRR6963882",
+        "SRR6963883",
+        "SRR6963884",
+        "SRR6963885",
+        "SRR6963886",
+        "SRR6963887",
+        "SRR6963888",
+        "SRR6963889",
+        "SRR6978696"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJNA1146985",
+      "heading": "PRJNA1146985",
+      "anchor": "prjna1146985",
+      "title": "Sequencing and genome assembly of multiple Mustela species",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Totikov A, Tomarovsky A, Perelman P, et al. (2026). Comparative Genomics and Phylogenomics of the Mustelinae Lineage (Mustelidae, Carnivora). Genome Biology and Evolution 18(3):evag014",
+      "doi": "10.1093/gbe/evag014",
+      "url": "https://doi.org/10.1093/gbe/evag014",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN43185091",
+        "SAMN43185092"
+      ],
+      "runs": [
+        "SRR30238150",
+        "SRR30238151"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1008644",
+      "heading": "PRJNA1008644",
+      "anchor": "prjna1008644",
+      "title": "Mustela erminea (Stoat) genome, mMusErm1, sequence data",
+      "status": "unpublished",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN12611999"
+      ],
+      "runs": [
+        "SRR25745556"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Collecting sites by source group: only the Asian animals (Mongolia; Yakutia, no coordinates) are usable M. erminea; the North American museum specimens fail as other species or carry hybrid flags under open DEC1.",
+      "options": "",
+      "color_by": "group",
+      "note": "4 of 13 samples have no coordinates and are not shown (MSB museum stoats, East clade 2, Yakutian stoats 2). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth for the six kinship-cohort members: the two Alaska-Yukon hybrids are the most heterozygous, and the 10x genome sample sits with its Eurasian peers once filters remove its spurious heterozygotes.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "6 of 13 samples have filtered estimates. Pipeline F is available for 6 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: every sample passes the numerical criteria; the 10x genome sample has the high missingness (0.23) reviewers noted, not counted under the 10x exception.",
+      "options": "",
+      "color_by": "group",
+      "note": "13 of 13 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0 for the six cohort members: no pair is closely related; the closest, T136 and E26 from Yakutia, sits at regional background.",
+      "options": "",
+      "color_by": "",
+      "note": "15 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 6,
+    "possible_pairs": 15,
+    "measured_pairs": 15,
+    "excluded_samples": 7,
+    "file": "kinship.tsv"
+  }
+}

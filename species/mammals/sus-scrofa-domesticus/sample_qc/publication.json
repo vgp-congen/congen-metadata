@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "species": "sus-scrofa-domesticus",
+  "scientific_name": "Sus scrofa domesticus",
+  "group": "mammals",
+  "assembly": "GCA_048338725.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b79",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b79"
+  ],
+  "counts": {
+    "sequenced": 14,
+    "individual_wgs": 13,
+    "pass_qc": 12,
+    "wild_pass": 0,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 12
+    }
+  },
+  "populations": [
+    {
+      "name": "European domestic",
+      "assigned": 7,
+      "evidence": "Major genetic split of this cohort: PC1 of the report PCA (31% of variance) places these animals together (PC1 0.24 to 0.26; pca/pca.tsv), and their pairwise IBS0 is 0.033-0.069 against 0.14-0.18 with the Chinese breeds (kinship/pairs_stats.tsv). Breeds: French and Swiss Large White, Duroc, Nero Siciliano and two UK domestic pigs of unrecorded breed (the SSCRD0032b colonies are one animal). P3 places Duroc and Large White in its Western domestic group [P3:Table S13]. Breed structure remains inside the group (the Duroc has the most negative KING with the others), and all members are bred lines.",
+      "pass_qc": 6,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Chinese domestic",
+      "assigned": 5,
+      "evidence": "Major genetic split of this cohort: PC1 -0.35 to -0.42 (pca/pca.tsv) and IBS0 0.074-0.103 among these animals against 0.14-0.18 with the European pigs (kinship/pairs_stats.tsv). P3 places Guizhonghua, Minbeihua and Daweizi in its Eastern domestic group [P3:Table S13]; Shaziling is a Hunan indigenous breed by record. Strong breed structure inside the group (PC2-PC4 separate the breeds; KING -0.2 to -0.5 between breeds), and Shaziling2 and Shaziling4 are first-degree relatives. The Huai pig SAMN43144123 is left unassigned: P3 groups Huai pigs with the Eastern domestic breeds [P3:Table S13], but this animal lies between the groups on PC1 (0.07) and has lower IBS0 with the European pigs (0.041-0.053) than with the Chinese breeds (0.089-0.111). The Tongcheng pool SAMN02646525 has no individual genotype and is not assigned.",
+      "pass_qc": 5,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 2,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN20802202",
+      "label": "BR_GIZH74",
+      "population": "Chinese domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20802257",
+      "label": "BR_MBH3",
+      "population": "Chinese domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN22234328",
+      "label": "Daweizi7",
+      "population": "Chinese domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN22234330",
+      "label": "Shaziling2",
+      "population": "Chinese domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN22234332",
+      "label": "Shaziling4",
+      "population": "Chinese domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMEA7059338",
+      "label": "ETH_PIG_76",
+      "population": "European domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA13915333",
+      "label": "GPS106801",
+      "population": "European domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08035066",
+      "label": "NSP-01",
+      "population": "European domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN28745148",
+      "label": "S21_A96",
+      "population": "European domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115710963",
+      "label": "b1a9b31e-23fa-11ef-8995-024293460e78",
+      "population": "European domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA115711046",
+      "label": "b32ccdca-23fa-11ef-8995-024293460e78",
+      "population": "European domestic",
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA115711124",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMEA115711124",
+      "label": "b3aa9624-23fa-11ef-8995-024293460e78",
+      "population": "European domestic",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN43144123",
+      "label": "CAU-Huaizhu-01",
+      "population": null,
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN02646525",
+      "label": "Tongcheng_pool",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB71922",
+      "heading": "PRJEB71922",
+      "anchor": "prjeb71922",
+      "title": "Cross_species_Colonies_WGS_LCMB",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA115710963",
+        "SAMEA115711046",
+        "SAMEA115711124"
+      ],
+      "runs": [
+        "ERR15610749",
+        "ERR15610772",
+        "ERR15660467"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA531381",
+      "heading": "PRJNA531381",
+      "anchor": "prjna531381",
+      "title": "Sus scrofa domesticus breed:Ningxiang Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Ma H, Jiang J, He J, Liu H, Han L, Gong Y, et al. (2022) Long-read assembly of the Chinese indigenous Ningxiang pig genome and identification of genetic variations in fat metabolism among different breeds. Molecular Ecology Resources 22(4):1508-1520",
+      "doi": "10.1111/1755-0998.13550",
+      "url": "https://doi.org/10.1111/1755-0998.13550",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN22234328",
+        "SAMN22234330",
+        "SAMN22234332"
+      ],
+      "runs": [
+        "SRR13786956",
+        "SRR13786958",
+        "SRR13786960"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJNA754250",
+      "heading": "PRJNA754250",
+      "anchor": "prjna754250",
+      "title": "1k pigs project",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Liu L, Yi G, Yao Y, et al. (2024) Multiomics analysis reveals signatures of selection and loci associated with complex traits in pigs. iMeta 3:e250",
+      "doi": "10.1002/imt2.250",
+      "url": "https://doi.org/10.1002/imt2.250",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN20802202",
+        "SAMN20802257"
+      ],
+      "runs": [
+        "SRR16079632",
+        "SRR16079656"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJEB51909",
+      "heading": "PRJEB51909",
+      "anchor": "prjeb51909",
+      "title": "Large White diversity and evolution",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Boitard S, Liaubet L, Paris C, et al. (2023) Whole-genome sequencing of cryopreserved resources from French Large White pigs at two distinct sampling times reveals strong signatures of convergent and divergent selection between the dam and sire lines. Genetics Selection Evolution 55:13",
+      "doi": "10.1186/s12711-023-00789-z",
+      "url": "https://doi.org/10.1186/s12711-023-00789-z",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA13915333"
+      ],
+      "runs": [
+        "ERR9516407"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJEB39374",
+      "heading": "PRJEB39374",
+      "anchor": "prjeb39374",
+      "title": "Sequencing of Swiss Large White pigs to assess genomic variation",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Noskova A, Bhati M, Kadri NK, et al. (2021) Characterization of a haplotype-reference panel for genotyping by low-pass sequencing in Swiss Large White pigs. BMC Genomics 22:290",
+      "doi": "10.1186/s12864-021-07610-5",
+      "url": "https://doi.org/10.1186/s12864-021-07610-5",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA7059338"
+      ],
+      "runs": [
+        "ERR4336939"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA238851",
+      "heading": "PRJNA238851",
+      "anchor": "prjna238851",
+      "title": "Sus scrofa scrofa strain:Tongcheng pigs Genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Wang C, Wang H, Zhang Y, Tang Z, Li K, Liu B (2015) Genome-wide analysis reveals artificial selection on coat colour and reproductive traits in Chinese domestic pigs. Molecular Ecology Resources 15(2):414-424",
+      "doi": "10.1111/1755-0998.12311",
+      "url": "https://doi.org/10.1111/1755-0998.12311",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMN02646525"
+      ],
+      "runs": [
+        "SRR1216756",
+        "SRR1216770"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA418771",
+      "heading": "PRJNA418771",
+      "anchor": "prjna418771",
+      "title": "Sus scrofa scrofa breed:NS Genome sequencing",
+      "status": "matched",
+      "source": "P6",
+      "citation": "D'Alessandro E, Giosa D, Sapienza I, et al. (2019) Whole genome SNPs discovery in Nero Siciliano pig. Genetics and Molecular Biology 42(3):594-599",
+      "doi": "10.1590/1678-4685-gmb-2018-0169",
+      "url": "https://doi.org/10.1590/1678-4685-gmb-2018-0169",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN08035066"
+      ],
+      "runs": [
+        "SRR6306121"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA842867",
+      "heading": "PRJNA842867",
+      "anchor": "prjna842867",
+      "title": "Nucleotide resolution genetic mapping in pigs by publicly accessible whole genome imputation",
+      "status": "matched",
+      "source": "P7",
+      "citation": "Ding R, Savegnago R, Liu J, et al. (2023) The SWine IMputation (SWIM) haplotype reference panel enables nucleotide resolution genetic mapping in pigs. Communications Biology 6:577",
+      "doi": "10.1038/s42003-023-04933-9",
+      "url": "https://doi.org/10.1038/s42003-023-04933-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN28745148"
+      ],
+      "runs": [
+        "SRR19443713"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1147173",
+      "heading": "PRJNA1147173",
+      "anchor": "prjna1147173",
+      "title": "Sus scrofa scrofa breed:Huai pig Genome sequencing",
+      "status": "matched",
+      "source": "P8",
+      "citation": "Du H, Lu S, Huang Q, et al. (2024) Chromosome-level genome assembly of Huai pig (Sus scrofa). Scientific Data 11:1072",
+      "doi": "10.1038/s41597-024-03921-w",
+      "url": "https://doi.org/10.1038/s41597-024-03921-w",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN43144123"
+      ],
+      "runs": [
+        "SRR30246176"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (31% of variance) separates the European from the Chinese domestic breeds and the Huai pig sits between them; PC2 and PC3 separate single Chinese breeds. Every animal is a bred line, so none can enter the wild default cohort.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "11 fitted, 1 projected, 2 not in the PCA. 62,902 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "The two SSCRD0032b colonies are one genome and Shaziling2 and Shaziling4 are first-degree relatives; all other pairs are unrelated, with KING most negative between European and Chinese breeds.",
+      "options": "",
+      "color_by": "",
+      "note": "78 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately. 1 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All samples pass the depth and missingness criteria; the two failures are the Tongcheng DNA pool and the duplicate colony SAMEA115711046.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "14 of 14 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 13,
+    "possible_pairs": 78,
+    "measured_pairs": 78,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "species": "pleuronectes-platessa",
+  "scientific_name": "Pleuronectes platessa",
+  "group": "fishes",
+  "assembly": "GCA_947347685.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b63",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b63"
+  ],
+  "counts": {
+    "sequenced": 22,
+    "individual_wgs": 22,
+    "pass_qc": 22,
+    "wild_pass": 22,
+    "eligible": 22,
+    "selected": 22,
+    "strict": 21,
+    "dna_quality": {
+      "pass": 21,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Iceland",
+      "assigned": 9,
+      "evidence": "The source study separates all its Iceland fish from continental-shelf plaice: \"Two distinct clusters were observed with the Icelandic samples clearly separated from the continental shelf samples\" and ADMIXTURE \"k = 2, at which all individuals from Iceland were distinguished from the remaining individuals\", with FST 0.02 against every shelf sample [P1:Results]; a later study using the same data calls the split \"long established\", also seen in microsatellites and mitochondrial DNA [P3:Discussion]. Our report PCA (36,971 sites) puts these 9 fish alone on the positive side of PC1 (7.1% of variance) with no intermediates. A direct assignment by P1 of these individuals; only 9 of its 10 Iceland fish are on the sheet",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 9,
+      "strict": 9
+    },
+    {
+      "name": "Continental shelf (North Sea to Baltic)",
+      "assigned": 13,
+      "evidence": "P1 groups all non-Iceland fish as SHELF and finds \"low population structuring among the continental shelf plaice samples, i.e., with no apparent differentiation between the North Sea (i.e., WNO, CNO, ENO) and the Baltic Sea samples (BEL, ARK, BOR, GDA)\", with shelf FST values low and mostly nonsignificant [P1:Results]. In our PCA the 13 shelf fish (North Sea, Kattegat, Belt Sea, Bornholm basin, Gdańsk deep, and the P1 assembly individual from the Belt Sea) form one PC1 cluster; their spread on PC2 tracks sequencing depth (r = -0.89), not geography. Residual structure that may matter: P1 reports \"subtle levels of genetic substructure among North Sea samples and between samples from the North Sea and the Baltic Sea\", lowest nucleotide diversity in the Baltic, and Kattegat fish forming \"isolated clusters\" at outlier loci; P3 reports inversion karyotype frequency differences on chromosomes 4, 5 and 7 among regions [P3:Results]. Merged as the broadest defensible group; the sampled points span about 1,400 km in a straight line (Moray Firth to Gdańsk deep)",
+      "pass_qc": 13,
+      "wild_pass": 13,
+      "selected": 13,
+      "strict": 12
+    }
+  ],
+  "excluded": [],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB36564",
+      "heading": "PRJEB36564",
+      "anchor": "prjeb36564",
+      "title": "Low-coverage whole-genome re-sequencing of European plaice (Pleuronectes platessa)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Weist P, Jentoft S, Tørresen OK, Schade FM, Pampoulie C, Krumme U, Hanel R (2022). The role of genomic signatures of directional selection and demographic history in the population structure of a marine teleost with high gene flow. Ecology and Evolution 12: e9602 (PMC9731920, PMID 36514551)",
+      "doi": "10.1002/ece3.9602",
+      "url": "https://doi.org/10.1002/ece3.9602",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA6519818",
+        "SAMEA6519822",
+        "SAMEA6519827",
+        "SAMEA6519828",
+        "SAMEA6519829",
+        "SAMEA6519833",
+        "SAMEA6519835",
+        "SAMEA6519836",
+        "SAMEA6519839",
+        "SAMEA6519841",
+        "SAMEA6519843",
+        "SAMEA6519853",
+        "SAMEA6519857",
+        "SAMEA6519858",
+        "SAMEA6519860",
+        "SAMEA6519861",
+        "SAMEA6519862",
+        "SAMEA6519863",
+        "SAMEA6519864",
+        "SAMEA6519865",
+        "SAMEA6519866"
+      ],
+      "runs": [
+        "ERR3898744",
+        "ERR3898745",
+        "ERR3898746",
+        "ERR3898747",
+        "ERR3898757",
+        "ERR3898758",
+        "ERR3898759",
+        "ERR3898760",
+        "ERR3898773",
+        "ERR3898774",
+        "ERR3898775",
+        "ERR3898776",
+        "ERR3898777",
+        "ERR3898778",
+        "ERR3898779",
+        "ERR3898780",
+        "ERR3898781",
+        "ERR3898782",
+        "ERR3898783",
+        "ERR3898793",
+        "ERR3898794",
+        "ERR3898795",
+        "ERR3898796",
+        "ERR3898800",
+        "ERR3898801",
+        "ERR3898802",
+        "ERR3898803",
+        "ERR3898804",
+        "ERR3898805",
+        "ERR3898812",
+        "ERR3898813",
+        "ERR3898814",
+        "ERR3898818",
+        "ERR3898819",
+        "ERR3898820",
+        "ERR3898824",
+        "ERR3898825",
+        "ERR3898826",
+        "ERR3898854",
+        "ERR3898855",
+        "ERR3898856",
+        "ERR3898857",
+        "ERR3898867",
+        "ERR3898868",
+        "ERR3898870",
+        "ERR3898871",
+        "ERR3898872",
+        "ERR3898873",
+        "ERR3898874",
+        "ERR3898875",
+        "ERR3898876"
+      ],
+      "n_samples": 21
+    },
+    {
+      "bioproject": "PRJEB36560",
+      "heading": "PRJEB36560",
+      "anchor": "prjeb36560",
+      "title": "Whole-genome assembly of European plaice (Pleuronectes platessa)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Weist P, Jentoft S, Tørresen OK, Schade FM, Pampoulie C, Krumme U, Hanel R (2022). The role of genomic signatures of directional selection and demographic history in the population structure of a marine teleost with high gene flow. Ecology and Evolution 12: e9602 (PMC9731920, PMID 36514551)",
+      "doi": "10.1002/ece3.9602",
+      "url": "https://doi.org/10.1002/ece3.9602",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA6517822"
+      ],
+      "runs": [
+        "ERR3899073",
+        "ERR3899075"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Continental-shelf fish have capture coordinates from the North Sea to the Gdańsk deep; the 9 Iceland fish have no site, so they appear only in the table, not on the map.",
+      "options": "",
+      "color_by": "population",
+      "note": "9 of 22 samples have no coordinates and are not shown (Iceland 9). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the 9 Iceland fish from the 13 shelf fish. Within the shelf, PC2 follows sequencing depth (r = -0.89) and PC3 is driven by the lowest-depth fish (SAMEA6519833), so neither marks geography.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "22 fitted, 0 projected, 0 not in the PCA. 36,971 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F is near zero for every fish, while pipeline F rises as depth falls (0.29 at 6.6x): pipeline F here reflects heterozygote dropout at low depth, not inbreeding.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "22 of 22 samples have filtered estimates. Pipeline F is available for 22 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "No pair approaches a first- or second-degree value (highest filtered KING 0.032, SAMEA6519835 with SAMEA6519843), so kinship removes no fish from the default subset.",
+      "options": "",
+      "color_by": "",
+      "note": "231 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 22,
+    "possible_pairs": 231,
+    "measured_pairs": 231,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

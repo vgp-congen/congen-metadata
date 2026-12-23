@@ -1,67 +1,67 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN12629502	fail	QC fail: missingness high for its depth (f_miss 0.27 at 21.1×), high missingness (f_miss 0.27), PCA outlier	wild (possible)	44.6369	-63.5917	Canada: Atlantic Ocean	10x; genome sample
-SAMN23286145	fail	QC fail: missingness high for its depth (f_miss 0.27 at 57.2×), high missingness (f_miss 0.27), PCA outlier	captive, origin unknown				
-SAMN46524662	pass		wild			Norway: Namdal	
-SAMN46524663	pass		wild			Norway: Namdal	
-SAMN46524664	pass		wild			Norway: Namdal	
-SAMN46524665	pass		wild			Norway: Namdal	
-SAMN46524666	pass		wild			Norway: Namdal	
-SAMN46524667	pass		wild			Norway: Namdal	
-SAMN46524668	pass		wild			Norway: Namdal	
-SAMN46524669	pass		wild			Norway: Namdal	
-SAMN46524670	pass		wild			Norway: Namdal	
-SAMN46524671	pass		wild			Norway: Namdal	
-SAMN46524672	pass		wild			Norway: Namdal	
-SAMN46524673	pass		wild			Norway: Namdal	
-SAMN46524674	pass		wild			Norway: Namdal	
-SAMN46524675	pass		wild			Norway: Namdal	
-SAMN46524676	pass		wild			Norway: Namdal	
-SAMN46524677	pass		wild			Norway: Namdal	
-SAMN46524678	pass		wild			Norway: Namdal	
-SAMN46524679	pass		wild			Norway: Namdal	
-SAMN46524680	pass		wild			Norway: Namdal	
-SAMN46524681	pass		wild			Norway: Namdal	
-SAMN46524682	pass		wild			Norway: Namdal	
-SAMN46524683	pass		wild			Norway: Namdal	
-SAMN46524684	pass		wild			Norway: Namdal	
-SAMN46524685	pass		wild			Norway: Namdal	
-SAMN46524686	pass		wild			Norway: Namdal	
-SAMN46524687	pass		wild			Norway: Namdal	
-SAMN46524688	pass		wild			Norway: Namdal	
-SAMN46524689	pass		wild			Norway: Namdal	
-SAMN46524690	pass		wild			Norway: Soroya	
-SAMN46524691	pass		wild			Norway: Soroya	
-SAMN46524692	pass		wild			Norway: Soroya	
-SAMN46524693	pass		wild			Norway: Soroya	
-SAMN46524694	pass		wild			Norway: Soroya	
-SAMN46524695	pass		wild			Norway: Soroya	
-SAMN46524696	pass		wild			Norway: Soroya	
-SAMN46524697	pass		wild			Norway: Soroya	
-SAMN46524698	pass		wild			Norway: Soroya	
-SAMN46524699	pass		wild			Norway: Soroya	
-SAMN46524700	pass		wild			Norway: Soroya	
-SAMN46524701	pass		wild			Norway: Soroya	
-SAMN46524702	pass		wild			Norway: Soroya	
-SAMN46524703	pass		wild			Norway: Soroya	
-SAMN46524704	pass		wild			Norway: Soroya	
-SAMN46524705	pass		wild			Norway: Soroya	
-SAMN46524706	pass		wild			Norway: Soroya	
-SAMN46524707	pass		wild			Norway: Soroya	
-SAMN46524708	pass		wild			Norway: Soroya	
-SAMN46524709	pass		wild			Norway: Soroya	
-SAMN46524710	pass		wild			Norway: Soroya	
-SAMN46524711	pass		wild			Norway: Soroya	
-SAMN46524712	pass		wild			Norway: Soroya	
-SAMN46524713	pass		wild			Norway: Soroya	
-SAMN46524714	pass		wild			Norway: Soroya	
-SAMN46524715	pass		wild			Norway: Soroya	
-SAMN46524716	pass		wild			Norway: Soroya	
-SAMN46524717	pass		wild			Norway: Soroya	
-SAMN46524718	pass		wild			Norway: Soroya	
-SAMN46524719	pass		wild			Norway: Soroya	
-SAMN46524720	pass		wild			Norway: Soroya	
-SAMN46524721	pass		wild			Norway: Soroya	
-SAMN46524722	pass		wild			Norway: Soroya	
-SAMN46524723	pass		wild			Norway: Soroya	
-SAMN46524724	pass		wild			Norway: Soroya	
-SAMN46524725	pass		wild			Norway: Soroya	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN12629502	pass		pass with notes	bred line (possible)			Canada (Atlantic Ocean)	Held at the Ocean Science Centre, St. John's, Newfoundland; the paper does not say whether it was wild-caught broodstock or bred from broodstock caught at several Newfoundland sites. Record coordinates mark Dalhousie University, Halifax (the biomaterial provider), not the origin.	10x; genome sample; flag: PCA outlier; DNA quality note: 17% of QC sites uncalled despite read support and excess allele-imbalanced raw heterozygotes, which standard genotype filters remove
+SAMN23286145	pass		pass with concern	bred line (possible)				Sampled at Memorial University's Department of Ocean Sciences, St. John's, Newfoundland (the provider address); wild origin unknown.	flag: PCA outlier; flag: DNA quality concern (allele-imbalanced heterozygotes in both directions on every chromosome, excess heterozygosity after strict filters and frequency-dependent other-allele reads at homozygotes, from an undocumented library with very uneven coverage). Check a read-level contamination estimate and the library structure, including insert sizes and read-filter failures, against SAMN12629502 and Norwegian controls
+SAMN46524662	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524663	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524664	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524665	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524666	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524667	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524668	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524669	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	divergent mitochondrial haplotype (P1)
+SAMN46524670	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524671	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524672	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524673	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524674	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524675	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524676	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524677	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524678	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524679	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524680	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524681	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524682	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524683	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524684	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524685	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524686	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524687	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524688	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524689	pass		pass	wild	64.5102	10.7708	Norway: Namdal	Coordinates mark the study sampling site for the Namdal spawning ground (P1 Table 1); individual capture points are not given.	divergent mitochondrial haplotype (P1)
+SAMN46524690	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524691	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524692	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524693	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524694	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524695	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524696	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524697	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524698	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524699	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524700	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524701	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524702	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524703	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524704	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524705	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524706	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524707	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524708	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524709	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524710	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524711	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524712	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524713	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524714	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524715	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524716	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524717	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524718	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	divergent mitochondrial haplotype (P1)
+SAMN46524719	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524720	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524721	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524722	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524723	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	
+SAMN46524724	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	low-input DNA library (separates on MDS axis 2 in P1)
+SAMN46524725	pass		pass	wild	70.6619	22.0002	Norway: Sørøya	Coordinates mark the study sampling site for the Sørøya spawning ground (P1 Table 1); individual capture points are not given.	

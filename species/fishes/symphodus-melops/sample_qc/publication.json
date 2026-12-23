@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "species": "symphodus-melops",
+  "scientific_name": "Symphodus melops",
+  "group": "fishes",
+  "assembly": "GCA_947650265.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b76",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b76"
+  ],
+  "counts": {
+    "sequenced": 15,
+    "individual_wgs": 15,
+    "pass_qc": 14,
+    "wild_pass": 14,
+    "eligible": 13,
+    "selected": 13,
+    "strict": 10,
+    "dna_quality": {
+      "pass": 10,
+      "pass with concern": 1,
+      "pass with notes": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "Skagerrak (southern Scandinavia)",
+      "assigned": 10,
+      "evidence": "The study's own assignment: \"Southern population: EG*, AR*, TV*, GF*\" [D1:usage notes]. The Skagerrak coast (southern Norway and Sweden, including Gulmarsfjord) is one genetically homogeneous group (FST 0.003) separated from western Norway by a major break (FST 0.107) [P4:Results; Table 1]. In our data the GF fish form one cluster on pipeline PC2 and their KING with western fish is -0.08 to -0.29 against 0.01-0.11 among themselves (kinship/pairs_stats.tsv). All ten come from one Swedish sampling point, so within-Skagerrak structure is not represented.",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 7
+    },
+    {
+      "name": "Western Norway",
+      "assigned": 4,
+      "evidence": "The study's own assignment: \"Western population: SM*, NH*, ST*\" [D1:usage notes]; west of the Jæren genetic break, with higher diversity than the Skagerrak [P4:Results; Discussion]. Pipeline PC2 separates these four from the GF fish. Residual structure: SM111 (63.46° N, near Smøla) lies north of a weaker break near 62° N reported with markers chosen for the south-west contrast [P6:Discussion] and differs somewhat from south-western samples in microsatellites [P4:Results]; pipeline PC4 separates SM111 from the three ST fish, but with four fish, two of them DNA-quality-affected, this is not a basis for a split. The ST fish (58.96° N 5.73° E) are near Stavanger, the western site closest to the break, where backcrosses with southern fish were reported in 2016 samples [P5:Results].",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 2,
+      "strict": 2
+    },
+    {
+      "name": "British Isles",
+      "assigned": 1,
+      "evidence": "The study's own assignment: \"British Isles population: ARD*\" [D1:usage notes]. A major North Sea break separates Atlantic (including UK) from Scandinavian corkwing, pairwise FST 0.137-0.194 with Skagerrak samples, with higher diversity in the Atlantic [P7:Results]. ARD8 alone defines pipeline PC1 and has KING -0.75 to -0.90 with every Scandinavian fish. One fish only.",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN06046589",
+      "label": "ST41",
+      "population": "Western Norway",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion with excess heterozygous calls across chromosomes). Check full-depth allele balance and a contamination estimate against ST43 and SM111",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN06046596",
+      "label": "ST48",
+      "population": "Western Norway",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess heterozygous calls",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA354496",
+      "heading": "PRJNA354496",
+      "anchor": "prjna354496",
+      "title": "Corkwing wrasse genetics in Northern Europe",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Mattingsdal M, Jorde PE, Knutsen H, Jentoft S, Stenseth NC, Sodeland M, Robalo JI, Hansen MM, André C, Blanco Gonzalez E. 2020. Demographic history has shaped the strongly differentiated corkwing wrasse populations in Northern Europe. Molecular Ecology 29(1):160-171",
+      "doi": "10.1111/mec.15310",
+      "url": "https://doi.org/10.1111/mec.15310",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN06046554",
+        "SAMN06046563",
+        "SAMN06046564",
+        "SAMN06046565",
+        "SAMN06046566",
+        "SAMN06046567",
+        "SAMN06046568",
+        "SAMN06046569",
+        "SAMN06046570",
+        "SAMN06046571",
+        "SAMN06046572",
+        "SAMN06046581",
+        "SAMN06046589",
+        "SAMN06046591",
+        "SAMN06046596"
+      ],
+      "runs": [
+        "SRR5043515",
+        "SRR5043528",
+        "SRR5043530",
+        "SRR5043532",
+        "SRR5043533",
+        "SRR5043537",
+        "SRR5043540",
+        "SRR5043544",
+        "SRR5043546",
+        "SRR5043547",
+        "SRR5043548",
+        "SRR5043558",
+        "SRR5043561",
+        "SRR5043564",
+        "SRR5043575"
+      ],
+      "n_samples": 15
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Collection points of the three study populations: one Scottish fish, ten Swedish Skagerrak fish at one point and four western Norwegian fish at two points (58.96° N and 63.46° N).",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the single British Isles fish and PC2 the western Norwegian fish from the Skagerrak cluster; ST48 (failed) and ST41 (DNA quality concern) are not plotted.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "13 fitted, 0 projected, 2 not in the PCA. 37,674 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Skagerrak fish are the most homozygous and the British fish the least, as published; ST48 (failed) and to a lesser degree ST41 (concern) are far more heterozygous than ST43, sampled at the same point and sequenced in the same lane.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "15 of 15 samples have filtered estimates. Pipeline F is available for 15 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 15,
+    "possible_pairs": 105,
+    "measured_pairs": 105,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "species": "anser-erythropus",
+  "scientific_name": "Anser erythropus",
+  "group": "birds",
+  "assembly": "GCA_965277985.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b59",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b59"
+  ],
+  "counts": {
+    "sequenced": 24,
+    "individual_wgs": 24,
+    "pass_qc": 23,
+    "wild_pass": 20,
+    "eligible": 20,
+    "selected": 18,
+    "strict": 16,
+    "dna_quality": {
+      "pass": 21,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Swedish (Fennoscandian, Swedish breeding population)",
+      "assigned": 11,
+      "evidence": "P1 finds the Swedish birds genetically distinct from Russian and Norwegian birds (weighted FST 0.068-0.069, permutation p < 0.001) and markedly more inbred (FROH 0.082 vs 0.01) [P1:Supplementary Information 2.1.4] [P1:Results]; the ten P1 Swedish birds here (identities by file name, DEC2) and the NRM specimen from the same Hudiksvall moulting site (SAMEA112262534, P4) form the negative end of report PCA PC1 (-0.34 to -0.15). Residual structure: the first-degree pair SAMEA7456484-SAMEA7456489 sits between the two groups on PC1 (0.06 and 0.09), as P1 also found for SWE06 [P1:Supplementary Information 2.1.3]; the population was reinforced with captive-bred birds of mixed origin in 1981-1999 [P1:Introduction] and is a small, highly related group (DEC14). The merged sample SAMEA7456493 (two Swedish birds) is not an individual and is left unassigned",
+      "pass_qc": 11,
+      "wild_pass": 11,
+      "selected": 10,
+      "strict": 8
+    },
+    {
+      "name": "Russian and Norwegian (Western Main and Norwegian Fennoscandian)",
+      "assigned": 9,
+      "evidence": "P1: \"the Norwegian and Russian LWfG birds are genetically indistinguishable (FST = 0, p = 0.471, Table S3)\", explained by shared wintering and breeding grounds and male-mediated gene flow [P1:Discussion]; the nine birds here (Nenets Autonomous Okrug goslings and Finnmark birds, identities by file name, DEC2) form one tight cluster at the positive end of report PCA PC1 (0.18-0.25), with only the sibling pair SAMEA7456495-SAMEA7456496 slightly apart. The captive (SAMEA104378304, SAMEA112262533) and unknown-origin (SAMEA112262532) birds lie between the two populations on PC1 and are left unassigned",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 8,
+      "strict": 8
+    },
+    {
+      "name": null,
+      "assigned": 4,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA7456495",
+      "label": "P7752_112",
+      "population": "Russian and Norwegian (Western Main and Norwegian Fennoscandian)",
+      "category": "relatedness",
+      "reason": "Close relative of P7752_113 (high confidence). P7752_113 was kept",
+      "retained": "SAMEA7456496",
+      "decisions": [
+        "DEC3",
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMEA7456489",
+      "label": "P7752_106",
+      "population": "Swedish (Fennoscandian, Swedish breeding population)",
+      "category": "relatedness",
+      "reason": "Close relative of P7752_101 (high confidence). P7752_101 was kept",
+      "retained": "SAMEA7456484",
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMEA104378304",
+      "label": "AnEr01U01",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMEA112262532",
+      "label": "AnEr01U01b",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMEA112262533",
+      "label": "AnEr01U02",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMEA7456493",
+      "label": "P7752_110",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: genotypes combine two birds (runs of lab IDs P7752_110 and P7752_111 merged)",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC8",
+      "question": "Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird?",
+      "interim": "interim: unknown (type_basis paper), no location; out of the default cohort. Alternative: wild (possible), which would add one Swedish candidate. An enquiry to the Swedish Museum of Natural History about the specimen history could settle it",
+      "affected_samples": 1
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJEB40857",
+      "heading": "PRJEB40857",
+      "anchor": "prjeb40857",
+      "title": "Whole genome sequencing of several lesser white-fronted goose (Anser erythropus) from diverse locations.",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Díez-del-Molino D, von Seth J, Gyllenstrand N, Widemo F, Liljebäck N, Svensson M, Sjögren-Gulve P, Dalén L (2020). Population genomics reveals lack of greater white-fronted introgression into the Swedish lesser white-fronted goose. Scientific Reports 10:18347",
+      "doi": "10.1038/s41598-020-75315-y",
+      "url": "https://doi.org/10.1038/s41598-020-75315-y",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA7456484",
+        "SAMEA7456485",
+        "SAMEA7456486",
+        "SAMEA7456487",
+        "SAMEA7456488",
+        "SAMEA7456489",
+        "SAMEA7456490",
+        "SAMEA7456491",
+        "SAMEA7456492",
+        "SAMEA7456493",
+        "SAMEA7456494",
+        "SAMEA7456495",
+        "SAMEA7456496",
+        "SAMEA7456497",
+        "SAMEA7456498",
+        "SAMEA7456499",
+        "SAMEA7456500",
+        "SAMEA7456501",
+        "SAMEA7456502",
+        "SAMEA7456503"
+      ],
+      "runs": [
+        "ERR4691125",
+        "ERR4691126",
+        "ERR4691127",
+        "ERR4691128",
+        "ERR4691129",
+        "ERR4691130",
+        "ERR4691131",
+        "ERR4691132",
+        "ERR4691133",
+        "ERR4691134",
+        "ERR4691135",
+        "ERR4691136",
+        "ERR4691137",
+        "ERR4691138",
+        "ERR4691139",
+        "ERR4691140",
+        "ERR4691141",
+        "ERR4691142",
+        "ERR4691143",
+        "ERR4691144",
+        "ERR4691145"
+      ],
+      "n_samples": 20
+    },
+    {
+      "bioproject": "PRJEB35788",
+      "heading": "PRJEB35788",
+      "anchor": "prjeb35788",
+      "title": "Recent introgression between Taiga Bean Goose and Tundra Bean Goose results in a largely homogeneous landscape of genetic differentiation",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Ottenburghs J, Honka J, Heikkinen ME, Madsen J, Müskens GJDM, Ellegren H (2023). Highly differentiated loci resolve phylogenetic relationships in the Bean Goose complex. BMC Ecology and Evolution 23:2",
+      "doi": "10.1186/s12862-023-02103-3",
+      "url": "https://doi.org/10.1186/s12862-023-02103-3",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA112262532",
+        "SAMEA112262533",
+        "SAMEA112262534"
+      ],
+      "runs": [
+        "ERR11530885",
+        "ERR11530886",
+        "ERR11530887"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJEB20373",
+      "heading": "PRJEB20373",
+      "anchor": "prjeb20373",
+      "title": "A Phylogenomic Perspective on the Evolutionary History of the True Geese",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Ottenburghs J, Megens HJ, Kraus RHS, van Hooft P, van Wieren SE, Crooijmans RPMA, Ydenberg RC, Groenen MAM, Prins HHT (2017). A history of hybrids? Genomic patterns of introgression in the True Geese. BMC Evolutionary Biology 17:201",
+      "doi": "10.1186/s12862-017-1048-2",
+      "url": "https://doi.org/10.1186/s12862-017-1048-2",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA104378304"
+      ],
+      "runs": [
+        "ERR2193517",
+        "ERR2193518"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the Swedish birds from the Russian and Norwegian birds, which form one cluster; captive and unknown-origin birds and the Swedish sibling pair SWE01-SWE06 lie between them.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "21 fitted, 2 projected, 1 not in the PCA. 49,016 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Two first-degree pairs (SWE01-SWE06, RUS13-RUS14) cost one sample each; the Swedish birds share many weaker ties, recorded but not pruned, and the merged two-bird sample SAMEA7456493 is related to almost everyone.",
+      "options": "",
+      "color_by": "",
+      "note": "276 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 4 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Swedish birds are more homozygous than Russian and Norwegian birds, matching their published inbreeding; SAMEA7456493 shows the extreme heterozygote excess of two merged genomes and fails.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "24 of 24 samples have filtered estimates. Pipeline F is available for 24 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 24,
+    "possible_pairs": 276,
+    "measured_pairs": 276,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

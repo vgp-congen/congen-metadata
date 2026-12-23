@@ -1,0 +1,539 @@
+{
+  "schema": 1,
+  "species": "vulpes-vulpes",
+  "scientific_name": "Vulpes vulpes",
+  "group": "mammals",
+  "assembly": "GCA_964106825.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b42",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b42"
+  ],
+  "counts": {
+    "sequenced": 43,
+    "individual_wgs": 43,
+    "pass_qc": 43,
+    "wild_pass": 30,
+    "eligible": 26,
+    "selected": 23,
+    "strict": 22,
+    "dna_quality": {
+      "pass": 37,
+      "pass with concern": 4,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Western North American montane lineage",
+      "assigned": 23,
+      "evidence": "P1 montane lineage: four subspecies (V. v. necator LAS/ORC/SN, V. v. cascadensis WAC, V. v. macroura RM, V. v. patwin SV) [P1:Methods]; \"When we down-sampled to ≤2 unrelated samples per montane population, all montane samples except the SN individual collapsed into a single group\", substructure \"primarily driven by drift due to recent small effective sizes rather than long-term divergence\" [P1:Results]. One group with strong residual drift structure: the Pacific mountain isolates, especially Lassen (separate on PC4 of the QC PCA), are small inbred populations, and WAC and ORC include families (pairs.tsv); analyses of within-population diversity should treat LAS, ORC, WAC and SN separately.",
+      "pass_qc": 23,
+      "wild_pass": 23,
+      "selected": 16,
+      "strict": 15
+    },
+    {
+      "name": "Eastern North American lineage",
+      "assigned": 4,
+      "evidence": "P1 eastern refugial lineage samples (Newfoundland/Quebec and Vermont) [P1:Methods], basal to the montane group in P1 [P1:Results]; they cluster together in the QC PCA (PC4), apart from the montane foxes.",
+      "pass_qc": 4,
+      "wild_pass": 4,
+      "selected": 4,
+      "strict": 4
+    },
+    {
+      "name": "Alaska (northern refugial lineage)",
+      "assigned": 1,
+      "evidence": "P1 uses this fox to represent the third northern refugial lineage in North America [P1:Methods]; intermediate on PC1 of the QC PCA and on no other group's axis. One sample.",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": "Eurasia",
+      "assigned": 9,
+      "evidence": "Old World red foxes: PC1 of the QC PCA separates them from all North American foxes; P1 uses the Yamal fox as the Eurasian outgroup to North American foxes [P1:Methods]. The eight Rennes foxes are assigned from genetics alone (their origin is unknown, samples.tsv) and form a tight cluster; the Yamal fox has its own axis (PC3), so the group spans unsampled Eurasian structure.",
+      "pass_qc": 9,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": "North Africa",
+      "assigned": 1,
+      "evidence": "P4 assigns ID 1092 to its North African red fox whole-genome cluster (\"vulpes NthAfrica\") [P4:Supplementary Data Genomics_METADATA], a lineage P4 dates as diverging from Eurasian populations about 78 kya; the sample has its own axis (PC2) in the QC PCA. One sample.",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": "North American farm-bred stock",
+      "assigned": 5,
+      "evidence": "Captive fur-farm-derived foxes: Reef descends from strains selected from conventional farm-bred foxes, a farm population that \"originated from foxes from Eastern Canada\" [P3:Methods]; the colour-morph foxes are captive ranch colour lines [P5:Table S8]. All five cluster together near the eastern lineage on PC4 of the QC PCA but have a separate breeding history; kept apart from the wild eastern lineage. Not wild samples.",
+      "pass_qc": 5,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN19522960",
+      "label": "VVUL000007",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19522961",
+      "label": "VVUL000008",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19522950",
+      "label": "VVULXX000001",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19522951",
+      "label": "VVULXX000002",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19522952",
+      "label": "VVULXX000003",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19522953",
+      "label": "VVULXX000004",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19522954",
+      "label": "VVULXX000005",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN19522955",
+      "label": "VVULXX000006",
+      "population": "Eurasia",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN47229188",
+      "label": "Red fox (Vulpes vulpes) color morph (gold)",
+      "population": "North American farm-bred stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN47229189",
+      "label": "Red fox (Vulpes vulpes) color morph (marble)",
+      "population": "North American farm-bred stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN47229186",
+      "label": "Red fox (Vulpes vulpes) color morph (pearl cross)",
+      "population": "North American farm-bred stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN47229187",
+      "label": "Red fox (Vulpes vulpes) color morph (silver white mark)",
+      "population": "North American farm-bred stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN06553695",
+      "label": "Reef",
+      "population": "North American farm-bred stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC6",
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMN43533629",
+      "label": "LAS_F02",
+      "population": "Western North American montane lineage",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (broad allele-balance shift with excess allele-imbalanced private heterozygotes and missingness high for its depth). Check contamination and allele balance per library in the BAMs before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43533630",
+      "label": "LAS_F03",
+      "population": "Western North American montane lineage",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (broad allele-balance shift with excess allele-imbalanced private heterozygotes and missingness high for its depth). Check contamination and allele balance per library in the BAMs before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43533631",
+      "label": "LAS_F05",
+      "population": "Western North American montane lineage",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (broad allele-balance shift with excess allele-imbalanced private heterozygotes and missingness high for its depth). Check contamination and allele balance per library in the BAMs before use",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN43533632",
+      "label": "LAS_M01",
+      "population": "Western North American montane lineage",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (broad allele-balance shift with excess allele-imbalanced private heterozygotes and missingness high for its depth). Check contamination and allele balance per library in the BAMs before use",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN43533637",
+      "label": "ORC_S18-2062",
+      "population": "Western North American montane lineage",
+      "category": "relatedness",
+      "reason": "Close relative of ORC_S18-2069 (moderate confidence). ORC_S18-2069 was kept",
+      "retained": "SAMN43533639",
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN43533654",
+      "label": "WAC_S10-0583",
+      "population": "Western North American montane lineage",
+      "category": "relatedness",
+      "reason": "Close relative of WAC_S10-0511 (high confidence). WAC_S10-0511 was kept",
+      "retained": "SAMN43533653",
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN43533656",
+      "label": "WAC_S11-0716",
+      "population": "Western North American montane lineage",
+      "category": "relatedness",
+      "reason": "Close relative of WAC_S10-0511 (high confidence). WAC_S10-0511 was kept",
+      "retained": "SAMN43533653",
+      "decisions": [
+        "DEC12"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1158265",
+      "heading": "PRJNA1158265",
+      "anchor": "prjna1158265",
+      "title": "Whole genome sequences of North American red foxes",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Quinn CB, Preckler-Quisquater S, Buchalski MR, Sacks BN (2024) Whole genomes inform genetic rescue strategy for montane red foxes in North America. Molecular Biology and Evolution 41(9): msae193",
+      "doi": "10.1093/molbev/msae193",
+      "url": "https://doi.org/10.1093/molbev/msae193",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN43533624",
+        "SAMN43533625",
+        "SAMN43533626",
+        "SAMN43533627",
+        "SAMN43533628",
+        "SAMN43533629",
+        "SAMN43533630",
+        "SAMN43533631",
+        "SAMN43533632",
+        "SAMN43533633",
+        "SAMN43533634",
+        "SAMN43533635",
+        "SAMN43533637",
+        "SAMN43533638",
+        "SAMN43533639",
+        "SAMN43533640",
+        "SAMN43533642",
+        "SAMN43533643",
+        "SAMN43533644",
+        "SAMN43533645",
+        "SAMN43533648",
+        "SAMN43533649",
+        "SAMN43533650",
+        "SAMN43533651",
+        "SAMN43533652",
+        "SAMN43533653",
+        "SAMN43533654",
+        "SAMN43533656",
+        "SAMN43533657"
+      ],
+      "runs": [
+        "SRR30752828",
+        "SRR30752829",
+        "SRR30752830",
+        "SRR30752831",
+        "SRR30752832",
+        "SRR30752833",
+        "SRR30752834",
+        "SRR30752835",
+        "SRR30752836",
+        "SRR30752837",
+        "SRR30752838",
+        "SRR30752839",
+        "SRR30752840",
+        "SRR30752841",
+        "SRR30752842",
+        "SRR30752843",
+        "SRR30752844",
+        "SRR30752845",
+        "SRR30752846",
+        "SRR30752847",
+        "SRR30752848",
+        "SRR30752850",
+        "SRR30752851",
+        "SRR30752852",
+        "SRR30752853",
+        "SRR30752854",
+        "SRR30752856",
+        "SRR30752857",
+        "SRR30752858",
+        "SRR30752859",
+        "SRR30752860",
+        "SRR30752862",
+        "SRR30752863",
+        "SRR30752864",
+        "SRR30752865",
+        "SRR30752866",
+        "SRR30752869",
+        "SRR30752870",
+        "SRR30752871",
+        "SRR30752872",
+        "SRR30752873",
+        "SRR30752874",
+        "SRR30752875",
+        "SRR30752876",
+        "SRR30752877",
+        "SRR30752878",
+        "SRR30752879",
+        "SRR30752880",
+        "SRR30752881",
+        "SRR30752882"
+      ],
+      "n_samples": 29
+    },
+    {
+      "bioproject": "PRJNA648123",
+      "heading": "PRJNA648123",
+      "anchor": "prjna648123",
+      "title": "Phase One Resequencing for 10,000 Dog Genome Consortium",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN19522950",
+        "SAMN19522951",
+        "SAMN19522952",
+        "SAMN19522953",
+        "SAMN19522954",
+        "SAMN19522955",
+        "SAMN19522960",
+        "SAMN19522961"
+      ],
+      "runs": [
+        "SRR14750360",
+        "SRR14750361",
+        "SRR14750363",
+        "SRR14750364",
+        "SRR14750365",
+        "SRR14750366",
+        "SRR14750371",
+        "SRR14750372"
+      ],
+      "n_samples": 8
+    },
+    {
+      "bioproject": "PRJNA1222369",
+      "heading": "PRJNA1222369",
+      "anchor": "prjna1222369",
+      "title": "On the ancestry and evolution of the extinct dire wolf",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Gedman GL, Morrill Pirovich K, Oppenheimer J, Hyseni C, Cassatt-Johnstone M, et al., Shapiro B (2026) On the ancestry and evolution of the extinct dire wolf. Cell Genomics 6(8): 101306",
+      "doi": "10.1016/j.xgen.2026.101306",
+      "url": "https://doi.org/10.1016/j.xgen.2026.101306",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN47229186",
+        "SAMN47229187",
+        "SAMN47229188",
+        "SAMN47229189"
+      ],
+      "runs": [
+        "SRR32581569",
+        "SRR32581570",
+        "SRR32581571",
+        "SRR32581572"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA378561",
+      "heading": "PRJNA378561",
+      "anchor": "prjna378561",
+      "title": "Vulpes vulpes strain:TameXAggressive cross Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Kukekova AV, Johnson JL, Xiang X, Feng S, Liu S, Rando HM, Kharlamova AV, Herbeck Y, Serdyukova NA, Xiong Z, et al. (2018) Red fox genome assembly identifies genomic regions associated with tame and aggressive behaviours. Nature Ecology & Evolution 2(9): 1479-1491",
+      "doi": "10.1038/s41559-018-0611-6",
+      "url": "https://doi.org/10.1038/s41559-018-0611-6",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN06553695"
+      ],
+      "runs": [
+        "SRR5328101",
+        "SRR5328102",
+        "SRR5328104",
+        "SRR5328107",
+        "SRR5328112"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA951250",
+      "heading": "PRJNA951250",
+      "anchor": "prjna951250",
+      "title": "North-African fox genomes show signatures of repeated introgression and adaptation to life in deserts",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Rocha JL, Silva P, Santos N, Nakamura M, Afonso S, Qninba A, Boratynski Z, Sudmant PH, Brito JC, Nielsen R, Godinho R (2023) North African fox genomes show signatures of repeated introgression and adaptation to life in deserts. Nature Ecology & Evolution 7: 1267-1286",
+      "doi": "10.1038/s41559-023-02094-w",
+      "url": "https://doi.org/10.1038/s41559-023-02094-w",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN34035552"
+      ],
+      "runs": [
+        "SRR24041011",
+        "SRR24067136"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Wild foxes come from the western US mountains, eastern Canada and Vermont, Alaska, Yamal and Morocco; the Rennes, colour-morph and farm foxes have no wild origin and are not mapped.",
+      "options": "",
+      "color_by": "population",
+      "note": "13 of 43 samples have no coordinates and are not shown (Eurasia 8, North American farm-bred stock 5). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 splits Old World from North American foxes; PC2 and PC3 separate the farm-bred stock, eastern lineage, Oregon Cascades and the other montane foxes. Lassen samples with a DNA quality concern are left out.",
+      "options": "1-2 2-3",
+      "color_by": "population",
+      "note": "36 fitted, 3 projected, 4 not in the PCA. 45,534 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Three WAC foxes form one family and two ORC foxes are full-sibling-like: one member of each first-degree group stays in the default cohort.",
+      "options": "",
+      "color_by": "",
+      "note": "903 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 75 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Missingness against depth: the Lassen samples sit above the trend for their depth, one of the signals behind their DNA quality concern; no sample fails the fixed criteria.",
+      "options": "",
+      "color_by": "group",
+      "note": "43 of 43 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against depth: the Pacific mountain foxes, Lassen and Sierra Nevada above all, are far more homozygous than the Old World foxes, at every depth; F is measured against cohort-wide allele frequencies, so it mixes population structure with small-population drift.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "43 of 43 samples have filtered estimates. Pipeline F is available for 43 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 43,
+    "possible_pairs": 903,
+    "measured_pairs": 903,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,28 +1,28 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA4785080	pass		wild			France: Sales	
-SAMEA4785081	pass		wild			France: Sales	
-SAMEA4785082	pass		wild			France: Sales	
-SAMEA4785083	pass		wild			France: Sales	
-SAMEA4785084	pass		wild			France: Sales	
-SAMEA4785085	pass		wild			France: Sales	
-SAMEA4785087	pass		wild			France: Sales	
-SAMEA4785088	pass		wild			France: Sales	
-SAMEA4785089	pass		wild			France: Sales	
-SAMEA4785093	pass		wild			Kazakhstan: Chokpak	Bactrianus sparrow
-SAMEA4785095	pass		wild			Kazakhstan: Chokpak	Bactrianus sparrow
-SAMEA4785098	pass		wild			Kazakhstan: Chokpak	Bactrianus sparrow
-SAMEA4785101	pass		wild			Kazakhstan: Chokpak	Bactrianus sparrow
-SAMEA4785111	pass		wild			Norway: Oslo	
-SAMEA4785112	pass		wild			Iran: Golestan	Bactrianus sparrow
-SAMEA4785113	pass		wild			Iran: Kardeh	Bactrianus sparrow
-SAMEA4785114	pass		wild			Iran: Kardeh	Bactrianus sparrow
-SAMEA4785115	pass		wild			Iran: Kardeh	Bactrianus sparrow
-SAMEA4785119	pass		wild			Iran: Golestan	Bactrianus sparrow
-SAMEA4785120	pass		wild			Iran: Golestan	Bactrianus sparrow
-SAMN02929199	pass		wild			Norway: Luroey municipality, Aldra	genome sample; flag: high duplicate rate (49%); flag: high missingness (f_miss 0.21)
-SAMN06619692	pass		wild			Norway: northern Norway island populations	
-SAMN06619693	pass		wild			Norway: northern Norway island populations	
-SAMN06619695	pass		wild			Norway: northern Norway island populations	
-SAMN06619696	pass		wild			Norway: northern Norway island populations	
-SAMN06619700	pass		wild			Norway: northern Norway island populations	
-SAMN06619701	pass		wild			Norway: northern Norway island populations	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA4785080	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785081	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785082	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785083	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785084	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785085	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785087	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785088	pass		pass	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785089	pass		pass with notes	wild	45.8742	5.9611	France: Sales	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	DNA quality note: more other-allele reads at homozygous reference calls than other Sales birds. Heterozygosity, allele balance and relatedness ordinary
+SAMEA4785093	pass		pass	wild	42.6210	70.5719	Kazakhstan: Chokpak	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785095	pass		pass with concern	wild	42.6210	70.5719	Kazakhstan: Chokpak	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus; flag: DNA quality concern (allele-balance shift and excess other-allele reads at homozygous calls). Check read-level allele counts in the BAM against the other Chokpak birds
+SAMEA4785098	pass		pass	wild	42.6210	70.5719	Kazakhstan: Chokpak	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785101	pass		pass	wild	42.6210	70.5719	Kazakhstan: Chokpak	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785111	pass		pass	wild	59.9343	10.7249	Norway: Oslo	Coordinates mark the population sampling site given by the source. The exact capture point is unknown.	
+SAMEA4785112	pass		pass	wild	37.0521	54.6315	Iran: Golestan	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785113	pass		pass	wild	36.6560	59.6676	Iran: Kardeh	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785114	pass		pass	wild	36.6560	59.6676	Iran: Kardeh	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785115	pass		pass	wild	36.6560	59.6676	Iran: Kardeh	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785119	pass		pass	wild	37.0521	54.6315	Iran: Golestan	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMEA4785120	pass		pass	wild	37.0521	54.6315	Iran: Golestan	Coordinates mark the population sampling site given by the source. The exact capture point is unknown. The source describes Bactrianus sparrows as migratory and does not say whether these birds were breeding at the capture site.	recorded subspecies: bactrianus
+SAMN02929199	pass		pass with notes	wild	66.4008	13.1081	Norway: Nordland, Lurøy, Aldra	Island coordinates from the source paper (approximate). The bird was born and sampled on Aldra.	mate pair; inbred individual (pedigree F = 0.3125); reference individual of the earlier house sparrow assembly of Elgvin et al. 2017, not of the mapped assembly; DNA quality note: mate-pair-only data with 49% duplicates and median genotype depth 7. Allele balance at the few deeper heterozygotes is skewed, but other-allele reads at homozygous calls are ordinary and the heterozygosity deficit matches the pedigree inbreeding
+SAMN06619692	pass		pass	wild	69.9731	23.4836	Norway: Alta	Approximate per-bird coordinates from the source paper.	
+SAMN06619693	pass		pass	wild	65.0911	11.7222	Norway: Leka	Approximate per-bird coordinates from the source paper. A later study gives one Leka site point (65.0494, 11.6033) for all Leka birds.	
+SAMN06619695	pass		pass	wild	65.0981	11.7000	Norway: Leka	Approximate per-bird coordinates from the source paper. A later study gives one Leka site point (65.0494, 11.6033) for all Leka birds.	
+SAMN06619696	pass		pass	wild	66.1808	12.7211	Norway: Løkta	Approximate per-bird coordinates from the source paper.	
+SAMN06619700	pass		pass	wild	63.9267	9.9353	Norway: Lauvøya	Approximate per-bird coordinates from the source paper.	
+SAMN06619701	pass		pass	wild	63.9267	9.9353	Norway: Lauvøya	Approximate per-bird coordinates from the source paper.	

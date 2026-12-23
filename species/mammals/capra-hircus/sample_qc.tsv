@@ -1,18 +1,18 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA117791219	pass		domesticated			India	flag: excess heterozygosity (het_f -0.38)
-SAMEA12598460	pass		domesticated	64.6163	-21.7552	Iceland	
-SAMEA5555687	pass		domesticated	-25.3123	45.4854	Madagascar	
-SAMEA5555809	pass		domesticated			New Zealand	
-SAMEA6619284	pass		domesticated			Ethiopia	flag: high missingness (f_miss 0.21)
-SAMEA6675403	pass		domesticated			France	
-SAMN10391534	pass		cross/hybrid				
-SAMN10743912	pass		domesticated			Switzerland	
-SAMN10743927	pass		domesticated			Switzerland	
-SAMN14422751	pass		domesticated				
-SAMN16533909	pass		domesticated				
-SAMN17776788	pass		cross/hybrid			Henan,China	
-SAMN25290621	pass		domesticated			Iraq	
-SAMN33620009	pass		domesticated				
-SAMN39410416	pass		domesticated			Ethiopia: Benishangul-Gumuz, Kurmuk	
-SAMN40876990	pass		domesticated			China: Shaanxi Province	
-SAMN41901033	pass		domesticated			China: Shaanxi	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA117791219	fail	QC fail: widespread allele-balance distortion with excess heterozygosity (filtered F -0.48)	fail	bred line				Surti breed goat sampled in the breed's home tract in India (collected 2012-08-23); P5 places the Surti breed in Gujarat, western India. Breed tract, not a wild origin.	
+SAMEA12598460	pass		pass	bred line				Icelandic breed goat sampled in Iceland (record coordinates 64.6163, -21.7552). Domestic breed, not a wild origin.	
+SAMEA5555687	pass		pass	bred line				Androy breed goat sampled in southern Madagascar (record and P1 animal coordinates -25.3123, 45.4854; collected 2014). Domestic breed, not a wild origin.	
+SAMEA5555809	pass		pass	bred line				Boer breed goat sampled in New Zealand (collected 2014); P1 gives only country-level coordinates. Domestic breed, not a wild origin.	
+SAMEA6619284	pass		pass with concern	bred line				Abergelle breed goat from northern Ethiopia; P1 gives district "Abergelle area" and animal coordinates 13.3333, 38.8333. Domestic breed, not a wild origin.	flag: DNA quality concern (low effective depth and allele-balance distortion at its higher-depth sites). Check per-site depth, read pairing and mapping in the BAM, then allele balance at sites near its median depth
+SAMEA6675403	pass		pass	bred line				Savoie breed goat sampled in the Savoie region of France (record coordinates 45.7050, 5.9577). Domestic breed, not a wild origin.	
+SAMN10391534	pass		pass	bred line				Born at the Black Goat Farm of the Guangxi Institute of Animal Science, Nanning, China, from a Yunling black (record: Longlin) dam and a Nubian sire. Farm, not a wild origin.	flag: F1 cross between a Yunling black (Longlin) goat dam and a Nubian goat sire
+SAMN10743912	pass		pass	bred line				St. Gallen Booted goat sampled in Switzerland; P1 lists the same animal (CHCH-STG-0012, SRS4252014) with district St. Gallen. Domestic breed, not a wild origin.	
+SAMN10743927	pass		pass	bred line				St. Gallen Booted goat sampled in Switzerland; P1 lists the same animal (CHCH-STG-0082, SRS4252095) with district St. Gallen. Domestic breed, not a wild origin.	
+SAMN14422751	pass		pass	bred line				Yunshang black goat from an intensive farm in Mile City, Honghe, Yunnan, China. Farm, not a wild origin.	
+SAMN16533909	pass		pass	bred line				Boer goat of a herd imported from Australia in 2013 and kept at the Southwest University farm, Chongqing, China. Farm, not a wild origin.	
+SAMN17776788	pass		pass	bred line				BoHuai goat from the Shenqiu County BoHuai goat breeding farm, Henan, China. Farm, not a wild origin.	composite breed (Boer x Huai)
+SAMN25290621	pass		pass	bred line				Indigenous goat sampled in Iraq (collected 2017); no locality given. Domestic population, not a wild origin.	
+SAMN33620009	pass		pass	bred line				Dairy goat studied by China Agricultural University; breed and farm not stated. Not a wild origin.	
+SAMN39410416	pass		pass	bred line				Fellata goat sampled from farmers' flocks at Kurmuk, Benishangul-Gumuz, Ethiopia (collected 2019-10-04); P17 gives 10.34, 34.22 as the Fellata population location. Domestic population, not a wild origin.	
+SAMN40876990	pass		pass	bred line				Shanbei cashmere goat sampled in Shaanxi, China (collected 2023; P18 writes Shanxi). Domestic breed, not a wild origin.	
+SAMN41901033	pass		pass	bred line				Xinong Saanen goat from the Northwest A&F University experimental farm, Yangling, Shaanxi, China (collected 2023-01-12). Farm, not a wild origin.	

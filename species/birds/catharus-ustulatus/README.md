@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 50 *Catharus ustulatus* samples ([NCBI taxon 91951](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=91951)), produced by snpArcher against `GCA_009819885.2` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_009819885.2`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 50 *Catharus ustulatus* samples ([NCBI taxo
 | Reference assembly | [`GCA_009819885.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009819885.2/) — bCatUst1.pri.v2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 50 across 55 sheet rows, all from SRA runs |
-| Pass sample QC | **38** of 50 · 12 fail: pool-seq 4, non-WGS 2, QC problem 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 38 wild |
-| Location, passing | 17 with coordinates · 1 with a place name only · 20 with none |
+| Pass sample QC | **36** of 50 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **33** of 50 · strict subset 31 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 89,797,357 |
 
 <details>
@@ -39,58 +41,84 @@ Population-genomic variant calls for 50 *Catharus ustulatus* samples ([NCBI taxo
 
 ## Sample QC
 
-The 38 of 50 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 9.6×** (IQR 6.9–18.1), over mapped reads.
+**33 of 50** samples in the default cohort across 3 populations; **36 of 50** pass QC; **31** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| coastal subspecies group | 9 | 5 | 5 | 5 | 4 |
+| inland subspecies group | 9 | 7 | 7 | 4 | 4 |
+| Coast Mountains hybrid zone (admixed) | 30 | 24 | 24 | 24 | 23 |
+| *Unassigned* | 2 | 0 | 0 | 0 | 0 |
+| **Total** | 50 | 36 | 36 | 33 | 31 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (17):** 14 QC failure · 2 DNA quality · 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 32 pass · 2 pass with notes · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [946 measured pairs](sample_qc/kinship.tsv) · [53 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 36 samples that pass QC</summary>
+
+**Mean depth 9.2×** (IQR 6.9–18.1), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 20 | ██████████████████████████████ |
-| 10–15× | 6 | █████████ |
+| 10–15× | 5 | ████████ |
 | 15–20× | 3 | ████ |
-| 20–30× | 8 | ████████████ |
+| 20–30× | 7 | ██████████ |
 | 30–40× | 1 | ██ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 9.6× | 5.0× `SAMN35616143` – 35.5× `SAMN12618602` |
+| Mean depth | 9.2× | 5.0× `SAMN35616143` – 35.5× `SAMN12618602` |
 | Reads mapped | 99.7% | 99.0% `SAMN12618602` – 99.8% `SAMN35616350` |
-| Properly paired | 98.1% | 81.8% `SAMN35616346` – 99.1% `SAMN35616229` |
-| Missingness F_MISS | 0.339 | 0.034 `SAMN35616349` – 0.428 `SAMN35616344` |
-| Inbreeding coefficient F | 0.247 | 0.052 `SAMN12618602` – 0.436 `SAMN35616345` |
+| Properly paired | 98.2% | 84.9% `SAMN35616351` – 99.1% `SAMN35616229` |
+| Missingness F_MISS | 0.344 | 0.034 `SAMN35616349` – 0.428 `SAMN35616344` |
+| Inbreeding coefficient F | 0.249 | 0.052 `SAMN12618602` – 0.436 `SAMN35616345` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 703 pairs, 702 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 0 |  |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 0 |  | first degree from here |
-| 0.221–0.265 | 0 |  |  |
-| 0.265–0.309 | 0 |  |  |
-| 0.309–0.354 | 1 | ██████████████████████████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_009819885.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_009819885.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 50 samples (0 of 7 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 49 of 50 samples (6 of 7 BioProjects).
 
 - **[PRJNA979932](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA979932)** · 22 samples · Mapping seasonal migration in a songbird hybrid zone.
-  - *citation not yet reviewed*
+  - Justen HC, Easton WE, Delmore KE (2024). Mapping seasonal migration in a songbird hybrid zone -- heritability, genetic correlations, and genomic patterns linked to speciation. Proceedings of the National Academy of Sciences USA 121(18):e2313442121 [doi:10.1073/pnas.2313442121](https://doi.org/10.1073/pnas.2313442121) · [evidence](sample_qc/papers.md#prjna979932)
 - **[PRJNA1024534](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1024534)** · 17 samples · Swainson's thrush hybrid zone sequencing
-  - *citation not yet reviewed*
+  - Blain SA, Justen HC, Easton W, Delmore KE (2024). Reduced hybrid survival in a migratory divide between songbirds. Ecology Letters 27(4):e14420 [doi:10.1111/ele.14420](https://doi.org/10.1111/ele.14420) · [evidence](sample_qc/papers.md#prjna1024534)
 - **[PRJNA275819](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA275819)** · 5 samples · Whole genome sequencing of Swainson's thrushes
-  - *citation not yet reviewed*
+  - Delmore KE, Hübner S, Kane NC, Schuster R, Andrew RL, Câmara F, Guigó R, Irwin DE (2015). Genomic analysis of a migratory divide reveals candidate genes for migration and implicates selective sweeps in generating islands of differentiation. Molecular Ecology 24(8):1873-1888 [doi:10.1111/mec.13150](https://doi.org/10.1111/mec.13150) · [evidence](sample_qc/papers.md#prjna275819)
 - **[PRJNA321499](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA321499)** · 2 samples · Catharus ustulatus Raw sequence reads
-  - *citation not yet reviewed*
+  - Delmore KE, Toews DPL, Germain RR, Owens GL, Irwin DE (2016). The genetics of seasonal migration and plumage color. Current Biology 26(16):2167-2173 [doi:10.1016/j.cub.2016.06.015](https://doi.org/10.1016/j.cub.2016.06.015) · [evidence](sample_qc/papers.md#prjna321499)
 - **[PRJNA761298](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA761298)** · 2 samples · Comparative population genomics of cryptic speciation and adaptive divergence in Bicknell's and Gray-cheeked Thrushes (Aves: Catharus bicknelli and C. minimus) Journal: Genome Biology and Evolution
-  - *citation not yet reviewed*
+  - Termignoni-Garcia F, Kirchman JJ, Clark J, Edwards SV (2022). Comparative population genomics of cryptic speciation and adaptive divergence in Bicknell's and Gray-cheeked thrushes (Aves: Catharus bicknelli and Catharus minimus). Genome Biology and Evolution 14(1):evab255 [doi:10.1093/gbe/evab255](https://doi.org/10.1093/gbe/evab255) · [evidence](sample_qc/papers.md#prjna761298)
 - **[PRJNA1008127](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008127)** · 1 sample · Catharus ustulatus (Swainson's thrush) genome, bCatUst1, sequence data.
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1008127)
 - **[PRJNA1130443](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1130443)** · 1 sample · Comparative phylogeography of North American migratory birds
-  - *citation not yet reviewed*
+  - Pegan TM, Kimmitt AA, Benz BW, Weeks BC, Aubry Y, Burg TM, Hudon J, Jones AW, Kirchman JJ, Ruegg KC, Winger BM (2025). Long-distance seasonal migration to the tropics promotes genetic diversity but not gene flow in boreal birds. Nature Ecology & Evolution [doi:10.1038/s41559-025-02699-3](https://doi.org/10.1038/s41559-025-02699-3) · 1 sample of this BioProject (matched by run) · [evidence](sample_qc/papers.md#prjna1130443-1)
+  - *no publication found* · 1 sample of this BioProject (matched by run) · [evidence](sample_qc/papers.md#prjna1130443-2)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -98,22 +126,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (38 of 50):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/catharus-ustulatus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/catharus-ustulatus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 21.0 GiB file
-bcftools view -S pass.txt -Oz -o catharus-ustulatus.pass.vcf.gz \
+# the default cohort (33 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (31 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (36 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (36 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 21.0 GiB file
+bcftools view -S default.txt -Oz -o catharus-ustulatus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/vcfs/raw.vcf.gz
 
-# their alignments, 337.0 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/bams/$s.bam.bai ./bams/
-done < pass.txt
+# alignments for the default cohort, 247.4 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/bams/$s.bam.bai" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

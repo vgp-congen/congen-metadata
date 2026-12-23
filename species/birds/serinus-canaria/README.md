@@ -3,14 +3,14 @@
 
 Population-genomic variant calls for 15 *Serinus canaria* samples ([NCBI taxon 9135](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9135)), produced by snpArcher against `GCA_055764355.1` and published on GenomeArk.
 
-> [!WARNING]
+> [!CAUTION]
 > **PASS** · validated 2026-12-03 · `GCA_055764355.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · only 6 of 15 samples pass (pool-seq 9). See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
-> **Wild** · none of the 6 passing samples is wild. See [Dataset](#dataset).
+> **Sample QC** · no sample is in the default cohort (6 of 15 pass QC). See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -22,9 +22,9 @@ Population-genomic variant calls for 15 *Serinus canaria* samples ([NCBI taxon 9
 | Reference assembly | [`GCA_055764355.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_055764355.1/) — bSerCaa1.mat, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 15, all from SRA runs |
-| Pass sample QC | **6** of 15 · 9 fail: pool-seq 9 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 6 domesticated |
-| Location, passing | 2 with coordinates · 4 with none |
+| Pass sample QC | **6** of 15 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **0** of 15 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 15,964,296 |
 
 <details>
@@ -42,11 +42,36 @@ Population-genomic variant calls for 15 *Serinus canaria* samples ([NCBI taxon 9
 
 ## Sample QC
 
-The 6 of 15 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+> [!CAUTION]
+> **No sample is in the default cohort.** 6 samples pass QC, but none is wild or possibly wild.
+
+**6 of 15** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Belgian Waterslager (domestic breed) | 4 | 4 | 0 | 0 | 0 |
+| *Unassigned* | 11 | 2 | 0 | 0 | 0 |
+| **Total** | 15 | 6 | 0 | 0 | 0 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (15):** 9 QC failure · 6 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [15 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [8 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 6 samples that pass QC</summary>
 
 **Mean depth 11.3×** (IQR 10.6–38.3), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 1 | ██████████ |
 | 10–15× | 3 | ██████████████████████████████ |
@@ -56,7 +81,7 @@ The 6 of 15 samples that pass sample QC. Per-sample values are in [`qc_report.ts
 | 40–60× | 1 | ██████████ |
 | 60–100× | 1 | ██████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 11.3× | 9.9× `SAMN13911125` – 62.7× `SAMN55378694` |
 | Reads mapped | 97.9% | 97.7% `SAMN13911125` – 98.4% `SAMN55378694` |
@@ -64,35 +89,32 @@ The 6 of 15 samples that pass sample QC. Per-sample values are in [`qc_report.ts
 | Missingness F_MISS | 0.073 | 0.026 `SAMN55378695` – 0.083 `SAMN13911125` |
 | Inbreeding coefficient F | 0.352 | 0.262 `SAMN55378695` – 0.417 `SAMN13911128` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 15 pairs, 10 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 2 | ██████████████████████████████ |  |
-| 0.088–0.133 | 2 | ██████████████████████████████ | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 1 | ███████████████ | first degree from here |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_055764355.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_055764355.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 15 samples (0 of 7 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 13 of 15 samples (5 of 7 BioProjects).
 
 - **[PRJNA300534](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA300534)** · 5 samples · Red coloration in Birds
-  - *citation not yet reviewed*
+  - Lopes RJ, Johnson JD, Toomey MB, Ferreira MS, Araujo PM, Melo-Ferreira J, Andersson L, Hill GE, Corbo JC, Carneiro M. 2016. Genetic basis for red coloration in birds. Current Biology 26(11):1427-1434 [doi:10.1016/j.cub.2016.03.076](https://doi.org/10.1016/j.cub.2016.03.076) · [evidence](sample_qc/papers.md#prjna300534)
 - **[PRJNA602931](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA602931)** · 4 samples · Genetic Basis of Auditory Pathology in the Belgian Waterslager Canary
-  - *citation not yet reviewed*
+  - Madison FN, Conte MA, Brown JA, Carleton KL, Dooling RJ. 2025. Whole genome sequencing identifies genetic candidates for high-frequency hearing loss in canaries (Serinus canaria). Journal of the Acoustical Society of America 157(4):2330-2335 [doi:10.1121/10.0036218](https://doi.org/10.1121/10.0036218) · [evidence](sample_qc/papers.md#prjna602931)
 - **[PRJNA591356](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA591356)** · 2 samples · A GENETIC MECHANISM FOR SEXUAL DICHROMATISM IN BIRDS
-  - *citation not yet reviewed*
+  - Gazda MA, Araujo PM, Lopes RJ, Toomey MB, Andrade P, Afonso S, Marques C, Nunes L, Pereira P, Trigo S, Hill GE, Corbo JC, Carneiro M. 2020. A genetic mechanism for sexual dichromatism in birds. Science 368(6496):1270-1274 [doi:10.1126/science.aba0803](https://doi.org/10.1126/science.aba0803) · [evidence](sample_qc/papers.md#prjna591356)
 - **[PRJNA1089087](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1089087)** · 1 sample · The genetics of acromelanism in domestic canaries
-  - *citation not yet reviewed*
+  - Guimaraes-Moreira M, Marques CI, Afonso S, Lacerda B, Carneiro M, Araujo PM. 2024. A missense mutation in the tyrosinase gene explains acromelanism in domesticated canaries. Animal Genetics 55(6):838-842 [doi:10.1111/age.13481](https://doi.org/10.1111/age.13481) · [evidence](sample_qc/papers.md#prjna1089087)
 - **[PRJNA1435549](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1435549)** · 1 sample · Serinus canaria (canary) genome, bSerCaa2, sequence data
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1435549)
 - **[PRJNA1435550](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1435550)** · 1 sample · Serinus canaria (canary) genome, bSerCaa3, sequence data
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1435550)
 - **[PRJNA559291](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA559291)** · 1 sample · Urucum canary pool-seq
-  - *citation not yet reviewed*
+  - Gazda MA, Toomey MB, Araujo PM, Lopes RJ, Afonso S, Myers CA, Serres K, Kiser PD, Hill GE, Corbo JC, Carneiro M. 2020. Genetic basis of de novo appearance of carotenoid ornamentation in bare parts of canaries. Molecular Biology and Evolution 37(5):1317-1328 [doi:10.1093/molbev/msaa006](https://doi.org/10.1093/molbev/msaa006) · [evidence](sample_qc/papers.md#prjna559291)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -100,21 +122,25 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_055764355.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (6 of 15):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/serinus-canaria/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/serinus-canaria
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 2.2 GiB file
+# every sample that passes QC (6 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# the VCF with only the samples in one list; reads the whole 2.2 GiB file
 bcftools view -S pass.txt -Oz -o serinus-canaria.pass.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_055764355.1/vcfs/raw.vcf.gz
 
-# their alignments, 104.7 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_055764355.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_055764355.1/bams/$s.bam.bai ./bams/
+# alignments for every sample that passes QC, 104.7 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_055764355.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_055764355.1/bams/$s.bam.bai" ./bams/
 done < pass.txt
 ```
 

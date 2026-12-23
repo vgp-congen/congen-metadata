@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 312 *Podarcis muralis* samples ([NCBI taxon 64176](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=64176)), produced by snpArcher against `GCA_964188315.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_964188315.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 312 *Podarcis muralis* samples ([NCBI taxon
 | Reference assembly | [`GCA_964188315.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964188315.1/) — rPodMur119.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 312, all from SRA runs |
-| Pass sample QC | **304** of 312 · 8 fail: duplicate 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 304 wild |
-| Location, passing | 189 with coordinates · 115 with a place name only |
+| Pass sample QC | **304** of 312 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **299** of 312 · strict subset 297 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 276,662,296 |
 
 <details>
@@ -39,11 +41,51 @@ Population-genomic variant calls for 312 *Podarcis muralis* samples ([NCBI taxon
 
 ## Sample QC
 
-The 304 of 312 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**299 of 312** samples in the default cohort across 7 populations; **304 of 312** pass QC; **297** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Central Italian lineage (Rome to Tuscany) | 99 | 99 | 99 | 99 | 98 |
+| Southern Alps lineage (Liguria and Piedmont) | 49 | 49 | 49 | 49 | 49 |
+| Ohio introduced population | 22 | 22 | 22 | 21 | 21 |
+| Lake Garda (native source of the Ohio population) | 6 | 6 | 6 | 6 | 6 |
+| Swiss western-lineage cluster | 54 | 54 | 54 | 51 | 51 |
+| Swiss Italian-lineage cluster | 16 | 16 | 16 | 16 | 16 |
+| Swiss Alpine cluster | 18 | 18 | 18 | 18 | 18 |
+| *Unassigned* | 48 | 40 | 40 | 39 | 38 |
+| **Total** | 312 | 304 | 304 | 299 | 297 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (13):** 8 QC failure · 5 relatedness. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!WARNING]
+> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
+>
+> - [DEC10](sample_qc/decisions.md#dec10) · Are the AS18 records reconcilable, or does the RO-labelled copy make them conflict (SPEC 7.4 conflict would drop every copy of the genome)? *interim: compatible. The RO record is P3's resubmission, under its site code, of AS18's 2021 run (same library name and yield); only the site P3 assigned differs, and three accounts agree on Assergi. Keep SAMN37118866. The independent reviewer read the place as a conflict but would not drop both; whether one mislabelled third copy taints the set is left to a human.* (3 samples)
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 302 pass · 2 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [48,516 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [370 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 304 samples that pass QC</summary>
 
 **Mean depth 13.0×** (IQR 11.2–16.6), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 12 | ██ |
 | 10–15× | 173 | ██████████████████████████████ |
@@ -53,7 +95,7 @@ The 304 of 312 samples that pass sample QC. Per-sample values are in [`qc_report
 | 40–60× | 0 |  |
 | 60–100× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 13.0× | 9.2× `SAMN36866722` – 81.6× `SAMN16078633` |
 | Reads mapped | 99.5% | 85.3% `SAMN36866722` – 99.8% `SAMN49742203` |
@@ -61,36 +103,33 @@ The 304 of 312 samples that pass sample QC. Per-sample values are in [`qc_report
 | Missingness F_MISS | 0.095 | 0.050 `SAMN16078633` – 0.125 `SAMN36866728` |
 | Inbreeding coefficient F | 0.289 | 0.005 `SAMEA113594743` – 0.853 `SAMN36866735` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 46,056 pairs, 46,035 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 12 | ██████████████████████████████ |  |
-| 0.088–0.133 | 3 | ████████ | second degree from here |
-| 0.133–0.177 | 2 | █████ |  |
-| 0.177–0.221 | 2 | █████ | first degree from here |
-| 0.221–0.265 | 2 | █████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_964188315.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_964188315.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 312 samples (0 of 7 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 198 of 312 samples (6 of 7 BioProjects).
 
 - **[PRJNA1008404](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008404)** · 147 samples · WGS of Podarcis muralis from Italy
-  - *citation not yet reviewed*
+  - Feiner N, Yang W, Bunikis I, While GM, Uller T (2024) Adaptive introgression reveals the genetic basis of a sexually selected syndrome in wall lizards. Science Advances 10(14):eadk9315 [doi:10.1126/sciadv.adk9315](https://doi.org/10.1126/sciadv.adk9315) · [evidence](sample_qc/papers.md#prjna1008404)
 - **[PRJEB63068](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB63068)** · 114 samples · Popgen_study
-  - *citation not yet reviewed*
+  - *unpublished: the BioProject describes the data as unpublished, and no paper was found* · [evidence](sample_qc/papers.md#prjeb63068)
 - **[PRJNA1284928](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1284928)** · 28 samples · Invasive common wall lizard (Podarcis muralis) sequences
-  - *citation not yet reviewed*
+  - Bode ER, Mason AJ, Bolton PE, Petren K, Gangloff EJ, Gibbs HL (2026) Surviving the squeeze: genomic analysis of a successful invasion by European common wall lizards (Podarcis muralis) in North America (Ohio, USA). Molecular Ecology 35(5):e70288 [doi:10.1111/mec.70288](https://doi.org/10.1111/mec.70288) · [evidence](sample_qc/papers.md#prjna1284928)
 - **[PRJNA715201](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA715201)** · 20 samples · Wall lizards (genus Podarcis) Genome Sequencing
-  - *citation not yet reviewed*
+  - Yang W, Feiner N, Pinho C, While GM, Kaliontzopoulou A, Harris DJ, Salvi D, Uller T (2021) Extensive introgression and mosaic genomes of Mediterranean endemic lizards. Nature Communications 12:2762 [doi:10.1038/s41467-021-22949-9](https://doi.org/10.1038/s41467-021-22949-9) · 4 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna715201-1)
+  - Yang W, Feiner N, Salvi D, Laakkonen H, Jablonski D, Pinho C, Carretero MA, Sacchi R, Zuffi MAL, Scali S, Plavos K, Pafilis P, Poulakakis N, Lymberakis P, Jandzik D, Schulte U, Aubret F, Badiane A, Perez i de Lanuza G, Abalos J, While GM, Uller T (2022) Population genomics of wall lizards reflects the dynamic history of the Mediterranean Basin. Molecular Biology and Evolution 39(1):msab311 [doi:10.1093/molbev/msab311](https://doi.org/10.1093/molbev/msab311) · 16 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna715201-2)
 - **[PRJNA1268171](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1268171)** · 1 sample · Zootoca vivipara whole genome sequencing for phylogeny and viviparity evolution study
-  - *citation not yet reviewed*
+  - Xie H, Recknagel H, Li C, Capstick L, Guillaume O, Bain MM, Clobert J, Elmer KR (2026) Genome-wide barriers to gene flow reveal the genetic basis of viviparity evolution in a lizard. Current Biology 36 [doi:10.1016/j.cub.2026.07.055](https://doi.org/10.1016/j.cub.2026.07.055) · [evidence](sample_qc/papers.md#prjna1268171)
 - **[PRJNA515813](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA515813)** · 1 sample · Podarcis muralis Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Andrade P, Pinho C, Perez i de Lanuza G, Afonso S, Brejcha J, Rubin CJ, Wallerman O, Pereira P, Sabatino SJ, Bellati A, Pellitteri-Rosa D, Bosakova Z, Bunikis I, Carretero MA, Feiner N, Marsik P, Pauperio F, Salvi D, Soler L, While GM, Uller T, Font E, Andersson L, Carneiro M (2019) Regulatory changes in pterin and carotenoid genes underlie balanced color polymorphisms in the wall lizard. PNAS 116(12):5633-5642 [doi:10.1073/pnas.1820320116](https://doi.org/10.1073/pnas.1820320116) · [evidence](sample_qc/papers.md#prjna515813)
 - **[PRJNA662234](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA662234)** · 1 sample · Podarcis muralis nigriventris Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Feiner N, Yang W, Bunikis I, While GM, Uller T (2024) Adaptive introgression reveals the genetic basis of a sexually selected syndrome in wall lizards. Science Advances 10(14):eadk9315 [doi:10.1126/sciadv.adk9315](https://doi.org/10.1126/sciadv.adk9315) · [evidence](sample_qc/papers.md#prjna662234)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -98,22 +137,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (304 of 312):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/reptiles/podarcis-muralis/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/reptiles/podarcis-muralis
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 568.9 GiB file
-bcftools view -S pass.txt -Oz -o podarcis-muralis.pass.vcf.gz \
+# the default cohort (299 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (297 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (304 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (304 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 568.9 GiB file
+bcftools view -S default.txt -Oz -o podarcis-muralis.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/vcfs/filtered.vcf.gz
 
-# their alignments, 3297.0 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 3239.9 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964188315.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

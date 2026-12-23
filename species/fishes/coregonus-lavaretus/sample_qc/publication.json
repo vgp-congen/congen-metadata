@@ -1,0 +1,620 @@
+{
+  "schema": 1,
+  "species": "coregonus-lavaretus",
+  "scientific_name": "Coregonus lavaretus",
+  "group": "fishes",
+  "assembly": "GCA_964263955.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b35",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 61,
+    "individual_wgs": 32,
+    "pass_qc": 31,
+    "wild_pass": 31,
+    "eligible": 29,
+    "selected": 29,
+    "strict": 28,
+    "dna_quality": {
+      "pass": 28,
+      "pass with concern": 2,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Lake Muddus",
+      "assigned": 2,
+      "evidence": "The two outgroup fish P3 took from one lake, \"Muddus\" [P3:Supplementary Data 1]; in the report PCA they form their own cluster far from all Danish and German fish (PC1 0.62 against -0.06 to 0.21 for the rest; pca/pca.tsv) and their filtered KING with them is -0.20 to -0.87 (kinship/pairs_stats.tsv), while their mutual KING is near zero (-0.0137). A northern Fennoscandian lake population (country uncertain, samples.tsv). Only two fish.",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
+    },
+    {
+      "name": "Lake Glenstrup",
+      "assigned": 5,
+      "evidence": "P1 population GLEN, an isolated freshwater lake: \"The freshwater lake population GLEN separated from the other populations at K=3\" and \"GLEN showed the strongest signals of genetic drift among all populations\" [P1:Results]; WGS FST 0.11-0.14 to every other population [P1:Table 2]; highest inbreeding (FROH 0.35-0.37) [P1:Table S5]. Its own cluster on report PC2.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "Lake Flynder",
+      "assigned": 5,
+      "evidence": "P1 population FLYN, an isolated freshwater lake that \"separated into their own groups at K=6 and K=7\" with NORS [P1:Results]; WGS FST 0.057-0.128 to the others [P1:Table 2]; FROH 0.18-0.19 [P1:Table S5]. Its own cluster on report PC3. Kept apart from Lake Nors: the two lakes are not connected and differ as much as lakes and fjords do (FST 0.057).",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "Lake Nors",
+      "assigned": 5,
+      "evidence": "P1 population NORS, an isolated freshwater lake that separates at K=6 [P1:Results]; WGS FST 0.04-0.11 to the others [P1:Table 2]. A distinct, though less separated, cluster in the report PCA (PC3 0.07-0.10, PC4 0.09-0.12).",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "Nissum and Ringkoebing fjords",
+      "assigned": 10,
+      "evidence": "P1 populations NIS and RIN, neighbouring brackish lagoons of the Danish North Sea coast: \"PCA ... could separate all populations except the neighbouring brackish fjord populations, RIN and NIS\", WGS FST 0.00000 and \"RIN and NIS that did not separate even at K=10\" [P1:Results] [P1:Table 2]. The ten fish overlap in the report PCA, so they are one population.",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 10,
+      "strict": 10
+    },
+    {
+      "name": "Achterwasser",
+      "assigned": 5,
+      "evidence": "P1 population ACHT, the Baltic anadromous population of the Peene lagoon, the most diverse population and differentiated from all Danish ones (WGS FST 0.06-0.14) [P1:Table 2] [P1:Results]; P5 places it in the only surviving anadromous population of the Peene/Odra drainage [P5:Discussion]. Its own cluster on report PC4 (two fitted fish; R33 and R45 are left out of the fit for DNA quality concerns and R3 fails QC, but all five are listed here because membership is independent of QC).",
+      "pass_qc": 4,
+      "wild_pass": 4,
+      "selected": 2,
+      "strict": 1
+    },
+    {
+      "name": null,
+      "assigned": 29,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN38331678",
+      "label": "R33WGS",
+      "population": "Achterwasser",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygous calls). Check read-level minor-allele fractions at sites homozygous in Achterwasser peers R50 and R5",
+      "retained": null,
+      "decisions": [
+        "DEC8",
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN38331681",
+      "label": "R3WGS",
+      "population": "Achterwasser",
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess heterozygous calls",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN38331679",
+      "label": "R45WGS",
+      "population": "Achterwasser",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygous calls). Check read-level minor-allele fractions at sites homozygous in Achterwasser peers R50 and R5",
+      "retained": null,
+      "decisions": [
+        "DEC8",
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN12560632",
+      "label": "wgbs_LF107",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.67); depth below 5× (2.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560631",
+      "label": "wgbs_LF108p",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (3.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560630",
+      "label": "wgbs_LF109",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (4.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560629",
+      "label": "wgbs_LF111",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.62); depth below 5× (4.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560628",
+      "label": "wgbs_LF112",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560627",
+      "label": "wgbs_LF113",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.62)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560626",
+      "label": "wgbs_LF115",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.62); depth below 5× (5.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560625",
+      "label": "wgbs_LF116",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (4.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560616",
+      "label": "wgbs_LF33",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.65); depth below 5× (3.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560615",
+      "label": "wgbs_LF34",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (3.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560614",
+      "label": "wgbs_LF35",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.66); depth below 5× (3.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560612",
+      "label": "wgbs_LF37",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (3.8×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560611",
+      "label": "wgbs_LF38",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (3.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560609",
+      "label": "wgbs_LF41",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.65); depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560608",
+      "label": "wgbs_Z1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560607",
+      "label": "wgbs_Z11",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.62); depth below 5× (4.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560606",
+      "label": "wgbs_Z12",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560605",
+      "label": "wgbs_Z13",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560604",
+      "label": "wgbs_Z15",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560603",
+      "label": "wgbs_Z19",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.62)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560624",
+      "label": "wgbs_Z23",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560623",
+      "label": "wgbs_Z27",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (4.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560622",
+      "label": "wgbs_Z29",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.62); depth below 5× (4.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560601",
+      "label": "wgbs_Z3",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (4.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560621",
+      "label": "wgbs_Z30",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.61)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560620",
+      "label": "wgbs_Z31",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560619",
+      "label": "wgbs_Z34",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (4.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560618",
+      "label": "wgbs_Z35",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.62)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN12560617",
+      "label": "wgbs_Z37",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (4.1×)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB47792",
+      "heading": "PRJEB47792",
+      "anchor": "prjeb47792",
+      "title": "whole-genome re-sequencing of the Alpine whitefish radiation",
+      "status": "matched",
+      "source": "P3",
+      "citation": "De-Kayne R, Selz OM, Marques DA, Frei D, Seehausen O, Feulner PGD (2022) Genomic architecture of adaptive radiation and hybridization in Alpine whitefish. Nature Communications 13: 4479",
+      "doi": "10.1038/s41467-022-32181-8",
+      "url": "https://doi.org/10.1038/s41467-022-32181-8",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA13927290",
+        "SAMEA13927291"
+      ],
+      "runs": [
+        "ERR9697828",
+        "ERR9697829"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA1043102",
+      "heading": "PRJNA1043102",
+      "anchor": "prjna1043102",
+      "title": "Conservation status of whitefish populations (Coregonus spp.) in Denmark",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Tengstedt ANB, Liu S, Jacobsen MW, Gundlund C, Møller PR, Berg S, Bekkevold D, Hansen MM (2025) Genomic insights on conservation priorities for North Sea houting and European lake whitefish (Coregonus spp.). Molecular Ecology 34: e17367",
+      "doi": "10.1111/mec.17367",
+      "url": "https://doi.org/10.1111/mec.17367",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN38331633",
+        "SAMN38331634",
+        "SAMN38331635",
+        "SAMN38331636",
+        "SAMN38331637",
+        "SAMN38331678",
+        "SAMN38331679",
+        "SAMN38331680",
+        "SAMN38331681",
+        "SAMN38331682",
+        "SAMN38331700",
+        "SAMN38331701",
+        "SAMN38331702",
+        "SAMN38331703",
+        "SAMN38331704",
+        "SAMN38331721",
+        "SAMN38331722",
+        "SAMN38331723",
+        "SAMN38331724",
+        "SAMN38331725",
+        "SAMN38331744",
+        "SAMN38331745",
+        "SAMN38331746",
+        "SAMN38331747",
+        "SAMN38331748",
+        "SAMN38331758",
+        "SAMN38331759",
+        "SAMN38331760",
+        "SAMN38331761",
+        "SAMN38331762"
+      ],
+      "runs": [
+        "SRR26888922",
+        "SRR26888923",
+        "SRR26888925",
+        "SRR26888926",
+        "SRR26888927",
+        "SRR26888947",
+        "SRR26888948",
+        "SRR26888949",
+        "SRR26888950",
+        "SRR26888951",
+        "SRR26888957",
+        "SRR26888972",
+        "SRR26888973",
+        "SRR26888974",
+        "SRR26888976",
+        "SRR26888977",
+        "SRR26888988",
+        "SRR26888999",
+        "SRR26889007",
+        "SRR26889008",
+        "SRR26889009",
+        "SRR26889010",
+        "SRR26889011",
+        "SRR26889022",
+        "SRR26889023",
+        "SRR26889024",
+        "SRR26889025",
+        "SRR26889026",
+        "SRR26889040",
+        "SRR26889041"
+      ],
+      "n_samples": 30
+    },
+    {
+      "bioproject": "PRJNA559821",
+      "heading": "PRJNA559821",
+      "anchor": "prjna559821",
+      "title": "Whitefish_epigenetics",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Venney CJ, Mérot C, Normandeau E, Rougeux C, Laporte M, Bernatchez L (2024) Epigenetic and genetic differentiation between Coregonus species pairs. Genome Biology and Evolution 16(2): evae013",
+      "doi": "10.1093/gbe/evae013",
+      "url": "https://doi.org/10.1093/gbe/evae013",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12560601",
+        "SAMN12560603",
+        "SAMN12560604",
+        "SAMN12560605",
+        "SAMN12560606",
+        "SAMN12560607",
+        "SAMN12560608",
+        "SAMN12560609",
+        "SAMN12560611",
+        "SAMN12560612",
+        "SAMN12560614",
+        "SAMN12560615",
+        "SAMN12560616",
+        "SAMN12560617",
+        "SAMN12560618",
+        "SAMN12560619",
+        "SAMN12560620",
+        "SAMN12560621",
+        "SAMN12560622",
+        "SAMN12560623",
+        "SAMN12560624",
+        "SAMN12560625",
+        "SAMN12560626",
+        "SAMN12560627",
+        "SAMN12560628",
+        "SAMN12560629",
+        "SAMN12560630",
+        "SAMN12560631",
+        "SAMN12560632"
+      ],
+      "runs": [
+        "SRR9951364",
+        "SRR9951365",
+        "SRR9951367",
+        "SRR9951368",
+        "SRR9951369",
+        "SRR9951370",
+        "SRR9951371",
+        "SRR9951376",
+        "SRR9951377",
+        "SRR9951378",
+        "SRR9951379",
+        "SRR9951381",
+        "SRR9951383",
+        "SRR9951384",
+        "SRR9951385",
+        "SRR9951386",
+        "SRR9951387",
+        "SRR9951388",
+        "SRR9951389",
+        "SRR9951390",
+        "SRR9951401",
+        "SRR9951402",
+        "SRR9951405",
+        "SRR9951406",
+        "SRR9951407",
+        "SRR9951408",
+        "SRR9951409",
+        "SRR9951410",
+        "SRR9951411"
+      ],
+      "n_samples": 29
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Each lake or lagoon is its own cluster: Lake Muddus on PC1, Lake Glenstrup on PC2, Lake Flynder on PC3 and Achterwasser on PC4, while Nissum and Ringkoebing fjord fish overlap as one population.",
+      "options": "1-2 1-3 1-4",
+      "color_by": "population",
+      "note": "29 fitted, 0 projected, 32 not in the PCA. 6,024 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: the 29 bisulfite (WGBS) samples sit at 3-6x and 61-67% missing and fail; all 32 WGS samples pass the fixed criteria, one Achterwasser fish (R3) fails by judgement and two carry DNA quality concerns.",
+      "options": "",
+      "color_by": "population",
+      "note": "61 of 61 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F follows population history (Lake Glenstrup most homozygous, Achterwasser least); Achterwasser R3 stands below its peers from excess heterozygous calls. Pipeline F is about 0.85 for every sample because most QC sites vary only in the bisulfite samples.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "32 of 61 samples have filtered estimates. Pipeline F is available for 32 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "No first-degree relatives: all within-population pairs sit near zero except Achterwasser pairs involving the three fish with allele-balance anomalies, which are inflated by those anomalies rather than shown to be kin.",
+      "options": "",
+      "color_by": "",
+      "note": "496 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 32,
+    "possible_pairs": 496,
+    "measured_pairs": 496,
+    "excluded_samples": 29,
+    "file": "kinship.tsv"
+  }
+}

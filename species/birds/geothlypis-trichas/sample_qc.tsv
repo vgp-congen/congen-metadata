@@ -1,26 +1,26 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN12631222	fail	QC fail: missingness high for its depth (f_miss 0.17 at 15.2×)	wild	43.2300	-88.0100	USA: Wisconsin	10x; genome sample; flag: PCA outlier
-SAMN19678190	fail	pool-seq	wild			USA: Saratoga Springs, NY	
-SAMN19678191	fail	pool-seq	wild			USA: Saratoga Springs, NY	
-SAMN19678192	fail	pool-seq	wild			USA: Saratoga Springs, NY	
-SAMN19678193	fail	pool-seq	wild			USA: Saratoga Springs, NY	
-SAMN19678194	fail	pool-seq	wild			USA: UW-Milwaukee Field Station, Saukville, WI	
-SAMN19678195	fail	pool-seq	wild			USA: UW-Milwaukee Field Station, Saukville, WI	
-SAMN19678196	fail	pool-seq	wild			USA: UW-Milwaukee Field Station, Saukville, WI	
-SAMN19678197	fail	pool-seq	wild			USA: UW-Milwaukee Field Station, Saukville, WI	
-SAMN43438091	fail	pool-seq	wild	31.6240	-110.1730	USA: Sierra Vista, AZ	
-SAMN43438092	fail	pool-seq	wild	27.2190	-81.3810	USA: Lake Placid, FL	
-SAMN43438094	fail	pool-seq	wild	43.1670	-73.8830	USA: Saratoga Springs, NY	
-SAMN43438095	fail	pool-seq	wild	43.3830	-88.0170	USA: UW-Milwaukee Field Station, Saukville, WI	
-SAMN43438096	fail	pool-seq	wild	43.3830	-88.0170	USA: UW-Milwaukee Field Station, Saukville, WI	
-SAMN55383022	pass		wild	56.5900	-132.7600	USA: Mitkof Island, AK	
-SAMN55383031	pass		wild	47.2200	-113.5300	USA: Seely Lake, MT	
-SAMN55383032	pass		wild	47.2200	-113.5300	USA: Seely Lake, MT	
-SAMN55383037	pass		wild	56.5900	-132.7600	USA: Mitkof Island, AK	
-SAMN55383039	pass		wild	33.2700	-117.3700	USA: De Luz, CA	
-SAMN55383042	pass		wild	52.9100	-118.1100	Canada: Jasper National Park, AB	
-SAMN55383043	pass		wild	52.9100	-118.1100	Canada: Jasper National Park, AB	
-SAMN55383044	pass		wild	44.3800	-104.7700	USA: Keyhole Banding Station, WY	
-SAMN55383046	pass		wild	44.3800	-104.7700	USA: Keyhole Banding Station, WY	
-SAMN55383075	pass		wild	48.8300	-72.5400	Canada: Normandin, QUE	
-SAMN55383117	pass		wild	27.2200	-81.3800	USA: Lake Placid, FL	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN12631222	pass		pass with notes	wild	43.3833	-88.0167	USA: Wisconsin, Saukville (UW-Milwaukee Field Station)	Record coordinates 43.23 N 88.01 W read as degrees and minutes (43°23’N 88°01’W), which are the UWM Field Station coordinates P1 gives for its 2013-14 Wisconsin study site; converted to decimal degrees. Coordinates mark the study site.	genome sample; 10x; flag: PCA outlier; DNA quality note: the 10x linked-read data show more allele-imbalanced heterozygotes than the conventional WGS birds, on few sites and spread across partners, a protocol effect that one 10x sample cannot calibrate
+SAMN19678190	fail	pool-seq	fail	wild	43.1000	-73.8000	USA: New York, Saratoga Springs	Pool of 37 males from P1's New York study population; coordinates are the study-site coordinates P1 gives (near Skidmore College), not capture points.	pool of 37 adult males (New York large-bib pool)
+SAMN19678191	fail	pool-seq	fail	wild	43.1000	-73.8000	USA: New York, Saratoga Springs	Pool of 41 males from P1's New York study population; coordinates are the study-site coordinates P1 gives (near Skidmore College), not capture points.	pool of 41 adult males (New York large-mask pool)
+SAMN19678192	fail	pool-seq	fail	wild	43.1000	-73.8000	USA: New York, Saratoga Springs	Pool of 47 males from P1's New York study population; coordinates are the study-site coordinates P1 gives (near Skidmore College), not capture points.	pool of 47 adult males (New York small-bib pool)
+SAMN19678193	fail	pool-seq	fail	wild	43.1000	-73.8000	USA: New York, Saratoga Springs	Pool of 42 males from P1's New York study population; coordinates are the study-site coordinates P1 gives (near Skidmore College), not capture points.	pool of 42 adult males (New York small-mask pool)
+SAMN19678194	fail	pool-seq	fail	wild			USA: Wisconsin	Pool of 35 males from P1's Wisconsin study population. The record names the UW-Milwaukee Field Station, Saukville; P1 reports Wisconsin sampling at that station (2013-14) and at Scuppernong Prairie, Eagle (2019) without assigning pool members to either site, so only the state is kept.	pool of 35 adult males (Wisconsin large-bib pool)
+SAMN19678195	fail	pool-seq	fail	wild			USA: Wisconsin	Pool of 35 males from P1's Wisconsin study population. The record names the UW-Milwaukee Field Station, Saukville; P1 reports Wisconsin sampling at that station (2013-14) and at Scuppernong Prairie, Eagle (2019) without assigning pool members to either site, so only the state is kept.	pool of 35 adult males (Wisconsin large-mask pool)
+SAMN19678196	fail	pool-seq	fail	wild			USA: Wisconsin	Pool of 41 males from P1's Wisconsin study population. The record names the UW-Milwaukee Field Station, Saukville; P1 reports Wisconsin sampling at that station (2013-14) and at Scuppernong Prairie, Eagle (2019) without assigning pool members to either site, so only the state is kept.	pool of 41 adult males (Wisconsin small-bib pool)
+SAMN19678197	fail	pool-seq	fail	wild			USA: Wisconsin	Pool of 37 males from P1's Wisconsin study population. The record names the UW-Milwaukee Field Station, Saukville; P1 reports Wisconsin sampling at that station (2013-14) and at Scuppernong Prairie, Eagle (2019) without assigning pool members to either site, so only the state is kept.	pool of 37 adult males (Wisconsin small-mask pool)
+SAMN43438091	fail	pool-seq	fail	wild	31.6240	-110.1730	USA: Arizona, Sierra Vista	Pool of 36 birds; the record gives one point for the whole pool.	recorded subspecies: chryseola; pool of 36 birds
+SAMN43438092	fail	pool-seq	fail	wild	27.2190	-81.3810	USA: Florida, Lake Placid	Pool of 40 birds; the record gives one point for the whole pool.	recorded subspecies: ignota; pool of 40 birds
+SAMN43438094	fail	pool-seq	fail	wild	43.1670	-73.8830	USA: New York, Saratoga Springs	Pool of 40 birds; the record gives one point for the whole pool.	recorded subspecies: trichas; pool of 40 birds
+SAMN43438095	fail	pool-seq	fail	wild	43.3830	-88.0170	USA: Wisconsin, Saukville (UW-Milwaukee Field Station)	Pool of 40 males; the record gives one point for the whole pool.	recorded subspecies: trichas; pool of 40 males
+SAMN43438096	fail	pool-seq	fail	wild	43.3830	-88.0170	USA: Wisconsin, Saukville (UW-Milwaukee Field Station)	Pool of 39 females; the record gives one point for the whole pool.	recorded subspecies: trichas; pool of 39 females
+SAMN55383022	pass		pass	wild	56.5900	-132.7600	USA: Alaska, Mitkof Island		
+SAMN55383031	pass		pass	wild	47.2200	-113.5300	USA: Montana, Seely Lake		
+SAMN55383032	pass		pass	wild	47.2200	-113.5300	USA: Montana, Seely Lake		
+SAMN55383037	pass		pass	wild	56.5900	-132.7600	USA: Alaska, Mitkof Island		
+SAMN55383039	pass		pass	wild	33.2700	-117.3700	USA: California, De Luz		
+SAMN55383042	pass		pass	wild	52.9100	-118.1100	Canada: Alberta, Jasper National Park		
+SAMN55383043	pass		pass	wild	52.9100	-118.1100	Canada: Alberta, Jasper National Park		
+SAMN55383044	pass		pass	wild	44.3800	-104.7700	USA: Wyoming, Keyhole Banding Station		
+SAMN55383046	pass		pass	wild	44.3800	-104.7700	USA: Wyoming, Keyhole Banding Station		
+SAMN55383075	pass		pass	wild	48.8300	-72.5400	Canada: Quebec, Normandin		
+SAMN55383117	pass		pass	wild	27.2200	-81.3800	USA: Florida, Lake Placid		

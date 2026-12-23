@@ -1,0 +1,404 @@
+{
+  "schema": 1,
+  "species": "monodon-monoceros",
+  "scientific_name": "Monodon monoceros",
+  "group": "mammals",
+  "assembly": "GCA_005190385.4",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b32",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b32"
+  ],
+  "counts": {
+    "sequenced": 65,
+    "individual_wgs": 64,
+    "pass_qc": 61,
+    "wild_pass": 61,
+    "eligible": 61,
+    "selected": 60,
+    "strict": 57,
+    "dna_quality": {
+      "pass": 58,
+      "pass with notes": 3
+    }
+  },
+  "populations": [
+    {
+      "name": "Baffin Bay",
+      "assigned": 51,
+      "evidence": "P2 assigns every one of these harvesting communities to its western Baffin Island (Grise Fiord, Resolute, Spence Bay) or eastern Baffin Island (Pangnirtung, Broughton Island, Clyde River, Pond Inlet, Arctic Bay, Pelly Bay, Igloolik) subgroup [P2:Results, Population structure], and notes Canada assesses these narwhals as one Baffin Bay population [P2:Discussion]. The two subgroups are combined because differentiation is very low (pairwise FST up to 0.007, [P2:Table S5]), it follows isolation by distance, and Kugaaruk and Igloolik look admixed [P2:Discussion]; in the report PCA they overlap, with Grise Fiord at one end of PC2. Residual west-east structure may matter for fine-scale analyses. The duplicate pair SAMN37748525/SAMN37748583 is included because both of its recorded communities fall in this population.",
+      "pass_qc": 49,
+      "wild_pass": 49,
+      "selected": 48,
+      "strict": 48
+    },
+    {
+      "name": "Northern Hudson Bay",
+      "assigned": 11,
+      "evidence": "P2 identifies northern Hudson Bay (Naujaat/Repulse Bay) as a separate subgroup [P2:Results, Population structure] with higher inbreeding (FROH) and a much smaller contemporary Ne (395 vs 3,620 and 5,587 for the Baffin Island subgroups) [P2:Results, Measures of genetic diversity] [P2:Table 1] and notes it is assessed as a separate genetic population [P2:Discussion]. The nine de Greef Repulse Bay samples are P2's direct assignment; S_20_00708 (Repulse Bay 2001, [P4:Table S1]) and the white narwhal (Naujaat, [R(SAMN29855413):geo_loc_name]) are added by locality and both sit with the Repulse Bay samples on PC1 of the report PCA (PC1 -0.20 and -0.13 against a Repulse Bay mean of -0.19 and Baffin Bay means of 0.02-0.05).",
+      "pass_qc": 11,
+      "wild_pass": 11,
+      "selected": 11,
+      "strict": 9
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN37748525",
+      "label": "94_RAHM_IQ_162",
+      "population": "Baffin Bay",
+      "category": "QC failure",
+      "reason": "duplicate with conflicting metadata: SAMN37748583",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN37748575",
+      "label": "B96_393_SB",
+      "population": "Baffin Bay",
+      "category": "relatedness",
+      "reason": "Close relative of B96_392_SB (high confidence). B96_392_SB was kept",
+      "retained": "SAMN37748574",
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN37748583",
+      "label": "RA_HM_IQ_121",
+      "population": "Baffin Bay",
+      "category": "QC failure",
+      "reason": "duplicate with conflicting metadata: SAMN37748525",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN10872456",
+      "label": "NGI_Narwhal_1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN10519625",
+      "label": "Narwhal",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.63); depth below 5× (1.6×)",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1026538",
+      "heading": "PRJNA1026538",
+      "anchor": "prjna1026538",
+      "title": "Narwhal resequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "de Greef E, Müller C, Thorstensen MJ, Ferguson SH, Watt CA, Marcoux M, Petersen SD, Garroway CJ. 2024. Unraveling the Genetic Legacy of Commercial Whaling and Population Dynamics in Arctic Bowhead Whales and Narwhals. Global Change Biology 30(10): e17528.",
+      "doi": "10.1111/gcb.17528",
+      "url": "https://doi.org/10.1111/gcb.17528",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN37748524",
+        "SAMN37748525",
+        "SAMN37748526",
+        "SAMN37748527",
+        "SAMN37748528",
+        "SAMN37748529",
+        "SAMN37748530",
+        "SAMN37748531",
+        "SAMN37748532",
+        "SAMN37748533",
+        "SAMN37748534",
+        "SAMN37748535",
+        "SAMN37748536",
+        "SAMN37748537",
+        "SAMN37748538",
+        "SAMN37748539",
+        "SAMN37748540",
+        "SAMN37748541",
+        "SAMN37748542",
+        "SAMN37748543",
+        "SAMN37748544",
+        "SAMN37748545",
+        "SAMN37748546",
+        "SAMN37748547",
+        "SAMN37748548",
+        "SAMN37748549",
+        "SAMN37748550",
+        "SAMN37748551",
+        "SAMN37748552",
+        "SAMN37748553",
+        "SAMN37748554",
+        "SAMN37748555",
+        "SAMN37748556",
+        "SAMN37748557",
+        "SAMN37748558",
+        "SAMN37748559",
+        "SAMN37748560",
+        "SAMN37748561",
+        "SAMN37748562",
+        "SAMN37748563",
+        "SAMN37748564",
+        "SAMN37748565",
+        "SAMN37748566",
+        "SAMN37748567",
+        "SAMN37748568",
+        "SAMN37748570",
+        "SAMN37748571",
+        "SAMN37748572",
+        "SAMN37748574",
+        "SAMN37748575",
+        "SAMN37748576",
+        "SAMN37748577",
+        "SAMN37748578",
+        "SAMN37748579",
+        "SAMN37748580",
+        "SAMN37748581",
+        "SAMN37748582",
+        "SAMN37748583",
+        "SAMN37748584",
+        "SAMN37748585"
+      ],
+      "runs": [
+        "SRR26534329",
+        "SRR26534330",
+        "SRR26534331",
+        "SRR26534332",
+        "SRR26534333",
+        "SRR26534334",
+        "SRR26534335",
+        "SRR26534336",
+        "SRR26534337",
+        "SRR26534338",
+        "SRR26534339",
+        "SRR26534340",
+        "SRR26534341",
+        "SRR26534342",
+        "SRR26534343",
+        "SRR26534344",
+        "SRR26534345",
+        "SRR26534347",
+        "SRR26534348",
+        "SRR26534349",
+        "SRR26534351",
+        "SRR26534352",
+        "SRR26534353",
+        "SRR26534354",
+        "SRR26534355",
+        "SRR26534356",
+        "SRR26534357",
+        "SRR26534358",
+        "SRR26534359",
+        "SRR26534360",
+        "SRR26534361",
+        "SRR26534362",
+        "SRR26534363",
+        "SRR26534364",
+        "SRR26534365",
+        "SRR26534366",
+        "SRR26534367",
+        "SRR26534368",
+        "SRR26534369",
+        "SRR26534370",
+        "SRR26534371",
+        "SRR26534372",
+        "SRR26534373",
+        "SRR26534374",
+        "SRR26534375",
+        "SRR26534376",
+        "SRR26534377",
+        "SRR26534378",
+        "SRR26534379",
+        "SRR26534380",
+        "SRR26534381",
+        "SRR26534382",
+        "SRR26534383",
+        "SRR26534384",
+        "SRR26534385",
+        "SRR26534386",
+        "SRR26534387",
+        "SRR26534388",
+        "SRR26534389",
+        "SRR26534390"
+      ],
+      "n_samples": 60
+    },
+    {
+      "bioproject": "PRJNA520934",
+      "heading": "PRJNA520934 1",
+      "anchor": "prjna520934-1",
+      "title": "Monodon monoceros isolate:NGI Genome sequencing and assembly",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "samples",
+      "samples": [
+        "SAMN10872456"
+      ],
+      "runs": [
+        "SRR8568863",
+        "SRR8568868"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA520934",
+      "heading": "PRJNA520934 2",
+      "anchor": "prjna520934-2",
+      "title": "Monodon monoceros isolate:NGI Genome sequencing and assembly",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "samples",
+      "samples": [
+        "SAMN29855413"
+      ],
+      "runs": [
+        "SRR22135476"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA508363",
+      "heading": "PRJNA508363",
+      "anchor": "prjna508363",
+      "title": "Monodon monoceros isolate:MVW Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Westbury MV, Petersen B, Garde E, Heide-Jørgensen MP, Lorenzen ED. 2019. Narwhal Genome Reveals Long-Term Low Genetic Diversity despite Current Large Abundance Size. iScience 15: 592-599.",
+      "doi": "10.1016/j.isci.2019.03.023",
+      "url": "https://doi.org/10.1016/j.isci.2019.03.023",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN10519625"
+      ],
+      "runs": [
+        "SRR8284575",
+        "SRR8284576"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA925093",
+      "heading": "PRJNA925093",
+      "anchor": "prjna925093",
+      "title": "Genome sequence of Beluga and Narwhal",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Bringloe TT, Parent GJ. 2023. Contrasting new and available reference genomes to highlight uncertainties in assemblies and areas for future improvement: an example with monodontid species. BMC Genomics 24: 693.",
+      "doi": "10.1186/s12864-023-09779-3",
+      "url": "https://doi.org/10.1186/s12864-023-09779-3",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN33394077"
+      ],
+      "runs": [
+        "SRR23640099"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA399349",
+      "heading": "PRJNA399349",
+      "anchor": "prjna399349",
+      "title": "Monodon monoceros Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Zoonomia Consortium. 2020. A comparative genomics multitool for scientific discovery and conservation. Nature 587: 240-245.",
+      "doi": "10.1038/s41586-020-2876-6",
+      "url": "https://doi.org/10.1038/s41586-020-2876-6",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN07678023"
+      ],
+      "runs": [
+        "SRR14571305"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Harvest communities of the Canadian samples (one point per community) plus the Naujaat white narwhal; the Repulse Bay, Uummannaq and Zoonomia animals have no coordinates.",
+      "options": "",
+      "color_by": "population",
+      "note": "5 of 65 samples have no coordinates and are not shown (Baffin Bay 2, unassigned 2, Northern Hudson Bay 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Structure is weak (about 2% of variance per axis): PC1 separates northern Hudson Bay from Baffin Bay animals and the unassigned Zoonomia genome is pinned at the edge.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "60 fitted, 1 projected, 4 not in the PCA. 49,400 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One same-genome pair (both dropped) and one parent-offspring pair (one kept) stand apart; every other pair is background.",
+      "options": "",
+      "color_by": "",
+      "note": "1953 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth shows no depth-driven heterozygote loss; northern Hudson Bay animals and the lone DISCOVAR genome sit at the high end.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "63 of 65 samples have filtered estimates. Pipeline F is available for 63 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 64,
+    "possible_pairs": 2016,
+    "measured_pairs": 1953,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

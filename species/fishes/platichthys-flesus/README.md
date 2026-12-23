@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 53 *Platichthys flesus* samples ([NCBI taxon 8260](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8260)), produced by snpArcher against `GCA_949316205.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_949316205.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 53 *Platichthys flesus* samples ([NCBI taxo
 | Reference assembly | [`GCA_949316205.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949316205.1/) — fPlaFle2.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 53 across 64 sheet rows, all from SRA runs |
-| Pass sample QC | **53** of 53 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 52 wild · 1 wild (possible) |
-| Location, passing | 52 with coordinates · 1 with none |
+| Pass sample QC | **53** of 53 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **53** of 53 · strict subset 42 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 26,083,442 |
 
 <details>
@@ -39,18 +41,47 @@ Population-genomic variant calls for 53 *Platichthys flesus* samples ([NCBI taxo
 
 ## Sample QC
 
-The 53 of 53 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**53 of 53** samples in the default cohort across 3 populations; **53 of 53** pass QC; **42** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| northern lineage (Barents Sea fjords and Lake Pulmanki) | 28 | 28 | 28 | 28 | 27 |
+| Kattegat lineage | 12 | 12 | 12 | 12 | 12 |
+| Iberian lineage | 11 | 11 | 11 | 11 | 1 |
+| *Unassigned* | 2 | 2 | 2 | 2 | 2 |
+| **Total** | 53 | 53 | 53 | 53 | 42 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 42 pass · 11 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [1,378 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [69 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 53 samples that pass QC</summary>
 
 **Mean depth 11.2×** (IQR 9.8–14.6), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 16 | ███████████████████ |
 | 10–15× | 25 | ██████████████████████████████ |
 | 15–20× | 11 | █████████████ |
 | 20–30× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 11.2× | 8.1× `SAMEA118444175` – 28.2× `SAMN31781931` |
 | Reads mapped | 99.7% | 98.9% `SAMEA118444202` – 99.8% `SAMEA118444179` |
@@ -58,18 +89,22 @@ The 53 of 53 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.046 | 0.027 `SAMN31781931` – 0.071 `SAMEA118444170` |
 | Inbreeding coefficient F | 0.067 | -0.026 `SAMEA118444196` – 0.251 `SAMEA118444170` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,378 pairs, 1,378 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_949316205.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_949316205.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 53 samples (0 of 2 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 53 of 53 samples (2 of 2 BioProjects).
 
 - **[PRJEB88594](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB88594)** · 52 samples · Whole genome sequence of Platichthys flesus
-  - *citation not yet reviewed*
+  - Ferreira-Araújo T, Kemppainen P, Tanner SE, Reis-Santos P, Gillanders BM, Kahilainen KK, Merilä J, Momigliano P. 2026. Evolution of freshwater reproduction in a marine fish: evidence from genetics and otolith microchemistry. Evolution 80(12):2610-2626 [doi:10.1093/evolut/qpag165](https://doi.org/10.1093/evolut/qpag165) · [evidence](sample_qc/papers.md#prjeb88594)
 - **[PRJNA902967](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA902967)** · 1 sample · Shot gun sequencing of genomes of Iberian freshwater fish species
-  - *citation not yet reviewed*
+  - Curto M, Veríssimo A, Riccioni G, Santos CD, Ribeiro F, Jentoft S, et al., Gante HF. 2025. Improving whole biodiversity monitoring and discovery with environmental DNA metagenomics. Molecular Ecology Resources 25(6):e14105 [doi:10.1111/1755-0998.14105](https://doi.org/10.1111/1755-0998.14105) · [evidence](sample_qc/papers.md#prjna902967)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -77,22 +112,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316205.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (53 of 53):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/platichthys-flesus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/platichthys-flesus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 8.3 GiB file
-bcftools view -S pass.txt -Oz -o platichthys-flesus.pass.vcf.gz \
+# the default cohort (53 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (42 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (53 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (53 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 8.3 GiB file
+bcftools view -S default.txt -Oz -o platichthys-flesus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_949316205.1/vcfs/raw.vcf.gz
 
-# their alignments, 201.6 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316205.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316205.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 201.6 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316205.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_949316205.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

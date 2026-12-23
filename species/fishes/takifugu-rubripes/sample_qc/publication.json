@@ -1,0 +1,691 @@
+{
+  "schema": 1,
+  "species": "takifugu-rubripes",
+  "scientific_name": "Takifugu rubripes",
+  "group": "fishes",
+  "assembly": "GCA_901000725.3",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b95",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b95"
+  ],
+  "counts": {
+    "sequenced": 62,
+    "individual_wgs": 62,
+    "pass_qc": 61,
+    "wild_pass": 29,
+    "eligible": 29,
+    "selected": 25,
+    "strict": 23,
+    "dna_quality": {
+      "pass": 55,
+      "pass with notes": 6
+    }
+  },
+  "populations": [
+    {
+      "name": "Japan",
+      "assigned": 26,
+      "evidence": "All Japanese fish: the 19 commercially wild-caught fish from Fukui (Sea of Japan coast) and Aichi (Pacific coast) [P2:Methods], the stored-sperm male (the same fish as UT07), the three market females and the doubled haploids of one of them [P4:Methods], and the assembly individual fTakRub1, whose origin is not recorded. They form one tight cluster on PC1 of the report PCA and the pipeline PCA, far from all Chinese fish; Fukui and Aichi fish do not separate, and the 19 wild-caught fish have no relatives. Market fish and fTakRub1 are placed by genetics only (fTakRub1 sits nearer the centre, as expected for the assembly individual, and its KING background is that of the Japanese fish). Membership says nothing about sample type or provenance.",
+      "pass_qc": 25,
+      "wild_pass": 19,
+      "selected": 19,
+      "strict": 19
+    },
+    {
+      "name": "China",
+      "assigned": 36,
+      "evidence": "All Chinese fish: 26 cultured fish of the Tanghai breeding base in Hebei [P1:Methods] and 10 fish sampled in the north Yellow Sea [P3:Sampling and DNA Extraction]. They separate from the Japanese fish on PC1 and overlap each other on PC2; the two collections are directly connected by kin (R07 with every Yellow Sea fish, Tr_3 with R12 and R17), so they are one broad group. Strong internal structure comes from sampled families in both collections (several sibships), not from separate populations. The stock origin of the breeding base is not described.",
+      "pass_qc": 36,
+      "wild_pass": 10,
+      "selected": 6,
+      "strict": 4
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN10928601",
+      "label": "R01",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928603",
+      "label": "R03",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928604",
+      "label": "R04",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928605",
+      "label": "R07",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928606",
+      "label": "R08",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC21"
+      ]
+    },
+    {
+      "sample_id": "SAMN10928607",
+      "label": "R09",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928608",
+      "label": "R10",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928609",
+      "label": "R11",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928610",
+      "label": "R12",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928612",
+      "label": "R14",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928613",
+      "label": "R15",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928614",
+      "label": "R16",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928615",
+      "label": "R17",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928616",
+      "label": "R18",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928618",
+      "label": "R20",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928619",
+      "label": "R21",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928620",
+      "label": "R22",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928621",
+      "label": "R23",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928622",
+      "label": "R24",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928623",
+      "label": "R25",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928624",
+      "label": "R26",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928625",
+      "label": "R27",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928626",
+      "label": "R28",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928627",
+      "label": "R29",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928628",
+      "label": "R31",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN10928629",
+      "label": "R32",
+      "population": "China",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15194884",
+      "label": "Tr_10",
+      "population": "China",
+      "category": "relatedness",
+      "reason": "Close relative of Tr_2 (high confidence). Tr_2 was kept",
+      "retained": "SAMN15194876",
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15194880",
+      "label": "Tr_6",
+      "population": "China",
+      "category": "relatedness",
+      "reason": "Close relative of Tr_2 (high confidence). Tr_2 was kept",
+      "retained": "SAMN15194876",
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15194881",
+      "label": "Tr_7",
+      "population": "China",
+      "category": "relatedness",
+      "reason": "Possible relative of Tr_2 (low confidence). Tr_2 was kept",
+      "retained": "SAMN15194876",
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN15194883",
+      "label": "Tr_9",
+      "population": "China",
+      "category": "relatedness",
+      "reason": "Close relative of Tr_2 (high confidence). Tr_2 was kept",
+      "retained": "SAMN15194876",
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00019953",
+      "label": "DH-Torafugu",
+      "population": "Japan",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC20",
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMD00019985",
+      "label": "DH-Torafugu-2",
+      "population": "Japan",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC20",
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMD00144299",
+      "label": "Resequencing data of wild torafugu UT07",
+      "population": "Japan",
+      "category": "QC failure",
+      "reason": "duplicate of SAMD00108306",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMD00019954",
+      "label": "WT-Torafugu",
+      "population": "Japan",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00019986",
+      "label": "WT-Torafugu-2",
+      "population": "Japan",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00019987",
+      "label": "WT-Torafugu-3",
+      "population": "Japan",
+      "category": "sample type",
+      "reason": "type bred line (possible)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA104384834",
+      "label": "fTakRub1",
+      "population": "Japan",
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC15",
+        "DEC22"
+      ]
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC8",
+      "question": "Is the record prefecture and shared point (Japan:Fukui 35.74 N 136.02 E; Japan:Aichi 34.59 N 137.03 E) of the commercially wild-caught fish their biological provenance?",
+      "interim": "interim: yes at the prefecture and shared point, location_basis record, with location_notes that the point marks the source area (possibly a landing area) and not a capture site",
+      "affected_samples": 20
+    },
+    {
+      "id": "DEC14",
+      "question": "What is the sample type of the market-bought WT-Torafugu, WT-Torafugu-2 and WT-Torafugu-3, and so of the doubled haploids of WT-1?",
+      "interim": "interim: bred line (possible) for all five; the doubled haploids follow WT-1 and would be captive if WT-1 was wild-caught",
+      "affected_samples": 5
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJDB3068",
+      "heading": "PRJDB3068",
+      "anchor": "prjdb3068",
+      "title": "Dramatic improvement in genome assembly by using doubled-haploid individuals",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Zhang H, Tan E, Suzuki Y, Hirose Y, Kinoshita S, Okano H, Kudoh J, Shimizu A, Saito K, Watabe S, Asakawa S (2014). Dramatic improvement in genome assembly achieved using doubled-haploid genomes. Scientific Reports 4:6780",
+      "doi": "10.1038/srep06780",
+      "url": "https://doi.org/10.1038/srep06780",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMD00019953",
+        "SAMD00019954",
+        "SAMD00019985",
+        "SAMD00019986",
+        "SAMD00019987"
+      ],
+      "runs": [
+        "DRR023068",
+        "DRR023069",
+        "DRR023074",
+        "DRR023075",
+        "DRR023076"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJDB6607",
+      "heading": "PRJDB6607",
+      "anchor": "prjdb6607",
+      "title": "Simultaneous and highly efficient construction of two independent sets of high-density linkage maps and draft sequences using an artificially generated hybrid organism",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Yoshitake K, Igarashi Y, Mizukoshi M, Kinoshita S, Mitsuyama S, Suzuki Y, Saito K, Watabe S, Asakawa S (2018). Artificially designed hybrids facilitate efficient generation of high-resolution linkage maps. Scientific Reports 8:16104",
+      "doi": "10.1038/s41598-018-34431-6",
+      "url": "https://doi.org/10.1038/s41598-018-34431-6",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMD00108306"
+      ],
+      "runs": [
+        "DRR119955"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJDB7538",
+      "heading": "PRJDB7538",
+      "anchor": "prjdb7538",
+      "title": "Application of highly multiplexed amplicon sequencing in torafugu, Takifugu rubripes.",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Sato M, Hosoya S, Yoshikawa S, Ohki S, Kobayashi Y, Itou T, Kikuchi K (2019). A highly flexible and repeatable genotyping method for aquaculture studies based on target amplicon sequencing using next-generation sequencing technology. Scientific Reports 9:6904",
+      "doi": "10.1038/s41598-019-43336-x",
+      "url": "https://doi.org/10.1038/s41598-019-43336-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMD00144293",
+        "SAMD00144294",
+        "SAMD00144295",
+        "SAMD00144296",
+        "SAMD00144297",
+        "SAMD00144298",
+        "SAMD00144299",
+        "SAMD00144300",
+        "SAMD00144301",
+        "SAMD00144302",
+        "SAMD00144303",
+        "SAMD00144304",
+        "SAMD00144306",
+        "SAMD00144307",
+        "SAMD00144308",
+        "SAMD00144309",
+        "SAMD00144310",
+        "SAMD00144311",
+        "SAMD00144312"
+      ],
+      "runs": [
+        "DRR154088",
+        "DRR154089",
+        "DRR154090",
+        "DRR154091",
+        "DRR154092",
+        "DRR154093",
+        "DRR154094",
+        "DRR154095",
+        "DRR154096",
+        "DRR154097",
+        "DRR154098",
+        "DRR154099",
+        "DRR154101",
+        "DRR154102",
+        "DRR154103",
+        "DRR154104",
+        "DRR154105",
+        "DRR154106",
+        "DRR154107"
+      ],
+      "n_samples": 19
+    },
+    {
+      "bioproject": "PRJEB19273",
+      "heading": "PRJEB19273",
+      "anchor": "prjeb19273",
+      "title": "Vertebrate_Genome_Project_FISH",
+      "status": "unpublished",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMEA104384834"
+      ],
+      "runs": [
+        "ERR3332502"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA522329",
+      "heading": "PRJNA522329",
+      "anchor": "prjna522329",
+      "title": "There are five species in this project, including T.rubripes, T.flavidus, T.bimaculatus, T.niphobles, and T.obscurus.",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Zhang H, Hou J, Liu H, Zhu H, Xu G, Xu J (2020). Adaptive evolution of low-salinity tolerance and hypoosmotic regulation in a euryhaline teleost, Takifugu obscurus. Marine Biology 167:90",
+      "doi": "10.1007/s00227-020-03705-x",
+      "url": "https://doi.org/10.1007/s00227-020-03705-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN10928601",
+        "SAMN10928603",
+        "SAMN10928604",
+        "SAMN10928605",
+        "SAMN10928606",
+        "SAMN10928607",
+        "SAMN10928608",
+        "SAMN10928609",
+        "SAMN10928610",
+        "SAMN10928612",
+        "SAMN10928613",
+        "SAMN10928614",
+        "SAMN10928615",
+        "SAMN10928616",
+        "SAMN10928618",
+        "SAMN10928619",
+        "SAMN10928620",
+        "SAMN10928621",
+        "SAMN10928622",
+        "SAMN10928623",
+        "SAMN10928624",
+        "SAMN10928625",
+        "SAMN10928626",
+        "SAMN10928627",
+        "SAMN10928628",
+        "SAMN10928629"
+      ],
+      "runs": [
+        "SRR8585991",
+        "SRR8585992",
+        "SRR8585993",
+        "SRR8585994",
+        "SRR8585995",
+        "SRR8585996",
+        "SRR8585997",
+        "SRR8585998",
+        "SRR8585999",
+        "SRR8586000",
+        "SRR8586002",
+        "SRR8586003",
+        "SRR8586004",
+        "SRR8586005",
+        "SRR8586006",
+        "SRR8586008",
+        "SRR8586009",
+        "SRR8586010",
+        "SRR8586012",
+        "SRR8586014",
+        "SRR8586015",
+        "SRR8586016",
+        "SRR8586017",
+        "SRR8586018",
+        "SRR8586019",
+        "SRR8586020"
+      ],
+      "n_samples": 26
+    },
+    {
+      "bioproject": "PRJNA638440",
+      "heading": "PRJNA638440",
+      "anchor": "prjna638440",
+      "title": "Genome Resequencing of nine Takifugu species",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Liu B, Zhou Z, Bai Y, Yang J, Shi Y, Pu F, Xu P (2021). Genome-scale phylogenetic and population genetic studies provide insight into introgression and adaptive evolution of Takifugu species in East Asia. Frontiers in Genetics 12:625600",
+      "doi": "10.3389/fgene.2021.625600",
+      "url": "https://doi.org/10.3389/fgene.2021.625600",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN15194875",
+        "SAMN15194876",
+        "SAMN15194877",
+        "SAMN15194878",
+        "SAMN15194879",
+        "SAMN15194880",
+        "SAMN15194881",
+        "SAMN15194882",
+        "SAMN15194883",
+        "SAMN15194884"
+      ],
+      "runs": [
+        "SRR12009744",
+        "SRR12009745",
+        "SRR12009747",
+        "SRR12009748",
+        "SRR12009749",
+        "SRR12009750",
+        "SRR12009751",
+        "SRR12009752",
+        "SRR12009753",
+        "SRR12009754"
+      ],
+      "n_samples": 10
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Provenance: the Japanese wild-caught fish at their source prefectures (Fukui on the Sea of Japan, Aichi on the Pacific; points mark source areas, open question DEC8) and the Yellow Sea fish of possible hatchery origin at their sea site; cultured, market and reference fish have no provenance.",
+      "options": "",
+      "color_by": "type",
+      "note": "32 of 62 samples have no coordinates and are not shown. Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates every Japanese fish from every Chinese fish; Chinese fish spread by family on PC2 and PC3, and the Yellow Sea fish overlap some Tanghai cultured fish, the kin links behind their wild (possible) type. Hollow markers are projected relatives and doubled haploids.",
+      "options": "1-2 1-3",
+      "color_by": "bioproject",
+      "note": "49 fitted, 12 projected, 1 not in the PCA. 28,579 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: the Japanese wild-caught fish are all unrelated, the Father and UT07 are one genome (KING 0.50, IBS0 0), and the Yellow Sea fish include a full-sib family plus a near-sibling, of which one is kept.",
+      "options": "",
+      "color_by": "type",
+      "note": "1891 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 49 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth: doubled haploids sit near F 1 and the assembly individual near -0.2 by construction; inbred fish (F 0.1-0.2) occur in both Chinese collections, including Yellow Sea fish, while the Japanese wild fish are uniform.",
+      "options": "compare",
+      "color_by": "bioproject",
+      "note": "62 of 62 samples have filtered estimates. Pipeline F is available for 62 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 62,
+    "possible_pairs": 1891,
+    "measured_pairs": 1891,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

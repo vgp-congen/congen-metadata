@@ -8,7 +8,9 @@ Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · only 9 of 259 passing samples are wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 7 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 
 | Reference assembly | [`GCA_040182565.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040182565.1/) — Taihu_goose_T2T_genome, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 302 across 331 sheet rows, all from SRA runs |
-| Pass sample QC | **259** of 302 · 43 fail: pool-seq 11, non-WGS 26, QC problem 15, duplicate 6 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 9 wild (possible) · 249 domesticated · 1 captive, origin unknown |
-| Location, passing | 1 with coordinates · 86 with a place name only · 172 with none |
+| Pass sample QC | **222** of 302 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **7** of 302 · strict subset 7 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 154,075,645 |
 
 <details>
@@ -41,86 +43,112 @@ Population-genomic variant calls for 302 *Anser cygnoides* samples ([NCBI taxon 
 
 ## Sample QC
 
-The 259 of 302 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 10.2×** (IQR 8.0–22.3), over mapped reads.
+**7 of 302** samples in the default cohort across 2 populations; **222 of 302** pass QC; **7** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Swan goose (undomesticated) | 10 | 10 | 9 | 7 | 7 |
+| Chinese domestic geese | 211 | 210 | 0 | 0 | 0 |
+| *Unassigned* | 81 | 2 | 0 | 0 | 0 |
+| **Total** | 302 | 222 | 9 | 7 | 7 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (295):** 212 sample type · 80 QC failure · 2 relatedness · 1 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 219 pass · 2 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [26,106 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [280 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 222 samples that pass QC</summary>
+
+**Mean depth 10.5×** (IQR 8.7–22.6), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
-| 5–10× | 123 | ██████████████████████████████ |
-| 10–15× | 65 | ████████████████ |
+| 5–10× | 100 | ██████████████████████████████ |
+| 10–15× | 58 | █████████████████ |
 | 15–20× | 2 | █ |
-| 20–30× | 52 | █████████████ |
-| 30–40× | 15 | ████ |
+| 20–30× | 48 | ██████████████ |
+| 30–40× | 12 | ████ |
 | 40–60× | 1 | █ |
 | 60–100× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 10.2× | 6.7× `SAMN36175415` – 82.1× `SAMN19666339` |
+| Mean depth | 10.5× | 6.7× `SAMN36175415` – 82.1× `SAMN19666339` |
 | Reads mapped | 99.7% | 97.8% `SAMN36175367` – 99.8% `SAMN36175393` |
 | Properly paired | 98.3% | 96.5% `SAMN36175367` – 98.9% `SAMN18744282` |
-| Missingness F_MISS | 0.032 | 0.013 `SAMN19666339` – 0.059 `SAMN12896854` |
-| Inbreeding coefficient F | 0.485 | 0.265 `SAMN26533440` – 0.742 `SAMN16814070` |
+| Missingness F_MISS | 0.032 | 0.013 `SAMN19666339` – 0.056 `SAMN18744268` |
+| Inbreeding coefficient F | 0.472 | 0.265 `SAMN26533440` – 0.742 `SAMN16814070` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 33,411 pairs, 33,381 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 8 | ██████████████████████ |  |
-| 0.088–0.133 | 11 | ██████████████████████████████ | second degree from here |
-| 0.133–0.177 | 5 | ██████████████ |  |
-| 0.177–0.221 | 3 | ████████ | first degree from here |
-| 0.221–0.265 | 3 | ████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_040182565.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_040182565.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 314 samples (0 of 21 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 230 of 302 samples (15 of 21 BioProjects).
 
 - **[PRJNA678815](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA678815)** · 60 samples · Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese
-  - *citation not yet reviewed*
+  - Ouyang J, Zheng S, Huang M, et al. (2022) Chromosome-level genome and population genomics reveal evolutionary characteristics and conservation status of Chinese indigenous geese. Communications Biology 5:1191 [doi:10.1038/s42003-022-04125-x](https://doi.org/10.1038/s42003-022-04125-x) · [evidence](sample_qc/papers.md#prjna678815)
 - **[PRJNA989585](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA989585)** · 53 samples · Whole genome resequencing of Chinese local geese
-  - *citation not yet reviewed*
+  - Wen J, Yu J, Zhang L, et al. (2023) Genomic analysis reveals candidate genes underlying sex-linked eyelid coloboma, feather color traits, and climatic adaptation in Huoyan geese. Animals 13(23):3608 [doi:10.3390/ani13233608](https://doi.org/10.3390/ani13233608) · [evidence](sample_qc/papers.md#prjna989585)
 - **[PRJNA813978](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA813978)** · 37 samples · Whole-genome resequencing of 37 wild and domestic goose individuals
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna813978)
 - **[PRJNA722049](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA722049)** · 26 samples · Selective signature associated with coat colour in swan and greylag geese
-  - *citation not yet reviewed*
+  - Yang Y, Wang H, Li G, Liu Y, Wang C, Qiu S, Wang X, Yao J, Zhu L, He D (2022) Using comparative genomics to detect mutations regulating plumage variations in graylag (A. anser) and swan geese (A. cygnoides). Gene 834:146612 [doi:10.1016/j.gene.2022.146612](https://doi.org/10.1016/j.gene.2022.146612) · [evidence](sample_qc/papers.md#prjna722049)
 - **[PRJNA835242](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835242)** · 23 samples · Anser cygnoides strain:Chinese local goose | breed:Sichuan White Goose Raw sequence reads
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna835242)
 - **[PRJNA575503](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA575503)** · 22 samples · Resequencing of 24 overfed Landes geese
-  - *citation not yet reviewed*
+  - Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279 [doi:10.1038/s41598-020-71210-8](https://doi.org/10.1038/s41598-020-71210-8) · [evidence](sample_qc/papers.md#prjna575503)
 - **[PRJNA662026](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA662026)** · 18 samples · Whole Genome Sequencing of Chinese goose
-  - *citation not yet reviewed*
+  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna662026)
 - **[PRJNA671609](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA671609)** · 18 samples · The whole genome re-sequencing data of Lion head geese, Sichuan white geese and Landes geese
-  - *citation not yet reviewed*
+  - Deng Y, Hu S, Luo C, et al. (2021) Integrative analysis of histomorphology, transcriptome and whole genome resequencing identified DIO2 gene as a crucial gene for the protuberant knob located on forehead in geese. BMC Genomics 22:487 [doi:10.1186/s12864-021-07822-9](https://doi.org/10.1186/s12864-021-07822-9) · [evidence](sample_qc/papers.md#prjna671609)
 - **[PRJNA835238](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA835238)** · 12 samples · Anser cygnoides strain:Chinese local goose | breed:Sichuan White Goose Raw sequence reads
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna835238)
 - **[PRJNA1103430](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1103430)** · 10 samples · Anser cygnoides breed:Zhijin white goose Raw sequence reads
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1103430)
 - **[PRJNA1152750](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1152750)** · 10 samples · Pooling sequencing among WugangTong goose breed
-  - *citation not yet reviewed*
+  - Yang Y, Wang H, Liu Y, et al. (2024) A novel codominant plumage color pattern of white breast patches in WugangTong geese was controlled by EDNRB2. Poultry Science 103:104324 [doi:10.1016/j.psj.2024.104324](https://doi.org/10.1016/j.psj.2024.104324) · [evidence](sample_qc/papers.md#prjna1152750)
 - **[PRJNA575114](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA575114)** · 8 samples · IIB/RAD sequencing of overfed Landes Geese
-  - *citation not yet reviewed*
+  - Yang Y, Wang H, Li G, et al. (2020) Exploring the genetic basis of fatty liver development in geese. Scientific Reports 10:14279 [doi:10.1038/s41598-020-71210-8](https://doi.org/10.1038/s41598-020-71210-8) · [evidence](sample_qc/papers.md#prjna575114)
 - **[PRJNA767757](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA767757)** · 4 samples · Whole Genome Sequencing of goose
-  - *citation not yet reviewed*
+  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna767757)
 - **[PRJNA817006](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA817006)** · 4 samples · Whole Genome Sequencing of goose
-  - *citation not yet reviewed*
+  - Wen J, Li H, Wang H, et al. (2023) Origins, timing and introgression of domestic geese revealed by whole genome data. Journal of Animal Science and Biotechnology 14:26 [doi:10.1186/s40104-022-00826-9](https://doi.org/10.1186/s40104-022-00826-9) · [evidence](sample_qc/papers.md#prjna817006)
 - **[PRJNA868424](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA868424)** · 3 samples · Transcriptome atlas of 34 goose tissues
-  - *citation not yet reviewed*
+  - Huang M, Sun J, Wang J, et al. (2025) Goose multi-omics database: a comprehensive multi-omics database for goose genomics. Poultry Science 104(3):104842 [doi:10.1016/j.psj.2025.104842](https://doi.org/10.1016/j.psj.2025.104842) · [evidence](sample_qc/papers.md#prjna868424)
 - **[PRJNA183603](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA183603)** · 1 sample · Anser cygnoides breed:Zhedong Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Lu L, Chen Y, Wang Z, et al. (2015) The goose genome sequence leads to insights into the evolution of waterfowl and susceptibility to fatty liver. Genome Biology 16:89 [doi:10.1186/s13059-015-0652-y](https://doi.org/10.1186/s13059-015-0652-y) · [evidence](sample_qc/papers.md#prjna183603)
 - **[PRJNA313495](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA313495)** · 1 sample · Anas platyrhynchos Raw sequence reads
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna313495)
 - **[PRJNA554206](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA554206)** · 1 sample · one wild goose genome re-sequencing
-  - *citation not yet reviewed*
+  - Gao G, Zhao X, Li Q, et al. (2016) Genome and metagenome analyses reveal adaptive evolution of the host and interaction with the gut microbiota in the goose. Scientific Reports 6:32961 [doi:10.1038/srep32961](https://doi.org/10.1038/srep32961) · [evidence](sample_qc/papers.md#prjna554206)
 - **[PRJNA589208](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA589208)** · 1 sample · Anser cygnoides isolate:Tianfu Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Li Y, Gao G, Lin Y, et al. (2020) Pacific Biosciences assembly with Hi-C mapping generates an improved, chromosome-level goose genome. GigaScience 9(10):giaa114 [doi:10.1093/gigascience/giaa114](https://doi.org/10.1093/gigascience/giaa114) · [evidence](sample_qc/papers.md#prjna589208)
 - **[PRJNA656093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA656093)** · 1 sample · The genome sequencing of Lion-head Goose
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna656093)
 - **[PRJNA736831](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA736831)** · 1 sample · Anser cygnoides isolate:ASM202101V1 | breed:Lion-head goose Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Zhao Q, Lin Z, Chen J, et al. (2023) Chromosome-level genome assembly of goose provides insight into the adaptation and growth of local goose breeds. GigaScience 12:giad003 [doi:10.1093/gigascience/giad003](https://doi.org/10.1093/gigascience/giad003) · [evidence](sample_qc/papers.md#prjna736831)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -128,22 +156,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (259 of 302):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-cygnoides/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/anser-cygnoides
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 249.4 GiB file
-bcftools view -S pass.txt -Oz -o anser-cygnoides.pass.vcf.gz \
+# the default cohort (7 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (7 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (222 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (9 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 249.4 GiB file
+bcftools view -S default.txt -Oz -o anser-cygnoides.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/vcfs/filtered.vcf.gz
 
-# their alignments, 2085.3 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 96.7 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_040182565.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

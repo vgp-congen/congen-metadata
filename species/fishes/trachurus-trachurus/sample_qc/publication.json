@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "species": "trachurus-trachurus",
+  "scientific_name": "Trachurus trachurus",
+  "group": "fishes",
+  "assembly": "GCA_905171665.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b85",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b85"
+  ],
+  "counts": {
+    "sequenced": 12,
+    "individual_wgs": 1,
+    "pass_qc": 1,
+    "wild_pass": 1,
+    "eligible": 0,
+    "selected": 0,
+    "strict": 0,
+    "dna_quality": {
+      "pass": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Atlantic",
+      "assigned": 10,
+      "evidence": "P1 finds low genome-wide differentiation among the Atlantic pools (global mean pool-FST 0.007) with a latitudinal pattern breaking near mid-Portugal that it attributes mainly to a 9.9 Mb putative inversion on chr 21 ('Putative chromosomal inversion on chromosome 21 underlies a latitudinal genetic cline' [P1:Figure 4]) and a North Sea signal at seven putatively adaptive loci [P1:3.1 Population genetic structure] [P1:Discussion]. Treated as one cline with internal structure (north vs south of mid-Portugal, North Sea), not separate populations. NPT2 and SPT2 were excluded from P1's structure analyses; P1 reports they 'showed similar genetic patterns as the other Portuguese samples' at outlier loci [P1:Supporting Information, Extended Materials and Methods]. All are pools: these are pool memberships, not individuals.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Western Mediterranean (Alboran Sea)",
+      "assigned": 1,
+      "evidence": "P1: 'the largest genomic differences exist between the western Mediterranean Sea and all Atlantic samples (mean pool-FST = 0.010–0.012)', with divergence 'across the entire genome' rather than at a few loci [P1:3.1 Population genetic structure] [P1:Discussion]. One pool only; P1 notes the Alboran Sea is a mixing area and the sample 'could be a mix of Atlantic and Mediterranean individuals' [P1:Discussion].",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN34252026",
+      "label": "NAF",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252027",
+      "label": "NES",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252020",
+      "label": "NOS1",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252021",
+      "label": "NOS2",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252022",
+      "label": "NPT1",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252024",
+      "label": "NPT2",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252023",
+      "label": "SPT1",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252025",
+      "label": "SPT2",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252018",
+      "label": "WIE1",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252019",
+      "label": "WIE2",
+      "population": "Atlantic",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN34252028",
+      "label": "MED",
+      "population": "Western Mediterranean (Alboran Sea)",
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA7524436",
+      "label": "5fa2ad267b7818000114573b",
+      "population": null,
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC6",
+        "DEC9"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA957442",
+      "heading": "PRJNA957442",
+      "anchor": "prjna957442",
+      "title": "The genomic basis and environmental correlates of local adaptation in the Atlantic horse mackerel (Trachurus trachurus)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Fuentes-Pardo AP, Farrell ED, Pettersson ME, Sprehn CG, Andersson L (2023) The genomic basis and environmental correlates of local adaptation in the Atlantic horse mackerel (Trachurus trachurus). Evolutionary Applications 16(6):1201-1219",
+      "doi": "10.1111/eva.13559",
+      "url": "https://doi.org/10.1111/eva.13559",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN34252018",
+        "SAMN34252019",
+        "SAMN34252020",
+        "SAMN34252021",
+        "SAMN34252022",
+        "SAMN34252023",
+        "SAMN34252024",
+        "SAMN34252025",
+        "SAMN34252026",
+        "SAMN34252027",
+        "SAMN34252028"
+      ],
+      "runs": [
+        "SRR24216789",
+        "SRR24216790",
+        "SRR24216791",
+        "SRR24216792",
+        "SRR24216793",
+        "SRR24216794",
+        "SRR24216795",
+        "SRR24216796",
+        "SRR24216797",
+        "SRR24216798",
+        "SRR24216799"
+      ],
+      "n_samples": 11
+    },
+    {
+      "bioproject": "PRJEB42236",
+      "heading": "PRJEB42236",
+      "anchor": "prjeb42236",
+      "title": "Trachurus trachurus (Atlantic horse mackerel), genomic and transcriptomic data",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Genner M, Collins R, Wellcome Sanger Institute Tree of Life programme, Wellcome Sanger Institute Scientific Operations: DNA Pipelines collective, Tree of Life Core Informatics collective, Darwin Tree of Life Consortium (2022) The genome sequence of the Atlantic horse mackerel, Trachurus trachurus (Linnaeus 1758). Wellcome Open Research 7:118",
+      "doi": "10.12688/wellcomeopenres.17813.1",
+      "url": "https://doi.org/10.12688/wellcomeopenres.17813.1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA7524436"
+      ],
+      "runs": [
+        "ERR6002554"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Biological provenance: eleven pool-seq samples (all fail QC as pools) from the North Sea to Mauritania and the Alboran Sea, and the genome individual fTraTra1 from Southampton Water, the only individual genome.",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: every sample passes the numerical criteria; the pools fail only because they are pools, and the genome individual is shallower (19×) than the high-depth pools.",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "12 of 12 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 1,
+    "possible_pairs": 0,
+    "measured_pairs": 0,
+    "excluded_samples": 11,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "schema": 1,
+  "species": "hyperoodon-ampullatus",
+  "scientific_name": "Hyperoodon ampullatus",
+  "group": "mammals",
+  "assembly": "GCA_949752795.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b45",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 35,
+    "individual_wgs": 35,
+    "pass_qc": 30,
+    "wild_pass": 30,
+    "eligible": 28,
+    "selected": 28,
+    "strict": 28,
+    "dna_quality": {
+      "pass": 29,
+      "pass with concern": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Scotian Shelf",
+      "assigned": 9,
+      "evidence": "P1 identifies the Scotian Shelf as the most distinct of three genetic subgroups: \"The first two principal axes ... distinguished individuals in the Scotian Shelf region as a separate group\" and sNMF K = 2 \"supported the Scotian Shelf as a separate ancestral genetic source\" [P1:3.3 Population structure], with its own steeper recent decline and more inbreeding [P1:3.4 Demographic history] [P1:3.5 Inbreeding]. Membership by sampling region [P1:Table S2]; BKW0485 [P1:2.1 Reference genome] and the duplicate and removed animals are extrapolated by region. The report PCA agrees: PC1 (4.8%) separates five Scotian Shelf whales, with the three 2019 whales nearer the centre. Differentiation is weak (FST 0.002-0.020 overall).",
+      "pass_qc": 9,
+      "wild_pass": 9,
+      "selected": 7,
+      "strict": 7
+    },
+    {
+      "name": "western North Atlantic",
+      "assigned": 19,
+      "evidence": "P1 groups the Canadian Arctic, Labrador and Newfoundland as the western North Atlantic subgroup: \"the identification of at least three northern bottlenose whale genetic subpopulations: the Scotian Shelf, western North Atlantic, and Jan Mayen\" [P1:4 Discussion]; individuals from these areas \"show some overlap in the top three PCs\" with possible subtle structure between the Canadian Arctic and Newfoundland [P1:3.3 Population structure]. Membership by sampling region [P1:Table S2]. The report PCA places them together on the positive side of PC2. Isolation by distance runs through the range; residual latitudinal structure inside this group may matter for fine-scale work.",
+      "pass_qc": 15,
+      "wild_pass": 15,
+      "selected": 15,
+      "strict": 15
+    },
+    {
+      "name": "Jan Mayen",
+      "assigned": 7,
+      "evidence": "P1: \"The third principal axis ... differentiated individuals in Jan Mayen from those in the Canadian Arctic, Labrador, and Newfoundland\" and sNMF K = 3 \"additionally supported Jan Mayen as a genetic source\" [P1:3.3 Population structure]. Membership by sampling region [P1:Table S2]. The report PCA separates the Jan Mayen whales on the negative side of PC2 (4.3%).",
+      "pass_qc": 6,
+      "wild_pass": 6,
+      "selected": 6,
+      "strict": 6
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN26138188",
+      "label": "Ha14-01-711-503",
+      "population": "Jan Mayen",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN26138192",
+      "retained": null,
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN26263697",
+      "label": "BKW0485",
+      "population": "Scotian Shelf",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess heterozygous calls, many private, allele-imbalanced and transversion-rich, in the only linked-read library). Check heterozygosity and PCA position after re-calling with linked-read barcodes trimmed, against the NovaSeq samples",
+      "retained": null,
+      "decisions": [
+        "DEC3",
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN26138209",
+      "label": "NBW1908-711-504",
+      "population": "Scotian Shelf",
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN26138166",
+      "label": "Hyam-2016-06-pooled",
+      "population": "western North Atlantic",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN26138173",
+      "retained": null,
+      "decisions": [
+        "DEC4",
+        "DEC7"
+      ]
+    },
+    {
+      "sample_id": "SAMN26138172",
+      "label": "NBW-2016-05-715-506",
+      "population": "western North Atlantic",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26138184",
+      "label": "NBW-2017-2-705-505",
+      "population": "western North Atlantic",
+      "category": "QC failure",
+      "reason": "QC fail: widespread excess heterozygosity with allele-balance distortion",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN26138207",
+      "label": "NBW-2019-B3-716-504",
+      "population": "western North Atlantic",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN26138195",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA809035",
+      "heading": "PRJNA809035",
+      "anchor": "prjna809035",
+      "title": "Northern bottlenose whale resequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "de Greef E, Einfeldt AL, Miller PJO, Ferguson SH, Garroway CJ, Lefort KJ, Paterson IG, Bentzen P, Feyrer LJ (2022) Genomics reveal population structure, evolutionary history, and signatures of selection in the northern bottlenose whale, Hyperoodon ampullatus. Molecular Ecology 31(19):4919-4931. Supplement: Appendix S1 (MEC-31-4919-s001.pdf; Tables S1-S8, Figures S1-S7)",
+      "doi": "10.1111/mec.16643",
+      "url": "https://doi.org/10.1111/mec.16643",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN26138163",
+        "SAMN26138164",
+        "SAMN26138165",
+        "SAMN26138166",
+        "SAMN26138168",
+        "SAMN26138169",
+        "SAMN26138170",
+        "SAMN26138171",
+        "SAMN26138172",
+        "SAMN26138173",
+        "SAMN26138174",
+        "SAMN26138175",
+        "SAMN26138176",
+        "SAMN26138178",
+        "SAMN26138182",
+        "SAMN26138184",
+        "SAMN26138188",
+        "SAMN26138189",
+        "SAMN26138192",
+        "SAMN26138193",
+        "SAMN26138194",
+        "SAMN26138195",
+        "SAMN26138197",
+        "SAMN26138198",
+        "SAMN26138199",
+        "SAMN26138201",
+        "SAMN26138202",
+        "SAMN26138203",
+        "SAMN26138205",
+        "SAMN26138206",
+        "SAMN26138207",
+        "SAMN26138208",
+        "SAMN26138209",
+        "SAMN26138210",
+        "SAMN26263697"
+      ],
+      "runs": [
+        "SRR18101386",
+        "SRR18101387",
+        "SRR18101388",
+        "SRR18101389",
+        "SRR18101390",
+        "SRR18101392",
+        "SRR18101393",
+        "SRR18101394",
+        "SRR18101395",
+        "SRR18101396",
+        "SRR18101397",
+        "SRR18101399",
+        "SRR18101401",
+        "SRR18101402",
+        "SRR18101404",
+        "SRR18101405",
+        "SRR18101406",
+        "SRR18101408",
+        "SRR18101409",
+        "SRR18101410",
+        "SRR18101411",
+        "SRR18101412",
+        "SRR18101415",
+        "SRR18101416",
+        "SRR18101420",
+        "SRR18101422",
+        "SRR18101423",
+        "SRR18101427",
+        "SRR18101429",
+        "SRR18101430",
+        "SRR18101431",
+        "SRR18101432",
+        "SRR18101433",
+        "SRR18101434",
+        "SRR21676923"
+      ],
+      "n_samples": 35
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Biopsy positions of the free-ranging whales in the five sampling regions; the three populations follow de Greef et al. 2022.",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (4.8% of variance) sets the Scotian Shelf apart and PC2 (4.3%) separates Jan Mayen from the western North Atlantic, the three subgroups de Greef et al. found; structure is weak. The 10x sample and failures are not fitted.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "29 fitted, 0 projected, 6 not in the PCA. 19,561 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Two samples stand apart in filtered F: the failed NBW-2017-2 (F −0.61, distorted genotypes) and the 10x linked-read whale BKW0485 (F −0.15, pass with concern); the rest sit between −0.08 and 0.15 whatever their depth.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "34 of 35 samples have filtered estimates. Pipeline F is available for 34 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "The three documented replicate pairs read KING 0.46-0.48 with no opposite homozygotes (one copy of each is dropped); the only other elevated pair is a second-degree Scotian Shelf tie (KING 0.13), kept in the default cohort.",
+      "options": "",
+      "color_by": "",
+      "note": "561 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 35,
+    "possible_pairs": 595,
+    "measured_pairs": 561,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

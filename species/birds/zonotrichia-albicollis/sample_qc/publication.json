@@ -1,0 +1,1162 @@
+{
+  "schema": 1,
+  "species": "zonotrichia-albicollis",
+  "scientific_name": "Zonotrichia albicollis",
+  "group": "birds",
+  "assembly": "GCA_047830755.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b15",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 146,
+    "individual_wgs": 145,
+    "pass_qc": 77,
+    "wild_pass": 77,
+    "eligible": 76,
+    "selected": 76,
+    "strict": 71,
+    "dna_quality": {
+      "pass": 71,
+      "pass with concern": 1,
+      "pass with notes": 5
+    }
+  },
+  "populations": [
+    {
+      "name": "Eastern North America (single population)",
+      "assigned": 145,
+      "evidence": "One broad population: in the report PCA of 76 QC-passing birds on the primary panel (inversion chromosomes 2 and 3 excluded) the four leading axes each explain only about 1.6% of variance, Maine breeding birds, Atlanta and Chicago migrants and the P3 Chicago birds overlap, and the axes are pulled by single low-coverage museum libraries rather than by any group (calls.md 'Populations'); P8 sampled the species continuously across the boreal breeding range from Alberta to Quebec and reports weaker spatial structure in migratory than in resident boreal species, with the species' PCA axes explaining 3.34% and 1.55% [P8:Results] [P7:Fig. S22]. Limitations: the Atlanta and Chicago birds are migrants of unknown breeding origin; most boreal museum birds fail QC on depth and were not placed genetically here, so their membership follows P8's sampling design; the ZAL2/ZAL2m and ZAL3 inversion polymorphisms segregate within this population and must be handled separately in analyses. The 24-bird pool is not assigned.",
+      "pass_qc": 77,
+      "wild_pass": 77,
+      "selected": 76,
+      "strict": 71
+    },
+    {
+      "name": null,
+      "assigned": 1,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN26814193",
+      "label": "1108",
+      "population": "Eastern North America (single population)",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (reads of the other allele at homozygous calls rise with its population frequency and heterozygote allele-balance tails are well outside the range of comparable samples, consistent with low-level mixed DNA). Check a read-level contamination estimate on the BAM against batch peers",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    },
+    {
+      "sample_id": "SAMN26814211",
+      "label": "13-02-WSF",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN15417027",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN26814212",
+      "label": "13-03-TSF",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN15417032",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN26814213",
+      "label": "13-03-WSF",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN15417028",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN26814216",
+      "label": "13-05-TSF",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN15417033",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN26814218",
+      "label": "13-06-TSF",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN15417034",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN26814221",
+      "label": "13-08-WSF",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN15417029",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN26814234",
+      "label": "23614",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN15417026",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    },
+    {
+      "sample_id": "SAMN42204078",
+      "label": "244706",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204079",
+      "label": "244721",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204285",
+      "label": "244770",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231342",
+      "label": "244772",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231343",
+      "label": "244774",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (1.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204080",
+      "label": "244783",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204081",
+      "label": "244805",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.8×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204091",
+      "label": "245214",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204092",
+      "label": "245215",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204093",
+      "label": "245216",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204094",
+      "label": "245225",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204286",
+      "label": "245230",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204095",
+      "label": "245231",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.8×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204287",
+      "label": "245232",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204288",
+      "label": "245250",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204096",
+      "label": "245344",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204097",
+      "label": "245349",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204084",
+      "label": "247364",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204085",
+      "label": "247365",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204083",
+      "label": "247366",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204086",
+      "label": "247367",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.8×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204090",
+      "label": "247368",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204082",
+      "label": "247369",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204089",
+      "label": "247370",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.64); depth below 5× (1.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204088",
+      "label": "247372",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204087",
+      "label": "247373",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231345",
+      "label": "248159",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231348",
+      "label": "248160",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231349",
+      "label": "248161",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (1.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231344",
+      "label": "248164",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231347",
+      "label": "248165",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231513",
+      "label": "3619",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231516",
+      "label": "3624",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231506",
+      "label": "3972",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231512",
+      "label": "4240",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231508",
+      "label": "4246",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.3×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231507",
+      "label": "4257",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231514",
+      "label": "4272",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.8×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231509",
+      "label": "4274",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42231511",
+      "label": "4400",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.0×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204074",
+      "label": "52707",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204066",
+      "label": "74920",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204280",
+      "label": "74921",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204068",
+      "label": "74923",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204279",
+      "label": "74924",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (4.2×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204069",
+      "label": "74926",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204070",
+      "label": "74927",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204281",
+      "label": "74937",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204067",
+      "label": "74938",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204071",
+      "label": "75132",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204072",
+      "label": "75149",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204073",
+      "label": "75168",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.5×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204282",
+      "label": "75196",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN05726874",
+      "label": "Bird_1128",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN26857749",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN42204278",
+      "label": "DOT-16693",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (2.6×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204277",
+      "label": "DOT-17506",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (1.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204075",
+      "label": "zo-10988",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204076",
+      "label": "zo-11092",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.7×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204077",
+      "label": "zo-11208",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204283",
+      "label": "zo-15356",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.4×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN42204284",
+      "label": "zo-15357",
+      "population": "Eastern North America (single population)",
+      "category": "QC failure",
+      "reason": "QC fail: depth below 5× (3.9×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN03604158",
+      "label": "Tan Morph",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA283149",
+      "heading": "PRJNA283149",
+      "anchor": "prjna283149",
+      "title": "Zonotrichia albicollis Raw sequence reads",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Tuttle EM, Bergland AO, Korody ML, Brewer MS, Newhouse DJ, Minx P, Stager M, Betuel A, Cheviron ZA, Warren WC, Gonser RA, Balakrishnan CN. 2016. Divergence and functional degradation of a sex chromosome-like supergene. Current Biology 26:344-350",
+      "doi": "10.1016/j.cub.2015.11.069",
+      "url": "https://doi.org/10.1016/j.cub.2015.11.069",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN03604158",
+        "SAMN03609997",
+        "SAMN03609998",
+        "SAMN03609999"
+      ],
+      "runs": [
+        "SRR2012823",
+        "SRR2016661",
+        "SRR2016662",
+        "SRR2016663"
+      ],
+      "n_samples": 4
+    },
+    {
+      "bioproject": "PRJNA341682",
+      "heading": "PRJNA341682",
+      "anchor": "prjna341682",
+      "title": "Whole genome sequencing of the white-throated sparrow (super white morph)",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Sun D, Huh I, Zinzow-Kramer WM, Maney DL, Yi SV. 2018. Rapid regulatory evolution of a nonrecombining autosome linked to divergent behavioral phenotypes. Proceedings of the National Academy of Sciences USA 115:2794-2799",
+      "doi": "10.1073/pnas.1717721115",
+      "url": "https://doi.org/10.1073/pnas.1717721115",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN05726874"
+      ],
+      "runs": [
+        "SRR4191732"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA643514",
+      "heading": "PRJNA643514",
+      "anchor": "prjna643514",
+      "title": "Genome-wide variation in DNA methylation in white-throated sparrows",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Sun D, Layman TS, Jeong H, Chatterjee P, Grogan K, Merritt JR, Maney DL, Yi SV. 2021. Genome-wide variation in DNA methylation linked to developmental stage and chromosomal suppression of recombination in white-throated sparrows. Molecular Ecology 30:3453-3467",
+      "doi": "10.1111/mec.15793",
+      "url": "https://doi.org/10.1111/mec.15793",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN15417023",
+        "SAMN15417024",
+        "SAMN15417025",
+        "SAMN15417026",
+        "SAMN15417027",
+        "SAMN15417028",
+        "SAMN15417029",
+        "SAMN15417030",
+        "SAMN15417031",
+        "SAMN15417032",
+        "SAMN15417033",
+        "SAMN15417034"
+      ],
+      "runs": [
+        "SRR12126750",
+        "SRR12126751",
+        "SRR12126752",
+        "SRR12126753",
+        "SRR12126754",
+        "SRR12126756",
+        "SRR12126757",
+        "SRR12126758",
+        "SRR12126759",
+        "SRR12126760",
+        "SRR12126761",
+        "SRR12126762"
+      ],
+      "n_samples": 12
+    },
+    {
+      "bioproject": "PRJNA818012",
+      "heading": "PRJNA818012",
+      "anchor": "prjna818012",
+      "title": "Dynamic molecular evolution of a supergene with suppressed recombination in white-throated sparrows",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Jeong H, Baran NM, Sun D, Chatterjee P, Layman TS, Balakrishnan CN, Maney DL, Yi SV. 2022. Dynamic molecular evolution of a supergene with suppressed recombination in white-throated sparrows. eLife 11:e79387",
+      "doi": "10.7554/eLife.79387",
+      "url": "https://doi.org/10.7554/eLife.79387",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN26814179",
+        "SAMN26814180",
+        "SAMN26814181",
+        "SAMN26814182",
+        "SAMN26814183",
+        "SAMN26814184",
+        "SAMN26814185",
+        "SAMN26814186",
+        "SAMN26814187",
+        "SAMN26814188",
+        "SAMN26814189",
+        "SAMN26814190",
+        "SAMN26814191",
+        "SAMN26814192",
+        "SAMN26814193",
+        "SAMN26814194",
+        "SAMN26814195",
+        "SAMN26814196",
+        "SAMN26814197",
+        "SAMN26814198",
+        "SAMN26814199",
+        "SAMN26814200",
+        "SAMN26814201",
+        "SAMN26814202",
+        "SAMN26814203",
+        "SAMN26814204",
+        "SAMN26814205",
+        "SAMN26814206",
+        "SAMN26814207",
+        "SAMN26814208",
+        "SAMN26814209",
+        "SAMN26814210",
+        "SAMN26814211",
+        "SAMN26814212",
+        "SAMN26814213",
+        "SAMN26814214",
+        "SAMN26814215",
+        "SAMN26814216",
+        "SAMN26814217",
+        "SAMN26814218",
+        "SAMN26814219",
+        "SAMN26814220",
+        "SAMN26814221",
+        "SAMN26814222",
+        "SAMN26814223",
+        "SAMN26814224",
+        "SAMN26814225",
+        "SAMN26814226",
+        "SAMN26814227",
+        "SAMN26814228",
+        "SAMN26814229",
+        "SAMN26814230",
+        "SAMN26814231",
+        "SAMN26814232",
+        "SAMN26814233",
+        "SAMN26814234",
+        "SAMN26814235",
+        "SAMN26814236",
+        "SAMN26814237",
+        "SAMN26814238",
+        "SAMN26814239",
+        "SAMN26814240",
+        "SAMN26857749"
+      ],
+      "runs": [
+        "SRR18425776",
+        "SRR18425777",
+        "SRR18425778",
+        "SRR18425779",
+        "SRR18425780",
+        "SRR18425781",
+        "SRR18425782",
+        "SRR18425783",
+        "SRR18425784",
+        "SRR18425785",
+        "SRR18425786",
+        "SRR18425787",
+        "SRR18425788",
+        "SRR18425789",
+        "SRR18425790",
+        "SRR18425791",
+        "SRR18425792",
+        "SRR18425793",
+        "SRR18425794",
+        "SRR18425795",
+        "SRR18425796",
+        "SRR18425797",
+        "SRR18425798",
+        "SRR18425799",
+        "SRR18425800",
+        "SRR18425801",
+        "SRR18425802",
+        "SRR18425803",
+        "SRR18425804",
+        "SRR18425805",
+        "SRR18425806",
+        "SRR18425807",
+        "SRR18425808",
+        "SRR18425809",
+        "SRR18425810",
+        "SRR18425811",
+        "SRR18425812",
+        "SRR18425813",
+        "SRR18425814",
+        "SRR18425815",
+        "SRR18425816",
+        "SRR18425817",
+        "SRR18425818",
+        "SRR18425819",
+        "SRR18425820",
+        "SRR18425821",
+        "SRR18425822",
+        "SRR18425823",
+        "SRR18425824",
+        "SRR18425825",
+        "SRR18425826",
+        "SRR18425827",
+        "SRR18425828",
+        "SRR18425829",
+        "SRR18425830",
+        "SRR18425831",
+        "SRR18425832",
+        "SRR18425833",
+        "SRR18425834",
+        "SRR18425835",
+        "SRR18425836",
+        "SRR18425837",
+        "SRR18461105"
+      ],
+      "n_samples": 63
+    },
+    {
+      "bioproject": "PRJNA1130443",
+      "heading": "PRJNA1130443 1",
+      "anchor": "prjna1130443-1",
+      "title": "Comparative phylogeography of North American migratory birds",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Pegan TM, Kimmitt AA, Benz BW, Weeks BC, Aubry Y, Burg TM, Hudon J, Jones AW, Kirchman JJ, Ruegg KC, Winger BM. 2025. Long-distance seasonal migration to the tropics promotes genetic diversity but not gene flow in boreal birds. Nature Ecology & Evolution 9:957-969",
+      "doi": "10.1038/s41559-025-02699-3",
+      "url": "https://doi.org/10.1038/s41559-025-02699-3",
+      "link": "bioproject_link",
+      "scope": "runs",
+      "samples": [
+        "SAMN42204066",
+        "SAMN42204067",
+        "SAMN42204068",
+        "SAMN42204069",
+        "SAMN42204070",
+        "SAMN42204071",
+        "SAMN42204072",
+        "SAMN42204073",
+        "SAMN42204074",
+        "SAMN42204075",
+        "SAMN42204076",
+        "SAMN42204077",
+        "SAMN42204078",
+        "SAMN42204079",
+        "SAMN42204080",
+        "SAMN42204081",
+        "SAMN42204082",
+        "SAMN42204083",
+        "SAMN42204084",
+        "SAMN42204085",
+        "SAMN42204086",
+        "SAMN42204087",
+        "SAMN42204088",
+        "SAMN42204089",
+        "SAMN42204090",
+        "SAMN42204091",
+        "SAMN42204092",
+        "SAMN42204093",
+        "SAMN42204094",
+        "SAMN42204095",
+        "SAMN42204096",
+        "SAMN42204097",
+        "SAMN42204277",
+        "SAMN42204278",
+        "SAMN42204279",
+        "SAMN42204280",
+        "SAMN42204281",
+        "SAMN42204282",
+        "SAMN42204283",
+        "SAMN42204284",
+        "SAMN42204285",
+        "SAMN42204286",
+        "SAMN42204287",
+        "SAMN42204288",
+        "SAMN42204289",
+        "SAMN42231341",
+        "SAMN42231342",
+        "SAMN42231343",
+        "SAMN42231344",
+        "SAMN42231345",
+        "SAMN42231346",
+        "SAMN42231347",
+        "SAMN42231348",
+        "SAMN42231349",
+        "SAMN42231506",
+        "SAMN42231507",
+        "SAMN42231508",
+        "SAMN42231509",
+        "SAMN42231510",
+        "SAMN42231511",
+        "SAMN42231512",
+        "SAMN42231513",
+        "SAMN42231514",
+        "SAMN42231515",
+        "SAMN42231516",
+        "SAMN42231517"
+      ],
+      "runs": [
+        "SRR29663554",
+        "SRR29663555",
+        "SRR29663556",
+        "SRR29663557",
+        "SRR29663558",
+        "SRR29663559",
+        "SRR29663561",
+        "SRR29663562",
+        "SRR29663563",
+        "SRR29663564",
+        "SRR29663565",
+        "SRR29663566",
+        "SRR29663567",
+        "SRR29663568",
+        "SRR29663569",
+        "SRR29663570",
+        "SRR29663572",
+        "SRR29663573",
+        "SRR29663574",
+        "SRR29663575",
+        "SRR29663576",
+        "SRR29663664",
+        "SRR29663665",
+        "SRR29663666",
+        "SRR29663667",
+        "SRR29663668",
+        "SRR29663670",
+        "SRR29663671",
+        "SRR29663672",
+        "SRR29663673",
+        "SRR29663674",
+        "SRR29663675",
+        "SRR29663893",
+        "SRR29663894",
+        "SRR29663895",
+        "SRR29663896",
+        "SRR29663897",
+        "SRR29663898",
+        "SRR29663899",
+        "SRR29663900",
+        "SRR29663902",
+        "SRR29663903",
+        "SRR29663904",
+        "SRR29663905",
+        "SRR29663906",
+        "SRR29677719",
+        "SRR29677720",
+        "SRR29677722",
+        "SRR29677723",
+        "SRR29677724",
+        "SRR29677725",
+        "SRR29677726",
+        "SRR29677727",
+        "SRR29677728",
+        "SRR29677729",
+        "SRR29677949",
+        "SRR29677950",
+        "SRR29677951",
+        "SRR29677952",
+        "SRR29677953",
+        "SRR29677954",
+        "SRR29677956",
+        "SRR29677957",
+        "SRR29677958",
+        "SRR29678145",
+        "SRR29678146"
+      ],
+      "n_samples": 66
+    },
+    {
+      "bioproject": "PRJNA1130443",
+      "heading": "PRJNA1130443 2",
+      "anchor": "prjna1130443-2",
+      "title": "Comparative phylogeography of North American migratory birds",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "runs",
+      "samples": [
+        "SAMN42204289"
+      ],
+      "runs": [
+        "SRR32479967"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling places: breeding birds near Argyle, Maine; migrants caught in Atlanta or killed by building strikes in Chicago (breeding origin unknown); breeding-season museum and blood samples from Alberta to Quebec, the only samples with coordinates, most of which fail QC for depth below 5x.",
+      "options": "",
+      "color_by": "group",
+      "note": "80 of 146 samples have no coordinates and are not shown (Maine breeding birds (P1) 28, Atlanta fall migrants (P1) 25, Chicago building strikes (P1) 10, Maine breeding adults (P2) 7, Maine nestlings (P2) 5, Chicago building strikes (P3 individuals) 3 and 2 more groups). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: the 60 failures are the low-coverage PRJNA1130443 libraries below 5x; six libraries from that project at 5-23x pass, and all other studies are deep (8-66x).",
+      "options": "",
+      "color_by": "bioproject",
+      "note": "146 of 146 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against median genotype depth: deep birds cluster tightly near zero; low-coverage libraries scatter to high F from heterozygote dropout, so their heterozygosity is not comparable; pipeline F (right) is shifted negative in birds heterozygous for the ZAL2 and ZAL3 inversions, which the filtered panel leaves out.",
+      "options": "compare",
+      "color_by": "bioproject",
+      "note": "132 of 146 samples have filtered estimates. Pipeline F is available for 132 of them."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Report PCA of 76 QC-passing birds on autosomes without the inversion chromosomes 2 and 3: no structure among Maine, Atlanta and Chicago birds; each axis explains about 1.6% and is pulled by a single 5-7x museum or blood library (low-coverage genotype error, not ancestry).",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "76 fitted, 0 projected, 70 not in the PCA. 19,399 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: the only close pairs are eight same-genome pairs (seven reads deposited twice and Bird 1128 sequenced twice), each kept once; no relatives are left out of the default subset.",
+      "options": "",
+      "color_by": "",
+      "note": "8641 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 57 within-population pairs with KING below -0.5 are drawn at -0.5."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 145,
+    "possible_pairs": 10440,
+    "measured_pairs": 8641,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

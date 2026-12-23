@@ -1,23 +1,23 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN07201754	pass		lab strain/research colony				
-SAMN12287136	fail	QC fail: missingness high for its depth (f_miss 0.18 at 29.1×)	wild	34.4194	-119.6990	Pacific Ocean: Santa Barbara	10x; genome sample
-SAMN34171308	pass		wild	34.2000	-120.3000	USA	
-SAMN34171309	pass		wild	33.9000	-121.4000	USA	
-SAMN34171310	pass		wild	7.1000	-80.6000	Peru	
-SAMN34171311	pass		wild	1.3000	-92.3000	Ecuador	
-SAMN34171312	pass		wild	1.8000	-86.1000	Ecuador	
-SAMN34171313	pass		wild	8.4000	-94.0000	Mexico	
-SAMN34171314	pass		wild	9.9000	-96.0000	Mexico	
-SAMN34171315	pass		wild	29.7000	-115.8000	Mexico	
-SAMN34171316	pass		wild	29.7000	-115.8000	Mexico	
-SAMN34171317	pass		wild	-32.1000	115.1000	Australia	pygmy blue whale (B. m. brevicauda)
-SAMN34171318	pass		wild			Australia	pygmy blue whale (B. m. brevicauda)
-SAMN34171319	pass		wild	43.5000	-124.5000	USA	
-SAMN34171320	pass		wild	34.7000	-121.1000	USA	
-SAMN34171321	pass		wild	-31.9000	115.0000	Australia	pygmy blue whale (B. m. brevicauda)
-SAMN34171322	pass		wild	-31.9000	115.0000	Australia	pygmy blue whale (B. m. brevicauda)
-SAMN34171323	pass		wild	13.2000	-99.1000	Mexico	
-SAMN34171324	pass		wild	-31.9000	115.0000	Australia	pygmy blue whale (B. m. brevicauda)
-SAMN34171325	pass		wild	-31.0000	115.2000	Australia	pygmy blue whale (B. m. brevicauda)
-SAMN34171326	pass		wild	30.4000	-116.4000	Mexico	
-SAMN34171327	pass		wild	32.9000	-117.3000	USA	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN07201754	pass		pass	wild			North Atlantic Ocean	A later reanalysis gives Iceland, without stating a source; the generating study gives no locality. DNA came from a cell culture established 1969-1974.	flag: DNA from cultured cells; introgression: a reanalysis reports a fin whale gene-flow signal (D-statistic 0.017), as in the other North Atlantic blue whales it studied
+SAMN12287136	pass		pass with notes	wild			USA: California, off Santa Barbara	Biopsied at sea off Santa Barbara; the recorded coordinates mark the city itself and are not used.	10x; genome sample; flag: DNA from cultured cells; flag: anomalous pattern in QC review (missingness high for depth); DNA quality note: apparent excess heterozygosity (filtered F -0.23) comes mainly from sites where the assembly carries the rarer allele, as expected for the reference individual, and raw calls show excess allele-imbalanced private heterozygotes of every substitution class with broader allele balance than short-insert peers, mostly removed by standard filters
+SAMN34171308	pass		pass with notes	wild	34.1500	-120.2833	USA		DNA quality note: excess private C>A/G>T heterozygotes, mostly allele-imbalanced, of which standard filters remove about half, leaving filtered heterozygosity within the range of its population peers
+SAMN34171309	pass		pass	wild	33.8500	-121.4333	USA		
+SAMN34171310	pass		pass	wild	-7.1333	-80.5833	Peru	The BioSample gives 7.1 N 80.6 W (off Panama); the published table and map place the biopsy about 60 km off northern Peru, so the record hemisphere is taken as an entry error.	
+SAMN34171311	pass		pass	wild	-1.3000	-92.3167	Ecuador	The BioSample gives 1.3 N 92.3 W (north of the equator); the published table and map place the biopsy south of the equator, so the record hemisphere is taken as an entry error.	
+SAMN34171312	pass		pass	wild	-1.8333	-86.0833	Ecuador	The BioSample gives 1.8 N 86.1 W (north of the equator); the published table and map place the biopsy south of the equator, so the record hemisphere is taken as an entry error.	
+SAMN34171313	pass		pass	wild	8.3500	-93.9500	Pacific Ocean	The BioSample country is Mexico, but the biopsy point lies on the high seas of the eastern tropical Pacific, about 690 km from the nearest mainland coast.	
+SAMN34171314	pass		pass	wild	9.8833	-96.0167	Pacific Ocean	The BioSample country is Mexico, but the biopsy point lies on the high seas of the eastern tropical Pacific, about 640 km from the nearest mainland coast.	
+SAMN34171315	pass		pass	wild	29.7167	-115.8167	Mexico		
+SAMN34171316	pass		pass	wild	29.7167	-115.8167	Mexico		
+SAMN34171317	pass		pass with concern	wild	-32.0500	115.0500	Australia: Western Australia		flag: DNA quality concern (excess private C>A/G>T heterozygotes with skewed allele balance, raising filtered heterozygosity). Check read-orientation bias of these calls in the BAM, or remove private C>A/G>T calls, before heterozygosity, ROH or rare-variant analyses
+SAMN34171318	pass		pass with notes	wild			Australia: Western Australia	No coordinates were published or recorded for this biopsy.	DNA quality note: excess private C>A/G>T heterozygotes, mostly allele-imbalanced, of which standard filters remove about half, leaving filtered heterozygosity within the range of its population peers
+SAMN34171319	pass		pass	wild	43.5000	-124.4500	USA		
+SAMN34171320	pass		pass	wild	34.6500	-121.0500	USA		
+SAMN34171321	pass		pass	wild	-31.9167	114.9667	Australia: Western Australia		
+SAMN34171322	pass		pass	wild	-31.9167	115.0000	Australia: Western Australia		
+SAMN34171323	pass		pass	wild	13.1667	-99.0500	Mexico		
+SAMN34171324	pass		pass	wild	-31.8833	115.0333	Australia: Western Australia		
+SAMN34171325	pass		pass with notes	wild	-31.0167	115.1667	Australia: Western Australia		DNA quality note: excess private C>A/G>T heterozygotes, mostly allele-imbalanced, of which standard filters remove about half, leaving filtered heterozygosity within the range of its population peers
+SAMN34171326	pass		pass	wild	30.3667	-116.4333	Mexico		
+SAMN34171327	pass		pass	wild	32.8500	-117.3167	USA		

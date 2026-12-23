@@ -3,10 +3,14 @@
 
 Population-genomic variant calls for 12 *Hemiscyllium ocellatum* samples ([NCBI taxon 170820](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=170820)), produced by snpArcher against `GCA_020745735.1` and published on GenomeArk.
 
-> [!TIP]
+> [!CAUTION]
 > **PASS** · validated 2026-12-03 · `GCA_020745735.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · no sample is in the default cohort (12 of 12 pass QC). See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +22,9 @@ Population-genomic variant calls for 12 *Hemiscyllium ocellatum* samples ([NCBI 
 | Reference assembly | [`GCA_020745735.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020745735.1/) — sHemOce1.pat.X.cur., Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 12 across 41 sheet rows, all from SRA runs |
-| Pass sample QC | **12** of 12 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 12 wild |
-| Location, passing | 10 with coordinates · 2 with a place name only |
+| Pass sample QC | **12** of 12 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **0** of 12 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 29,143,742 |
 
 <details>
@@ -39,11 +43,33 @@ Population-genomic variant calls for 12 *Hemiscyllium ocellatum* samples ([NCBI 
 
 ## Sample QC
 
-The 12 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+> [!CAUTION]
+> **No sample is in the default cohort.** 2 wild or possibly wild samples pass QC, but none was selected.
+
+**12 of 12** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+**Outside the default cohort (12):** 10 sample type · 2 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 2 pass · 10 pass with notes.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [66 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [66 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 12 samples that pass QC</summary>
 
 **Mean depth 20.8×** (IQR 17.9–33.7), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 3 | ██████████████████████████████ |
 | 15–20× | 3 | ██████████████████████████████ |
@@ -51,7 +77,7 @@ The 12 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 30–40× | 3 | ██████████████████████████████ |
 | 40–60× | 1 | ██████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 20.8× | 11.3× `SAMN35791151` – 48.6× `SAMN36403480` |
 | Reads mapped | 99.0% | 97.9% `SAMN35791145` – 99.8% `SAMN36403481` |
@@ -59,27 +85,22 @@ The 12 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.208 | 0.049 `SAMN36403481` – 0.251 `SAMN35791151` |
 | Inbreeding coefficient F | -0.257 | -0.324 `SAMN35791146` – 0.124 `SAMN36403481` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 66 pairs, 1 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 0 |  |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 12 | ████████████ |  |
-| 0.177–0.221 | 30 | ██████████████████████████████ | first degree from here |
-| 0.221–0.265 | 22 | ██████████████████████ |  |
-| 0.265–0.309 | 1 | █ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020745735.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020745735.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 12 samples (0 of 2 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 12 of 12 samples (2 of 2 BioProjects).
 
 - **[PRJNA900175](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA900175)** · 11 samples · Hemiscyllium ocellatum Raw sequence reads
-  - *citation not yet reviewed*
+  - Sendell-Price AT, Tulenko FJ, Pettersson M, Kang D, Montandon M, Winkler S, et al., Currie PD, Burgess SM, Simakov O, Andersson L (2023). Low mutation rate in epaulette sharks is consistent with a slow rate of evolution in sharks. Nature Communications 14:6628 [doi:10.1038/s41467-023-42238-x](https://doi.org/10.1038/s41467-023-42238-x) · [evidence](sample_qc/papers.md#prjna900175)
 - **[PRJNA1008657](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008657)** · 1 sample · Hemiscyllium ocellatum (epaulette shark) genome, sHemOce1, sequence data
-  - *citation not yet reviewed*
+  - Sendell-Price AT, Tulenko FJ, Pettersson M, Kang D, Montandon M, Winkler S, et al., Currie PD, Burgess SM, Simakov O, Andersson L (2023). Low mutation rate in epaulette sharks is consistent with a slow rate of evolution in sharks. Nature Communications 14:6628 [doi:10.1038/s41467-023-42238-x](https://doi.org/10.1038/s41467-023-42238-x) · [evidence](sample_qc/papers.md#prjna1008657)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -87,21 +108,28 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745735.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (12 of 12):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/hemiscyllium-ocellatum/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/hemiscyllium-ocellatum
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 4.4 GiB file
+# every sample that passes QC (12 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (2 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 4.4 GiB file
 bcftools view -S pass.txt -Oz -o hemiscyllium-ocellatum.pass.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020745735.1/vcfs/filtered.vcf.gz
 
-# their alignments, 733.9 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745735.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745735.1/bams/$s.bam.csi ./bams/
+# alignments for every sample that passes QC, 733.9 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745735.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020745735.1/bams/$s.bam.csi" ./bams/
 done < pass.txt
 ```
 

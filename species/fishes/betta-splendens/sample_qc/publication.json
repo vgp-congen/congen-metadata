@@ -1,0 +1,1811 @@
+{
+  "schema": 1,
+  "species": "betta-splendens",
+  "scientific_name": "Betta splendens",
+  "group": "fishes",
+  "assembly": "GCA_900634795.4",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-11",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b7",
+    "v2-p56-11"
+  ],
+  "counts": {
+    "sequenced": 150,
+    "individual_wgs": 149,
+    "pass_qc": 137,
+    "wild_pass": 28,
+    "eligible": 21,
+    "selected": 19,
+    "strict": 18,
+    "dna_quality": {
+      "pass": 129,
+      "pass with concern": 1,
+      "pass with notes": 7
+    }
+  },
+  "populations": [
+    {
+      "name": "Kanchanaburi wild",
+      "assigned": 16,
+      "evidence": "P1 treats the Kanchanaburi fish as one wild B. splendens population, sister to Chiang Mai and Phetchaburi, with its own demographic history (Fig. 1B, 1F) [P1:Fig. 1]. In our report PCA they form the tight cluster at the positive end of PC1 (13.1%), apart from every other group; within-group kinship is background (KING at most 0.07). P1 found ornamental introgression in one Kanchanaburi fish that is not on this sheet (SplKan8) [P1:Note S5].",
+      "pass_qc": 16,
+      "wild_pass": 16,
+      "selected": 16,
+      "strict": 16
+    },
+    {
+      "name": "Chiang Mai and Phetchaburi wild",
+      "assigned": 4,
+      "evidence": "P1 finds the Chiang Mai and Phetchaburi populations \"clearly closest\" of the wild B. splendens it sampled [P1:Note S3], each with its own demography [P1:Fig. 1F]; merged here because we hold one Phetchaburi and three related Chiang Mai fish. In our PCA they sit together between Kanchanaburi and the ornamentals (PC1 0.09-0.115) and KING between the two places is about 0.10. The three Chiang Mai fish are one family.",
+      "pass_qc": 4,
+      "wild_pass": 4,
+      "selected": 2,
+      "strict": 1
+    },
+    {
+      "name": "Bang Phlat wild",
+      "assigned": 2,
+      "evidence": "P1 treats Bang Phlat (Bangkok) as a separate wild population, an outgroup to the other wild populations and carrying ornamental introgression [P1:Note S5]. Two fish only, a parent and its offspring, one of them the genome individual; kept separate from Chiang Mai and Phetchaburi because P1 places it outside that pair.",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 1,
+      "strict": 1
+    },
+    {
+      "name": "Bangkok farm wild-type stock",
+      "assigned": 10,
+      "evidence": "P2 describes these \"wild\" fish as farm stock \"raised in fish farms for many generations\" and crossed with domesticated betta [P2:Text S2], and its analyses place wild-type B. splendens between domesticated breeds and wild populations [P2:Text S3]. In our PCA they lie between the ornamentals and the wild fish on PC1 (0.03-0.10) and apart on PC3; they contain several sibling pairs.",
+      "pass_qc": 10,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "domesticated ornamental betta",
+      "assigned": 109,
+      "evidence": "Ornamental betta of every source (US, Guangzhou, Singapore and Hong Kong) descend from one domestication (P1, P2); breeds are weakly differentiated and often interbred (\"these are not breeds in the traditional sense of inbred lines, since these morphotypes are often interbred\" [P2:Text S2]; P3 PCA shows no clear differentiation among traits except elephant ear [P3:Fig. 1D]). In our PCA they form one broad cluster at the negative end of PC1 with spread on PC2-PC4 by source. Residual structure (breeds, inbred lines, many sibling groups and variable introgression from other Betta species) should be modelled in analyses.",
+      "pass_qc": 96,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 9,
+      "evidence": "",
+      "pass_qc": 9,
+      "wild_pass": 6,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA4843593",
+      "label": "7633d270-7ba3-11e8-bf2a-3c4a9275d6c8",
+      "population": "Bang Phlat wild",
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC19"
+      ]
+    },
+    {
+      "sample_id": "SAMN26203209",
+      "label": "BSP1",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203210",
+      "label": "BSP10",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203212",
+      "label": "BSP2",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203213",
+      "label": "BSP3",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203214",
+      "label": "BSP4",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203215",
+      "label": "BSP5",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203216",
+      "label": "BSP6",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203217",
+      "label": "BSP7",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN26203218",
+      "label": "BSP8",
+      "population": "Bangkok farm wild-type stock",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance distortion in both tails with frequency-dependent other-allele reads at homozygous sites, a pattern of mixed DNA). Check read-level allele fractions for a second genome before use",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMN26203219",
+      "label": "BSP9",
+      "population": "Bangkok farm wild-type stock",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA5858262",
+      "label": "44fe12fa-b9b0-11e9-aebd-68b599768938",
+      "population": "Chiang Mai and Phetchaburi wild",
+      "category": "relatedness",
+      "reason": "Close relative of 45338980-b9b0-11e9-aebd-68b599768938 (high confidence). 45338980-b9b0-11e9-aebd-68b599768938 was kept",
+      "retained": "SAMEA5858264",
+      "decisions": [
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMEA5858263",
+      "label": "4518c50a-b9b0-11e9-aebd-68b599768938",
+      "population": "Chiang Mai and Phetchaburi wild",
+      "category": "relatedness",
+      "reason": "Close relative of 45338980-b9b0-11e9-aebd-68b599768938 (high confidence). 45338980-b9b0-11e9-aebd-68b599768938 was kept",
+      "retained": "SAMEA5858264",
+      "decisions": [
+        "DEC17"
+      ]
+    },
+    {
+      "sample_id": "SAMN17222414",
+      "label": "12-BS300",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222457",
+      "label": "17-BS593",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222554",
+      "label": "2-BS290",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222481",
+      "label": "20-BS308",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222491",
+      "label": "21-BS597",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222517",
+      "label": "25-BS313",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222726",
+      "label": "4-BS100",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222720",
+      "label": "49-BS241",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222843",
+      "label": "63-BS543",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222855",
+      "label": "66-BS162",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17222870",
+      "label": "69-BS261",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223062",
+      "label": "BS690",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223063",
+      "label": "BS691",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223064",
+      "label": "BS692",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223066",
+      "label": "BS694",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223067",
+      "label": "BS695",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223068",
+      "label": "BS696",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223069",
+      "label": "BS697",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223075",
+      "label": "BS703",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223080",
+      "label": "BS708",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223085",
+      "label": "BS713",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223086",
+      "label": "BS714",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223088",
+      "label": "BS716",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223097",
+      "label": "BS725",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223098",
+      "label": "BS726",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223099",
+      "label": "BS727",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223100",
+      "label": "BS728",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223101",
+      "label": "BS729",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223102",
+      "label": "BS730",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223103",
+      "label": "BS731",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223104",
+      "label": "BS732",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223106",
+      "label": "BS734",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223107",
+      "label": "BS735",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223108",
+      "label": "BS736",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223109",
+      "label": "BS737",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223113",
+      "label": "BS741",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223114",
+      "label": "BS742",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223115",
+      "label": "BS743",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223116",
+      "label": "BS744",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223117",
+      "label": "BS745",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223118",
+      "label": "BS746",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223120",
+      "label": "BS748",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223121",
+      "label": "BS749",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN17223123",
+      "label": "BS751",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08972862",
+      "label": "Betta splendens Fighter",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN07955939",
+      "label": "Betta splendens GIANT",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN07955940",
+      "label": "Betta splendens HalfMoon",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN08972859",
+      "label": "Betta splendens Halfmoon plakat",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN14784700",
+      "label": "BettaSRF1.0",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": [
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMN14986802",
+      "label": "BettaSRF1.0(2)",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "non-WGS: Hi-C/Chicago",
+      "retained": null,
+      "decisions": [
+        "DEC16",
+        "DEC22"
+      ]
+    },
+    {
+      "sample_id": "SAMD00407020",
+      "label": "Giant betta sample 03",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00407021",
+      "label": "Giant betta sample 04",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00407022",
+      "label": "Giant betta sample 06",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00407024",
+      "label": "Giant betta sample 08",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00407025",
+      "label": "Giant betta sample 09",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00407026",
+      "label": "Giant betta sample 10",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00407027",
+      "label": "Giant betta sample 11",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002932",
+      "label": "Orn0",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002942",
+      "label": "Orn10",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002943",
+      "label": "Orn11",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002944",
+      "label": "Orn12",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002945",
+      "label": "Orn13",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002946",
+      "label": "Orn14",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002948",
+      "label": "Orn16",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002951",
+      "label": "Orn19",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002934",
+      "label": "Orn2",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002952",
+      "label": "Orn20",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002953",
+      "label": "Orn21",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002954",
+      "label": "Orn22",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002955",
+      "label": "Orn23",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002956",
+      "label": "Orn24",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002957",
+      "label": "Orn25",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002959",
+      "label": "Orn27",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002961",
+      "label": "Orn29",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002935",
+      "label": "Orn3",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002962",
+      "label": "Orn30",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002964",
+      "label": "Orn32",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002965",
+      "label": "Orn33",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002967",
+      "label": "Orn35",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002969",
+      "label": "Orn37",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002970",
+      "label": "Orn38",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002971",
+      "label": "Orn39",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002936",
+      "label": "Orn4",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002938",
+      "label": "Orn6",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002939",
+      "label": "Orn7",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002940",
+      "label": "Orn8",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN23002941",
+      "label": "Orn9",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00135365",
+      "label": "XX_female_reseq",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00135366",
+      "label": "YY_male_reseq",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177035",
+      "label": "betta_finspot",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177036",
+      "label": "betta_reseq_01",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177037",
+      "label": "betta_reseq_02",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177043",
+      "label": "betta_reseq_08",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177045",
+      "label": "betta_reseq_10",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177046",
+      "label": "betta_reseq_11",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177047",
+      "label": "betta_reseq_12",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177049",
+      "label": "betta_reseq_14",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177052",
+      "label": "betta_reseq_17",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177056",
+      "label": "betta_reseq_21",
+      "population": "domesticated ornamental betta",
+      "category": "QC failure",
+      "reason": "QC fail: excess allele-imbalanced T>A heterozygotes that persist after standard filters",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177057",
+      "label": "betta_reseq_22",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177058",
+      "label": "betta_reseq_23",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177060",
+      "label": "betta_reseq_25",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177061",
+      "label": "betta_reseq_26",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177063",
+      "label": "betta_reseq_28",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177064",
+      "label": "betta_reseq_29",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177065",
+      "label": "betta_reseq_30",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177069",
+      "label": "betta_reseq_35",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00135363",
+      "label": "female_denovo",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00135364",
+      "label": "male_denovo",
+      "population": "domesticated ornamental betta",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA5858260",
+      "label": "44c7b2e6-b9b0-11e9-aebd-68b599768938",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC18"
+      ]
+    },
+    {
+      "sample_id": "SAMD00177038",
+      "label": "betta_reseq_03",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177039",
+      "label": "betta_reseq_04",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177042",
+      "label": "betta_reseq_07",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMD00177048",
+      "label": "betta_reseq_13",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC21"
+      ]
+    },
+    {
+      "sample_id": "SAMD00177062",
+      "label": "betta_reseq_27",
+      "population": null,
+      "category": "haploid-like",
+      "reason": "haploid-like (filtered F 0.9560): withheld until reviewed",
+      "retained": null,
+      "decisions": [
+        "DEC28"
+      ]
+    },
+    {
+      "sample_id": "SAMD00177066",
+      "label": "betta_reseq_31",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: possible hybrid (F1-like cross between B. splendens and the divergent lineage of SAMD00177039 and SAMD00177042, whose species status is unresolved)",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMD00177068",
+      "label": "betta_reseq_33",
+      "population": null,
+      "category": "sample type",
+      "reason": "type unknown",
+      "retained": null,
+      "decisions": [
+        "DEC21"
+      ]
+    },
+    {
+      "sample_id": "SAMD00177070",
+      "label": "betta_reseq_36",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC20",
+      "question": "Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)?",
+      "interim": "interim: include. POLICY 38 names the genome individual and its parents only; SAMEA5858261 carries one reference haplotype (filtered hom-ALT rate 0.0093, about a third of its peers), which is the oddity POLICY 38 avoids. A human should decide whether the ruling extends to offspring (proposals.md).",
+      "affected_samples": 1
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJDB7253",
+      "heading": "PRJDB7253 1",
+      "anchor": "prjdb7253-1",
+      "title": "The genome sequences of betta splendens",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Wang L, Sun F, Wan ZY, Ye B, Wen Y, Liu H, Yang Z, Pang H, Meng Z, Fan B, Alfiko Y, Shen Y, Bai B, Lee MSQ, Piferrer F, Schartl M, Meyer A, Yue GH (2021). Genomic basis of striking fin shapes and colors in the fighting fish. Molecular Biology and Evolution 38(8):3383-3396",
+      "doi": "10.1093/molbev/msab110",
+      "url": "https://doi.org/10.1093/molbev/msab110",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMD00135363",
+        "SAMD00135364",
+        "SAMD00135365",
+        "SAMD00135366",
+        "SAMD00177035",
+        "SAMD00177036",
+        "SAMD00177037",
+        "SAMD00177038",
+        "SAMD00177039",
+        "SAMD00177042",
+        "SAMD00177043",
+        "SAMD00177045",
+        "SAMD00177046",
+        "SAMD00177047",
+        "SAMD00177048",
+        "SAMD00177049",
+        "SAMD00177052",
+        "SAMD00177056",
+        "SAMD00177057",
+        "SAMD00177058",
+        "SAMD00177060",
+        "SAMD00177061",
+        "SAMD00177062",
+        "SAMD00177063",
+        "SAMD00177064",
+        "SAMD00177065",
+        "SAMD00177066",
+        "SAMD00177068",
+        "SAMD00177069",
+        "SAMD00177070"
+      ],
+      "runs": [
+        "DRR148671",
+        "DRR148767",
+        "DRR148775",
+        "DRR148776",
+        "DRR286432",
+        "DRR286433",
+        "DRR286434",
+        "DRR286435",
+        "DRR286436",
+        "DRR286439",
+        "DRR286440",
+        "DRR286442",
+        "DRR286443",
+        "DRR286444",
+        "DRR286445",
+        "DRR286446",
+        "DRR286449",
+        "DRR286453",
+        "DRR286454",
+        "DRR286455",
+        "DRR286457",
+        "DRR286458",
+        "DRR286459",
+        "DRR286460",
+        "DRR286461",
+        "DRR286462",
+        "DRR286463",
+        "DRR286465",
+        "DRR286466",
+        "DRR286467"
+      ],
+      "n_samples": 30
+    },
+    {
+      "bioproject": "PRJDB7253",
+      "heading": "PRJDB7253 2",
+      "anchor": "prjdb7253-2",
+      "title": "The genome sequences of betta splendens",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Wang L, Sun F, Lee M, Yue GH (2022). Whole-genome resequencing infers genomic basis of giant phenotype in Siamese fighting fish (Betta splendens). Zoological Research 43(1):78-80",
+      "doi": "10.24272/j.issn.2095-8137.2021.266",
+      "url": "https://doi.org/10.24272/j.issn.2095-8137.2021.266",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMD00407020",
+        "SAMD00407021",
+        "SAMD00407022",
+        "SAMD00407024",
+        "SAMD00407025",
+        "SAMD00407026",
+        "SAMD00407027"
+      ],
+      "runs": [
+        "DRR320245",
+        "DRR320246",
+        "DRR320247",
+        "DRR320249",
+        "DRR320250",
+        "DRR320251",
+        "DRR320252"
+      ],
+      "n_samples": 7
+    },
+    {
+      "bioproject": "PRJEB19273",
+      "heading": "PRJEB19273",
+      "anchor": "prjeb19273",
+      "title": "Vertebrate_Genome_Project_FISH",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Kwon YM, Vranken N, Hoge C, Lichak MR, Norovich AL, Francis KX, Camacho-Garcia J, Bista I, Wood J, McCarthy S, Chow W, Tan HH, Howe K, Bandara S, von Lintig J, Rüber L, Durbin R, Svardal H, Bendesky A (2022). Genomic consequences of domestication of the Siamese fighting fish. Science Advances 8(10):eabm4950",
+      "doi": "10.1126/sciadv.abm4950",
+      "url": "https://doi.org/10.1126/sciadv.abm4950",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA104381745",
+        "SAMEA4843593",
+        "SAMEA5858260",
+        "SAMEA5858261",
+        "SAMEA5858262",
+        "SAMEA5858263",
+        "SAMEA5858264"
+      ],
+      "runs": [
+        "ERR3332436",
+        "ERR3584592",
+        "ERR4766256",
+        "ERR4766260",
+        "ERR4790875",
+        "ERR4790879",
+        "ERR4790883"
+      ],
+      "n_samples": 7
+    },
+    {
+      "bioproject": "PRJEB25124",
+      "heading": "PRJEB25124",
+      "anchor": "prjeb25124",
+      "title": "Anabantoid_93_fin_clips",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Kwon YM, Vranken N, Hoge C, Lichak MR, Norovich AL, Francis KX, Camacho-Garcia J, Bista I, Wood J, McCarthy S, Chow W, Tan HH, Howe K, Bandara S, von Lintig J, Rüber L, Durbin R, Svardal H, Bendesky A (2022). Genomic consequences of domestication of the Siamese fighting fish. Science Advances 8(10):eabm4950",
+      "doi": "10.1126/sciadv.abm4950",
+      "url": "https://doi.org/10.1126/sciadv.abm4950",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA6526510",
+        "SAMEA6526511",
+        "SAMEA6526513",
+        "SAMEA6526514",
+        "SAMEA6526515",
+        "SAMEA6526516",
+        "SAMEA6526517",
+        "SAMEA6526519",
+        "SAMEA6526520",
+        "SAMEA6526522",
+        "SAMEA6526523",
+        "SAMEA6526524",
+        "SAMEA6526526",
+        "SAMEA6526527",
+        "SAMEA6526529",
+        "SAMEA6526530"
+      ],
+      "runs": [
+        "ERR3904055",
+        "ERR3904057",
+        "ERR3904058",
+        "ERR3904059",
+        "ERR3904060",
+        "ERR3904061",
+        "ERR3904063",
+        "ERR3904064",
+        "ERR3904065",
+        "ERR3904067",
+        "ERR3904068",
+        "ERR3904069",
+        "ERR3904070",
+        "ERR3904072",
+        "ERR3904074",
+        "ERR3904075"
+      ],
+      "n_samples": 16
+    },
+    {
+      "bioproject": "PRJNA778896",
+      "heading": "PRJNA778896",
+      "anchor": "prjna778896",
+      "title": "Betta splendens whole genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Kwon YM, Vranken N, Hoge C, Lichak MR, Norovich AL, Francis KX, Camacho-Garcia J, Bista I, Wood J, McCarthy S, Chow W, Tan HH, Howe K, Bandara S, von Lintig J, Rüber L, Durbin R, Svardal H, Bendesky A (2022). Genomic consequences of domestication of the Siamese fighting fish. Science Advances 8(10):eabm4950",
+      "doi": "10.1126/sciadv.abm4950",
+      "url": "https://doi.org/10.1126/sciadv.abm4950",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN23002932",
+        "SAMN23002934",
+        "SAMN23002935",
+        "SAMN23002936",
+        "SAMN23002938",
+        "SAMN23002939",
+        "SAMN23002940",
+        "SAMN23002941",
+        "SAMN23002942",
+        "SAMN23002943",
+        "SAMN23002944",
+        "SAMN23002945",
+        "SAMN23002946",
+        "SAMN23002948",
+        "SAMN23002951",
+        "SAMN23002952",
+        "SAMN23002953",
+        "SAMN23002954",
+        "SAMN23002955",
+        "SAMN23002956",
+        "SAMN23002957",
+        "SAMN23002959",
+        "SAMN23002961",
+        "SAMN23002962",
+        "SAMN23002964",
+        "SAMN23002965",
+        "SAMN23002967",
+        "SAMN23002969",
+        "SAMN23002970",
+        "SAMN23002971"
+      ],
+      "runs": [
+        "SRR18231392",
+        "SRR18231393",
+        "SRR18231394",
+        "SRR18231395",
+        "SRR18231397",
+        "SRR18231398",
+        "SRR18231399",
+        "SRR18231400",
+        "SRR18231402",
+        "SRR18231404",
+        "SRR18231405",
+        "SRR18231407",
+        "SRR18231408",
+        "SRR18231409",
+        "SRR18231411",
+        "SRR18231413",
+        "SRR18231414",
+        "SRR18231415",
+        "SRR18231416",
+        "SRR18231417",
+        "SRR18231418",
+        "SRR18231419",
+        "SRR18231420",
+        "SRR18231423",
+        "SRR18231425",
+        "SRR18231426",
+        "SRR18231427",
+        "SRR18231428",
+        "SRR18231429",
+        "SRR18231431"
+      ],
+      "n_samples": 30
+    },
+    {
+      "bioproject": "PRJNA689926",
+      "heading": "PRJNA689926",
+      "anchor": "prjna689926",
+      "title": "Betta splendens whole genome re-sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Zhang W, Wang H, Brandt DYC, Hu B, Sheng J, Wang M, Luo H, Li Y, Guo S, Sheng B, Zeng Q, Peng K, Zhao D, Jian S, Wu D, Wang J, Zhao G, Ren J, Shi W, van Esch JHM, Klingunga S, Nielsen R, Hong Y (2022). The genetic architecture of phenotypic diversity in the Betta fish (Betta splendens). Science Advances 8(38):eabm4955",
+      "doi": "10.1126/sciadv.abm4955",
+      "url": "https://doi.org/10.1126/sciadv.abm4955",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN17222414",
+        "SAMN17222457",
+        "SAMN17222481",
+        "SAMN17222491",
+        "SAMN17222517",
+        "SAMN17222554",
+        "SAMN17222720",
+        "SAMN17222726",
+        "SAMN17222843",
+        "SAMN17222855",
+        "SAMN17222870",
+        "SAMN17223062",
+        "SAMN17223063",
+        "SAMN17223064",
+        "SAMN17223066",
+        "SAMN17223067",
+        "SAMN17223068",
+        "SAMN17223069",
+        "SAMN17223075",
+        "SAMN17223080",
+        "SAMN17223085",
+        "SAMN17223086",
+        "SAMN17223088",
+        "SAMN17223097",
+        "SAMN17223098",
+        "SAMN17223099",
+        "SAMN17223100",
+        "SAMN17223101",
+        "SAMN17223102",
+        "SAMN17223103",
+        "SAMN17223104",
+        "SAMN17223106",
+        "SAMN17223107",
+        "SAMN17223108",
+        "SAMN17223109",
+        "SAMN17223113",
+        "SAMN17223114",
+        "SAMN17223115",
+        "SAMN17223116",
+        "SAMN17223117",
+        "SAMN17223118",
+        "SAMN17223120",
+        "SAMN17223121",
+        "SAMN17223123"
+      ],
+      "runs": [
+        "SRR19508128",
+        "SRR19508135",
+        "SRR19508138",
+        "SRR19508139",
+        "SRR19508140",
+        "SRR19508141",
+        "SRR19508142",
+        "SRR19508143",
+        "SRR19508144",
+        "SRR19508145",
+        "SRR19508153",
+        "SRR19508155",
+        "SRR19508157",
+        "SRR19508162",
+        "SRR19508225",
+        "SRR19508242",
+        "SRR19508255",
+        "SRR19508327",
+        "SRR19508334",
+        "SRR19508407",
+        "SRR19508437",
+        "SRR19508531",
+        "SRR19508619",
+        "SRR19508630",
+        "SRR19508644",
+        "SRR19508646",
+        "SRR19508647",
+        "SRR19508649",
+        "SRR19508650",
+        "SRR19508651",
+        "SRR19508653",
+        "SRR19508654",
+        "SRR19508655",
+        "SRR19508659",
+        "SRR19508660",
+        "SRR19508661",
+        "SRR19508663",
+        "SRR19508669",
+        "SRR19508670",
+        "SRR19508671",
+        "SRR19508672",
+        "SRR19508675",
+        "SRR19508676",
+        "SRR19508677"
+      ],
+      "n_samples": 44
+    },
+    {
+      "bioproject": "PRJNA809835",
+      "heading": "PRJNA809835",
+      "anchor": "prjna809835",
+      "title": "Betta genus sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Zhang W, Wang H, Brandt DYC, Hu B, Sheng J, Wang M, Luo H, Li Y, Guo S, Sheng B, Zeng Q, Peng K, Zhao D, Jian S, Wu D, Wang J, Zhao G, Ren J, Shi W, van Esch JHM, Klingunga S, Nielsen R, Hong Y (2022). The genetic architecture of phenotypic diversity in the Betta fish (Betta splendens). Science Advances 8(38):eabm4955",
+      "doi": "10.1126/sciadv.abm4955",
+      "url": "https://doi.org/10.1126/sciadv.abm4955",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN26203209",
+        "SAMN26203210",
+        "SAMN26203212",
+        "SAMN26203213",
+        "SAMN26203214",
+        "SAMN26203215",
+        "SAMN26203216",
+        "SAMN26203217",
+        "SAMN26203218",
+        "SAMN26203219"
+      ],
+      "runs": [
+        "SRR18747326",
+        "SRR18747327",
+        "SRR18747328",
+        "SRR18747329",
+        "SRR18747330",
+        "SRR18747332",
+        "SRR18747333",
+        "SRR18747334",
+        "SRR18747336",
+        "SRR18747337"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJNA629633",
+      "heading": "PRJNA629633",
+      "anchor": "prjna629633",
+      "title": "Betta splendens breed:HMPK Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Zhang W, Wang H, Brandt DYC, Hu B, Sheng J, Wang M, Luo H, Li Y, Guo S, Sheng B, Zeng Q, Peng K, Zhao D, Jian S, Wu D, Wang J, Zhao G, Ren J, Shi W, van Esch JHM, Klingunga S, Nielsen R, Hong Y (2022). The genetic architecture of phenotypic diversity in the Betta fish (Betta splendens). Science Advances 8(38):eabm4955",
+      "doi": "10.1126/sciadv.abm4955",
+      "url": "https://doi.org/10.1126/sciadv.abm4955",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN14784700",
+        "SAMN14986802"
+      ],
+      "runs": [
+        "SRR11828799",
+        "SRR11828901"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA416843",
+      "heading": "PRJNA416843",
+      "anchor": "prjna416843",
+      "title": "Betta splendens isolate:Giant Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Fan G, Chan J, Ma K, Yang B, Zhang H, Yang X, Shi C, Law HC, Ren Z, Xu Q, Liu Q, Wang J, Chen W, Shao L, Gonçalves D, Ramos A, Cardoso SD, Guo M, Cai J, Xu X, Wang J, Yang H, Liu X, Wang Y (2018). Chromosome-level reference genome of the Siamese fighting fish Betta splendens, a model species for the study of aggression. GigaScience 7(11):giy087",
+      "doi": "10.1093/gigascience/giy087",
+      "url": "https://doi.org/10.1093/gigascience/giy087",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07955939",
+        "SAMN07955940",
+        "SAMN08972859",
+        "SAMN08972862"
+      ],
+      "runs": [
+        "SRR6251352",
+        "SRR6251365",
+        "SRR7062760",
+        "SRR7062762",
+        "SRR7062763"
+      ],
+      "n_samples": 4
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the Kanchanaburi wild fish (16 of the 19 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "107 fitted, 29 projected, 14 not in the PCA. 9,206 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "First-degree families (the Chiang Mai trio, a Phetchaburi parent and offspring, the genome individual and its offspring, ornamental and farm sibships) stand out from background; Kanchanaburi wild fish have no close relatives, and no pair is one genome.",
+      "options": "",
+      "color_by": "",
+      "note": "11026 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 9 measured samples are assigned to no population; their pairs are shown separately. 1797 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The F1 hybrid (filtered F -2) and the 10x fish fBetSpl1 are the most heterozygous; pipeline F (right) is strongly negative for the Yue-lab T>A-artefact samples, which standard filtering partly hides, so read their filtered F with the DNA quality notes.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "149 of 150 samples have filtered estimates. Pipeline F is available for 149 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Every sample passes the depth and missingness thresholds; SAMD00177062, a divergent Wild betta fish, has the highest missingness for its depth, now a DNA quality note rather than a failure, and rings mark reviewer flags, mostly heterozygosity proposals on the Yue-lab batch.",
+      "options": "",
+      "color_by": "group",
+      "note": "150 of 150 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 149,
+    "possible_pairs": 11026,
+    "measured_pairs": 11026,
+    "excluded_samples": 1,
+    "file": "kinship.tsv"
+  }
+}

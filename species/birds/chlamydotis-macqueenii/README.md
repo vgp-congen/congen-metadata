@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 33 *Chlamydotis macqueenii* samples ([NCBI taxon 187382](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=187382)), produced by snpArcher against `GCA_036417535.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_036417535.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 33 *Chlamydotis macqueenii* samples ([NCBI 
 | Reference assembly | [`GCA_036417535.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036417535.1/) — bChlMac1.mat, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 33 across 34 sheet rows, all from SRA runs |
-| Pass sample QC | **33** of 33 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 31 wild · 2 captive breeding |
-| Location, passing | 32 with coordinates · 1 with none |
+| Pass sample QC | **33** of 33 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **31** of 33 · strict subset 28 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 25,692,823 |
 
 <details>
@@ -39,11 +41,42 @@ Population-genomic variant calls for 33 *Chlamydotis macqueenii* samples ([NCBI 
 
 ## Sample QC
 
-The 33 of 33 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**31 of 33** samples in the default cohort across 3 populations; **33 of 33** pass QC; **28** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Eastern Kazakhstan | 11 | 11 | 11 | 11 | 11 |
+| Israel | 5 | 5 | 5 | 5 | 4 |
+| Mongolia | 14 | 14 | 14 | 14 | 12 |
+| *Unassigned* | 3 | 3 | 1 | 1 | 1 |
+| **Total** | 33 | 33 | 31 | 31 | 28 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (2):** 2 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 30 pass · 3 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [528 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [34 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 33 samples that pass QC</summary>
 
 **Mean depth 18.8×** (IQR 15.5–31.1), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 15–20× | 23 | ██████████████████████████████ |
 | 20–30× | 1 | █ |
@@ -51,7 +84,7 @@ The 33 of 33 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 40–60× | 2 | ███ |
 | 60–100× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 18.8× | 15.1× `SAMN52655211` – 67.5× `SAMN39296384` |
 | Reads mapped | 99.8% | 99.6% `SAMN52655202` – 99.9% `SAMN52655195` |
@@ -59,27 +92,26 @@ The 33 of 33 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.046 | 0.010 `SAMN39296384` – 0.073 `SAMN02324157` |
 | Inbreeding coefficient F | 0.059 | -0.002 `SAMN52655204` – 0.227 `SAMN52655201` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 528 pairs, 526 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 1 | ██████████████████████████████ |  |
-| 0.088–0.133 | 1 | ██████████████████████████████ | second degree from here |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_036417535.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_036417535.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 33 samples (0 of 4 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 33 of 33 samples (4 of 4 BioProjects).
 
 - **[PRJNA1338100](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1338100)** · 30 samples · Chlamydotis macqueenii Genome sequencing
-  - *citation not yet reviewed*
+  - Hoareau TB, Collier KA, Miller MJ, Hingrat Y, Le Nuz E, Batbayar N, Hatzofe O, Mayrose A, Lesobre L (2026). Genome wide data recover hierarchical genetic structure and help define conservation units for the threatened Asian Houbara. Scientific Reports 16:3691 [doi:10.1038/s41598-025-33691-3](https://doi.org/10.1038/s41598-025-33691-3) · [evidence](sample_qc/papers.md#prjna1338100)
 - **[PRJNA1140157](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1140157)** · 1 sample · Chlamydotis macqueenii (MacQueen's bustard) genome, bChlMac2, sequence data
-  - *citation not yet reviewed*
+  - Formenti G, Absolon DE, Abueg LAL, Ackerman F, Al-Ajli FO, et al. (2026). The Vertebrate Genomes Project Phase I: A global reference genome resource. bioRxiv (preprint) [doi:10.64898/2026.06.24.732306](https://doi.org/10.64898/2026.06.24.732306) · [evidence](sample_qc/papers.md#prjna1140157)
 - **[PRJNA1140158](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1140158)** · 1 sample · Chlamydotis macqueenii (MacQueen's bustard) genome, bChlMac3, sequence data
-  - *citation not yet reviewed*
+  - Formenti G, Absolon DE, Abueg LAL, Ackerman F, Al-Ajli FO, et al. (2026). The Vertebrate Genomes Project Phase I: A global reference genome resource. bioRxiv (preprint) [doi:10.64898/2026.06.24.732306](https://doi.org/10.64898/2026.06.24.732306) · [evidence](sample_qc/papers.md#prjna1140158)
 - **[PRJNA212891](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA212891)** · 1 sample · Chlamydotis macqueenii Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Zhang G, Li B, Li C, Gilbert MTP, Jarvis ED, Wang J, The Avian Genome Consortium (2014). Comparative genomic data of the Avian Phylogenomics Project. GigaScience 3:26 [doi:10.1186/2047-217X-3-26](https://doi.org/10.1186/2047-217X-3-26) · [evidence](sample_qc/papers.md#prjna212891)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -87,22 +119,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (33 of 33):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/chlamydotis-macqueenii/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/chlamydotis-macqueenii
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 6.0 GiB file
-bcftools view -S pass.txt -Oz -o chlamydotis-macqueenii.pass.vcf.gz \
+# the default cohort (31 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (28 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (33 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (31 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 6.0 GiB file
+bcftools view -S default.txt -Oz -o chlamydotis-macqueenii.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/vcfs/raw.vcf.gz
 
-# their alignments, 446.0 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 395.2 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_036417535.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

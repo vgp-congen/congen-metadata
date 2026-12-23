@@ -1,0 +1,617 @@
+{
+  "schema": 1,
+  "species": "sardina-pilchardus",
+  "scientific_name": "Sardina pilchardus",
+  "group": "fishes",
+  "assembly": "GCA_963854185.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-m56",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-a8",
+    "v2-r1",
+    "v2-m56"
+  ],
+  "counts": {
+    "sequenced": 43,
+    "individual_wgs": 9,
+    "pass_qc": 8,
+    "wild_pass": 8,
+    "eligible": 8,
+    "selected": 8,
+    "strict": 7,
+    "dna_quality": {
+      "pass": 7,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "West (Azores and Madeira)",
+      "assigned": 2,
+      "evidence": "Direct assignment by P3: its admixture, PCA and FST analyses support a \"West\" stock \"which includes individuals from Azores and Madeira\" [P3:4], set apart from Iberian and Mediterranean sardines, also in microsatellites and the mitogenome network [P3:4]; both fish are P3 samples (SPA1, SPM1) from sites P3 Table 1 labels West [P3:Table 1]. On our panel PC3 separates them from the Mediterranean fish (pca/pca.tsv). Residual structure: P3 finds \"substructure separating these two archipelagos\" [P3:Abstract]. Two market fish only (place by judgement, DEC5); P5 did not sample the archipelagos.",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
+    },
+    {
+      "name": "Atlantic Iberia",
+      "assigned": 2,
+      "evidence": "Extrapolated, not a study's direct assignment: neither fish was in P3 or P5. P3's \"Central\" stock \"corresponds to Iberia (the center of the sampling distribution) and Northern Morocco\" [P3:4] and its Center region includes the Gulf of Cadiz [P3:2.4]; P5's inversion-masked data place all its Atlantic mainland collections in one Atlantic cluster, apart from the Mediterranean and the Canary Islands [P5:Results]. The fish were caught off Olhao (Gulf of Cadiz) [P1:Genome sequencing] and Esposende (NW Portugal) [P2:2.1]; on our panel both lie between the West and Mediterranean fish on PC3 (pca/pca.tsv). Residual structure: P5's unmasked data separate NW Portugal-Galicia from a southern Iberian group \"extending into northern Moroccan waters and the adjacent Mediterranean Sea\" [P5:Discussion], and P3 sees admixed ancestry around Iberia [P3:3.1], so SAMEA4809152 (southern Iberia) may carry Mediterranean ancestry.",
+      "pass_qc": 2,
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 1
+    },
+    {
+      "name": "Mediterranean",
+      "assigned": 4,
+      "evidence": "Direct assignment by P3: its \"East\" stock \"gathers the Mediterranean samples and those from the Canary Islands\" [P3:4], and these four are P3 samples (SPG5, SPG8, SPT1, SPT6) from sites Table 1 labels East [P3:Table 1]. In P5's range-wide pool-seq \"Atlantic samples differed from Mediterranean samples (average FST = 0.0942)\", and the Mediterranean is one cluster once inversions are masked [P5:Results]. All four are from the eastern basin (Aegean, Adriatic), which P5's unmasked data separate from the western basin [P5:Results]; P3 reports some admixed ancestry in Aegean and Adriatic individuals [P3:3.1]. Market fish (place by judgement, DEC5).",
+      "pass_qc": 4,
+      "wild_pass": 4,
+      "selected": 4,
+      "strict": 4
+    },
+    {
+      "name": null,
+      "assigned": 35,
+      "evidence": "",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN46401022",
+      "label": "Bristol Channel_BRC_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401041",
+      "label": "Canary Islands_CAN_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401042",
+      "label": "Canary Islands_CAN_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401028",
+      "label": "Central France_CFR_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401027",
+      "label": "Central France_CFR_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401046",
+      "label": "Central Morocco_CMO_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401045",
+      "label": "Central Morocco_CMO_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401035",
+      "label": "Central Portugal_CPL_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401023",
+      "label": "English Channel_ENC_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401024",
+      "label": "English Channel_ENC_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401051",
+      "label": "France_Lyon Gulf_LYG_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401038",
+      "label": "Gulf of Cadiz_CAD1_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401039",
+      "label": "Gulf of Cadiz_CAD2_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401040",
+      "label": "Gulf of Cadiz_CAD3_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401053",
+      "label": "Ionian Sea_ION_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401048",
+      "label": "Mediterranean Morocco_MMO_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401052",
+      "label": "Northern Adriatic Sea_ADR_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401055",
+      "label": "Northern Aegean Sea_AEG_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401054",
+      "label": "Northern Aegean Sea_AEG_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401025",
+      "label": "Northern France_NFR_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401026",
+      "label": "Northern France_NFR_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401043",
+      "label": "Northern Morocco_NMO_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401044",
+      "label": "Northern Morocco_NMO_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401034",
+      "label": "Northern Portugal_NPO_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401030",
+      "label": "Northern Spain_NSA_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401031",
+      "label": "Northern Spain_NSB_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401032",
+      "label": "Northern Spain_NSC_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401029",
+      "label": "Northern Spain_NSR_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401033",
+      "label": "Northern Spain_NSS_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN29996646",
+      "label": "S1",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: missingness above 0.50 (f_miss 0.97); depth below 5× (0.1×)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401047",
+      "label": "Southern Morocco_SMO_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401037",
+      "label": "Southern Portugal_SPA_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401036",
+      "label": "Southern Portugal_SPA_J",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401050",
+      "label": "Spain_Tarragona_TAR_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN46401049",
+      "label": "Spain_Torrevieja_TOR_A",
+      "population": null,
+      "category": "QC failure",
+      "reason": "pool-seq",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB27990",
+      "heading": "PRJEB27990",
+      "anchor": "prjeb27990",
+      "title": "De novo assembly of sardine genome",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Louro B, De Moro G, Garcia C, Cox CJ, et al. 2019. A haplotype-resolved draft genome of the European sardine (Sardina pilchardus). GigaScience 8(5):giz059",
+      "doi": "10.1093/gigascience/giz059",
+      "url": "https://doi.org/10.1093/gigascience/giz059",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA4809152"
+      ],
+      "runs": [
+        "ERR2719953"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA481265",
+      "heading": "PRJNA481265",
+      "anchor": "prjna481265",
+      "title": "Sardina pilchardus (European pilchard )",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Machado AM, Tørresen OK, Kabeya N, Couto A, et al. 2018. \"Out of the Can\": A draft genome assembly, liver transcriptome, and nutrigenomics of the European sardine, Sardina pilchardus. Genes 9(10):485",
+      "doi": "10.3390/genes9100485",
+      "url": "https://doi.org/10.3390/genes9100485",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN09664902"
+      ],
+      "runs": [
+        "SRR7535145"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA688514",
+      "heading": "PRJNA688514 1",
+      "anchor": "prjna688514-1",
+      "title": "Population genomics of European sardines",
+      "status": "matched",
+      "source": "P3",
+      "citation": "da Fonseca RR, Campos PF, Rey-Iglesia A, Barroso GV, et al. 2024. Population genomics reveals the underlying structure of the small pelagic European sardine and suggests low connectivity within Macaronesia. Genes 15(2):170",
+      "doi": "10.3390/genes15020170",
+      "url": "https://doi.org/10.3390/genes15020170",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN17179014",
+        "SAMN17179031",
+        "SAMN17179034",
+        "SAMN17179037",
+        "SAMN17179057",
+        "SAMN17179062"
+      ],
+      "runs": [
+        "SRR13324978",
+        "SRR13324979",
+        "SRR13324980",
+        "SRR13324981",
+        "SRR13324983",
+        "SRR13324984",
+        "SRR13325000",
+        "SRR13325006",
+        "SRR13325028",
+        "SRR13325031",
+        "SRR13325034",
+        "SRR13325053"
+      ],
+      "n_samples": 6
+    },
+    {
+      "bioproject": "PRJNA688514",
+      "heading": "PRJNA688514 2",
+      "anchor": "prjna688514-2",
+      "title": "Population genomics of European sardines",
+      "status": "matched",
+      "source": "P3",
+      "citation": "da Fonseca RR, Campos PF, Rey-Iglesia A, Barroso GV, et al. 2024. Population genomics reveals the underlying structure of the small pelagic European sardine and suggests low connectivity within Macaronesia. Genes 15(2):170",
+      "doi": "10.3390/genes15020170",
+      "url": "https://doi.org/10.3390/genes15020170",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMN29996646"
+      ],
+      "runs": [
+        "SRR20668430"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1215307",
+      "heading": "PRJNA1215307",
+      "anchor": "prjna1215307",
+      "title": "Pool-seq of European sardine Sardina pilchardus",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Sabatino SJ, Cabezas MP, Pereira P, Garrido S, et al. 2025. Inversions dominate evolution in the European sardine (Sardina pilchardus) amid strong gene flow. Molecular Ecology 34(16):e70027",
+      "doi": "10.1111/mec.70027",
+      "url": "https://doi.org/10.1111/mec.70027",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN46401022",
+        "SAMN46401023",
+        "SAMN46401024",
+        "SAMN46401025",
+        "SAMN46401026",
+        "SAMN46401027",
+        "SAMN46401028",
+        "SAMN46401029",
+        "SAMN46401030",
+        "SAMN46401031",
+        "SAMN46401032",
+        "SAMN46401033",
+        "SAMN46401034",
+        "SAMN46401035",
+        "SAMN46401036",
+        "SAMN46401037",
+        "SAMN46401038",
+        "SAMN46401039",
+        "SAMN46401040",
+        "SAMN46401041",
+        "SAMN46401042",
+        "SAMN46401043",
+        "SAMN46401044",
+        "SAMN46401045",
+        "SAMN46401046",
+        "SAMN46401047",
+        "SAMN46401048",
+        "SAMN46401049",
+        "SAMN46401050",
+        "SAMN46401051",
+        "SAMN46401052",
+        "SAMN46401053",
+        "SAMN46401054",
+        "SAMN46401055"
+      ],
+      "runs": [
+        "SRR32111844",
+        "SRR32111845",
+        "SRR32111846",
+        "SRR32111847",
+        "SRR32111848",
+        "SRR32111849",
+        "SRR32111850",
+        "SRR32111851",
+        "SRR32111852",
+        "SRR32111853",
+        "SRR32111854",
+        "SRR32111855",
+        "SRR32111856",
+        "SRR32111857",
+        "SRR32111858",
+        "SRR32111859",
+        "SRR32111860",
+        "SRR32111861",
+        "SRR32111862",
+        "SRR32111863",
+        "SRR32111864",
+        "SRR32111865",
+        "SRR32111866",
+        "SRR32111867",
+        "SRR32111868",
+        "SRR32111869",
+        "SRR32111870",
+        "SRR32111871",
+        "SRR32111872",
+        "SRR32111873",
+        "SRR32111874",
+        "SRR32111875",
+        "SRR32111876",
+        "SRR32111877"
+      ],
+      "n_samples": 34
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Where the sequenced fish came from: the 8 usable fish are two Portuguese genome individuals and six market fish placed at their study sites; the 34 pool-seq collections fail as pools.",
+      "options": "",
+      "color_by": "group",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of the 8 usable fish, coloured by population (West, Atlantic Iberia, Mediterranean): PC3 separates the Azores and Madeira fish from the Mediterranean fish; with 8 fish, PC1 and PC2 each describe one deep Iberian fish.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "8 fitted, 0 projected, 35 not in the PCA. 36,370 SNPs on the nuclear panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The linked-read genome fish SAMEA4809152 has the highest heterozygosity (lowest F); reviewed as pass with notes: mixture and damage checks are ordinary, but part of the excess sits in allele-imbalanced calls from its library.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "8 of 43 samples have filtered estimates. Pipeline F is available for 8 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: SAMN29996646 fails (0.09x, 97% missing, 0.86% of reads mapped); all other individuals and pools clear both thresholds.",
+      "options": "",
+      "color_by": "group",
+      "note": "43 of 43 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 9,
+    "possible_pairs": 36,
+    "measured_pairs": 28,
+    "excluded_samples": 34,
+    "file": "kinship.tsv"
+  }
+}

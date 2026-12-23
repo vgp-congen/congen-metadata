@@ -3,14 +3,14 @@
 
 Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9447)), produced by snpArcher against `GCA_020740605.1` and published on GenomeArk.
 
-> [!WARNING]
+> [!CAUTION]
 > **PASS** · validated 2026-12-03 · `GCA_020740605.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · only 4 of 12 samples pass (duplicate 8). See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
-> **Wild** · none of the 4 passing samples is wild. See [Dataset](#dataset).
+> **Sample QC** · no sample is in the default cohort (4 of 12 pass QC). See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -22,9 +22,9 @@ Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447]
 | Reference assembly | [`GCA_020740605.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_020740605.1/) — mLemCat1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 12 across 35 sheet rows, all from SRA runs |
-| Pass sample QC | **4** of 12 · 8 fail: duplicate 8 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 2 captive breeding · 2 captive, origin unknown |
-| Location, passing | 1 with coordinates · 1 with a place name only · 2 with none |
+| Pass sample QC | **4** of 12 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **0** of 12 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 21,229,036 |
 
 <details>
@@ -43,16 +43,38 @@ Population-genomic variant calls for 12 *Lemur catta* samples ([NCBI taxon 9447]
 
 ## Sample QC
 
-The 4 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+> [!CAUTION]
+> **No sample is in the default cohort.** 4 samples pass QC, but none is wild or possibly wild.
+
+**4 of 12** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+**Outside the default cohort (12):** 8 QC failure · 4 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 3 pass · 1 pass with notes.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [66 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [46 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 4 samples that pass QC</summary>
 
 **Mean depth 36.1×** (IQR 32.4–41.5), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 30–40× | 3 | ██████████████████████████████ |
 | 40–60× | 1 | ██████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 36.1× | 30.5× `SAMEA5533122` – 48.1× `SAMEA112483149` |
 | Reads mapped | 99.2% | 98.7% `SAMN12621102` – 99.2% `SAMEA112483149` |
@@ -60,20 +82,24 @@ The 4 of 12 samples that pass sample QC. Per-sample values are in [`qc_report.ts
 | Missingness F_MISS | 0.029 | 0.023 `SAMEA112483149` – 0.165 `SAMN12621102` |
 | Inbreeding coefficient F | -0.189 | -0.430 `SAMN12621102` – -0.130 `SAMEA5533100` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 6 pairs, 6 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020740605.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_020740605.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 12 samples (0 of 3 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 12 of 12 samples (3 of 3 BioProjects).
 
 - **[PRJEB32376](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB32376)** · 10 samples · Cross_species_somatic_mutation_rate_project___ring_tailed_lemur
-  - *citation not yet reviewed*
+  - Cagan A, Baez-Ortega A, Brzozowska N, et al. (2022) Somatic mutation rates scale with lifespan across mammals. Nature 604:517-524 [doi:10.1038/s41586-022-04618-z](https://doi.org/10.1038/s41586-022-04618-z) · [evidence](sample_qc/papers.md#prjeb32376)
 - **[PRJEB59576](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB59576)** · 1 sample · WGS data for primates sequenced in Kuderna et al., 2023
-  - *citation not yet reviewed*
+  - Kuderna LFK, Gao H, Janiak MC, et al. (2023) A global catalog of whole-genome diversity from 233 primate species. Science 380:906-913 [doi:10.1126/science.abn7829](https://doi.org/10.1126/science.abn7829) · [evidence](sample_qc/papers.md#prjeb59576)
 - **[PRJNA1008634](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008634)** · 1 sample · Lemur catta (Ring-tailed lemur) genome, mLemCat1, sequence data
-  - *citation not yet reviewed*
+  - Palmada-Flores M, Orkin JD, Haase B, et al. (2022) A high-quality, long-read genome assembly of the endangered ring-tailed lemur (Lemur catta). GigaScience 11:giac026 [doi:10.1093/gigascience/giac026](https://doi.org/10.1093/gigascience/giac026) · [evidence](sample_qc/papers.md#prjna1008634)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -81,21 +107,25 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (4 of 12):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/lemur-catta/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/lemur-catta
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 3.4 GiB file
+# every sample that passes QC (4 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# the VCF with only the samples in one list; reads the whole 3.4 GiB file
 bcftools view -S pass.txt -Oz -o lemur-catta.pass.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/vcfs/filtered.vcf.gz
 
-# their alignments, 162.1 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/bams/$s.bam.csi ./bams/
+# alignments for every sample that passes QC, 162.1 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_020740605.1/bams/$s.bam.csi" ./bams/
 done < pass.txt
 ```
 

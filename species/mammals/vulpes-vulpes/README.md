@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 43 *Vulpes vulpes* samples ([NCBI taxon 9627](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9627)), produced by snpArcher against `GCA_964106825.2` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_964106825.2`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 43 *Vulpes vulpes* samples ([NCBI taxon 962
 | Reference assembly | [`GCA_964106825.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964106825.2/) — mVulVul1.hap1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 43 across 69 sheet rows, all from SRA runs |
-| Pass sample QC | **43** of 43 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 30 wild · 4 domesticated · 1 cross/hybrid · 8 unknown |
-| Location, passing | 30 with coordinates · 4 with a place name only · 9 with none |
+| Pass sample QC | **43** of 43 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **23** of 43 · strict subset 22 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 52,036,066 |
 
 <details>
@@ -38,11 +40,44 @@ Population-genomic variant calls for 43 *Vulpes vulpes* samples ([NCBI taxon 962
 
 ## Sample QC
 
-The 43 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**23 of 43** samples in the default cohort across 6 populations; **43 of 43** pass QC; **22** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Western North American montane lineage | 23 | 23 | 23 | 16 | 15 |
+| Eastern North American lineage | 4 | 4 | 4 | 4 | 4 |
+| Alaska (northern refugial lineage) | 1 | 1 | 1 | 1 | 1 |
+| Eurasia | 9 | 9 | 1 | 1 | 1 |
+| North Africa | 1 | 1 | 1 | 1 | 1 |
+| North American farm-bred stock | 5 | 5 | 0 | 0 | 0 |
+| **Total** | 43 | 43 | 30 | 23 | 22 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (20):** 13 sample type · 4 DNA quality · 3 relatedness. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 37 pass · 2 pass with notes · 4 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [903 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [44 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 43 samples that pass QC</summary>
 
 **Mean depth 18.0×** (IQR 14.2–23.2), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 4 | ████████ |
 | 10–15× | 9 | ██████████████████ |
@@ -52,7 +87,7 @@ The 43 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 40–60× | 4 | ████████ |
 | 60–100× | 1 | ██ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 18.0× | 7.9× `SAMN43533626` – 64.0× `SAMN47229189` |
 | Reads mapped | 99.7% | 92.6% `SAMN43533626` – 99.8% `SAMN34035552` |
@@ -60,33 +95,28 @@ The 43 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.036 | 0.024 `SAMN43533645` – 0.118 `SAMN43533632` |
 | Inbreeding coefficient F | 0.343 | -0.091 `SAMN43533649` – 0.557 `SAMN43533650` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 903 pairs, 888 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 5 | ██████████████████████████████ |  |
-| 0.088–0.133 | 5 | ██████████████████████████████ | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 3 | ██████████████████ | first degree from here |
-| 0.221–0.265 | 1 | ██████ |  |
-| 0.265–0.309 | 1 | ██████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_964106825.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_964106825.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 43 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 35 of 43 samples (4 of 5 BioProjects).
 
 - **[PRJNA1158265](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1158265)** · 29 samples · Whole genome sequences of North American red foxes
-  - *citation not yet reviewed*
+  - Quinn CB, Preckler-Quisquater S, Buchalski MR, Sacks BN (2024) Whole genomes inform genetic rescue strategy for montane red foxes in North America. Molecular Biology and Evolution 41(9): msae193 [doi:10.1093/molbev/msae193](https://doi.org/10.1093/molbev/msae193) · [evidence](sample_qc/papers.md#prjna1158265)
 - **[PRJNA648123](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA648123)** · 8 samples · Phase One Resequencing for 10,000 Dog Genome Consortium
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna648123)
 - **[PRJNA1222369](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1222369)** · 4 samples · On the ancestry and evolution of the extinct dire wolf
-  - *citation not yet reviewed*
+  - Gedman GL, Morrill Pirovich K, Oppenheimer J, Hyseni C, Cassatt-Johnstone M, et al., Shapiro B (2026) On the ancestry and evolution of the extinct dire wolf. Cell Genomics 6(8): 101306 [doi:10.1016/j.xgen.2026.101306](https://doi.org/10.1016/j.xgen.2026.101306) · [evidence](sample_qc/papers.md#prjna1222369)
 - **[PRJNA378561](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA378561)** · 1 sample · Vulpes vulpes strain:TameXAggressive cross Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Kukekova AV, Johnson JL, Xiang X, Feng S, Liu S, Rando HM, Kharlamova AV, Herbeck Y, Serdyukova NA, Xiong Z, et al. (2018) Red fox genome assembly identifies genomic regions associated with tame and aggressive behaviours. Nature Ecology & Evolution 2(9): 1479-1491 [doi:10.1038/s41559-018-0611-6](https://doi.org/10.1038/s41559-018-0611-6) · [evidence](sample_qc/papers.md#prjna378561)
 - **[PRJNA951250](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA951250)** · 1 sample · North-African fox genomes show signatures of repeated introgression and adaptation to life in deserts
-  - *citation not yet reviewed*
+  - Rocha JL, Silva P, Santos N, Nakamura M, Afonso S, Qninba A, Boratynski Z, Sudmant PH, Brito JC, Nielsen R, Godinho R (2023) North African fox genomes show signatures of repeated introgression and adaptation to life in deserts. Nature Ecology & Evolution 7: 1267-1286 [doi:10.1038/s41559-023-02094-w](https://doi.org/10.1038/s41559-023-02094-w) · [evidence](sample_qc/papers.md#prjna951250)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -94,22 +124,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (43 of 43):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/vulpes-vulpes/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/vulpes-vulpes
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 22.1 GiB file
-bcftools view -S pass.txt -Oz -o vulpes-vulpes.pass.vcf.gz \
+# the default cohort (23 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (22 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (43 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (30 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 22.1 GiB file
+bcftools view -S default.txt -Oz -o vulpes-vulpes.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/vcfs/filtered.vcf.gz
 
-# their alignments, 1022.8 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 460.8 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106825.2/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

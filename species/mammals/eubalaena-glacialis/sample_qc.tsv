@@ -1,16 +1,16 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN07201758	pass		lab strain/research colony				flag: low depth (9.9×)
-SAMN14122067	pass		wild				
-SAMN32366527	pass		wild			Northwest Atlantic	
-SAMN32366528	pass		wild			Northwest Atlantic	
-SAMN32366529	pass		wild			Northwest Atlantic	
-SAMN32366530	pass		wild			Northwest Atlantic	
-SAMN32366531	pass		wild			Northwest Atlantic	
-SAMN32366532	pass		wild			Northwest Atlantic	
-SAMN32366533	pass		wild			Northwest Atlantic	
-SAMN32366534	pass		wild			Northwest Atlantic	flag: PCA outlier; flag: missingness high for its depth (f_miss 0.07 at 33.3×)
-SAMN32366535	pass		wild			Northwest Atlantic	
-SAMN32366536	pass		wild			Northwest Atlantic	
-SAMN32366537	pass		wild			Northwest Atlantic	
-SAMN32366538	pass		wild			Northwest Atlantic	
-SAMN37420687	pass		wild			Atlantic Ocean	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN07201758	pass		pass	wild (possible)				DNA from a cell culture established by U. Árnason in 1969-1974; where the whale was sampled is not recorded.	flag: DNA from cultured cells; flag: genetically divergent (another species or a highly structured population)
+SAMN14122067	pass		pass	wild	30.5917	-81.4417	USA: Florida, Amelia Island	Stranding site of the calf, from the reference BioSample of the same animal; this BioSample has no location.	genome sample
+SAMN32366527	pass		pass	wild	44.6883	-66.4617	Canada: Bay of Fundy		
+SAMN32366528	pass		pass	wild	44.5850	-66.6317	Canada: Bay of Fundy		
+SAMN32366529	pass		pass	wild	44.6467	-66.3733	Canada: Bay of Fundy		
+SAMN32366530	pass		pass with concern	wild	41.8833	-70.1183	USA: Cape Cod Bay		flag: DNA quality concern (excess private allele-imbalanced C>A and T>G heterozygotes, about 10% more heterozygous calls than peers after standard filters). Check calls made from the 2023 run SRR22863740 alone against depth-matched peers
+SAMN32366531	pass		pass	wild	44.5500	-66.4133	Canada: Bay of Fundy		
+SAMN32366532	pass		pass with notes	wild	44.6050	-66.5150	Canada: Bay of Fundy		DNA quality note: raw calls show excess private allele-imbalanced C>A and T>G heterozygotes, as in the other samples whose sheet input repeats the same reads, but after standard filters private and total heterozygote counts are in the peer range
+SAMN32366533	pass		pass	wild	44.6817	-66.5083	Canada: Bay of Fundy		
+SAMN32366534	fail	QC fail: excess allele-imbalanced private heterozygous calls on every autosome	fail	wild	30.6350	-81.2267	USA: Florida		flag: anomalous pattern in QC review (missingness high for depth)
+SAMN32366535	pass		pass	wild	30.4583	-81.1417	USA: Florida		
+SAMN32366536	pass		pass with notes	wild	30.2757	-81.3045	USA: Florida		DNA quality note: raw calls show excess private allele-imbalanced C>A and T>G heterozygotes, as in the other samples whose sheet input repeats the same reads, but after standard filters private and total heterozygote counts are in the peer range
+SAMN32366537	pass		pass	wild	42.8933	-65.3617	Canada: Roseway Basin		
+SAMN32366538	pass		pass	wild	44.6100	-66.4300	Canada: Bay of Fundy		
+SAMN37420687	pass		pass	wild (possible)			Atlantic Ocean		

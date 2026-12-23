@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "species": "dasypus-novemcinctus",
+  "scientific_name": "Dasypus novemcinctus",
+  "group": "mammals",
+  "assembly": "GCA_030445035.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-13",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b88",
+    "v2-p56-13"
+  ],
+  "counts": {
+    "sequenced": 11,
+    "individual_wgs": 11,
+    "pass_qc": 10,
+    "wild_pass": 10,
+    "eligible": 9,
+    "selected": 9,
+    "strict": 9,
+    "dna_quality": {
+      "pass": 9,
+      "pass with concern": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Arkansas-Louisiana (USA)",
+      "assigned": 5,
+      "evidence": "Five mutually unrelated litters of wild mothers captured pregnant for the Arkansas facility that stocks the NHDP colony [P1:Methods], whose wild-caught females came from Louisiana and Arkansas [P4:Methods]; genetically one coherent cluster (filtered KING -0.03 to 0.02 among litters, tight group in the report PCA). Limitation: capture sites unknown, so the group is defined by a shared source and genetics, not mapped localities. The Texas A&M animals stay unassigned: origin unknown and they form at least three small genetic groups (H2316/H2317 nearest to this cluster, DNO0002/DNO0003, DNO6), each too thin to define a population.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": null,
+      "assigned": 6,
+      "evidence": "",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 4,
+      "strict": 4
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN51799584",
+      "label": "DNO0001",
+      "population": null,
+      "category": "QC failure",
+      "reason": "QC fail: widespread allele-balance distortion with excess heterozygosity and many sample-only alleles",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN51799586",
+      "label": "DNO0003",
+      "population": null,
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess low-allele-fraction heterozygotes, many carrying alleles otherwise seen only in failed sample SAMN51799584). Check the contaminating fraction and its source in the reads before use",
+      "retained": null,
+      "decisions": [
+        "DEC6"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA591897",
+      "heading": "PRJNA591897",
+      "anchor": "prjna591897",
+      "title": "Transcriptional legacy in the armadillo",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Ballouz S, Kawaguchi RK, Pena MT, Fischer S, Crow M, French L, Knight FM, Adams LB, Gillis J (2023). The transcriptional legacy of developmental stochasticity. Nature Communications 14:7226",
+      "doi": "10.1038/s41467-023-43024-5",
+      "url": "https://doi.org/10.1038/s41467-023-43024-5",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN13390506",
+        "SAMN13390507",
+        "SAMN13390508",
+        "SAMN13390509",
+        "SAMN13390510"
+      ],
+      "runs": [
+        "SRR10533130",
+        "SRR10533131",
+        "SRR10533132",
+        "SRR10533133",
+        "SRR10533134"
+      ],
+      "n_samples": 5
+    },
+    {
+      "bioproject": "PRJNA1333566",
+      "heading": "PRJNA1333566",
+      "anchor": "prjna1333566",
+      "title": "Population Genomic Sequencing of Dasypus novemcinctus",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Foley NM, Rasulis RG, Wani Z, Mendoza Cerna MN, Figueiró HV, Koepfli KP, Raudsepp T, Murphy WJ (2026). An ancient recombination desert is a speciation supergene in placental mammals. Nature 649(8099):1228-1236",
+      "doi": "10.1038/s41586-025-09740-2",
+      "url": "https://doi.org/10.1038/s41586-025-09740-2",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN51799584",
+        "SAMN51799585",
+        "SAMN51799586",
+        "SAMN51799587",
+        "SAMN51799588",
+        "SAMN51799589"
+      ],
+      "runs": [
+        "SRR35576274",
+        "SRR35576275",
+        "SRR35576276",
+        "SRR35576277",
+        "SRR35576278",
+        "SRR35576279"
+      ],
+      "n_samples": 6
+    }
+  ],
+  "figures": [
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "The five quadruplet litters form one tight cluster; the Texas A&M animals each sit apart on their own axis, so most variation here is between scattered individuals of unknown origin.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "9 fitted, 0 projected, 2 not in the PCA. 63,531 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "SAMN51799584's strongly negative F marks its failed, mixed-looking genotypes; three Texas A&M animals show higher F (population structure), not a quality problem.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "11 of 11 samples have filtered estimates. Pipeline F is available for 11 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All samples are deep (16-33x) with low missingness; the failure and the DNA quality concern come from mapping and allele balance, not depth.",
+      "options": "",
+      "color_by": "group",
+      "note": "11 of 11 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "No related pairs: every pair is unrelated or distant, so no sample is left out for kinship.",
+      "options": "",
+      "color_by": "group",
+      "note": "55 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 6 measured samples are assigned to no population; their pairs are shown separately."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 11,
+    "possible_pairs": 55,
+    "measured_pairs": 55,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

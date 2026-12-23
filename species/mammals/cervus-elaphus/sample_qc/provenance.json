@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "species": "cervus-elaphus",
+  "assembly": "GCA_910594005.2",
+  "evidence_repository": "sample-evidence-v2",
+  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "uncommitted_changes": false,
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-5",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-a5",
+    "v2-r2",
+    "v2-p56-5"
+  ],
+  "exporter": {
+    "version": "0.1.0",
+    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+    "modified": false
+  },
+  "files": [
+    "populations.tsv",
+    "sample_qc.tsv",
+    "sample_qc/README.md",
+    "sample_qc/calls.md",
+    "sample_qc/decisions.md",
+    "sample_qc/decisions.tsv",
+    "sample_qc/figures/heterozygosity.png",
+    "sample_qc/figures/map.png",
+    "sample_qc/figures/pca.png",
+    "sample_qc/figures/qc.png",
+    "sample_qc/figures/relatedness.png",
+    "sample_qc/kinship.tsv",
+    "sample_qc/pairs.tsv",
+    "sample_qc/papers.md",
+    "sample_qc/pca/pca.tsv",
+    "sample_qc/pca/pca_axes.tsv",
+    "sample_qc/pca/pca_cohort.tsv",
+    "sample_qc/pca/pca_meta.json",
+    "sample_qc/provenance.json",
+    "sample_qc/publication.json",
+    "unrelated.tsv"
+  ]
+}

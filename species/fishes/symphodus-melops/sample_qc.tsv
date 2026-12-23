@@ -1,16 +1,16 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN06046554	pass		wild	56.7600	-5.8800	United Kingdom: Scotland	flag: excess heterozygosity (het_f -0.32)
-SAMN06046563	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046564	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046565	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046566	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046567	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046568	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046569	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046570	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046571	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046572	pass		wild	58.3400	11.5600	Sweden	
-SAMN06046581	pass		wild	63.4600	7.6900	Norway	
-SAMN06046589	pass		wild	58.9600	5.7300	Norway	flag: excess heterozygosity (het_f -0.11)
-SAMN06046591	pass		wild	58.9600	5.7300	Norway	
-SAMN06046596	pass		wild	58.9600	5.7300	Norway	flag: excess heterozygosity (het_f -0.41)
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN06046554	pass		pass	wild	56.7600	-5.8800	United Kingdom: Scotland		
+SAMN06046563	pass		pass	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	
+SAMN06046564	pass		pass	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	
+SAMN06046565	pass		pass	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	
+SAMN06046566	pass		pass	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	
+SAMN06046567	pass		pass	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	
+SAMN06046568	pass		pass	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	
+SAMN06046569	pass		pass with notes	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	DNA quality note: mildly excess allele-imbalanced heterozygotes and other-allele reads at homozygotes compared with the other GF fish of the same lane, mostly removed by standard filters, and kinship with other fish reads higher than theirs
+SAMN06046570	pass		pass with notes	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	DNA quality note: mildly excess allele-imbalanced heterozygotes and other-allele reads at homozygotes compared with the other GF fish of the same lane, mostly removed by standard filters, and kinship with other fish reads higher than theirs
+SAMN06046571	pass		pass	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	
+SAMN06046572	pass		pass with notes	wild	58.3400	11.5600	Sweden	The record's ecotype "Southern Norway" names the study's southern (Skagerrak) genetic population, not the place.	DNA quality note: mildly excess allele-imbalanced heterozygotes and other-allele reads at homozygotes compared with the other GF fish of the same lane, mostly removed by standard filters, and kinship with other fish reads higher than theirs
+SAMN06046581	pass		pass	wild	63.4600	7.6900	Norway		
+SAMN06046589	pass		pass with concern	wild	58.9600	5.7300	Norway		flag: DNA quality concern (allele-balance distortion with excess heterozygous calls across chromosomes). Check full-depth allele balance and a contamination estimate against ST43 and SM111
+SAMN06046591	pass		pass	wild	58.9600	5.7300	Norway		
+SAMN06046596	fail	QC fail: widespread allele-balance distortion with excess heterozygous calls	fail	wild	58.9600	5.7300	Norway		

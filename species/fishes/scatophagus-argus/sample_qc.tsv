@@ -1,13 +1,13 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN12541485	pass		hatchery/farmed stock (possible)				
-SAMN12541486	pass		hatchery/farmed stock (possible)				
-SAMN12623616	pass		unknown	1.3521	103.8198	Singapore	10x; genome sample
-SAMN15158754	fail	non-WGS: Hi-C/Chicago	hatchery/farmed stock (possible)				flag: high missingness (f_miss 0.25)
-SAMN16236978	pass		hatchery/farmed stock (possible)				
-SAMN16242204	pass		hatchery/farmed stock (possible)				
-SAMN16253045	pass		hatchery/farmed stock (possible)				
-SAMN16268311	pass		hatchery/farmed stock (possible)				
-SAMN16287476	pass		hatchery/farmed stock (possible)				
-SAMN16361240	pass		hatchery/farmed stock (possible)				
-SAMN17189441	pass		wild (possible)	21.0272	109.1333	China: Guangxi, Weizhou Island	
-SAMN33355758	fail	QC fail: excess heterozygosity (het_f -0.70), PCA outlier	unknown				
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN12541485	pass		pass	bred line (possible)				Held at Guangdong Ocean University's Donghai Island Cultivation Base, Zhanjiang, Guangdong, China. Wild origin of the stock unknown.	
+SAMN12541486	pass		pass	bred line (possible)				Held at Guangdong Ocean University's Donghai Island Cultivation Base, Zhanjiang, Guangdong, China. Wild origin of the stock unknown.	
+SAMN12623616	pass		pass	unknown				Tissue collected in Singapore by the Institute of Molecular and Cell Biology; the record's coordinates are Singapore's national centroid, not a capture site. Wild origin unknown.	10x; genome sample; flag: genetically divergent (another species or a highly structured population)
+SAMN15158754	fail	non-WGS: Hi-C/Chicago	fail	bred line (possible)				Genome fish reared at Guangdong Ocean University's breeding center, Zhanjiang, Guangdong, China; the group's genome specimens were bought from the Yucheng Fish Fry Culture Farm in Zhuhai. Wild origin unknown.	
+SAMN16236978	pass		pass	bred line (possible)				Guangdong Ocean University aquaculture stock recorded as "Zhuhai", probably the Yucheng Fish Fry Culture Farm in Zhuhai, Guangdong, China, which supplied the project's genome fish. Wild origin unknown.	
+SAMN16242204	pass		pass	bred line (possible)				Guangdong Ocean University aquaculture stock recorded as "Zhuhai", probably the Yucheng Fish Fry Culture Farm in Zhuhai, Guangdong, China, which supplied the project's genome fish. Wild origin unknown.	
+SAMN16253045	pass		pass	bred line (possible)				Guangdong Ocean University aquaculture stock recorded as "Zhuhai", probably the Yucheng Fish Fry Culture Farm in Zhuhai, Guangdong, China, which supplied the project's genome fish. Wild origin unknown.	
+SAMN16268311	pass		pass	bred line (possible)				Guangdong Ocean University aquaculture stock recorded as "Zhuhai", probably the Yucheng Fish Fry Culture Farm in Zhuhai, Guangdong, China, which supplied the project's genome fish. Wild origin unknown.	
+SAMN16287476	pass		pass	bred line (possible)				Guangdong Ocean University aquaculture stock recorded as "Zhuhai", probably the Yucheng Fish Fry Culture Farm in Zhuhai, Guangdong, China, which supplied the project's genome fish. Wild origin unknown.	
+SAMN16361240	pass		pass	bred line (possible)				Guangdong Ocean University aquaculture stock recorded as "Zhuhai", probably the Yucheng Fish Fry Culture Farm in Zhuhai, Guangdong, China, which supplied the project's genome fish. Wild origin unknown.	
+SAMN17189441	pass		pass with notes	wild	21.0272	109.1333	China: Guangxi, Beihai, Weizhou Island	Coordinates are the paper's collection point on Weizhou Island, Beibu Bay (Gulf of Tonkin).	DNA quality note: heterozygote allele balance leans toward the Chinese cohort's commoner allele (allele-balance shift 0.067 vs 0.009-0.018 in other Chinese samples) but homozygous calls carry no extra other-allele reads, and heterozygosity and kinship are ordinary, with no sign of mixed DNA
+SAMN33355758	fail	QC fail: widespread allele-balance distortion (minority reads at about 14% in half of heterozygous calls)	fail	unknown					flag: genetically divergent (another species or a highly structured population)

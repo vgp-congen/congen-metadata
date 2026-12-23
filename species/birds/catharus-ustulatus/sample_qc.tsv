@@ -1,51 +1,51 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMN03353677	fail	pool-seq	wild			Canada: Vancouver, British Columbia	
-SAMN03353678	fail	pool-seq	wild			Canada: Sunshine Coasta, British Columbia, Canada	flag: excess heterozygosity (het_f -0.47)
-SAMN03353679	fail	pool-seq	wild			Canada: Kelowna, British Columbia, Canada	flag: excess heterozygosity (het_f -0.33)
-SAMN03353680	fail	pool-seq	wild			Canada: Kamloops, British Columbia, Canada	
-SAMN03353681	pass		wild			Canada: British Columbia, Canada	mate pair
-SAMN04998769	fail	non-WGS: RAD/GBS; QC fail: genotype missingness above the pipeline limit (f_miss 0.96), low depth (1.2×)	wild				
-SAMN04998770	fail	non-WGS: RAD/GBS; QC fail: genotype missingness above the pipeline limit (f_miss 0.97), low depth (1.1×)	wild				
-SAMN12618602	pass		wild	50.6761	-120.3379	Canada: Kamloops	10x; genome sample
-SAMN21302709	pass		wild	10.9900	-85.4280	Costa Rica: Costa Rica	
-SAMN21302710	pass		wild	45.0130	-70.3702	USA: Maine	
-SAMN35616070	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.35)
-SAMN35616143	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.34)
-SAMN35616229	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.35)
-SAMN35616267	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.41)
-SAMN35616268	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.36)
-SAMN35616269	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.36)
-SAMN35616303	fail	QC fail: low depth (3.8×)	wild				listed as hybrid in PNAS Dataset S3
-SAMN35616306	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.36)
-SAMN35616311	fail	QC fail: low depth (4.7×)	wild				listed as hybrid in PNAS Dataset S3
-SAMN35616313	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.42)
-SAMN35616316	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.39)
-SAMN35616343	pass		wild				listed as pure (parental) in PNAS Dataset S3; flag: high missingness (f_miss 0.32)
-SAMN35616344	pass		wild				listed as pure (parental) in PNAS Dataset S3
-SAMN35616345	pass		wild				listed as pure (parental) in PNAS Dataset S3; flag: high missingness (f_miss 0.30)
-SAMN35616346	pass		wild				listed as pure (parental) in PNAS Dataset S3
-SAMN35616347	pass		wild				listed as pure (parental) in PNAS Dataset S3; flag: high missingness (f_miss 0.24)
-SAMN35616348	pass		wild				listed as pure (parental) in PNAS Dataset S3
-SAMN35616349	pass		wild				listed as pure (parental) in PNAS Dataset S3
-SAMN35616350	pass		wild				listed as pure (parental) in PNAS Dataset S3; flag: high missingness (f_miss 0.21)
-SAMN35616351	pass		wild				listed as pure (parental) in PNAS Dataset S3
-SAMN35616355	pass		wild				listed as hybrid in PNAS Dataset S3
-SAMN35616357	pass		wild				listed as hybrid in PNAS Dataset S3; flag: high missingness (f_miss 0.34)
-SAMN37694567	pass		wild	47.3240	-121.0990	Canada: Washington	flag: high missingness (f_miss 0.41)
-SAMN37694572	pass		wild	47.3770	-121.0960	Canada: Washington	flag: high missingness (f_miss 0.40)
-SAMN37694577	pass		wild	55.9570	-130.0630	Canada: Alaska	flag: high missingness (f_miss 0.36)
-SAMN37694578	pass		wild	55.9440	-130.0500	Canada: Alaska	flag: high missingness (f_miss 0.24)
-SAMN37694626	pass		wild	50.3310	-122.7420	Canada: Pemberton	flag: high missingness (f_miss 0.35)
-SAMN37694631	fail	QC fail: low depth (4.2×)	wild	50.2220	-122.8890	Canada: Pemberton	
-SAMN37694642	pass		wild	47.4100	-121.1070	Canada: Washington	flag: high missingness (f_miss 0.39)
-SAMN37694654	pass		wild	47.1090	-121.0130	Canada: Washington	flag: high missingness (f_miss 0.37)
-SAMN37694684	pass		wild	50.2970	-122.7580	Canada: Pemberton	flag: high missingness (f_miss 0.25)
-SAMN37694689	fail	QC fail: low depth (2.7×)	wild	50.2960	-122.7600	Canada: Pemberton	
-SAMN37694729	pass		wild	50.3370	-122.7360	Canada: Pemberton	flag: high missingness (f_miss 0.30)
-SAMN37694730	pass		wild	50.3390	-122.7380	Canada: Pemberton	flag: high missingness (f_miss 0.33)
-SAMN37694766	pass		wild	49.3120	-121.4160	Canada: Hope	flag: high missingness (f_miss 0.40)
-SAMN37694793	pass		wild	50.2640	-122.8670	Canada: Pemberton	flag: high missingness (f_miss 0.37)
-SAMN37694810	fail	QC fail: low depth (4.7×)	wild	50.2200	-122.8850	Canada: Pemberton	
-SAMN37694822	pass		wild	50.2200	-122.8850	Canada: Pemberton	flag: high missingness (f_miss 0.34)
-SAMN37694826	fail	QC fail: low depth (4.0×)	wild	50.2200	-122.8850	Canada: Pemberton	
-SAMN42203754	pass		wild	47.8717	-92.1205	USA: Minnesota, Forest Service Road 464	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMN03353677	fail	pool-seq	fail	wild			Canada: British Columbia, Vancouver	Pooled DNA of 10 males from this population.	
+SAMN03353678	fail	pool-seq	fail	wild			Canada: British Columbia, Sunshine Coast	Pooled DNA of 10 males from this population.	
+SAMN03353679	fail	pool-seq	fail	wild			Canada: British Columbia, Kelowna	Pooled DNA of 10 males from this population.	
+SAMN03353680	fail	pool-seq	fail	wild			Canada: British Columbia, Kamloops	Pooled DNA of 10 males from this population.	
+SAMN03353681	fail	duplicate of SAMN35616344	fail	wild	49.2770	-123.2300	Canada: British Columbia, Vancouver		mate pair
+SAMN04998769	fail	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.96); depth below 5× (1.2×)	fail	wild				Many hybrid-zone birds from the centre of the Coast Mountains hybrid zone in one lane; no per-bird or per-lane locality in the sources read.	
+SAMN04998770	fail	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.97); depth below 5× (1.1×)	fail	wild				Many hybrid-zone birds from the centre of the Coast Mountains hybrid zone in one lane; no per-bird or per-lane locality in the sources read.	
+SAMN12618602	pass		pass	wild	50.6761	-120.3379	Canada: Kamloops		10x; genome sample
+SAMN21302709	pass		pass	wild	10.9900	-85.4280	Costa Rica: Area de Conservacion Guanacaste, Santa Rosa, Cafetal	Collected on 18 January 2002, outside the breeding season, in Central America; the bird's breeding population is unknown.	
+SAMN21302710	pass		pass	wild	45.0130	-70.3702	USA: Maine, Franklin Co., Carrabasset Valley		same specimen also sequenced as BioSample SAMN42204105 (not in this sheet)
+SAMN35616070	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616143	pass		pass	wild	55.9487	-130.0498	USA: Alaska	Hybrid-zone site at Hyder, Alaska (P3).	hybrid zone (coastal x inland subspecies groups)
+SAMN35616229	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616267	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616268	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616269	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616303	fail	QC fail: depth below 5× (3.8×)	fail	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616306	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616311	fail	QC fail: depth below 5× (4.7×)	fail	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616313	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616316	pass		pass	wild			Canada: British Columbia	Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given.	hybrid zone (coastal x inland subspecies groups)
+SAMN35616343	pass		pass	wild	49.5065	-123.7474	Canada: British Columbia, Porpoise Bay		coastal subspecies group (allopatric parental sample)
+SAMN35616344	pass		pass	wild	49.2778	-123.2296	Canada: British Columbia, Pacific Spirit Park		coastal subspecies group (allopatric parental sample)
+SAMN35616345	pass		pass	wild	49.2772	-123.2264	Canada: British Columbia, Pacific Spirit Park		coastal subspecies group (allopatric parental sample)
+SAMN35616346	fail	QC fail: widespread allele-balance distortion with excess heterozygotes	fail	wild	49.5041	-123.7493	Canada: British Columbia, Porpoise Bay		coastal subspecies group (allopatric parental sample)
+SAMN35616347	pass		pass with notes	wild	49.5066	-123.7556	Canada: British Columbia, Porpoise Bay		coastal subspecies group (allopatric parental sample); DNA quality note: other-allele reads at homozygotes rise with population allele frequency and a small excess of low allele-balance heterozygotes, while filtered heterozygosity matches coastal peers
+SAMN35616348	pass		pass with concern	wild	50.8744	-120.6893	Canada: British Columbia, Kamloops		inland subspecies group (allopatric parental sample); flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygotes rising with population frequency, with a raised kinship row). Check a read-based contamination estimate on the BAM
+SAMN35616349	pass		pass	wild	50.8766	-120.6891	Canada: British Columbia, Kamloops		inland subspecies group (allopatric parental sample)
+SAMN35616350	pass		pass	wild	50.8031	-120.5516	Canada: British Columbia, Kamloops		inland subspecies group (allopatric parental sample)
+SAMN35616351	pass		pass with concern	wild	50.8748	-120.6869	Canada: British Columbia, Kamloops		inland subspecies group (allopatric parental sample); flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygotes rising with population frequency, with excess heterozygotes). Check a read-based contamination estimate on the BAM
+SAMN35616355	pass		pass with notes	wild				Hybrid-zone adult fitted with an archival tag; the study tagged adults at Hope and Pemberton (British Columbia), Hyder (Alaska) and Cle Elum (Washington), and no site is given for this bird in the sources read.	hybrid zone (coastal x inland subspecies groups); DNA quality note: other-allele reads at homozygotes rise with population allele frequency, while heterozygote allele balance is ordinary
+SAMN35616357	pass		pass	wild	49.3854	-121.3162	Canada: British Columbia, Hope		hybrid zone (coastal x inland subspecies groups)
+SAMN37694567	pass		pass	wild	47.3240	-121.0990	USA: Washington	Hybrid-zone site in Washington, USA. The BioSample place "Canada: Washington" wrongly puts the US state under Canada.	hybrid zone (coastal x inland subspecies groups)
+SAMN37694572	pass		pass	wild	47.3770	-121.0960	USA: Washington	Hybrid-zone site in Washington, USA. The BioSample place "Canada: Washington" wrongly puts the US state under Canada.	hybrid zone (coastal x inland subspecies groups)
+SAMN37694577	pass		pass	wild	55.9570	-130.0630	USA: Alaska	Hybrid-zone site in Alaska, USA. The BioSample place "Canada: Alaska" wrongly puts the US state under Canada.	hybrid zone (coastal x inland subspecies groups)
+SAMN37694578	pass		pass	wild	55.9440	-130.0500	USA: Alaska	Hybrid-zone site in Alaska, USA. The BioSample place "Canada: Alaska" wrongly puts the US state under Canada.	hybrid zone (coastal x inland subspecies groups)
+SAMN37694626	pass		pass	wild	50.3310	-122.7420	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694631	fail	QC fail: depth below 5× (4.2×)	fail	wild	50.2220	-122.8890	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694642	pass		pass	wild	47.4100	-121.1070	USA: Washington	Hybrid-zone site in Washington, USA. The BioSample place "Canada: Washington" wrongly puts the US state under Canada.	hybrid zone (coastal x inland subspecies groups)
+SAMN37694654	pass		pass	wild	47.1090	-121.0130	USA: Washington	Hybrid-zone site in Washington, USA. The BioSample place "Canada: Washington" wrongly puts the US state under Canada.	hybrid zone (coastal x inland subspecies groups)
+SAMN37694684	pass		pass	wild	50.2970	-122.7580	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694689	fail	QC fail: depth below 5× (2.7×)	fail	wild	50.2960	-122.7600	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694729	pass		pass	wild	50.3370	-122.7360	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694730	pass		pass	wild	50.3390	-122.7380	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694766	pass		pass	wild	49.3120	-121.4160	Canada: Hope		hybrid zone (coastal x inland subspecies groups)
+SAMN37694793	pass		pass	wild	50.2640	-122.8670	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694810	fail	QC fail: depth below 5× (4.7×)	fail	wild	50.2200	-122.8850	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694822	pass		pass	wild	50.2200	-122.8850	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN37694826	fail	QC fail: depth below 5× (4.0×)	fail	wild	50.2200	-122.8850	Canada: Pemberton		hybrid zone (coastal x inland subspecies groups)
+SAMN42203754	pass		pass	wild	47.8717	-92.1205	USA: Minnesota, Forest Service Road 464		

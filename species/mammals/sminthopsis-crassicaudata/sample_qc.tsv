@@ -1,14 +1,14 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA120519481	fail	non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.31)
-SAMEA120519482	fail	non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.43)
-SAMEA120519483	fail	pool-seq; non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.50)
-SAMEA120519484	fail	pool-seq; non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.31)
-SAMEA120519485	fail	pool-seq; non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.33)
-SAMEA120519486	fail	pool-seq; non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.40)
-SAMEA120519487	fail	pool-seq; non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.37)
-SAMEA120519488	fail	pool-seq; non-WGS: methylation; QC fail: genotype missingness above the pipeline limit (f_miss 0.55)	lab strain/research colony				
-SAMEA120519489	fail	pool-seq; non-WGS: methylation; QC fail: genotype missingness above the pipeline limit (f_miss 0.56)	lab strain/research colony				
-SAMEA120519490	fail	pool-seq; non-WGS: methylation; QC fail: genotype missingness above the pipeline limit (f_miss 0.56)	lab strain/research colony				
-SAMEA120519491	fail	non-WGS: methylation	lab strain/research colony				flag: high missingness (f_miss 0.48)
-SAMEA120519492	fail	non-WGS: methylation; QC fail: genotype missingness above the pipeline limit (f_miss 0.53)	lab strain/research colony				
-SAMN26430055	pass		lab strain/research colony	-37.7983	144.9610	Australia	genome sample
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA120519481	fail	non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519482	fail	non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519483	fail	pool-seq; non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519484	fail	pool-seq; non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519485	fail	pool-seq; non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519486	fail	pool-seq; non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519487	fail	pool-seq; non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519488	fail	pool-seq; non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.55)	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519489	fail	pool-seq; non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.56)	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519490	fail	pool-seq; non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.56)	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519491	fail	non-WGS: methylation	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMEA120519492	fail	non-WGS: methylation; QC fail: missingness above 0.50 (f_miss 0.53)	fail	captive				Macquarie University breeding colony; the wild origin of the colony's founders is not documented.	research colony
+SAMN26430055	pass		pass with notes	captive				University of Melbourne research colony; the record's coordinates and country describe the colony's location, not a wild origin. The wild origin of the colony's founders is not documented.	research colony; DNA quality note: pipeline F (0.946) reflects a joint call set dominated by EM-seq libraries, and this sample's own allele balance and homozygote calls look ordinary; flag: insufficient kinship information

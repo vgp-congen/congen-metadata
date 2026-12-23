@@ -1,0 +1,223 @@
+{
+  "schema": 1,
+  "species": "apteryx-mantelli",
+  "scientific_name": "Apteryx mantelli",
+  "group": "birds",
+  "assembly": "GCA_036417845.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-p56-8",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b67",
+    "v2-p56-8"
+  ],
+  "counts": {
+    "sequenced": 19,
+    "individual_wgs": 19,
+    "pass_qc": 16,
+    "wild_pass": 16,
+    "eligible": 16,
+    "selected": 16,
+    "strict": 14,
+    "dna_quality": {
+      "pass": 14,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "Northland",
+      "assigned": 6,
+      "evidence": "P1 Northland lineage, one of the four A. mantelli lineages recovered by PCAngsd at K = 11 and separated on PC7 (FST 0.11-0.16 between A. mantelli lineages, separate demographic histories modelled per lineage) [P1:Results] [P1:ESM Table S1]. KW01, KW03, KW04 and KW05 are assigned directly by P1. The Le Duc animal (both BioSamples, one bird) is not in P1: it is added by extrapolation from its stated far-North origin [P2:Additional file 1, Supplementary Note] and its genotypes (filtered KING -0.020 with KW03, median -0.082 with passing Northland birds against -0.20 to -0.28 with other lineages; in the report PCA it sits with KW01 and KW03, PC3 0.48 against 0.44, while the four lineages separate on PC1-PC3). P1 found the Northland lineage not monophyletic and KW01 is distant from the other Northland birds in our data, so internal structure is likely. KW04 and KW05 fail QC.",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 2
+    },
+    {
+      "name": "Coromandel",
+      "assigned": 3,
+      "evidence": "P1 Coromandel lineage [P1:ESM Table S1]. In our data the three birds are more similar to each other (filtered KING 0.026-0.052) than birds of any other lineage, which fits a small population; P1 removed three birds as duplicates or parent-offspring before deposit, and KW07 and KW08, numbered among the Coromandel birds, are missing from its Table S1.",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
+      "name": "Eastern",
+      "assigned": 5,
+      "evidence": "P1 Eastern lineage [P1:ESM Table S1]; P1 describes it as heavily admixed with other A. mantelli lineages. KW11 (Opotiki, at the northern edge of the sampled range) is genetically distant from the other four Eastern birds (filtered KING -0.135 to -0.182), so the group has internal structure.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "Taranaki",
+      "assigned": 5,
+      "evidence": "P1 Taranaki lineage [P1:ESM Table S1]; P1 describes it as heavily admixed. Within-lineage filtered KING -0.030 to 0.019, between-lineage -0.096 to -0.374 in our data.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 4
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA2554517",
+      "label": "420 bp",
+      "population": "Northland",
+      "category": "QC failure",
+      "reason": "duplicate of SAMEA2554516",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC5"
+      ]
+    },
+    {
+      "sample_id": "SAMN20169429",
+      "label": "KW04",
+      "population": "Northland",
+      "category": "QC failure",
+      "reason": "QC fail: widespread excess of allele-imbalanced heterozygous calls",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN20169430",
+      "label": "KW05",
+      "population": "Northland",
+      "category": "QC failure",
+      "reason": "QC fail: widespread excess of allele-imbalanced heterozygous calls",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB6383",
+      "heading": "PRJEB6383",
+      "anchor": "prjeb6383",
+      "title": "The genome sequence of the North island brown kiwi, Apteryx mantelli",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Le Duc D, Renaud G, Krishnan A, Almen MS, Huynen L, Prohaska SJ, Ongyerth M, Bitarello BD, Schioth HB, Hofreiter M, Stadler PF, Prufer K, Lambert D, Kelso J, Schoneberg T (2015). Kiwi genome provides insights into evolution of a nocturnal lifestyle. Genome Biology 16:147",
+      "doi": "10.1186/s13059-015-0711-4",
+      "url": "https://doi.org/10.1186/s13059-015-0711-4",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA2554516",
+        "SAMEA2554517"
+      ],
+      "runs": [
+        "ERR519283",
+        "ERR519284"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA745563",
+      "heading": "PRJNA745563",
+      "anchor": "prjna745563",
+      "title": "Whole-genome sequencing of kiwi (Apteryx)",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Bemmels JB, Mikkelsen EK, Haddrath O, Colbourne RM, Robertson HA, Weir JT (2021). Demographic decline and lineage-specific adaptations characterize New Zealand kiwi. Proceedings of the Royal Society B 288(1965):20212362",
+      "doi": "10.1098/rspb.2021.2362",
+      "url": "https://doi.org/10.1098/rspb.2021.2362",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN20169426",
+        "SAMN20169428",
+        "SAMN20169429",
+        "SAMN20169430",
+        "SAMN20169431",
+        "SAMN20169432",
+        "SAMN20169433",
+        "SAMN20169434",
+        "SAMN20169435",
+        "SAMN20169436",
+        "SAMN20169437",
+        "SAMN20169438",
+        "SAMN20169439",
+        "SAMN20169440",
+        "SAMN20169441",
+        "SAMN20169442",
+        "SAMN20169443"
+      ],
+      "runs": [
+        "SRR15100614",
+        "SRR15100615",
+        "SRR15100616",
+        "SRR15100617",
+        "SRR15100620",
+        "SRR15100631",
+        "SRR15100642",
+        "SRR15100653",
+        "SRR15100656",
+        "SRR15100657",
+        "SRR15100658",
+        "SRR15100659",
+        "SRR15100660",
+        "SRR15100661",
+        "SRR15100662",
+        "SRR15100663",
+        "SRR15100665"
+      ],
+      "n_samples": 17
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "All passing birds except the Le Duc animal (origin given only as the far North) have field-site coordinates; the four P1 lineages occupy separate parts of the North Island.",
+      "options": "",
+      "color_by": "population",
+      "note": "2 of 19 samples have no coordinates and are not shown (Northland 2). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "The four lineages form separate clusters: PC1 sets Eastern apart, PC2 Taranaki and PC3 Northland, and the Le Duc animal (240 bp) falls with the Northland birds. KW16 sits slightly toward the centre of the Taranaki cluster.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "16 fitted, 0 projected, 3 not in the PCA. 30,981 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The two failed Northland birds (KW04, KW05) have strongly negative filtered F from excess, allele-imbalanced heterozygotes; KW16 is the lowest passing Taranaki bird (DNA quality note). Lineage differences in F come from the cohort-wide allele frequencies.",
+      "options": "filtered",
+      "color_by": "population",
+      "note": "19 of 19 samples have filtered estimates."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Only the two libraries of the Le Duc animal form a same-genome pair; the Coromandel birds are the next closest (filtered KING 0.026-0.052) and are not first-degree, so kinship removes no bird from the default subset.",
+      "options": "",
+      "color_by": "",
+      "note": "171 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 4 within-population pairs with KING below -0.5 are drawn at -0.5."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 19,
+    "possible_pairs": 171,
+    "measured_pairs": 171,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

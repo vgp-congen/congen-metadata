@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "species": "anser-albifrons",
+  "scientific_name": "Anser albifrons",
+  "group": "birds",
+  "assembly": "GCA_976913865.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b87",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b87"
+  ],
+  "counts": {
+    "sequenced": 11,
+    "individual_wgs": 11,
+    "pass_qc": 11,
+    "wild_pass": 11,
+    "eligible": 11,
+    "selected": 10,
+    "strict": 8,
+    "dna_quality": {
+      "pass": 9,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "A. albifrons, one unstructured group",
+      "assigned": 11,
+      "evidence": "No genetic structure among the eleven birds: all 54 unrelated pairs share one tight kinship background (filtered KING -0.031 to -0.001, IBS0 0.030-0.033, kinship/pairs_stats.tsv) and the report PCA has no informative axis (PC1-PC4 each about 11% of variance, each driven by one or two birds, pca/pca_axes.tsv). The ten 2023 birds were all collected in the Netherlands [P1:Table S1]; the 2016 bird has no recorded locality but P2 assigns its sample to A. a. albifrons (Eurasian) [P2:Table 1] and it is genetically indistinguishable from the others. Limitation: breeding origins are unknown for all, and ten birds from one country cannot show range-wide structure.",
+      "pass_qc": 11,
+      "wild_pass": 11,
+      "selected": 10,
+      "strict": 8
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA112262514",
+      "label": "AnAl01M01",
+      "population": "A. albifrons, one unstructured group",
+      "category": "relatedness",
+      "reason": "Close relative of AnAl01F01 (high confidence). AnAl01F01 was kept",
+      "retained": "SAMEA112262509",
+      "decisions": [
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB35788",
+      "heading": "PRJEB35788",
+      "anchor": "prjeb35788",
+      "title": "Recent introgression between Taiga Bean Goose and Tundra Bean Goose results in a largely homogeneous landscape of genetic differentiation",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Ottenburghs J, Honka J, Heikkinen ME, Madsen J, Müskens GJDM, Ellegren H (2023). Highly differentiated loci resolve phylogenetic relationships in the Bean Goose complex. BMC Ecology and Evolution 23:2",
+      "doi": "10.1186/s12862-023-02103-3",
+      "url": "https://doi.org/10.1186/s12862-023-02103-3",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA112262509",
+        "SAMEA112262510",
+        "SAMEA112262511",
+        "SAMEA112262512",
+        "SAMEA112262513",
+        "SAMEA112262514",
+        "SAMEA112262515",
+        "SAMEA112262516",
+        "SAMEA112262517",
+        "SAMEA112262518"
+      ],
+      "runs": [
+        "ERR11530862",
+        "ERR11530863",
+        "ERR11530864",
+        "ERR11530865",
+        "ERR11530866",
+        "ERR11530867",
+        "ERR11530868",
+        "ERR11530869",
+        "ERR11530870",
+        "ERR11530871"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJEB20373",
+      "heading": "PRJEB20373",
+      "anchor": "prjeb20373",
+      "title": "A Phylogenomic Perspective on the Evolutionary History of the True Geese",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Ottenburghs J, Megens HJ, Kraus RHS, Madsen O, van Hooft P, van Wieren SE, Crooijmans RPMA, Ydenberg RC, Groenen MAM, Prins HHT (2016). A tree of geese: A phylogenomic perspective on the evolutionary history of True Geese. Molecular Phylogenetics and Evolution 101:303-313",
+      "doi": "10.1016/j.ympev.2016.05.021",
+      "url": "https://doi.org/10.1016/j.ympev.2016.05.021",
+      "link": "bioproject_link",
+      "scope": "project",
+      "samples": [
+        "SAMEA104378305"
+      ],
+      "runs": [
+        "ERR2193519",
+        "ERR2193520",
+        "ERR2193521"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One first-degree pair stands far above an unrelated background: AnAl01F01 and AnAl01M01 (KING 0.25, likely full siblings, collected together at Maren-Kessel); AnAl01M01 is left out of the default cohort.",
+      "options": "",
+      "color_by": "",
+      "note": "55 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "No population structure: the first four axes each explain about 11% of variance and each is driven by one or two individual birds; the 2016 bird (PRJEB20373) falls inside the cloud of the 2023 Dutch birds.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "10 fitted, 1 projected, 0 not in the PCA. 73,537 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F is near -0.05 for most birds; AnAl01F04 and, less so, AnAl01F02 sit higher at lower median genotype depth because their coverage is uneven across chromosomes (DNA quality notes); pipeline F does not single them out.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "11 of 11 samples have filtered estimates. Pipeline F is available for 11 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "All eleven birds pass the depth and missingness criteria with wide margins (mean depth 16-27x, missingness 0.02-0.06).",
+      "options": "",
+      "color_by": "group",
+      "note": "11 of 11 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 11,
+    "possible_pairs": 55,
+    "measured_pairs": 55,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

@@ -1,29 +1,29 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA104026378	fail	QC fail: high missingness (f_miss 0.26)	unknown				genome sample; data use: pre-publication release
-SAMN14857986	pass		hatchery/farmed stock (possible)				
-SAMN14857987	pass		hatchery/farmed stock (possible)				
-SAMN14857988	pass		hatchery/farmed stock (possible)				
-SAMN14857989	pass		hatchery/farmed stock (possible)				
-SAMN14857990	pass		hatchery/farmed stock (possible)				
-SAMN14857991	pass		hatchery/farmed stock (possible)				
-SAMN14857992	pass		hatchery/farmed stock (possible)				
-SAMN14857993	pass		hatchery/farmed stock (possible)				
-SAMN14857994	pass		hatchery/farmed stock (possible)				
-SAMN14857995	pass		hatchery/farmed stock (possible)				
-SAMN14857996	pass		hatchery/farmed stock (possible)				
-SAMN14857997	pass		hatchery/farmed stock (possible)				
-SAMN14857998	pass		hatchery/farmed stock (possible)				
-SAMN14857999	pass		hatchery/farmed stock (possible)				
-SAMN14858000	pass		hatchery/farmed stock (possible)				
-SAMN14858001	pass		hatchery/farmed stock (possible)				
-SAMN14858002	pass		hatchery/farmed stock (possible)				
-SAMN14858003	pass		hatchery/farmed stock (possible)				
-SAMN14858004	pass		hatchery/farmed stock (possible)				
-SAMN14858005	pass		hatchery/farmed stock (possible)				
-SAMN14858006	fail	non-WGS: Hi-C/Chicago	hatchery/farmed stock (possible)				genome sample
-SAMN31779408	pass		hatchery/farmed stock (possible)				
-SAMN31779409	fail	QC fail: high missingness (f_miss 0.27)	hatchery/farmed stock (possible)				
-SAMN31779410	fail	QC fail: high missingness (f_miss 0.24)	hatchery/farmed stock (possible)				
-SAMN31779411	pass		hatchery/farmed stock (possible)				
-SAMN31779412	pass		hatchery/farmed stock (possible)				
-SAMN31779413	pass		hatchery/farmed stock (possible)				
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA104026378	pass		pass with notes	unknown				Collected in Singapore on 2016-12-20 by the provider (Institute of Molecular and Cell Biology); wild or captive origin not recorded	10x; genome sample; flag: genetically divergent (another species or a highly structured population); DNA quality note: few heterozygous calls at this panel's sites, a third of them allele-imbalanced (ALT below 20%); the panel was ascertained in a divergent cohort, so F and kinship are not interpretable for this sample
+SAMN14857986	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857987	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857988	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857989	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857990	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857991	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857992	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857993	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857994	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857995	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857996	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857997	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857998	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14857999	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14858000	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14858001	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14858002	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14858003	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14858004	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14858005	pass		pass	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	
+SAMN14858006	fail	non-WGS: Hi-C/Chicago	fail	bred line (possible)				Studied by the Freshwater Fisheries Research Institute of Fujian (Fuzhou); capture or rearing site not given	genome individual of the P1 assembly (not the mapped reference)
+SAMN31779408	pass		pass	unknown				BioSample isolate "zengcheng" (Zengcheng district, Guangzhou, Guangdong); not stated whether this is a capture site or a rearing facility	
+SAMN31779409	pass		pass with notes	unknown				BioSample isolate "zengcheng" (Zengcheng district, Guangzhou, Guangdong); not stated whether this is a capture site or a rearing facility	DNA quality note: uneven coverage leaves 19% of QC sites without reads and 21% callable under standard filters at 10x mean depth, and the called genotypes are clean: their excess heterozygous, transition-rich and opposite-homozygous calls reflect which sites are retained and ancestry shared with ZCF6, not genotype error
+SAMN31779410	pass		pass with notes	unknown				BioSample isolate "zengcheng" (Zengcheng district, Guangzhou, Guangdong); not stated whether this is a capture site or a rearing facility	DNA quality note: uneven coverage leaves 16% of QC sites without reads and 24% callable under standard filters at 7x mean depth, and the called genotypes are clean: their excess heterozygous, transition-rich and opposite-homozygous calls reflect which sites are retained and ancestry shared with ZCF7, not genotype error
+SAMN31779411	pass		pass	unknown				BioSample isolate "zengcheng" (Zengcheng district, Guangzhou, Guangdong); not stated whether this is a capture site or a rearing facility	
+SAMN31779412	pass		pass	unknown				BioSample isolate "zengcheng" (Zengcheng district, Guangzhou, Guangdong); not stated whether this is a capture site or a rearing facility	
+SAMN31779413	pass		pass	unknown				BioSample isolate "zengcheng" (Zengcheng district, Guangzhou, Guangdong); not stated whether this is a capture site or a rearing facility	

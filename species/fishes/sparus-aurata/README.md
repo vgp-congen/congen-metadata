@@ -3,14 +3,14 @@
 
 Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 8175](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8175)), produced by snpArcher against `GCA_900880675.2` and published on GenomeArk.
 
-> [!WARNING]
+> [!CAUTION]
 > **PASS** · validated 2026-12-03 · `GCA_900880675.2`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · only 7 of 75 samples pass (pool-seq 53, duplicate 15). See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
-> **Wild** · only 4 of 7 passing samples are wild. See [Dataset](#dataset).
+> **Sample QC** · no sample is in the default cohort (3 of 75 pass QC). See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -22,9 +22,9 @@ Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 817
 | Reference assembly | [`GCA_900880675.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900880675.2/) — fSpaAur1.2, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 75 across 78 sheet rows, all from SRA runs |
-| Pass sample QC | **7** of 75 · 68 fail: pool-seq 53, duplicate 15 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 4 wild (possible) · 2 hatchery/farmed stock · 1 unknown |
-| Location, passing | 6 with a place name only · 1 with none |
+| Pass sample QC | **3** of 75 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **0** of 75 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 32,752,924 |
 
 <details>
@@ -43,55 +43,74 @@ Population-genomic variant calls for 75 *Sparus aurata* samples ([NCBI taxon 817
 
 ## Sample QC
 
-The 7 of 75 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 27.8×** (IQR 15.8–32.4), over mapped reads.
+> [!CAUTION]
+> **No sample is in the default cohort.** 3 samples pass QC, but none is wild or possibly wild.
 
-| mean depth | samples |  |
+**3 of 75** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Atlantic (wild) | 6 | 0 | 0 | 0 | 0 |
+| Mediterranean (wild) | 24 | 0 | 0 | 0 | 0 |
+| *Unassigned* | 45 | 3 | 0 | 0 | 0 |
+| **Total** | 75 | 3 | 0 | 0 | 0 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (75):** 72 QC failure · 3 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [153 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [123 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 3 samples that pass QC</summary>
+
+**Mean depth 15.6×** (IQR 14.1–15.8), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
-| 10–15× | 1 | ██████████ |
-| 15–20× | 2 | ████████████████████ |
-| 20–30× | 1 | ██████████ |
-| 30–40× | 3 | ██████████████████████████████ |
+| 10–15× | 1 | ███████████████ |
+| 15–20× | 2 | ██████████████████████████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 27.8× | 12.6× `SAMN07965931` – 38.0× `SAMN38739614` |
-| Reads mapped | 99.3% | 90.0% `SAMEA104384835` – 99.5% `SAMN07965931` |
-| Properly paired | 96.5% | 80.4% `SAMEA104384835` – 97.0% `SAMN38739610` |
-| Missingness F_MISS | 0.055 | 0.045 `SAMN38739614` – 0.190 `SAMEA104384835` |
-| Inbreeding coefficient F | 0.006 | -0.370 `SAMN38739616` – 0.897 `SAMN07965931` |
+| Mean depth | 15.6× | 12.6× `SAMN07965931` – 16.1× `SAMEA104384835` |
+| Reads mapped | 99.5% | 90.0% `SAMEA104384835` – 99.5% `SAMN07965931` |
+| Properly paired | 95.6% | 80.4% `SAMEA104384835` – 96.0% `SAMN07965931` |
+| Missingness F_MISS | 0.110 | 0.107 `SAMN12172412` – 0.190 `SAMEA104384835` |
+| Inbreeding coefficient F | 0.282 | 0.256 `SAMEA104384835` – 0.897 `SAMN07965931` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 21 pairs, 14 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 1 | ██████████ |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 3 | ██████████████████████████████ | first degree from here |
-| 0.221–0.265 | 0 |  |  |
-| 0.265–0.309 | 2 | ████████████████████ |  |
-| 0.309–0.354 | 1 | ██████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_900880675.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_900880675.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 75 samples (0 of 6 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 74 of 75 samples (5 of 6 BioProjects).
 
 - **[PRJEB40423](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB40423)** · 50 samples · European seabass and gilthead seabream population pools used for SNP discovery for the development of the 60K combined-species MedFish SNP array
-  - *citation not yet reviewed*
+  - Peñaloza C, Manousaki T, Franch R, Tsakogiannis A, Sonesson AK, Aslam ML, Allal F, Bargelloni L, Houston RD, Tsigenopoulos CS 2021. Development and testing of a combined species SNP array for the European seabass (Dicentrarchus labrax) and gilthead seabream (Sparus aurata). Genomics 113:2096-2107 [doi:10.1016/j.ygeno.2021.04.038](https://doi.org/10.1016/j.ygeno.2021.04.038) · [evidence](sample_qc/papers.md#prjeb40423)
 - **[PRJNA551969](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA551969)** · 16 samples · Gilthead sea bream (Sparus aurata) Sequencing data
-  - *citation not yet reviewed*
+  - Pérez-Sánchez J, Naya-Català F, Soriano B, Piazzon MC, Hafez A, Gabaldón T, Llorens C, Sitjà-Bobadilla A, Calduch-Giner JA 2019. Genome sequencing and transcriptome analysis reveal recent species-specific gene duplications in the plastic gilthead sea bream (Sparus aurata). Frontiers in Marine Science 6:760 [doi:10.3389/fmars.2019.00760](https://doi.org/10.3389/fmars.2019.00760) · [evidence](sample_qc/papers.md#prjna551969)
 - **[PRJNA1050571](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1050571)** · 4 samples · Sparus aurata genomic resources
-  - *citation not yet reviewed*
+  - Tsipourlianos A, Cardoso JCR, Angelakopoulos R, Kotoula A, Power DM, Mamuris Z, Moutou KA 2026. Evolution and retention of oxidative phosphorylation paralogues in euteleosts: insights from gilthead seabream and European seabass. BMC Genomics 27:1011 [doi:10.1186/s12864-026-13338-x](https://doi.org/10.1186/s12864-026-13338-x) · [evidence](sample_qc/papers.md#prjna1050571)
 - **[PRJEB33627](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB33627)** · 3 samples · Genomics of pigmentation and lack of operculum defects in cultivated gilthead seabream (Sparus aurata)
-  - *citation not yet reviewed*
+  - Bertolini F, Ribani A, Capoccioni F, Buttazzoni L, Utzeri VJ, Bovo S, Schiavo G, Caggiano M, Fontanesi L, Rothschild MF 2020. Identification of a major locus determining a pigmentation defect in cultivated gilthead seabream (Sparus aurata). Animal Genetics 51:319-323 [doi:10.1111/age.12890](https://doi.org/10.1111/age.12890) · 2 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb33627-1)
+  - Bertolini F, Ribani A, Capoccioni F, Buttazzoni L, Utzeri VJ, Bovo S, Schiavo G, Caggiano M, Rothschild MF, Fontanesi L 2021. A comparative whole genome sequencing analysis identified a candidate locus for lack of operculum in cultivated gilthead seabream (Sparus aurata). Animal Genetics 52:365-370 [doi:10.1111/age.13049](https://doi.org/10.1111/age.13049) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb33627-2)
 - **[PRJEB19273](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB19273)** · 1 sample · Vertebrate_Genome_Project_FISH
-  - *citation not yet reviewed*
+  - *unpublished: the BioProject describes the data as unpublished, and no paper was found* · [evidence](sample_qc/papers.md#prjeb19273)
 - **[PRJNA416845](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA416845)** · 1 sample · Sparus aurata genome assembly
-  - *citation not yet reviewed*
+  - Pauletto M, Manousaki T, Ferraresso S, Babbucci M, Tsakogiannis A, Louro B, Vitulo N, Quoc VH, Carraro R, Bertotto D, Franch R, Maroso F, et al. (25 authors) 2018. Genomic analysis of Sparus aurata reveals the evolutionary dynamics of sex-biased genes in a sequential hermaphrodite fish. Communications Biology 1:119 [doi:10.1038/s42003-018-0122-7](https://doi.org/10.1038/s42003-018-0122-7) · [evidence](sample_qc/papers.md#prjna416845)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -99,21 +118,25 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (7 of 75):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/sparus-aurata/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/sparus-aurata
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 22.0 GiB file
+# every sample that passes QC (3 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# the VCF with only the samples in one list; reads the whole 22.0 GiB file
 bcftools view -S pass.txt -Oz -o sparus-aurata.pass.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/vcfs/filtered.vcf.gz
 
-# their alignments, 66.4 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/bams/$s.bam.csi ./bams/
+# alignments for every sample that passes QC, 24.4 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900880675.2/bams/$s.bam.csi" ./bams/
 done < pass.txt
 ```
 

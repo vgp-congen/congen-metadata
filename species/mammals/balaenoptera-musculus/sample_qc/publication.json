@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "species": "balaenoptera-musculus",
+  "scientific_name": "Balaenoptera musculus",
+  "group": "mammals",
+  "assembly": "GCA_009873245.3",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b62",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b62"
+  ],
+  "counts": {
+    "sequenced": 22,
+    "individual_wgs": 22,
+    "pass_qc": 22,
+    "wild_pass": 22,
+    "eligible": 20,
+    "selected": 20,
+    "strict": 17,
+    "dna_quality": {
+      "pass": 17,
+      "pass with concern": 1,
+      "pass with notes": 4
+    }
+  },
+  "populations": [
+    {
+      "name": "Eastern Pacific",
+      "assigned": 15,
+      "evidence": "P1 found the 14 North and equatorial Pacific biopsies and the reference individual (\"another North Pacific individual\") form one cluster (LEA K = 3, PCoA PC2) distinct from North Atlantic and Western Australian whales, with \"no meaningful clusters\" at higher K [P1:Results]. Our PCA agrees (all 15 at PC1 -0.10 to -0.15). Residual structure: the three southern-hemisphere biopsies off Peru and Ecuador (SAMN34171310-SAMN34171312) sit at one end of PC2/PC3 (each axis about 5% of variance, no larger than PC4, which follows two distant-relative pairs), so they may carry eastern South Pacific ancestry; P1 does not separate them and three animals cannot define a group, so they stay in this population.",
+      "pass_qc": 15,
+      "wild_pass": 15,
+      "selected": 14,
+      "strict": 13
+    },
+    {
+      "name": "Western Australia",
+      "assigned": 6,
+      "evidence": "Pygmy blue whales off Western Australia: P1 separates them from all northern whales at K = 2 and on PCoA PC1 (29.8%) and calls them \"an already recognised subspecies\" [P1:Results]. Our PCA PC1 (14%) separates exactly these six (0.38-0.39) from all others.",
+      "pass_qc": 6,
+      "wild_pass": 6,
+      "selected": 5,
+      "strict": 3
+    },
+    {
+      "name": "North Atlantic",
+      "assigned": 1,
+      "evidence": "The P2 cell-culture whale is treated as North Atlantic by two reanalyses: P3 \"Atlantic blue whale reads\" [P3:Results] and P4, whose phylogeny places it with North Atlantic blue whales, \"all the NA blue whales were allied\" [P4:Results]. P1 shows North Atlantic whales form a population distinct from the Pacific [P1:Results]. In our PCA it alone defines PC2 (0.77). Only one animal of this population is in the sheet.",
+      "pass_qc": 1,
+      "wild_pass": 1,
+      "selected": 1,
+      "strict": 1
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN12287136",
+      "label": "mBalMus1 Blue whale tissue for G10K-VGP reference genome",
+      "population": "Eastern Pacific",
+      "category": "reference animal",
+      "reason": "genome individual (mapped assembly animal)",
+      "retained": null,
+      "decisions": [
+        "DEC2",
+        "DEC4",
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN34171317",
+      "label": "23982",
+      "population": "Western Australia",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess private C>A/G>T heterozygotes with skewed allele balance, raising filtered heterozygosity). Check read-orientation bias of these calls in the BAM, or remove private C>A/G>T calls, before heterozygosity, ROH or rare-variant analyses",
+      "retained": null,
+      "decisions": [
+        "DEC5"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA955240",
+      "heading": "PRJNA955240",
+      "anchor": "prjna955240",
+      "title": "Ocean-wide conservation genomics of blue whales suggest new Northern Hemisphere subspecies.",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Wolf M, de Jong MJ, Janke A (2025). Ocean-Wide Conservation Genomics of Blue Whales Suggest New Northern Hemisphere Subspecies. Molecular Ecology 34(2):e17619",
+      "doi": "10.1111/mec.17619",
+      "url": "https://doi.org/10.1111/mec.17619",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN34171308",
+        "SAMN34171309",
+        "SAMN34171310",
+        "SAMN34171311",
+        "SAMN34171312",
+        "SAMN34171313",
+        "SAMN34171314",
+        "SAMN34171315",
+        "SAMN34171316",
+        "SAMN34171317",
+        "SAMN34171318",
+        "SAMN34171319",
+        "SAMN34171320",
+        "SAMN34171321",
+        "SAMN34171322",
+        "SAMN34171323",
+        "SAMN34171324",
+        "SAMN34171325",
+        "SAMN34171326",
+        "SAMN34171327"
+      ],
+      "runs": [
+        "SRR24185302",
+        "SRR24185303",
+        "SRR24185311",
+        "SRR24185312",
+        "SRR24185313",
+        "SRR24185314",
+        "SRR24185315",
+        "SRR24185316",
+        "SRR24205116",
+        "SRR24205217",
+        "SRR24205218",
+        "SRR24205221",
+        "SRR24205222",
+        "SRR24229238",
+        "SRR24229942",
+        "SRR24229944",
+        "SRR24230178",
+        "SRR24230224",
+        "SRR24296621",
+        "SRR24296622"
+      ],
+      "n_samples": 20
+    },
+    {
+      "bioproject": "PRJNA389516",
+      "heading": "PRJNA389516",
+      "anchor": "prjna389516",
+      "title": "Baleen whale resequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Árnason Ú, Lammers F, Kumar V, Nilsson MA, Janke A (2018). Whole-genome sequencing of the blue whale and other rorquals finds signatures for introgressive gene flow. Science Advances 4(4):eaap9873",
+      "doi": "10.1126/sciadv.aap9873",
+      "url": "https://doi.org/10.1126/sciadv.aap9873",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN07201754"
+      ],
+      "runs": [
+        "SRR5665644"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA1008646",
+      "heading": "PRJNA1008646",
+      "anchor": "prjna1008646",
+      "title": "Balaenoptera musculus (blue whale) genome, mBalMus1, sequence data",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Bukhman YV, Morin PA, Meyer S, Chu LF, Jacobsen JK, Antosiewicz-Bourget J, et al. (2024). A High-Quality Blue Whale Genome, Segmental Duplications, and Historical Demography. Molecular Biology and Evolution 41(3):msae036",
+      "doi": "10.1093/molbev/msae036",
+      "url": "https://doi.org/10.1093/molbev/msae036",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN12287136"
+      ],
+      "runs": [
+        "SRR25748645"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Biopsy positions of 18 whales from California to Peru and off Western Australia; the North Atlantic animal and the reference individual have no usable coordinates and one Western Australian animal has none published.",
+      "options": "",
+      "color_by": "population",
+      "note": "3 of 22 samples have no coordinates and are not shown (Eastern Pacific 1, North Atlantic 1, Western Australia 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Three populations: Western Australian pygmy blue whales split on PC1, the single North Atlantic whale on PC2/PC3; the Pacific animals form one cloud, with the three Peru/Ecuador biopsies at one edge.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "21 fitted, 0 projected, 1 not in the PCA. 61,094 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F is high for Western Australian whales because cohort allele frequencies are mostly Pacific; the reference individual is strongly negative by construction; SAMN34171317 sits below its Western Australian peers because of spurious private C>A heterozygotes.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "22 of 22 samples have filtered estimates. Pipeline F is available for 22 of them."
+    },
+    {
+      "name": "qc",
+      "file": "figures/qc.png",
+      "caption": "Depth against missingness: all samples pass the fixed criteria; the reference individual (10x) has high missingness for its depth, which both reviewers flagged.",
+      "options": "",
+      "color_by": "group",
+      "note": "22 of 22 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: no close relatives; two Pacific pairs above background are recorded as distant relatives and cost no samples.",
+      "options": "",
+      "color_by": "population",
+      "note": "231 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 22,
+    "possible_pairs": 231,
+    "measured_pairs": 231,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

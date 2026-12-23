@@ -1,0 +1,232 @@
+{
+  "schema": 1,
+  "species": "rhinolophus-affinis",
+  "scientific_name": "Rhinolophus affinis",
+  "group": "mammals",
+  "assembly": "GCA_043728065.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b61",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b61"
+  ],
+  "counts": {
+    "sequenced": 24,
+    "individual_wgs": 24,
+    "pass_qc": 22,
+    "wild_pass": 22,
+    "eligible": 22,
+    "selected": 22,
+    "strict": 22,
+    "dna_quality": {
+      "pass": 22
+    }
+  },
+  "populations": [
+    {
+      "name": "R. a. himalayanus",
+      "assigned": 15,
+      "evidence": "P1's mainland subspecies sampled in Yunnan and eastern China (12 resequenced bats) [P1:Table S1] [P1:Figure 1A], plus P2's Anhui bats (the same animals as rows 4-5) [P2:Table 1] and P1's Yunnan genome bat, which P1 does not assign but which groups genetically with these bats and comes from inside P1's mapped himalayanus range. P1 dates its split from the macrurus-hainanus lineage to 0.7-0.9 Ma and finds K=2 separates it from the other two [P1:Population diversities]. In our data the group is one cluster (filtered KING -0.08 to 0.00 within; -0.93 median with macrurus, -1.64 with hainanus) with mild residual east-west structure: Anhui-area bats (S1-S5, S13, S14, 190116, 190117) against Yunnan-area bats (S17-S21 and the genome bat), KING about -0.06 between and -0.01 to -0.02 within; treat as isolation by distance within one population (calls.md, Populations). Two members are duplicate copies that fail QC (SAMN41257755, SAMN41257756).",
+      "pass_qc": 13,
+      "wild_pass": 13,
+      "selected": 13,
+      "strict": 13
+    },
+    {
+      "name": "R. a. hainanus",
+      "assigned": 5,
+      "evidence": "P1's island-endemic subspecies of Hainan, five bats (Table S1 rows 6-10) [P1:Table S1], diverged from macrurus about 0.3 Ma and bottlenecked, with lower heterozygosity [P1:Population diversities]. In our data a tight, low-diversity cluster (filtered F 0.50-0.52 against cohort frequencies; KING -0.66 with macrurus, -1.64 with himalayanus), no relatives within it.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 5
+    },
+    {
+      "name": "R. a. macrurus",
+      "assigned": 4,
+      "evidence": "P1's southern mainland subspecies, four bats (Table S1 rows 11, 12, 15, 16) [P1:Table S1], sister to hainanus [P1:Population diversities]. In our data a distinct cluster (KING -0.66 with hainanus, -0.93 with himalayanus), closest of the three to the Guangxi-derived reference (homozygous-ALT rate 0.06). Only four bats; within-group KING -0.06 to -0.01.",
+      "pass_qc": 4,
+      "wild_pass": 4,
+      "selected": 4,
+      "strict": 4
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN41257755",
+      "label": "Rhinolophus_affinis-S4",
+      "population": "R. a. himalayanus",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN19821493",
+      "retained": null,
+      "decisions": [
+        "DEC2"
+      ]
+    },
+    {
+      "sample_id": "SAMN41257756",
+      "label": "Rhinolophus_affinis-S5",
+      "population": "R. a. himalayanus",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN19821494",
+      "retained": null,
+      "decisions": [
+        "DEC3"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA740148",
+      "heading": "PRJNA740148",
+      "anchor": "prjna740148",
+      "title": "genome resequencing of Rhinolophus affinis",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Ding Y, Chen W, Li Q, Rossiter SJ, Mao X. 2021. Mitonuclear mismatch alters nuclear gene expression in naturally introgressed Rhinolophus bats. Frontiers in Zoology 18:42",
+      "doi": "10.1186/s12983-021-00424-x",
+      "url": "https://doi.org/10.1186/s12983-021-00424-x",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN19821493",
+        "SAMN19821494"
+      ],
+      "runs": [
+        "SRR14887792",
+        "SRR14887793"
+      ],
+      "n_samples": 2
+    },
+    {
+      "bioproject": "PRJNA993631",
+      "heading": "PRJNA993631 1",
+      "anchor": "prjna993631-1",
+      "title": "Rhinolophus affinis isolate:bianfu-2019 Genome sequencing",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Zhao L, Yuan J, Wang G, Jing H, Huang C, Xu L, Xu X, Sun T, Chen W, Mao X, Li G. 2024. Chromosome-level genome and population genomics of the intermediate horseshoe bat (Rhinolophus affinis) reveal the molecular basis of virus tolerance in Rhinolophus and echolocation call frequency variation. Zoological Research 45(5):1147-1160",
+      "doi": "10.24272/j.issn.2095-8137.2024.027",
+      "url": "https://doi.org/10.24272/j.issn.2095-8137.2024.027",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN36405434",
+        "SAMN41257752",
+        "SAMN41257753",
+        "SAMN41257754",
+        "SAMN41257757",
+        "SAMN41257758",
+        "SAMN41257759",
+        "SAMN41257760",
+        "SAMN41257761",
+        "SAMN41257762",
+        "SAMN41257763",
+        "SAMN41257764",
+        "SAMN41257765",
+        "SAMN41257766",
+        "SAMN41257767",
+        "SAMN41257768",
+        "SAMN41257769",
+        "SAMN41257770",
+        "SAMN41257771",
+        "SAMN41257772"
+      ],
+      "runs": [
+        "SRR28961220",
+        "SRR28968964",
+        "SRR28968965",
+        "SRR28968966",
+        "SRR28968967",
+        "SRR28968968",
+        "SRR28968971",
+        "SRR28968972",
+        "SRR28968973",
+        "SRR28968974",
+        "SRR28968975",
+        "SRR28968976",
+        "SRR28968977",
+        "SRR28968978",
+        "SRR28968979",
+        "SRR28968980",
+        "SRR28968981",
+        "SRR28968982",
+        "SRR28968983",
+        "SRR28968984"
+      ],
+      "n_samples": 20
+    },
+    {
+      "bioproject": "PRJNA993631",
+      "heading": "PRJNA993631 2",
+      "anchor": "prjna993631-2",
+      "title": "Rhinolophus affinis isolate:bianfu-2019 Genome sequencing",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Ding Y, Chen W, Li Q, Rossiter SJ, Mao X. 2021. Mitonuclear mismatch alters nuclear gene expression in naturally introgressed Rhinolophus bats. Frontiers in Zoology 18:42",
+      "doi": "10.1186/s12983-021-00424-x",
+      "url": "https://doi.org/10.1186/s12983-021-00424-x",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMN41257755",
+        "SAMN41257756"
+      ],
+      "runs": [
+        "SRR28968969",
+        "SRR28968970"
+      ],
+      "n_samples": 2
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Three subspecies in China: R. a. himalayanus in Anhui and Yunnan (most resequenced bats lack a published site and show only under China), R. a. macrurus with no site below country, R. a. hainanus on Hainan; one point, the Yunnan capture cave of P1's genome bat.",
+      "options": "",
+      "color_by": "population",
+      "note": "23 of 24 samples have no coordinates and are not shown (R. a. himalayanus 14, R. a. hainanus 5, R. a. macrurus 4). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 (41%) separates himalayanus from the macrurus and hainanus bats and PC2 (11%) separates hainanus from macrurus, as in P1; PC3 (4%) splits the himalayanus bats of the Anhui area from those of Yunnan. All 22 fitted bats are the default cohort, so this is the structure users must model.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "22 fitted, 0 projected, 2 not in the PCA. 50,488 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Only two pairs stand out, both at KING 0.50 with no opposite homozygotes: the S4 and S5 re-deposits of 190116 and 190117, which are dropped as duplicates. Every other pair is unrelated; pairs between subspecies fall far below zero.",
+      "options": "",
+      "color_by": "",
+      "note": "276 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F separates subspecies, not good and bad samples: hainanus bats sit near 0.51 because their island population is less diverse than the cohort average, the others near 0.30, at similar depths (11-20x).",
+      "options": "compare",
+      "color_by": "population",
+      "note": "24 of 24 samples have filtered estimates. Pipeline F is available for 24 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 24,
+    "possible_pairs": 276,
+    "measured_pairs": 276,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

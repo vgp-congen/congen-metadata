@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "species": "passer-domesticus",
+  "scientific_name": "Passer domesticus",
+  "group": "birds",
+  "assembly": "GCA_036417665.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b53",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b53"
+  ],
+  "counts": {
+    "sequenced": 27,
+    "individual_wgs": 27,
+    "pass_qc": 27,
+    "wild_pass": 27,
+    "eligible": 26,
+    "selected": 25,
+    "strict": 23,
+    "dna_quality": {
+      "pass": 24,
+      "pass with concern": 1,
+      "pass with notes": 2
+    }
+  },
+  "populations": [
+    {
+      "name": "European house sparrow",
+      "assigned": 17,
+      "evidence": "Commensal P. domesticus from France (Sales) and Norway (Oslo and northern island populations). The source treats them as European house populations differing only slightly, with less Spanish sparrow ancestry in Norway than France [P2:Discussion]. In the report PCA, PC1 (11.6%) separates them from Bactrianus; PC2 (5.3%) spreads the Norwegian island birds away from the French birds with the Oslo bird between, a gradient with island drift (higher filtered F in the island birds) rather than evidence of a separate demographic history, and the inbred 8887266 alone drives PC3. Residual structure between France and the Norwegian islands, and among islands, matters for analyses; DEC14.",
+      "pass_qc": 17,
+      "wild_pass": 17,
+      "selected": 16,
+      "strict": 14
+    },
+    {
+      "name": "Bactrianus sparrow",
+      "assigned": 10,
+      "evidence": "P. d. bactrianus, a migratory, non-commensal house sparrow subspecies [P2:Introduction] that forms a cluster separate from European house sparrows in the source PCA and ADMIXTURE [P2:Results], with limited interbreeding where it meets house sparrows in Kazakhstan and divergence dated to about 11 kya [P2:Discussion] [BP(PRJEB27649)]. PC1 of the report PCA separates all fitted Bactrianus birds from house sparrows; the Chokpak (Kazakhstan) and Iranian birds form one cluster (between-site filtered KING similar to within-site), so they are kept together; DEC14.",
+      "pass_qc": 10,
+      "wild_pass": 10,
+      "selected": 9,
+      "strict": 9
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMEA4785095",
+      "label": "KAZ14014",
+      "population": "Bactrianus sparrow",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (allele-balance shift and excess other-allele reads at homozygous calls). Check read-level allele counts in the BAM against the other Chokpak birds",
+      "retained": null,
+      "decisions": [
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN06619700",
+      "label": "8N73248",
+      "population": "European house sparrow",
+      "category": "relatedness",
+      "reason": "Close relative of 8M31651 (high confidence). 8M31651 was kept",
+      "retained": "SAMN06619695",
+      "decisions": [
+        "DEC8",
+        "DEC9"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJEB27649",
+      "heading": "PRJEB27649",
+      "anchor": "prjeb27649",
+      "title": "Signatures of human-commensalism in the house sparrow genome",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Ravinet M, Elgvin TO, Trier C, Aliabadian M, Gavrilov A, Sætre G-P. 2018. Signatures of human-commensalism in the house sparrow genome. Proceedings of the Royal Society B 285: 20181246",
+      "doi": "10.1098/rspb.2018.1246",
+      "url": "https://doi.org/10.1098/rspb.2018.1246",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMEA4785080",
+        "SAMEA4785081",
+        "SAMEA4785082",
+        "SAMEA4785083",
+        "SAMEA4785084",
+        "SAMEA4785085",
+        "SAMEA4785087",
+        "SAMEA4785088",
+        "SAMEA4785089",
+        "SAMEA4785093",
+        "SAMEA4785095",
+        "SAMEA4785098",
+        "SAMEA4785101",
+        "SAMEA4785111",
+        "SAMEA4785112",
+        "SAMEA4785113",
+        "SAMEA4785114",
+        "SAMEA4785115",
+        "SAMEA4785119",
+        "SAMEA4785120"
+      ],
+      "runs": [
+        "ERR2697464",
+        "ERR2697465",
+        "ERR2697466",
+        "ERR2697467",
+        "ERR2697468",
+        "ERR2697469",
+        "ERR2697471",
+        "ERR2697472",
+        "ERR2697473",
+        "ERR2697477",
+        "ERR2697479",
+        "ERR2697482",
+        "ERR2697485",
+        "ERR2697495",
+        "ERR2697496",
+        "ERR2697497",
+        "ERR2697498",
+        "ERR2697499",
+        "ERR2697503",
+        "ERR2697504"
+      ],
+      "n_samples": 20
+    },
+    {
+      "bioproject": "PRJNA255814",
+      "heading": "PRJNA255814",
+      "anchor": "prjna255814",
+      "title": "Passer domesticus isolate:8887266 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Elgvin TO, Trier CN, Tørresen OK, Hagen IJ, Lien S, Nederbragt AJ, Ravinet M, Jensen H, Sætre G-P. 2017. The genomic mosaicism of hybrid speciation. Science Advances 3: e1602996 (with Supplementary Materials: table S1 sequencing scheme for the reference assembly, table S3 sample information)",
+      "doi": "10.1126/sciadv.1602996",
+      "url": "https://doi.org/10.1126/sciadv.1602996",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN02929199",
+        "SAMN06619692",
+        "SAMN06619693",
+        "SAMN06619695",
+        "SAMN06619696",
+        "SAMN06619700",
+        "SAMN06619701"
+      ],
+      "runs": [
+        "SRR5369957",
+        "SRR5369958",
+        "SRR5369962",
+        "SRR5369963",
+        "SRR5369965",
+        "SRR5369966",
+        "SRR5407744",
+        "SRR5407747"
+      ],
+      "n_samples": 7
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Sampling sites from the papers: European house sparrows in France and Norway, Bactrianus sparrows in Kazakhstan and Iran (site points, not capture points).",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates Bactrianus from European house sparrows; PC2 spreads the Norwegian island birds from the French birds with the Oslo bird between; PC3 is driven by the inbred 8887266. 8M31651 is projected (parent–offspring pair with 8N73248) and KAZ14014 is left out (DNA quality concern).",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "25 fitted, 1 projected, 1 not in the PCA. 41,496 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One parent–offspring-like pair (8M31651–8N73248, KING 0.23, almost no opposite homozygotes) stands far above background, so 8N73248 leaves the default set; the inbred, shallow 8887266 sits far left because KING-robust penalises low heterozygosity.",
+      "options": "",
+      "color_by": "",
+      "note": "351 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F against depth: Norwegian island birds, and most of all the pedigree-inbred 8887266, are less heterozygous; Bactrianus birds sit below zero against a house-dominated allele-frequency background, KAZ14014 lowest. Pipeline F shown for comparison.",
+      "options": "compare",
+      "color_by": "population",
+      "note": "27 of 27 samples have filtered estimates. Pipeline F is available for 27 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 27,
+    "possible_pairs": 351,
+    "measured_pairs": 351,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

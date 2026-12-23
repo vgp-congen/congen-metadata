@@ -1,41 +1,41 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA104378306	pass		unknown				
-SAMEA112262519	pass		wild			Sweden: Uppland	
-SAMEA112262520	pass		wild			Sweden: Öland	
-SAMEA112262521	pass		wild			Iran: Gilan	
-SAMEA112262522	fail	QC fail: high missingness (f_miss 0.21)	wild			Iran: Gilan	
-SAMEA112262523	pass		wild			Iran: Fereydunkenar	
-SAMEA112262524	pass		wild			Iran: Fereydunkenar	
-SAMEA112262525	pass		wild			Kazakhstan: Kulykol	
-SAMEA112262526	pass		wild			Greece: Miliónas	
-SAMEA112262527	pass		wild			Finland: Ylöjärvi	
-SAMEA112262528	pass		wild			Finland: Hailuoto	
-SAMEA112262529	pass		wild			Finland: Kimito	
-SAMEA112262530	pass		wild			Finland: Lumijoki	
-SAMEA112262531	pass		wild			Finland: Mustasaari	
-SAMN16814035	pass		domesticated				
-SAMN16814046	pass		domesticated				
-SAMN16814047	pass		domesticated				
-SAMN16814048	pass		domesticated				
-SAMN16814049	pass		domesticated				
-SAMN16814054	pass		domesticated				
-SAMN16814062	pass		domesticated				
-SAMN18744284	pass		domesticated				
-SAMN18744285	pass		domesticated				
-SAMN18744286	pass		domesticated				
-SAMN18744287	pass		domesticated				
-SAMN18744288	pass		domesticated				
-SAMN18744289	pass		domesticated				
-SAMN18744290	pass		domesticated				
-SAMN18744291	pass		domesticated				
-SAMN18744292	pass		domesticated				
-SAMN21928428	pass		domesticated				
-SAMN21928429	pass		domesticated				flag: excess heterozygosity (het_f -0.48)
-SAMN21928430	pass		domesticated				
-SAMN21928432	pass		domesticated				
-SAMN26740353	pass		domesticated				
-SAMN26740354	pass		domesticated				
-SAMN26740355	pass		domesticated				
-SAMN26740356	pass		domesticated				
-SAMN26740357	pass		domesticated				
-SAMN26740358	pass		domesticated				
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA104378306	pass		pass	captive (possible)				Blood sampled from a captive bird in "Collection Brenders"; birthplace and any wild origin not recorded.	captive facility; origin unknown: may be wild-born or captive-bred
+SAMEA112262519	pass		pass	wild			Sweden: Uppland		museum specimen (NRM 976348)
+SAMEA112262520	pass		pass	wild			Sweden: Öland		museum specimen (NRM 20006278)
+SAMEA112262521	pass		pass with notes	wild			Iran: Gilan	Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown.	subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 7 (chromosomes 10-39 at 15), so standard depth filters keep 45% of their calls, while depth-filtered calls are ordinary
+SAMEA112262522	pass		pass with notes	wild			Iran: Gilan	Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown.	subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 3 (chromosomes 10-39 at 13), so standard depth filters keep 33% of their calls, unfiltered F and missingness are inflated by heterozygote dropout and this bird keeps the fewest usable calls of the greylags, while depth-filtered calls are ordinary
+SAMEA112262523	pass		pass with notes	wild			Iran: Fereydunkenar	Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown.	subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 5 (chromosomes 10-39 at 14), so standard depth filters keep 37% of their calls and unfiltered F is inflated by heterozygote dropout, while depth-filtered calls are ordinary
+SAMEA112262524	pass		pass with notes	wild			Iran: Fereydunkenar	Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown.	subspecies rubrirostris by sampling locality; DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 7 (chromosomes 10-39 at 17), so standard depth filters keep 50% of their calls, while depth-filtered calls are ordinary
+SAMEA112262525	pass		pass	wild			Kazakhstan: Kulykol		subspecies rubrirostris by sampling locality
+SAMEA112262526	pass		pass with notes	wild			Greece: Miliónas		DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 4 (chromosomes 10-39 at 14), so standard depth filters keep 32% of their calls and unfiltered F is inflated by heterozygote dropout, while depth-filtered calls are ordinary
+SAMEA112262527	pass		pass with notes	wild			Finland: Ylöjärvi		DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 10 (chromosomes 10-39 at 32), so standard depth filters keep 59% of their calls, while depth-filtered calls are ordinary
+SAMEA112262528	pass		pass with notes	wild			Finland: Hailuoto		DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 9 (chromosomes 10-39 at 14), so standard depth filters keep 59% of their calls, while depth-filtered calls are ordinary
+SAMEA112262529	pass		pass with notes	wild			Finland: Kimito		DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 11 (chromosomes 10-39 at 20), so standard depth filters keep 65% of their calls, while depth-filtered calls are ordinary
+SAMEA112262530	pass		pass with notes	wild			Finland: Lumijoki		DNA quality note: GC-dependent coverage leaves chromosomes 1-9 at median depth 6 (chromosomes 10-39 at 19), so standard depth filters keep 44% of their calls and unfiltered F is inflated by heterozygote dropout, while depth-filtered calls are ordinary
+SAMEA112262531	pass		pass	wild			Finland: Mustasaari		
+SAMN16814035	pass		pass	bred line				Landes (Landaise) domestic breed of southwest France; this flock was sampled in Nanfeng County, Jiangxi, China.	
+SAMN16814046	pass		pass	bred line				Landes (Landaise) domestic breed of southwest France; this flock was sampled in Nanfeng County, Jiangxi, China.	
+SAMN16814047	pass		pass	bred line				Landes (Landaise) domestic breed of southwest France; this flock was sampled in Nanfeng County, Jiangxi, China.	
+SAMN16814048	pass		pass	bred line				Landes (Landaise) domestic breed of southwest France; this flock was sampled in Nanfeng County, Jiangxi, China.	
+SAMN16814049	pass		pass	bred line				Landes (Landaise) domestic breed of southwest France; this flock was sampled in Nanfeng County, Jiangxi, China.	source study excluded this bird for relatedness (PI_HAT > 0.5) to another of its Landes geese
+SAMN16814054	pass		pass	bred line				Landes (Landaise) domestic breed of southwest France; this flock was sampled in Nanfeng County, Jiangxi, China.	
+SAMN16814062	pass		pass	bred line				Landes (Landaise) domestic breed of southwest France; this flock was sampled in Nanfeng County, Jiangxi, China.	
+SAMN18744284	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744285	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744286	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744287	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744288	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744289	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744290	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744291	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN18744292	pass		pass	bred line				Roman domestic breed (breed origin Italy); where these birds were kept is not stated in the records read, and the source paper was not obtained.	
+SAMN21928428	pass		pass	bred line				Yili domestic breed of Yili, Xinjiang, China (breed place of origin); the flock sampled is not stated.	
+SAMN21928429	pass		pass	bred line				Yili domestic breed of Yili, Xinjiang, China (breed place of origin); the flock sampled is not stated.	flag: hybrid between Anser anser and Anser cygnoides
+SAMN21928430	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	
+SAMN21928432	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	
+SAMN26740353	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	
+SAMN26740354	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	
+SAMN26740355	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	
+SAMN26740356	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	
+SAMN26740357	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	
+SAMN26740358	pass		pass	bred line				Landaise domestic breed (breed place of origin Landes, France); the flock sampled is not stated.	

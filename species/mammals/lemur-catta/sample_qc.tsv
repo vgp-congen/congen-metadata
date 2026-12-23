@@ -1,13 +1,13 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA112483149	pass		captive breeding			USA: Duke Lemur Center	
-SAMEA5533100	pass		captive, origin unknown				
-SAMEA5533102	fail	duplicate of SAMEA5533100 (KING 0.494)	captive, origin unknown				
-SAMEA5533103	fail	duplicate of SAMEA5533100 (KING 0.493)	captive, origin unknown				
-SAMEA5533105	fail	duplicate of SAMEA5533100 (KING 0.494)	captive, origin unknown				
-SAMEA5533110	fail	duplicate of SAMEA5533100 (KING 0.494)	captive, origin unknown				
-SAMEA5533120	fail	duplicate of SAMEA5533122 (KING 0.494)	captive, origin unknown				
-SAMEA5533121	fail	duplicate of SAMEA5533122 (KING 0.494)	captive, origin unknown				
-SAMEA5533122	pass		captive, origin unknown				
-SAMEA5533123	fail	duplicate of SAMEA5533122 (KING 0.493)	captive, origin unknown				
-SAMEA5533126	fail	duplicate of SAMEA5533122 (KING 0.494)	captive, origin unknown				
-SAMN12621102	pass		captive breeding	55.6728	12.5214	Denmark: Copenhagen Zoo	10x; genome sample
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA112483149	pass		pass	unknown				Origin unknown: the source study's per-sample metadata (Kuderna et al. 2023, Data S1) was not obtained.	
+SAMEA5533100	pass		pass	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; laser-capture microdissection not reported in the source paper, tissue type unknown
+SAMEA5533102	fail	duplicate of SAMEA5533100	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; laser-capture microdissection not reported in the source paper, tissue type unknown
+SAMEA5533103	fail	duplicate of SAMEA5533100	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; clonal colonic crypt: carries the animal's germline genome plus about 2036 somatic substitutions present as heterozygotes
+SAMEA5533105	fail	duplicate of SAMEA5533100	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; clonal colonic crypt: carries the animal's germline genome plus about 2739 somatic substitutions present as heterozygotes
+SAMEA5533110	fail	duplicate of SAMEA5533100	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; smooth-muscle microdissection used by the source study as the germline control
+SAMEA5533120	fail	duplicate of SAMEA5533122	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; clonal colonic crypt: carries the animal's germline genome plus about 3293 somatic substitutions present as heterozygotes
+SAMEA5533121	fail	duplicate of SAMEA5533122	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; clonal colonic crypt: carries the animal's germline genome plus about 3073 somatic substitutions present as heterozygotes
+SAMEA5533122	pass		pass	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; clonal colonic crypt: carries the animal's germline genome plus about 2369 somatic substitutions present as heterozygotes
+SAMEA5533123	fail	duplicate of SAMEA5533122	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; clonal colonic crypt: carries the animal's germline genome plus about 2315 somatic substitutions present as heterozygotes
+SAMEA5533126	fail	duplicate of SAMEA5533122	fail	captive (possible)				Sampled at necropsy by the Zoological Society of London (zoo). Birthplace and wild origin unknown.	zoo animal; origin unknown: may be wild-born or captive-bred; smooth-muscle microdissection used by the source study as the germline control
+SAMN12621102	pass		pass with notes	captive				Born at Copenhagen Zoo (11 March 2015) and sampled there post-mortem; the record coordinates mark the zoo. Wild origin of its lineage unknown.	10x; genome sample; zoo animal; DNA quality note: genotypes at about 17% of panel sites with only reference reads are left uncalled, inflating heterozygosity and lowering F among called sites, and raw heterozygotes show excess allele imbalance on every autosome as expected for 10x linked reads, which standard filters mostly remove

@@ -8,7 +8,9 @@ Population-genomic variant calls for 43 *Sardina pilchardus* samples ([NCBI taxo
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · only 8 of 43 samples pass (pool-seq 34, QC problem 1). See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 8 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 43 *Sardina pilchardus* samples ([NCBI taxo
 | Reference assembly | [`GCA_963854185.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963854185.1/) — fSarPil1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 43 across 49 sheet rows, all from SRA runs |
-| Pass sample QC | **8** of 43 · 35 fail: pool-seq 34, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 8 wild |
-| Location, passing | 8 with coordinates |
+| Pass sample QC | **8** of 43 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **8** of 43 · strict subset 7 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 69,423,311 |
 
 <details>
@@ -41,11 +43,42 @@ Population-genomic variant calls for 43 *Sardina pilchardus* samples ([NCBI taxo
 
 ## Sample QC
 
-The 8 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**8 of 43** samples in the default cohort across 3 populations; **8 of 43** pass QC; **7** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| West (Azores and Madeira) | 2 | 2 | 2 | 2 | 2 |
+| Atlantic Iberia | 2 | 2 | 2 | 2 | 1 |
+| Mediterranean | 4 | 4 | 4 | 4 | 4 |
+| *Unassigned* | 35 | 0 | 0 | 0 | 0 |
+| **Total** | 43 | 8 | 8 | 8 | 7 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (35):** 35 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 7 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [28 measured pairs](sample_qc/kinship.tsv) of 36 possible; an unmeasured pair is not evidence of unrelatedness · [11 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 8 samples that pass QC</summary>
 
 **Mean depth 19.7×** (IQR 15.0–30.9), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 2 | ████████████████████ |
 | 15–20× | 3 | ██████████████████████████████ |
@@ -54,7 +87,7 @@ The 8 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.ts
 | 40–60× | 1 | ██████████ |
 | 60–100× | 1 | ██████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 19.7× | 14.6× `SAMN17179034` – 74.7× `SAMEA4809152` |
 | Reads mapped | 99.0% | 98.4% `SAMN09664902` – 99.2% `SAMN17179034` |
@@ -62,22 +95,27 @@ The 8 of 43 samples that pass sample QC. Per-sample values are in [`qc_report.ts
 | Missingness F_MISS | 0.164 | 0.115 `SAMN09664902` – 0.216 `SAMEA4809152` |
 | Inbreeding coefficient F | 0.249 | 0.110 `SAMEA4809152` – 0.283 `SAMN17179034` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 28 pairs, 28 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963854185.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963854185.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 43 samples (0 of 4 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 43 of 43 samples (4 of 4 BioProjects).
 
 - **[PRJNA1215307](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1215307)** · 34 samples · Pool-seq of European sardine Sardina pilchardus
-  - *citation not yet reviewed*
+  - Sabatino SJ, Cabezas MP, Pereira P, Garrido S, et al. 2025. Inversions dominate evolution in the European sardine (Sardina pilchardus) amid strong gene flow. Molecular Ecology 34(16):e70027 [doi:10.1111/mec.70027](https://doi.org/10.1111/mec.70027) · [evidence](sample_qc/papers.md#prjna1215307)
 - **[PRJNA688514](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688514)** · 7 samples · Population genomics of European sardines
-  - *citation not yet reviewed*
+  - da Fonseca RR, Campos PF, Rey-Iglesia A, Barroso GV, et al. 2024. Population genomics reveals the underlying structure of the small pelagic European sardine and suggests low connectivity within Macaronesia. Genes 15(2):170 [doi:10.3390/genes15020170](https://doi.org/10.3390/genes15020170) · 6 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna688514-1)
+  - da Fonseca RR, Campos PF, Rey-Iglesia A, Barroso GV, et al. 2024. Population genomics reveals the underlying structure of the small pelagic European sardine and suggests low connectivity within Macaronesia. Genes 15(2):170 [doi:10.3390/genes15020170](https://doi.org/10.3390/genes15020170) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna688514-2)
 - **[PRJEB27990](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB27990)** · 1 sample · De novo assembly of sardine genome
-  - *citation not yet reviewed*
+  - Louro B, De Moro G, Garcia C, Cox CJ, et al. 2019. A haplotype-resolved draft genome of the European sardine (Sardina pilchardus). GigaScience 8(5):giz059 [doi:10.1093/gigascience/giz059](https://doi.org/10.1093/gigascience/giz059) · [evidence](sample_qc/papers.md#prjeb27990)
 - **[PRJNA481265](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA481265)** · 1 sample · Sardina pilchardus (European pilchard )
-  - *citation not yet reviewed*
+  - Machado AM, Tørresen OK, Kabeya N, Couto A, et al. 2018. "Out of the Can": A draft genome assembly, liver transcriptome, and nutrigenomics of the European sardine, Sardina pilchardus. Genes 9(10):485 [doi:10.3390/genes9100485](https://doi.org/10.3390/genes9100485) · [evidence](sample_qc/papers.md#prjna481265)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -85,22 +123,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (8 of 43):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/sardina-pilchardus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/sardina-pilchardus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 27.5 GiB file
-bcftools view -S pass.txt -Oz -o sardina-pilchardus.pass.vcf.gz \
+# the default cohort (8 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (7 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (8 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (8 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 27.5 GiB file
+bcftools view -S default.txt -Oz -o sardina-pilchardus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/vcfs/raw.vcf.gz
 
-# their alignments, 140.9 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 140.9 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854185.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

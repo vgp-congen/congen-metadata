@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "species": "zosterops-lateralis",
+  "scientific_name": "Zosterops lateralis",
+  "group": "birds",
+  "assembly": "GCA_965231275.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b86",
+    "released_on": "2026-12-22",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b86"
+  ],
+  "counts": {
+    "sequenced": 12,
+    "individual_wgs": 12,
+    "pass_qc": 12,
+    "wild_pass": 12,
+    "eligible": 12,
+    "selected": 12,
+    "strict": 11,
+    "dna_quality": {
+      "pass": 11,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Eastern Australia",
+      "assigned": 7,
+      "evidence": "P1 reports overlapping genetic profiles among widely separated eastern Australian sites (Queensland, New South Wales, Victoria) and its assignment test mixes them [P1:Table S3]. Here Queensland and Victoria differ little (Hudson FST 0.011, investigations/fst_groups.py) and pair as closely across states as within them (filtered KING). Includes DP196 (SAMN48554562), recorded at Adelaide but genetically eastern: its highest-KING partners, F and position on the pipeline PCA all match the eastern birds; this membership is genetic, its provenance stays Adelaide (calls.md DEC6). Residual structure: Queensland B70 and B81 sit apart on pipeline PC1-PC2.",
+      "pass_qc": 7,
+      "wild_pass": 7,
+      "selected": 7,
+      "strict": 7
+    },
+    {
+      "name": "South and Western Australia",
+      "assigned": 5,
+      "evidence": "P1: Western Australia and South Australia samples clustered together in PCA, admixture and assignment tests (Results 3.2), and its assignment test places three of four South Australia birds with Western Australia and all three Western Australia birds with South Australia [P1:Table S3]. Here these five birds separate from the eastern group (Hudson FST 0.060 for Adelaide and 0.115 for Western Australia against the east, 0.031 between Adelaide and Western Australia) and share higher filtered F against the cohort frequencies. Limitation: only five birds; P1 also reports gene flow across the mainland, so the boundary with the east is a broad cline as much as a break.",
+      "pass_qc": 5,
+      "wild_pass": 5,
+      "selected": 5,
+      "strict": 4
+    }
+  ],
+  "excluded": [],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA1264480",
+      "heading": "PRJNA1264480",
+      "anchor": "prjna1264480",
+      "title": "Islands promote diversification of the silvereye species complex: a phylogenomic analysis of a great speciator",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Estandía A, Merino Recalde N, Sendell-Price AT, Potvin DA, Goulding W, Robertson BC, Clegg SM (2025). Islands promote diversification of the silvereye species complex: a phylogenomic analysis of a great speciator. Molecular Ecology 34(14): e17830",
+      "doi": "10.1111/mec.17830",
+      "url": "https://doi.org/10.1111/mec.17830",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN48554541",
+        "SAMN48554544",
+        "SAMN48554546",
+        "SAMN48554555",
+        "SAMN48554556",
+        "SAMN48554557",
+        "SAMN48554559",
+        "SAMN48554560",
+        "SAMN48554561",
+        "SAMN48554562",
+        "SAMN48554613",
+        "SAMN48554614"
+      ],
+      "runs": [
+        "SRR33727722",
+        "SRR33727723",
+        "SRR33727724",
+        "SRR33727725",
+        "SRR33727726",
+        "SRR33727727",
+        "SRR33727729",
+        "SRR33727738",
+        "SRR33727744",
+        "SRR33727745",
+        "SRR33727765",
+        "SRR33727768"
+      ],
+      "n_samples": 12
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Capture sites from the study table: eastern birds in Queensland and Victoria, southern-western birds near Adelaide and in south-western Western Australia (the record says Perth). DP196, caught near Adelaide, is coloured with the eastern population it groups with genetically.",
+      "options": "",
+      "color_by": "population",
+      "note": "Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "Genetic structure of the 12 wild birds, all fitted: the Adelaide and Western Australian birds separate from the eastern birds, and Adelaide bird DP196 falls among the eastern birds.",
+      "options": "1-2 1-3",
+      "color_by": "population",
+      "note": "12 fitted, 0 projected, 0 not in the PCA. 44,580 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Filtered F rises from east to west because F is measured against cohort allele frequencies dominated by eastern birds: population structure, not inbreeding or poor DNA. DP196 matches the eastern birds; SE526 is the shallowest bird.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "12 of 12 samples have filtered estimates. Pipeline F is available for 12 of them."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Every pair sits at or below KING 0: no close or distant relatives were found, so no bird is left out of the default cohort.",
+      "options": "",
+      "color_by": "",
+      "note": "66 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 12,
+    "possible_pairs": 66,
+    "measured_pairs": 66,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

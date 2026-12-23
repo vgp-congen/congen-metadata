@@ -1,71 +1,71 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA5533081	fail	duplicate of SAMEA5533082 (KING 0.492)	wild				
-SAMEA5533082	pass		wild				
-SAMEA5533084	fail	duplicate of SAMEA5533082 (KING 0.492)	wild				
-SAMEA5533085	fail	duplicate of SAMEA5533082 (KING 0.491)	wild				
-SAMEA5533087	fail	duplicate of SAMEA5533082 (KING 0.491)	wild				
-SAMN07678060	pass		wild				
-SAMN14122076	pass		wild				
-SAMN36664722	pass		wild			Germany	
-SAMN36664723	pass		wild			Denmark	
-SAMN36664724	pass		wild			Germany	
-SAMN36664725	pass		wild			Germany	
-SAMN36664727	pass		wild			Germany	
-SAMN36664728	pass		wild			Germany	
-SAMN36664729	pass		wild			Germany	
-SAMN36664731	pass		wild			Germany	
-SAMN36664732	pass		wild			Germany	
-SAMN36664733	pass		wild			Germany	
-SAMN36664734	pass		wild			Germany	
-SAMN36664735	pass		wild			Germany	
-SAMN36664736	pass		wild			Germany	
-SAMN36664737	pass		wild			Turkey	Black Sea subspecies, P. p. relicta
-SAMN36664738	pass		wild			Turkey	Black Sea subspecies, P. p. relicta
-SAMN36664739	pass		wild			Turkey	Black Sea subspecies, P. p. relicta
-SAMN36664740	pass		wild			Turkey	Black Sea subspecies, P. p. relicta
-SAMN36664741	pass		wild			Turkey	Black Sea subspecies, P. p. relicta
-SAMN36664743	pass		wild			Iceland	
-SAMN36664744	pass		wild			Norway	
-SAMN36664745	pass		wild			Norway	
-SAMN36664747	pass		wild			Norway	
-SAMN36664748	pass		wild			Norway	
-SAMN36664750	pass		wild			Denmark	
-SAMN36664752	pass		wild			Denmark	
-SAMN36664753	pass		wild			Sweden	
-SAMN36664754	pass		wild			Sweden	
-SAMN36664755	pass		wild			Sweden	
-SAMN36664756	pass		wild			Sweden	
-SAMN36664758	pass		wild			Sweden	
-SAMN36664759	pass		wild			Sweden	
-SAMN36664760	pass		wild			Sweden	
-SAMN36664762	pass		wild			Sweden	flag: excess heterozygosity (het_f -0.22)
-SAMN36664763	fail	QC fail: genotype missingness above the pipeline limit (f_miss 0.58), low depth (3.0×)	wild			Sweden	
-SAMN36664764	pass		wild			Sweden	
-SAMN36664766	pass		wild			Sweden	
-SAMN36664767	pass		wild			Germany	
-SAMN36664768	pass		wild			Germany	
-SAMN36664769	pass		wild			Germany	
-SAMN36664770	pass		wild			Germany	
-SAMN36664771	pass		wild			Germany	
-SAMN36664772	pass		wild			Germany	
-SAMN36664773	pass		wild			Germany	
-SAMN36664774	pass		wild			Germany	
-SAMN36664776	pass		wild			Sweden	
-SAMN36664777	pass		wild			Sweden	
-SAMN36664778	pass		wild			Latvia	
-SAMN36664779	pass		wild			Latvia	
-SAMN36664780	pass		wild			Sweden	
-SAMN36664781	pass		wild			Sweden	
-SAMN36664782	pass		wild			Sweden	
-SAMN36664783	pass		wild			Iceland	
-SAMN36664784	pass		wild			Iceland	
-SAMN36664785	pass		wild			Spain	
-SAMN36664786	pass		wild			Spain	Iberian population (proposed subspecies P. p. meridionalis)
-SAMN36664787	pass		wild			Poland	
-SAMN36664788	pass		wild			Poland	
-SAMN36664789	pass		wild			Poland	
-SAMN36664791	pass		wild			Canada	
-SAMN36664792	pass		wild			Canada	
-SAMN36664793	pass		wild			Canada	
-SAMN36664794	pass		wild			Canada	
-SAMN36664795	pass		wild			Canada	
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA5533081	fail	duplicate of SAMEA5533082	fail	wild				Stranded porpoise necropsied by the Cetacean Strandings Investigation Programme; stranding place and date not reported.	low-input library from laser-microdissected, PAXgene-fixed colon tissue (crypt or muscle)
+SAMEA5533082	pass		pass	wild				Stranded porpoise necropsied by the Cetacean Strandings Investigation Programme; stranding place and date not reported.	low-input library from laser-microdissected, PAXgene-fixed colon tissue (crypt or muscle)
+SAMEA5533084	fail	duplicate of SAMEA5533082	fail	wild				Stranded porpoise necropsied by the Cetacean Strandings Investigation Programme; stranding place and date not reported.	low-input library from laser-microdissected, PAXgene-fixed colon tissue (crypt or muscle)
+SAMEA5533085	fail	duplicate of SAMEA5533082	fail	wild				Stranded porpoise necropsied by the Cetacean Strandings Investigation Programme; stranding place and date not reported.	low-input library from laser-microdissected, PAXgene-fixed colon tissue (crypt or muscle)
+SAMEA5533087	fail	duplicate of SAMEA5533082	fail	wild				Stranded porpoise necropsied by the Cetacean Strandings Investigation Programme; stranding place and date not reported.	low-input library from laser-microdissected, PAXgene-fixed colon tissue (crypt or muscle)
+SAMN07678060	pass		pass	wild				Specimen provided by the Museum of Vertebrate Zoology, University of California Berkeley; collection locality not recorded.	
+SAMN14122076	pass		pass	wild (possible)				Kidney from the NIST National Marine Mammal Tissue Bank (USA), collected by Carol A. Stephens under a stranding-response permit; Celemín et al. 2023 describe the animal as a Pacific harbour porpoise. Collection place and date not recorded.	
+SAMN36664722	pass		pass	wild	54.3400	13.0800	Germany (Belt Sea)	Celemín et al. 2026 (P5) give 54.49, 13.0 for this animal (17.5 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664723	pass		pass	wild	55.0600	10.6000	Denmark (Belt Sea)	Celemín et al. 2026 (P5) give 55.04, 10.78 for this animal (11.7 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664724	pass		pass	wild	54.5500	8.4000	Germany (North Sea)		recorded subspecies: phocoena
+SAMN36664725	pass		pass with notes	wild	54.7000	8.2000	Germany (North Sea)		recorded subspecies: phocoena; DNA quality note: allele-balance shift and mixed reads at homozygous calls modestly above depth-matched peers, heterozygosity, X chromosome and other diagnostics ordinary
+SAMN36664727	pass		pass	wild	54.6500	10.0300	Germany (Belt Sea)	Celemín et al. 2026 (P5) give 54.65, 10.3 for this animal (17.4 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664728	pass		pass	wild	54.4800	9.9200	Germany (Belt Sea)	Celemín et al. 2026 (P5) give 54.48, 10.2 for this animal (18.1 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664729	pass		pass	wild	54.5400	10.0390	Germany (Belt Sea)	Celemín et al. 2026 (P5) give 54.54, 10.2 for this animal (10.4 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664731	pass		pass	wild	54.5500	11.0100	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664732	pass		pass	wild	54.5100	10.0320	Germany (Belt Sea)	Celemín et al. 2026 (P5) give 54.51, 10.2 for this animal (10.8 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664733	pass		pass	wild	55.0000	11.0000	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664734	pass		pass	wild	54.5000	8.3000	Germany (North Sea)		recorded subspecies: phocoena
+SAMN36664735	pass		pass	wild	54.6000	8.2000	Germany (North Sea)		recorded subspecies: phocoena
+SAMN36664736	pass		pass	wild	54.4700	9.9200	Germany (Belt Sea)	Celemín et al. 2026 (P5) give 54.49, 10.2 for this animal (18.2 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664737	pass		pass with notes	wild	41.2300	29.1000	Turkey (Black Sea)		recorded subspecies: relicta; DNA quality note: allele-balance shift about twice that of the other Black Sea samples, from few heterozygotes, heterozygosity and X chromosome match them
+SAMN36664738	pass		pass	wild	41.1700	29.6000	Turkey (Black Sea)		recorded subspecies: relicta
+SAMN36664739	pass		pass	wild	41.4500	28.3600	Turkey (Black Sea)		recorded subspecies: relicta
+SAMN36664740	pass		pass	wild	41.0500	37.6100	Turkey (Black Sea)		recorded subspecies: relicta
+SAMN36664741	pass		pass	wild	41.5000	28.4100	Turkey (Black Sea)		recorded subspecies: relicta
+SAMN36664743	pass		pass	wild	65.2500	-23.2500	Iceland		recorded subspecies: phocoena
+SAMN36664744	pass		pass	wild	70.2600	22.2800	Norway (Barents Sea)		recorded subspecies: phocoena
+SAMN36664745	pass		pass	wild	70.0800	29.1500	Norway (Barents Sea)		recorded subspecies: phocoena
+SAMN36664747	pass		pass	wild	70.1400	22.2400	Norway (Barents Sea)		recorded subspecies: phocoena
+SAMN36664748	pass		pass	wild	71.0500	27.3800	Norway (Barents Sea)		recorded subspecies: phocoena
+SAMN36664750	pass		pass	wild	57.3700	9.6800	Denmark		recorded subspecies: phocoena
+SAMN36664752	pass		pass	wild	55.3200	11.1400	Denmark (Belt Sea)		recorded subspecies: phocoena
+SAMN36664753	pass		pass	wild	55.3700	13.1500	Sweden (Belt Sea)		recorded subspecies: phocoena
+SAMN36664754	pass		pass	wild	57.4000	16.8000	Sweden (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664755	pass		pass	wild	55.4000	13.8400	Sweden (Belt Sea)		recorded subspecies: phocoena
+SAMN36664756	pass		pass	wild	56.0000	14.8300	Sweden (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664758	pass		pass	wild	56.1000	14.7900	Sweden (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664759	pass		pass	wild	56.5000	16.0000	Sweden (Proper Baltic Sea)	Celemín et al. 2026 (P5) give 56.5, 16.25 for this animal (15.3 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664760	pass		pass	wild	56.1000	14.8600	Sweden (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664762	pass		pass with concern	wild	57.0000	12.0000	Sweden (Kattegat)		recorded subspecies: phocoena; flag: DNA quality concern (genome-wide allele-balance distortion and other-allele reads at homozygous calls, consistent with DNA from a second individual). Check read-level mixture, e.g. a minor mitochondrial haplotype or a contamination estimate from the BAM
+SAMN36664763	fail	QC fail: missingness above 0.50 (f_miss 0.58); depth below 5× (3.0×)	fail	wild	55.5000	13.0000	Sweden (Belt Sea)		recorded subspecies: phocoena; flag: insufficient kinship information
+SAMN36664764	pass		pass	wild	57.4950	11.9300	Sweden	Celemín et al. 2026 (P5) give 57.55, 11.93 for this animal (6.1 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664766	pass		pass	wild	55.4200	13.8200	Sweden (Belt Sea)	Celemín et al. 2026 (P5) give 55.4, 13.81 for this animal (2.3 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664767	pass		pass with concern	wild	54.4850	12.0000	Germany (Belt Sea)		recorded subspecies: phocoena; flag: DNA quality concern (excess low-fraction X heterozygotes in a male and a genome-wide allele-balance shift, consistent with DNA from a second individual). Check read-level mixture, e.g. a minor mitochondrial haplotype or a contamination estimate from the BAM
+SAMN36664768	pass		pass	wild	54.2600	12.2300	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664769	pass		pass	wild	54.6000	11.3700	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664770	pass		pass	wild	54.3100	12.2600	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664771	pass		pass	wild	54.5000	12.6600	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664772	pass		pass	wild	54.5000	12.0000	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664773	pass		pass with concern	wild	54.7000	13.3600	Germany (Belt Sea)		recorded subspecies: phocoena; flag: DNA quality concern (genome-wide allele-balance distortion and other-allele reads at homozygous calls, consistent with DNA from a second individual). Check read-level mixture, e.g. a minor mitochondrial haplotype or a contamination estimate from the BAM
+SAMN36664774	pass		pass	wild	54.7000	13.1300	Germany (Belt Sea)		recorded subspecies: phocoena
+SAMN36664776	pass		pass	wild	56.1000	16.9000	Sweden (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664777	pass		pass	wild	55.9000	14.4000	Sweden (Hanö Bay)	Coordinates from Celemín et al. 2026 (P5); the 2023 source paper (P1) gives 56.5, 14.0, a point about 50 km inland. Bycatch position as published, rounded.	recorded subspecies: phocoena
+SAMN36664778	pass		pass	wild	57.0000	20.4000	Latvia (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664779	pass		pass	wild	57.0000	20.0000	Latvia (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664780	pass		pass	wild	58.5000	11.1000	Sweden		recorded subspecies: phocoena
+SAMN36664781	pass		pass	wild	55.3500	13.2000	Sweden (Belt Sea)	Celemín et al. 2026 (P5) give 55.35, 12.9 for this animal (19.0 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664782	pass		pass	wild	59.0000	10.8500	Sweden		recorded subspecies: phocoena
+SAMN36664783	pass		pass	wild	64.2000	-21.3200	Iceland		recorded subspecies: phocoena
+SAMN36664784	pass		pass	wild	64.4000	-23.0000	Iceland		recorded subspecies: phocoena
+SAMN36664785	pass		pass	wild	42.2700	-8.7000	Spain		recorded subspecies: phocoena
+SAMN36664786	pass		pass	wild	42.2300	-8.8000	Spain		recorded subspecies: phocoena
+SAMN36664787	pass		pass	wild	54.5000	18.6000	Poland (Proper Baltic Sea)	Celemín et al. 2026 (P5) give 54.5, 18.65 for this animal (3.2 km from the P1 point used here).	recorded subspecies: phocoena
+SAMN36664788	pass		pass	wild	55.3000	17.2000	Poland (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664789	pass		pass	wild	54.8000	18.5800	Poland (Proper Baltic Sea)		recorded subspecies: phocoena
+SAMN36664791	pass		pass	wild	48.3200	-69.1800	Canada		recorded subspecies: phocoena
+SAMN36664792	pass		pass	wild	44.6100	-63.4900	Canada		recorded subspecies: phocoena
+SAMN36664793	pass		pass	wild	46.6800	-64.8600	Canada		recorded subspecies: phocoena
+SAMN36664794	pass		pass	wild	47.1200	-70.5000	Canada		recorded subspecies: phocoena
+SAMN36664795	pass		pass	wild	48.1200	-69.4500	Canada		recorded subspecies: phocoena

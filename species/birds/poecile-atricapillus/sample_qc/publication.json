@@ -1,0 +1,277 @@
+{
+  "schema": 1,
+  "species": "poecile-atricapillus",
+  "scientific_name": "Poecile atricapillus",
+  "group": "birds",
+  "assembly": "GCA_030490865.1",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "v2-b47",
+    "released_on": "2026-12-21",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b47"
+  ],
+  "counts": {
+    "sequenced": 35,
+    "individual_wgs": 35,
+    "pass_qc": 35,
+    "wild_pass": 35,
+    "eligible": 33,
+    "selected": 29,
+    "strict": 28,
+    "dna_quality": {
+      "pass": 34,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "Colorado Front Range (Boulder)",
+      "assigned": 32,
+      "evidence": "The 32 birds of federal band series 2830-318xx form one genetic cluster (pipeline PCA: the first three axes separate only the divergent bird, the hybrid and the New York bird; in the report PCA the leading axes follow families, not geography; within-cluster filtered KING median -0.028) and come from one study area: 15 are listed by P3 as Boulder birds mist-netted in June-July 2018, which P3 uses as its single western black-capped reference population [P3:Supplementary Table S1], and the rest share the band series (DEC6). Residual structure: one family (2830_31836 and kin) shifts PC4. P3 found Colorado and New York black-capped chickadees \"genetically very similar with mean whole genome F ST = 0.052\" [P3:Discussion]; the single New York bird OUT-0023 is left unassigned rather than extrapolating a population from one bird. Not assigned: the hybrid SAMN31432734 and the genetically divergent SAMN31432735. Whether these birds carry mountain chickadee ancestry like the sympatric Boulder County birds of P1 (D1 abstract) could not be checked without P1",
+      "pass_qc": 32,
+      "wild_pass": 32,
+      "selected": 28,
+      "strict": 28
+    },
+    {
+      "name": null,
+      "assigned": 3,
+      "evidence": "",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 1,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN31432703",
+      "label": "2830_31836",
+      "population": "Colorado Front Range (Boulder)",
+      "category": "relatedness",
+      "reason": "Close relative of 2830_31820 (high confidence). 2830_31820 was kept (and 1 more kept relatives)",
+      "retained": "SAMN31432630",
+      "decisions": [
+        "DEC12",
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN31432706",
+      "label": "2830_31839",
+      "population": "Colorado Front Range (Boulder)",
+      "category": "relatedness",
+      "reason": "Close relative of 2830_31840 (high confidence). 2830_31840 was kept",
+      "retained": "SAMN31432707",
+      "decisions": [
+        "DEC12",
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN31432708",
+      "label": "2830_31841",
+      "population": "Colorado Front Range (Boulder)",
+      "category": "relatedness",
+      "reason": "Close relative of 2830_31840 (moderate confidence). 2830_31840 was kept",
+      "retained": "SAMN31432707",
+      "decisions": [
+        "DEC12",
+        "DEC13"
+      ]
+    },
+    {
+      "sample_id": "SAMN31432720",
+      "label": "2830_31854",
+      "population": "Colorado Front Range (Boulder)",
+      "category": "relatedness",
+      "reason": "Close relative of 2830_31861 (high confidence). 2830_31861 was kept",
+      "retained": "SAMN31432727",
+      "decisions": [
+        "DEC12"
+      ]
+    },
+    {
+      "sample_id": "SAMN31432734",
+      "label": "10_Hybrid_2130_17976",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: hybrid between Poecile atricapillus and Poecile gambeli",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN31432735",
+      "label": "2018_47",
+      "population": null,
+      "category": "ancestry",
+      "reason": "flag: genetically divergent (another species or a highly structured population)",
+      "retained": null,
+      "decisions": [
+        "DEC7",
+        "DEC10"
+      ]
+    }
+  ],
+  "open_decisions": [],
+  "papers": [
+    {
+      "bioproject": "PRJNA545868",
+      "heading": "PRJNA545868",
+      "anchor": "prjna545868",
+      "title": "Bird 10,000 Genomes (B10K) Project - Family phase",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Feng S, Stiller J, Deng Y, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587(7833):252-257",
+      "doi": "10.1038/s41586-020-2873-9",
+      "url": "https://doi.org/10.1038/s41586-020-2873-9",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN12253993"
+      ],
+      "runs": [
+        "SRR9853729"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA893818",
+      "heading": "PRJNA893818",
+      "anchor": "prjna893818",
+      "title": "Disturbance-mediated hybridization leads to extensive local introgression in common backyard birds",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Grabenstein KC, Theodosopoulos AN, Semenov GA, Kenyon HL, Pravosudov VV, Taylor SA (2025). Extensive local introgression despite rare contemporary hybridization between two backyard songbirds. Evolution 79(12):2819-2833",
+      "doi": "10.1093/evolut/qpaf198",
+      "url": "https://doi.org/10.1093/evolut/qpaf198",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN31432627",
+        "SAMN31432628",
+        "SAMN31432629",
+        "SAMN31432630",
+        "SAMN31432703",
+        "SAMN31432705",
+        "SAMN31432706",
+        "SAMN31432707",
+        "SAMN31432708",
+        "SAMN31432709",
+        "SAMN31432710",
+        "SAMN31432711",
+        "SAMN31432712",
+        "SAMN31432713",
+        "SAMN31432714",
+        "SAMN31432715",
+        "SAMN31432716",
+        "SAMN31432717",
+        "SAMN31432718",
+        "SAMN31432719",
+        "SAMN31432720",
+        "SAMN31432721",
+        "SAMN31432722",
+        "SAMN31432723",
+        "SAMN31432724",
+        "SAMN31432725",
+        "SAMN31432726",
+        "SAMN31432727",
+        "SAMN31432728",
+        "SAMN31432729",
+        "SAMN31432730",
+        "SAMN31432733",
+        "SAMN31432734",
+        "SAMN31432735"
+      ],
+      "runs": [
+        "SRR22028931",
+        "SRR22028932",
+        "SRR22028933",
+        "SRR22028934",
+        "SRR22029024",
+        "SRR22029025",
+        "SRR22029026",
+        "SRR22029027",
+        "SRR22029031",
+        "SRR22029032",
+        "SRR22029033",
+        "SRR22029034",
+        "SRR22029035",
+        "SRR22029036",
+        "SRR22029038",
+        "SRR22029039",
+        "SRR22029040",
+        "SRR22029041",
+        "SRR22029042",
+        "SRR22029044",
+        "SRR22029074",
+        "SRR22029075",
+        "SRR22029076",
+        "SRR22029079",
+        "SRR22029081",
+        "SRR22029082",
+        "SRR22029083",
+        "SRR22029084",
+        "SRR22029085",
+        "SRR22029086",
+        "SRR22029087",
+        "SRR22029088",
+        "SRR22029089",
+        "SRR22029090"
+      ],
+      "n_samples": 34
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "The Colorado birds come from Boulder (one town-level point for the 15 tabulated birds; the other 17 are placed in Boulder County without coordinates); the only eastern bird was collected at Ithaca, New York.",
+      "options": "",
+      "color_by": "group",
+      "note": "19 of 35 samples have no coordinates and are not shown (Boulder County hybridization study birds (P1) 19). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "No population structure among the fitted birds: PC1 follows the 2830_31836 family and PC2 the 2830_31849-2830_31850 pair (about 4-5% of variance each); the New York bird falls among the Colorado birds at these common sites, and the projected hybrid and divergent bird sit at the centre because the fit uses black-capped polymorphisms.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "29 fitted, 6 projected, 0 not in the PCA. 37,423 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "One Boulder family (a father, three daughters and a half-sibling or grandparent) and one parent-offspring pair stand out from an otherwise unrelated cohort; four birds are left out of the default subset.",
+      "options": "",
+      "color_by": "",
+      "note": "595 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "The hybrid has far more heterozygous calls than any black-capped bird and the divergent bird fewer; the New York bird is higher than the Colorado birds because of its own population variation; depth does not drive the pattern.",
+      "options": "compare",
+      "color_by": "group",
+      "note": "35 of 35 samples have filtered estimates. Pipeline F is available for 35 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 35,
+    "possible_pairs": 595,
+    "measured_pairs": 595,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

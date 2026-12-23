@@ -3,10 +3,14 @@
 
 Population-genomic variant calls for 25 *Fringilla coelebs* samples ([NCBI taxon 37598](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37598)), produced by snpArcher against `GCA_963513975.1` and published on GenomeArk.
 
-> [!TIP]
+> [!WARNING]
 > **PASS** · validated 2026-12-03 · `GCA_963513975.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 8 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +22,9 @@ Population-genomic variant calls for 25 *Fringilla coelebs* samples ([NCBI taxon
 | Reference assembly | [`GCA_963513975.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963513975.1/) — bFriCoe1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 25, all from SRA runs |
-| Pass sample QC | **23** of 25 · 2 fail: non-WGS 1, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 23 wild |
-| Location, passing | 23 with coordinates |
+| Pass sample QC | **23** of 25 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **8** of 25 · strict subset 8 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 65,302,948 |
 
 <details>
@@ -39,17 +43,46 @@ Population-genomic variant calls for 25 *Fringilla coelebs* samples ([NCBI taxon
 
 ## Sample QC
 
-The 23 of 25 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**8 of 25** samples in the default cohort across 2 populations; **23 of 25** pass QC; **8** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| La Palma | 15 | 15 | 15 | 0 | 0 |
+| Iberian mainland (Segovia) | 10 | 8 | 8 | 8 | 8 |
+| **Total** | 25 | 23 | 23 | 8 | 8 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (17):** 15 ancestry · 2 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!WARNING]
+> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
+>
+> - [DEC2](sample_qc/decisions.md#dec2) · Should the 15 La Palma chaffinches, recorded as Fringilla coelebs palmae, be treated as another species (Canary Islands chaffinch, Fringilla canariensis), as genetically divergent members of F. coelebs, or as an ordinary F. coelebs population? *interim: not another species: NCBI Taxonomy, the records and the source paper P1 place palmae in F. coelebs, so other_problem stays none and the birds keep their QC pass with the note recorded subspecies: palmae. Because they are set apart far beyond ordinary population structure (filtered heterozygosity 0.034-0.040 against 0.216-0.219 in Segovia; mean Fst 0.44 [P3:Table 1]) and Birds of the World 2022 (cited by P3) and P5 place the Canary Islands lineage in a separate species, they carry flag: genetically divergent (another species or a highly structured population) and stay out of the default cohort, which becomes Segovia-only. A human should decide which taxonomy the project follows; if F. canariensis, these 15 fail as other species: Fringilla canariensis; if F. coelebs sensu lato, the flag is removed and up to 13 La Palma birds join the cohort.* (15 samples)
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [276 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [30 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 23 samples that pass QC</summary>
 
 **Mean depth 16.5×** (IQR 14.4–18.1), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 9 | █████████████████████████ |
 | 15–20× | 11 | ██████████████████████████████ |
 | 20–30× | 3 | ████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 16.5× | 13.9× `SAMN16094446` – 23.3× `SAMN16094443` |
 | Reads mapped | 99.7% | 99.6% `SAMN16094459` – 99.8% `SAMN16094447` |
@@ -57,26 +90,22 @@ The 23 of 25 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.041 | 0.033 `SAMN16094451` – 0.048 `SAMN16094447` |
 | Inbreeding coefficient F | 0.711 | -0.278 `SAMN16094453` – 0.734 `SAMN16094449` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 253 pairs, 208 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 35 | ██████████████████████████████ |  |
-| 0.088–0.133 | 6 | █████ | second degree from here |
-| 0.133–0.177 | 2 | ██ |  |
-| 0.177–0.221 | 1 | █ | first degree from here |
-| 0.221–0.265 | 1 | █ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963513975.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963513975.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 25 samples (0 of 2 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 25 of 25 samples (2 of 2 BioProjects).
 
 - **[PRJNA661201](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA661201)** · 24 samples · Birds Island Genomic
-  - *citation not yet reviewed*
+  - Leroy T, Rousselle M, Tilak M-K, Caizergues AE, Scornavacca C, Recuerda M, Fuchs J, Illera JC, De Swardt DH, Blanco G, Thébaud C, Milá B, Nabholz B. 2021. Island songbirds as windows into evolution in small populations. Current Biology 31(6):1303-1310.e4 [doi:10.1016/j.cub.2020.12.040](https://doi.org/10.1016/j.cub.2020.12.040) · [evidence](sample_qc/papers.md#prjna661201)
 - **[PRJNA674347](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA674347)** · 1 sample · Fringilla coelebs coelebs isolate:17-825 Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Recuerda M, Vizueta J, Cuevas-Caballé C, Blanco G, Rozas J, Milá B. 2021. Chromosome-level genome assembly of the common chaffinch (Aves: Fringilla coelebs): a valuable resource for evolutionary biology. Genome Biology and Evolution 13(4):evab034 [doi:10.1093/gbe/evab034](https://doi.org/10.1093/gbe/evab034) · [evidence](sample_qc/papers.md#prjna674347)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -84,22 +113,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (23 of 25):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/fringilla-coelebs/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/fringilla-coelebs
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 11.3 GiB file
-bcftools view -S pass.txt -Oz -o fringilla-coelebs.pass.vcf.gz \
+# the default cohort (8 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (8 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (23 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (23 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 11.3 GiB file
+bcftools view -S default.txt -Oz -o fringilla-coelebs.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/vcfs/raw.vcf.gz
 
-# their alignments, 195.5 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 67.3 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963513975.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

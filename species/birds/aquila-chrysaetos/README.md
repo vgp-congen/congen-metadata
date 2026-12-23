@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 18 *Aquila chrysaetos* samples ([NCBI taxon 223781](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=223781)), produced by snpArcher against `GCA_900496995.4` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_900496995.4`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 18 *Aquila chrysaetos* samples ([NCBI taxon
 | Reference assembly | [`GCA_900496995.4`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900496995.4/) — bAquChr1.4, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 18, all from SRA runs |
-| Pass sample QC | **17** of 18 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 17 wild |
-| Location, passing | 17 with a place name only |
+| Pass sample QC | **17** of 18 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **17** of 18 · strict subset 16 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 9,140,526 |
 
 <details>
@@ -39,17 +41,47 @@ Population-genomic variant calls for 18 *Aquila chrysaetos* samples ([NCBI taxon
 
 ## Sample QC
 
-The 17 of 18 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**17 of 18** samples in the default cohort across 3 populations; **17 of 18** pass QC; **16** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Scotland | 6 | 5 | 5 | 5 | 5 |
+| Central/South Europe | 10 | 10 | 10 | 10 | 10 |
+| Northern Europe | 2 | 2 | 2 | 2 | 1 |
+| **Total** | 18 | 17 | 17 | 17 | 16 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (1):** 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 16 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [153 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [20 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 17 samples that pass QC</summary>
 
 **Mean depth 12.3×** (IQR 11.5–14.3), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 13 | ██████████████████████████████ |
 | 15–20× | 3 | ███████ |
 | 20–30× | 1 | ██ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 12.3× | 11.0× `SAMD00454453` – 20.3× `SAMD00454456` |
 | Reads mapped | 99.7% | 97.8% `SAMD00454457` – 99.7% `SAMD00454460` |
@@ -57,18 +89,22 @@ The 17 of 18 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.035 | 0.024 `SAMD00454449` – 0.041 `SAMD00454459` |
 | Inbreeding coefficient F | 0.137 | 0.059 `SAMD00454457` – 0.351 `SAMD00454455` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 136 pairs, 136 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_900496995.4`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_900496995.4`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 18 samples (0 of 2 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 18 of 18 samples (2 of 2 BioProjects).
 
 - **[PRJDB13385](https://www.ncbi.nlm.nih.gov/bioproject/PRJDB13385)** · 17 samples · Whole genome low coverage resequencing data from Golden eagles
-  - *citation not yet reviewed*
+  - Sato Y, Humble E, Ogden R (2023). Genomic data reveal strong differentiation and reduced genetic diversity in island golden eagle populations. Biological Journal of the Linnean Society 143(1): blad172 (published online 2023-12-29) [doi:10.1093/biolinnean/blad172](https://doi.org/10.1093/biolinnean/blad172) · [evidence](sample_qc/papers.md#prjdb13385)
 - **[PRJEB22206](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB22206)** · 1 sample · 25_Genomes_for_25_Years_of_Genomics
-  - *citation not yet reviewed*
+  - Mead D, Ogden R, Meredith A, Peniche G, Smith M, Corton C, Oliver K, Skelton J, et al., Blaxter M (2021). The genome sequence of the European golden eagle, Aquila chrysaetos chrysaetos Linnaeus 1758. Wellcome Open Research 6:112 [doi:10.12688/wellcomeopenres.16631.1](https://doi.org/10.12688/wellcomeopenres.16631.1) · [evidence](sample_qc/papers.md#prjeb22206)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -76,22 +112,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900496995.4/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (17 of 18):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/aquila-chrysaetos/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/aquila-chrysaetos
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 1.3 GiB file
-bcftools view -S pass.txt -Oz -o aquila-chrysaetos.pass.vcf.gz \
+# the default cohort (17 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (16 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (17 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (17 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 1.3 GiB file
+bcftools view -S default.txt -Oz -o aquila-chrysaetos.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_900496995.4/vcfs/raw.vcf.gz
 
-# their alignments, 113.1 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900496995.4/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900496995.4/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 113.1 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900496995.4/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_900496995.4/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

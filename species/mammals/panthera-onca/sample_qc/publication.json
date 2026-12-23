@@ -1,0 +1,493 @@
+{
+  "schema": 1,
+  "species": "panthera-onca",
+  "scientific_name": "Panthera onca",
+  "group": "mammals",
+  "assembly": "GCA_046562875.2",
+  "review": {
+    "state": "review",
+    "status": "unreviewed",
+    "lead": "claude-coord",
+    "released_on": "2026-12-23",
+    "accepted_by": null,
+    "accepted_on": null,
+    "accepted_commit": null,
+    "note": null
+  },
+  "agents": [
+    "v2-b46",
+    "v2-p56-4",
+    "claude-coord"
+  ],
+  "counts": {
+    "sequenced": 35,
+    "individual_wgs": 35,
+    "pass_qc": 32,
+    "wild_pass": 22,
+    "eligible": 21,
+    "selected": 18,
+    "strict": 17,
+    "dna_quality": {
+      "pass": 30,
+      "pass with concern": 1,
+      "pass with notes": 1
+    }
+  },
+  "populations": [
+    {
+      "name": "South America",
+      "assigned": 25,
+      "evidence": "All wild South American animals (Brazil, Paraguay, Argentina, and the Suriname museum skin), plus captive-born bPon255 (both parents wild-born South American animals, P3 Figure S2) and bPon257 (\"Amazonian grandparents\", P3 Table S2). P4 separates South American from Central American jaguars (Fst 0.065-0.18) and divides South America into lowland and highland groups [P4:Results]; P3 finds low structure with isolation by distance across Brazilian biomes [P3:Results]. In our PCA the South American animals form one continuous gradient (Paraguayan and Argentine Chaco animals at one end of PC2, Atlantic Forest, Cerrado and Caatinga at the other; Amazon animals apart on PC3), so they are kept as one population with internal structure; the low-diversity Atlantic Forest animals (bPon048, bPon052, bPon395, bPon237) sit at the PC2 end. Finer splits follow the published lowland/highland division if needed.",
+      "pass_qc": 24,
+      "wild_pass": 22,
+      "selected": 18,
+      "strict": 17
+    },
+    {
+      "name": "Central America",
+      "assigned": 2,
+      "evidence": "Historical museum skins from Honduras and Costa Rica, which P4 assigns to its Central American population, genetically separated from South American jaguars at K = 2 and in PCA [P4:Results] [P4:Table S2]. Both fail QC here; membership rests on P4's assignment, not on our genotypes.",
+      "pass_qc": 0,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": null,
+      "assigned": 8,
+      "evidence": "",
+      "pass_qc": 8,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    }
+  ],
+  "excluded": [
+    {
+      "sample_id": "SAMN41100036",
+      "label": "PO05",
+      "population": "Central America",
+      "category": "QC failure",
+      "reason": "QC fail: widespread excess of sample-private heterozygous calls (mostly C>T/G>A and C>A/G>T changes, all autosomes)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41100041",
+      "label": "PO15",
+      "population": "Central America",
+      "category": "QC failure",
+      "reason": "QC fail: widespread excess of sample-private heterozygous calls (mostly C>T/G>A and C>A/G>T changes, all autosomes)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN41100040",
+      "label": "PO09",
+      "population": "South America",
+      "category": "QC failure",
+      "reason": "QC fail: widespread excess of sample-private heterozygous calls (mostly C>T/G>A changes, all autosomes)",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN29795430",
+      "label": "bPon048",
+      "population": "South America",
+      "category": "relatedness",
+      "reason": "Close relative of bPon052 (high confidence). bPon052 was kept",
+      "retained": "SAMN29795431",
+      "decisions": [
+        "DEC8"
+      ]
+    },
+    {
+      "sample_id": "SAMN45989857",
+      "label": "bPon249",
+      "population": "South America",
+      "category": "relatedness",
+      "reason": "Close relative of bPon264 (high confidence). bPon264 was kept",
+      "retained": "SAMN45989871",
+      "decisions": [
+        "DEC7",
+        "DEC11"
+      ]
+    },
+    {
+      "sample_id": "SAMN45989860",
+      "label": "bPon252",
+      "population": "South America",
+      "category": "relatedness",
+      "reason": "Close relative of bPon250 (high confidence). bPon250 was kept",
+      "retained": "SAMN45989858",
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN45989862",
+      "label": "bPon255",
+      "population": "South America",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN45989864",
+      "label": "bPon257",
+      "population": "South America",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN05907657",
+      "label": "bPon309",
+      "population": "South America",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (excess heterozygotes with allele-imbalanced, transversion-rich private calls in a lone mate-pair library). Check genotypes called from the animal's 180-bp paired-end library SRR4444360 against these calls",
+      "retained": null,
+      "decisions": [
+        "DEC5",
+        "DEC15"
+      ]
+    },
+    {
+      "sample_id": "SAMN07678103",
+      "label": "PanOnc_1_DISCOVAR",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC4"
+      ]
+    },
+    {
+      "sample_id": "SAMN14122073",
+      "label": "Sample0147",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC14"
+      ]
+    },
+    {
+      "sample_id": "SAMEA117749119",
+      "label": "Tango_2",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive (possible)",
+      "retained": null,
+      "decisions": [
+        "DEC10",
+        "DEC14",
+        "DEC16"
+      ]
+    },
+    {
+      "sample_id": "SAMN45989866",
+      "label": "bPon259",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN45989867",
+      "label": "bPon260",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN45989868",
+      "label": "bPon261",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
+      "sample_id": "SAMN45989869",
+      "label": "bPon262",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN45989870",
+      "label": "bPon263",
+      "population": null,
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "DEC4",
+      "question": "Where was BS21 (San Diego Zoo Frozen Zoo KB17055, \"MDAZ\" in P4) born?",
+      "interim": "interim: captive (possible), origin unknown note; no location. Revisit with P2, which may document MDAZ as a wild jaguar from the Mexico-Arizona borderlands",
+      "affected_samples": 1
+    },
+    {
+      "id": "DEC11",
+      "question": "Which of father bPon249 (wild-born, Corumba Pantanal) and son bPon264 (born in the reintroduced Ibera population) should represent this parent-offspring pair in the default cohort?",
+      "interim": "interim: keep bPon264 by the deterministic tie-break (higher depth); a reviewer may prefer bPon249 as the natural-population animal (selection.tsv include with a settled POLICY 41 decision)",
+      "affected_samples": 2
+    }
+  ],
+  "papers": [
+    {
+      "bioproject": "PRJNA348348",
+      "heading": "PRJNA348348 1",
+      "anchor": "prjna348348-1",
+      "title": "Jaguar Genome Project",
+      "status": "matched",
+      "source": "P1",
+      "citation": "Figueiró HV, Li G, Trindade FJ, Assis J, Pais F, et al. (2017) Genome-wide signatures of complex introgression and adaptive evolution in the big cats. Science Advances 3:e1700299",
+      "doi": "10.1126/sciadv.1700299",
+      "url": "https://doi.org/10.1126/sciadv.1700299",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN05907657"
+      ],
+      "runs": [
+        "SRR4444358",
+        "SRR4444359"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA348348",
+      "heading": "PRJNA348348 2",
+      "anchor": "prjna348348-2",
+      "title": "Jaguar Genome Project",
+      "status": "matched",
+      "source": "P2",
+      "citation": "Lorenzana GP, Figueiró HV, Kaelin CB, Barsh GS, Johnson J, Karlsson E, Morato RG, Sana DA, Cullen L, May JA, Moraes EA, Kantek DLZ, Silveira L, Murphy WJ, Ryder OA, Eizirik E (2022) Whole-genome sequences shed light on the demographic history and contemporary genetic erosion of free-ranging jaguar (Panthera onca) populations. Journal of Genetics and Genomics 49(1):77-80",
+      "doi": "10.1016/j.jgg.2021.10.006",
+      "url": "https://doi.org/10.1016/j.jgg.2021.10.006",
+      "link": "sample_match",
+      "scope": "samples",
+      "samples": [
+        "SAMN29795429",
+        "SAMN29795430",
+        "SAMN29795431",
+        "SAMN29795432",
+        "SAMN29795433",
+        "SAMN29795434",
+        "SAMN29795435",
+        "SAMN29795436",
+        "SAMN29795437",
+        "SAMN29795438"
+      ],
+      "runs": [
+        "SRR22298144",
+        "SRR22298145",
+        "SRR22298146",
+        "SRR22298147",
+        "SRR22298148",
+        "SRR22298149",
+        "SRR22298150",
+        "SRR22298151",
+        "SRR22298152",
+        "SRR22298153"
+      ],
+      "n_samples": 10
+    },
+    {
+      "bioproject": "PRJNA348348",
+      "heading": "PRJNA348348 3",
+      "anchor": "prjna348348-3",
+      "title": "Jaguar Genome Project",
+      "status": "matched",
+      "source": "P3",
+      "citation": "Zenato Lazzari G, Figueiró HV, Sartor CC, Donadio E, Di Martino S, Draheim HM, Eizirik E (2025) Development of a SNP Panel for Geographic Assignment and Population Monitoring of Jaguars (Panthera onca). Ecology and Evolution 15:e71465",
+      "doi": "10.1002/ece3.71465",
+      "url": "https://doi.org/10.1002/ece3.71465",
+      "link": "data_availability",
+      "scope": "samples",
+      "samples": [
+        "SAMN45989854",
+        "SAMN45989855",
+        "SAMN45989856",
+        "SAMN45989857",
+        "SAMN45989858",
+        "SAMN45989859",
+        "SAMN45989860",
+        "SAMN45989861",
+        "SAMN45989862",
+        "SAMN45989863",
+        "SAMN45989864",
+        "SAMN45989865",
+        "SAMN45989866",
+        "SAMN45989867",
+        "SAMN45989868",
+        "SAMN45989869",
+        "SAMN45989870",
+        "SAMN45989871"
+      ],
+      "runs": [
+        "SRR31834995",
+        "SRR31834996",
+        "SRR31834997",
+        "SRR31834998",
+        "SRR31834999",
+        "SRR31835000",
+        "SRR31835001",
+        "SRR31835002",
+        "SRR31835003",
+        "SRR31835004",
+        "SRR31835005",
+        "SRR31835006",
+        "SRR31835007",
+        "SRR31835008",
+        "SRR31835009",
+        "SRR31835010",
+        "SRR31835011",
+        "SRR31835012"
+      ],
+      "n_samples": 18
+    },
+    {
+      "bioproject": "PRJNA1105330",
+      "heading": "PRJNA1105330",
+      "anchor": "prjna1105330",
+      "title": "Immunome and genome-wide diversity of the jaguar.",
+      "status": "matched",
+      "source": "P4",
+      "citation": "Meißner R, Winter S, Elbers JP, Plášil M, Futas J, Mohandesan E, Sharif M, Horin P, Prost S, Burger PA (2025) Unraveling genome- and immunome-wide genetic diversity in modern and historical Jaguars. Genome Biology",
+      "doi": "10.1186/s13059-025-03868-0",
+      "url": "https://doi.org/10.1186/s13059-025-03868-0",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMN41100036",
+        "SAMN41100040",
+        "SAMN41100041"
+      ],
+      "runs": [
+        "SRR28820766",
+        "SRR28820767",
+        "SRR28820774"
+      ],
+      "n_samples": 3
+    },
+    {
+      "bioproject": "PRJEB86104",
+      "heading": "PRJEB86104",
+      "anchor": "prjeb86104",
+      "title": "Panthera onca (Jaguar), genomic data.",
+      "status": "matched",
+      "source": "P5",
+      "citation": "Cruz F, Gómez-Garrido J, Vlasova A, Tarifa-Rieschle I, Campos M, Pisciottano F, Gut M, Alioto TS, et al., Gabaldón T (2026) Chromosome-level assembly and annotation of the Jaguar (Panthera onca) genome. BMC Genomic Data 27:73",
+      "doi": "10.1186/s12863-026-01455-1",
+      "url": "https://doi.org/10.1186/s12863-026-01455-1",
+      "link": "data_availability",
+      "scope": "project",
+      "samples": [
+        "SAMEA117749119"
+      ],
+      "runs": [
+        "ERR14654156"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA399411",
+      "heading": "PRJNA399411",
+      "anchor": "prjna399411",
+      "title": "Panthera onca isolate:BS21 Genome sequencing and assembly",
+      "status": "matched",
+      "source": "P6",
+      "citation": "Zoonomia Consortium (2020) A comparative genomics multitool for scientific discovery and conservation. Nature 587:240-245",
+      "doi": "10.1038/s41586-020-2876-6",
+      "url": "https://doi.org/10.1038/s41586-020-2876-6",
+      "link": "sample_match",
+      "scope": "project",
+      "samples": [
+        "SAMN07678103"
+      ],
+      "runs": [
+        "SRR14572000"
+      ],
+      "n_samples": 1
+    },
+    {
+      "bioproject": "PRJNA512907",
+      "heading": "PRJNA512907",
+      "anchor": "prjna512907",
+      "title": "DNA Zoo",
+      "status": "none found",
+      "source": null,
+      "citation": null,
+      "doi": null,
+      "url": null,
+      "link": "none",
+      "scope": "project",
+      "samples": [
+        "SAMN14122073"
+      ],
+      "runs": [
+        "SRR11097154"
+      ],
+      "n_samples": 1
+    }
+  ],
+  "figures": [
+    {
+      "name": "map",
+      "file": "figures/map.png",
+      "caption": "Biological origins: wild Brazilian, Paraguayan and Argentine animals with field coordinates; zoo and breeding-centre animals have no mapped origin.",
+      "options": "",
+      "color_by": "country",
+      "note": "18 of 35 samples have no coordinates and are not shown (no location 10, Brazil 4, Argentina 1, Costa Rica 1, Honduras 1, Suriname 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "pca",
+      "file": "figures/pca.png",
+      "caption": "PC1 separates the two US zoo animals (BS21, Cocoy) from every South American animal; PC2 runs from Paraguayan, Argentine and Argentine-zoo animals to Atlantic Forest, Cerrado and Caatinga animals, and PC3 sets the Amazon animals apart: one South American gradient.",
+      "options": "1-2 1-3",
+      "color_by": "group",
+      "note": "23 fitted, 8 projected, 4 not in the PCA. 37,364 SNPs on the autosomal panel. Percentages show variance in the fit."
+    },
+    {
+      "name": "relatedness",
+      "file": "figures/relatedness.png",
+      "caption": "Filtered KING against IBS0: documented parent-offspring pairs sit at IBS0 near zero, which also places the undocumented Morro do Diabo pair bPon048-bPon052 and the zoo pair Tango-bPon261 as first-degree.",
+      "options": "",
+      "color_by": "",
+      "note": "595 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 8 measured samples are assigned to no population; their pairs are shown separately. 29 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "heterozygosity",
+      "file": "figures/heterozygosity.png",
+      "caption": "Heterozygosity deficit against depth: bPon309 (mate-pair, 10x) stands below the cohort, the museum skins far below, and low-diversity zoo and Atlantic Forest animals above.",
+      "options": "compare",
+      "color_by": "type",
+      "note": "35 of 35 samples have filtered estimates. Pipeline F is available for 35 of them."
+    }
+  ],
+  "kinship": {
+    "source": "kinship/pairs_stats.tsv",
+    "samples": 35,
+    "possible_pairs": 595,
+    "measured_pairs": 595,
+    "excluded_samples": 0,
+    "file": "kinship.tsv"
+  }
+}

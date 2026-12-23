@@ -1,12 +1,12 @@
-sample_id	qc	qc_reason	sample_type	latitude	longitude	location	notes
-SAMEA112262509	pass		wild			Netherlands: Maren-Kessel	
-SAMEA112262510	pass		wild			Netherlands: Lith	
-SAMEA112262511	pass		wild			Netherlands: Kollumerland	
-SAMEA112262512	pass		wild			Netherlands: Maren-Kessel	
-SAMEA112262513	pass		wild			Netherlands: Maren-Kessel	
-SAMEA112262514	pass		wild			Netherlands: Maren-Kessel	
-SAMEA112262515	pass		wild			Netherlands: Lith	
-SAMEA112262516	pass		wild			Netherlands: Kollumerland	
-SAMEA112262517	pass		wild			Netherlands: Maren-Kessel	
-SAMEA112262518	pass		wild			Netherlands: Maren-Kessel	
-SAMEA104378305	pass		wild				
+sample_id	qc	qc_reason	dna_quality	sample_type	latitude	longitude	location	location_notes	notes
+SAMEA104378305	pass		pass	wild				Blood sample of a wild bird provided via the Müskens collection. P2 and P3 give no sampling locality.	subspecies per P2: A. a. albifrons (Eurasian)
+SAMEA112262509	pass		pass	wild			Netherlands: Maren-Kessel	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	
+SAMEA112262510	pass		pass with notes	wild			Netherlands: Lith	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	DNA quality note: uneven coverage across chromosomes (median genotype depth 14-17 on chromosomes 1-7, up to 50 on microchromosomes, at 23.6x mean), a milder form of the pattern in SAMEA112262512, with ordinary heterozygosity at matched depth
+SAMEA112262511	pass		pass	wild			Netherlands: Kollumerland	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	
+SAMEA112262512	pass		pass with notes	wild			Netherlands: Maren-Kessel	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	DNA quality note: uneven coverage across chromosomes (median genotype depth 14-19 on chromosomes 1-7, up to 63 on microchromosomes, at 26.3x mean), so standard sample-relative filters keep fewer genotypes and filtered heterozygosity is about 4% below cohort peers, about 1% at matched depth
+SAMEA112262513	pass		pass	wild			Netherlands: Maren-Kessel	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	
+SAMEA112262514	pass		pass	wild			Netherlands: Maren-Kessel	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	
+SAMEA112262515	pass		pass	wild			Netherlands: Lith	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	
+SAMEA112262516	pass		pass	wild			Netherlands: Kollumerland	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	
+SAMEA112262517	pass		pass	wild			Netherlands: Maren-Kessel	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	
+SAMEA112262518	pass		pass	wild			Netherlands: Maren-Kessel	Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin.	

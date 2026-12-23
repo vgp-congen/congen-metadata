@@ -3,12 +3,12 @@
 
 Population-genomic variant calls for 20 *Phocoena sinus* samples ([NCBI taxon 42100](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=42100)), produced by snpArcher against `GCA_008692025.1` and published on GenomeArk.
 
-> [!WARNING]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_008692025.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · This species has extremely low heterozygosity and seems to be unusually sensitive to aberrant regions of the genome, e.g. collapsed duplicates that create false heterozygotes. The paper that reported these samples used a depth filter and removed regions of the genome with excess SNP density (Robinson et al. 2022, Science, [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742)). A similar strategy is recommended when analyzing these results to avoid artifacts. See [`sample_qc_evidence.md`](sample_qc_evidence.md).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +20,9 @@ Population-genomic variant calls for 20 *Phocoena sinus* samples ([NCBI taxon 42
 | Reference assembly | [`GCA_008692025.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_008692025.1/) — mPhoSin1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 20 across 21 sheet rows, all from SRA runs |
-| Pass sample QC | **20** of 20 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 20 wild |
-| Location, passing | 17 with coordinates · 3 with a place name only |
+| Pass sample QC | **15** of 20 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **12** of 20 · strict subset 11 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 6,465,635 |
 
 <details>
@@ -41,48 +41,67 @@ Population-genomic variant calls for 20 *Phocoena sinus* samples ([NCBI taxon 42
 
 ## Sample QC
 
-The 20 of 20 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 44.6×** (IQR 40.1–46.9), over mapped reads.
+**12 of 20** samples in the default cohort across 1 population; **15 of 20** pass QC; **11** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Northern Gulf of California | 20 | 15 | 15 | 12 | 11 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (8):** 5 QC failure · 2 relatedness · 1 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 13 pass · 1 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [190 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [22 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 15 samples that pass QC</summary>
+
+**Mean depth 45.1×** (IQR 43.4–47.0), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
-| 5–10× | 1 | ██ |
-| 10–15× | 1 | ██ |
-| 15–20× | 1 | ██ |
-| 20–30× | 1 | ██ |
 | 30–40× | 1 | ██ |
-| 40–60× | 15 | ██████████████████████████████ |
+| 40–60× | 14 | ██████████████████████████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 44.6× | 8.3× `SAMN20563476` – 53.0× `SAMN20563460` |
-| Reads mapped | 99.9% | 96.4% `SAMN20563476` – 100.0% `SAMN20563478` |
-| Properly paired | 99.0% | 91.2% `SAMN12325353` – 99.4% `SAMN20563462` |
-| Missingness F_MISS | 0.024 | 0.019 `SAMN20563467` – 0.216 `SAMN12325353` |
-| Inbreeding coefficient F | 0.149 | -1.608 `SAMN20563464` – 0.261 `SAMN20563460` |
+| Mean depth | 45.1× | 39.1× `SAMN20563477` – 53.0× `SAMN20563460` |
+| Reads mapped | 99.9% | 99.8% `SAMN20563474` – 100.0% `SAMN20563478` |
+| Properly paired | 99.1% | 97.3% `SAMN20563477` – 99.4% `SAMN20563462` |
+| Missingness F_MISS | 0.022 | 0.019 `SAMN20563467` – 0.034 `SAMN20563465` |
+| Inbreeding coefficient F | 0.178 | -0.105 `SAMN20563477` – 0.261 `SAMN20563460` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 190 pairs, 70 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 2 | █ |  |
-| 0.088–0.133 | 56 | ██████████████████████████████ | second degree from here |
-| 0.133–0.177 | 52 | ████████████████████████████ |  |
-| 0.177–0.221 | 8 | ████ | first degree from here |
-| 0.221–0.265 | 0 |  |  |
-| 0.265–0.309 | 2 | █ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_008692025.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_008692025.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 21 samples (0 of 2 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 20 of 20 samples (2 of 2 BioProjects).
 
 - **[PRJNA751981](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA751981)** · 20 samples · Phocoena sinus whole genome raw sequence reads
-  - *citation not yet reviewed*
+  - Robinson JA, Kyriazis CC, Nigenda-Morales SF, Beichman AC, Rojas-Bracho L, Robertson KM, Fontaine MC, Wayne RK, Lohmueller KE, Taylor BL, Morin PA (2022). The critically endangered vaquita is not doomed to extinction by inbreeding depression. Science 376: 635-639 (PMC9881057, NIH author manuscript NIHMS1864134, PMID 35511971) [doi:10.1126/science.abm1742](https://doi.org/10.1126/science.abm1742) · 19 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna751981-1)
+  - Morin PA, Archer FI, Avila CD, Balacco JR, Bukhman YV, Chow W, Fedrigo O, Formenti G, Fronczek JA, Fungtammasan A, Gulland FMD, Haase B, Heide-Jorgensen MP, Houck ML, Howe K, Misuraca AC, Mountcastle J, Musser W, Paez S, Pelan S, Phillippy A, Rhie A, Robinson J, Rojas-Bracho L, Rowles TK, Ryder OA, Smith CR, Stevenson S, Taylor BL, Teilmann J, Torrance J, Wells RS, Westgate AJ, Jarvis ED (2021). Reference genome and demographic history of the most endangered marine mammal, the vaquita. Molecular Ecology Resources 21: 1008-1020 (PMC8247363, PMID 33089966) [doi:10.1111/1755-0998.13284](https://doi.org/10.1111/1755-0998.13284) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna751981-2)
 - **[PRJNA1008625](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008625)** · 1 sample · Phocoena sinus (Vaquita) genome, mPhoSin1, sequence data
-  - *citation not yet reviewed*
+  - Morin PA, Archer FI, Avila CD, Balacco JR, Bukhman YV, Chow W, Fedrigo O, Formenti G, Fronczek JA, Fungtammasan A, Gulland FMD, Haase B, Heide-Jorgensen MP, Houck ML, Howe K, Misuraca AC, Mountcastle J, Musser W, Paez S, Pelan S, Phillippy A, Rhie A, Robinson J, Rojas-Bracho L, Rowles TK, Ryder OA, Smith CR, Stevenson S, Taylor BL, Teilmann J, Torrance J, Wells RS, Westgate AJ, Jarvis ED (2021). Reference genome and demographic history of the most endangered marine mammal, the vaquita. Molecular Ecology Resources 21: 1008-1020 (PMC8247363, PMID 33089966) [doi:10.1111/1755-0998.13284](https://doi.org/10.1111/1755-0998.13284) · [evidence](sample_qc/papers.md#prjna1008625)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -90,22 +109,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (20 of 20):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/phocoena-sinus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/phocoena-sinus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 1.4 GiB file
-bcftools view -S pass.txt -Oz -o phocoena-sinus.pass.vcf.gz \
+# the default cohort (12 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (11 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (15 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (15 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 1.4 GiB file
+bcftools view -S default.txt -Oz -o phocoena-sinus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/vcfs/filtered.vcf.gz
 
-# their alignments, 904.7 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 605.6 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_008692025.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

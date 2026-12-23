@@ -3,12 +3,14 @@
 
 Population-genomic variant calls for 14 *Sus scrofa domesticus* samples ([NCBI taxon 9823](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9823)), produced by snpArcher against `GCA_048338725.1` and published on GenomeArk.
 
-> [!WARNING]
+> [!CAUTION]
 > **PASS** · validated 2026-12-03 · `GCA_048338725.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · none of the 12 passing samples is wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · no sample is in the default cohort (12 of 14 pass QC). See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 14 *Sus scrofa domesticus* samples ([NCBI t
 | Reference assembly | [`GCA_048338725.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048338725.1/) — T2T_pig1.0, Complete Genome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 14 across 15 sheet rows, all from SRA runs |
-| Pass sample QC | **12** of 14 · 2 fail: pool-seq 1, duplicate 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 12 domesticated |
-| Location, passing | 3 with a place name only · 9 with none |
+| Pass sample QC | **12** of 14 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **0** of 14 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 49,415,015 |
 
 <details>
@@ -40,11 +42,37 @@ Population-genomic variant calls for 14 *Sus scrofa domesticus* samples ([NCBI t
 
 ## Sample QC
 
-The 12 of 14 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+> [!CAUTION]
+> **No sample is in the default cohort.** 12 samples pass QC, but none is wild or possibly wild.
+
+**12 of 14** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| European domestic | 7 | 6 | 0 | 0 | 0 |
+| Chinese domestic | 5 | 5 | 0 | 0 | 0 |
+| *Unassigned* | 2 | 1 | 0 | 0 | 0 |
+| **Total** | 14 | 12 | 0 | 0 | 0 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (14):** 12 sample type · 2 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [78 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [14 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 12 samples that pass QC</summary>
 
 **Mean depth 12.3×** (IQR 11.5–25.1), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 1 | █████ |
 | 10–15× | 6 | ██████████████████████████████ |
@@ -53,7 +81,7 @@ The 12 of 14 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 30–40× | 1 | █████ |
 | 40–60× | 1 | █████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 12.3× | 8.2× `SAMEA115710963` – 57.5× `SAMN43144123` |
 | Reads mapped | 99.8% | 92.3% `SAMEA7059338` – 100.0% `SAMEA13915333` |
@@ -61,40 +89,36 @@ The 12 of 14 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.042 | 0.024 `SAMN43144123` – 0.050 `SAMEA115710963` |
 | Inbreeding coefficient F | 0.344 | 0.090 `SAMN22234330` – 0.487 `SAMN28745148` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 66 pairs, 65 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 0 |  |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 0 |  | first degree from here |
-| 0.221–0.265 | 1 | ██████████████████████████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_048338725.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_048338725.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 14 samples (0 of 9 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 11 of 14 samples (8 of 9 BioProjects).
 
 - **[PRJEB71922](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB71922)** · 3 samples · Cross_species_Colonies_WGS_LCMB
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjeb71922)
 - **[PRJNA531381](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA531381)** · 3 samples · Sus scrofa domesticus breed:Ningxiang Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Ma H, Jiang J, He J, Liu H, Han L, Gong Y, et al. (2022) Long-read assembly of the Chinese indigenous Ningxiang pig genome and identification of genetic variations in fat metabolism among different breeds. Molecular Ecology Resources 22(4):1508-1520 [doi:10.1111/1755-0998.13550](https://doi.org/10.1111/1755-0998.13550) · [evidence](sample_qc/papers.md#prjna531381)
 - **[PRJNA754250](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA754250)** · 2 samples · 1k pigs project
-  - *citation not yet reviewed*
+  - Liu L, Yi G, Yao Y, et al. (2024) Multiomics analysis reveals signatures of selection and loci associated with complex traits in pigs. iMeta 3:e250 [doi:10.1002/imt2.250](https://doi.org/10.1002/imt2.250) · [evidence](sample_qc/papers.md#prjna754250)
 - **[PRJEB39374](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB39374)** · 1 sample · Sequencing of Swiss Large White pigs to assess genomic variation
-  - *citation not yet reviewed*
+  - Noskova A, Bhati M, Kadri NK, et al. (2021) Characterization of a haplotype-reference panel for genotyping by low-pass sequencing in Swiss Large White pigs. BMC Genomics 22:290 [doi:10.1186/s12864-021-07610-5](https://doi.org/10.1186/s12864-021-07610-5) · [evidence](sample_qc/papers.md#prjeb39374)
 - **[PRJEB51909](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB51909)** · 1 sample · Large White diversity and evolution
-  - *citation not yet reviewed*
+  - Boitard S, Liaubet L, Paris C, et al. (2023) Whole-genome sequencing of cryopreserved resources from French Large White pigs at two distinct sampling times reveals strong signatures of convergent and divergent selection between the dam and sire lines. Genetics Selection Evolution 55:13 [doi:10.1186/s12711-023-00789-z](https://doi.org/10.1186/s12711-023-00789-z) · [evidence](sample_qc/papers.md#prjeb51909)
 - **[PRJNA1147173](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1147173)** · 1 sample · Sus scrofa scrofa breed:Huai pig Genome sequencing
-  - *citation not yet reviewed*
+  - Du H, Lu S, Huang Q, et al. (2024) Chromosome-level genome assembly of Huai pig (Sus scrofa). Scientific Data 11:1072 [doi:10.1038/s41597-024-03921-w](https://doi.org/10.1038/s41597-024-03921-w) · [evidence](sample_qc/papers.md#prjna1147173)
 - **[PRJNA238851](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA238851)** · 1 sample · Sus scrofa scrofa strain:Tongcheng pigs Genome sequencing
-  - *citation not yet reviewed*
+  - Wang C, Wang H, Zhang Y, Tang Z, Li K, Liu B (2015) Genome-wide analysis reveals artificial selection on coat colour and reproductive traits in Chinese domestic pigs. Molecular Ecology Resources 15(2):414-424 [doi:10.1111/1755-0998.12311](https://doi.org/10.1111/1755-0998.12311) · [evidence](sample_qc/papers.md#prjna238851)
 - **[PRJNA418771](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA418771)** · 1 sample · Sus scrofa scrofa breed:NS Genome sequencing
-  - *citation not yet reviewed*
+  - D'Alessandro E, Giosa D, Sapienza I, et al. (2019) Whole genome SNPs discovery in Nero Siciliano pig. Genetics and Molecular Biology 42(3):594-599 [doi:10.1590/1678-4685-gmb-2018-0169](https://doi.org/10.1590/1678-4685-gmb-2018-0169) · [evidence](sample_qc/papers.md#prjna418771)
 - **[PRJNA842867](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA842867)** · 1 sample · Nucleotide resolution genetic mapping in pigs by publicly accessible whole genome imputation
-  - *citation not yet reviewed*
+  - Ding R, Savegnago R, Liu J, et al. (2023) The SWine IMputation (SWIM) haplotype reference panel enables nucleotide resolution genetic mapping in pigs. Communications Biology 6:577 [doi:10.1038/s42003-023-04933-9](https://doi.org/10.1038/s42003-023-04933-9) · [evidence](sample_qc/papers.md#prjna842867)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -102,21 +126,25 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (12 of 14):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/sus-scrofa-domesticus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/sus-scrofa-domesticus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 6.7 GiB file
+# every sample that passes QC (12 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# the VCF with only the samples in one list; reads the whole 6.7 GiB file
 bcftools view -S pass.txt -Oz -o sus-scrofa-domesticus.pass.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/vcfs/raw.vcf.gz
 
-# their alignments, 276.8 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/bams/$s.bam.csi ./bams/
+# alignments for every sample that passes QC, 276.8 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/bams/$s.bam.csi" ./bams/
 done < pass.txt
 ```
 
