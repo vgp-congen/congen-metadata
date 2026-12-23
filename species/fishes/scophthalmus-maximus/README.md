@@ -3,12 +3,14 @@
 
 Population-genomic variant calls for 15 *Scophthalmus maximus* samples ([NCBI taxon 52904](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52904)), produced by snpArcher against `GCA_963854745.1` and published on GenomeArk.
 
-> [!WARNING]
+> [!CAUTION]
 > **PASS** · validated 2026-12-03 · `GCA_963854745.1`
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · none of the 15 passing samples is wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · no sample is in the default cohort (13 of 15 pass QC). See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 15 *Scophthalmus maximus* samples ([NCBI ta
 | Reference assembly | [`GCA_963854745.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963854745.1/) — fScoMax1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 15 across 23 sheet rows, all from SRA runs |
-| Pass sample QC | **15** of 15 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 11 hatchery/farmed stock · 3 hatchery/farmed stock (possible) · 1 unknown |
-| Location, passing | 11 with coordinates · 4 with none |
+| Pass sample QC | **13** of 15 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **0** of 15 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 6,239,765 |
 
 <details>
@@ -40,53 +42,72 @@ Population-genomic variant calls for 15 *Scophthalmus maximus* samples ([NCBI ta
 
 ## Sample QC
 
-The 15 of 15 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 15.4×** (IQR 13.8–17.2), over mapped reads.
+> [!CAUTION]
+> **No sample is in the default cohort.** 13 samples pass QC, but none is wild or possibly wild.
 
-| mean depth | samples |  |
+**13 of 15** pass QC. The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Spanish breeding stock | 10 | 10 | 0 | 0 | 0 |
+| *Unassigned* | 5 | 3 | 0 | 0 | 0 |
+| **Total** | 15 | 13 | 0 | 0 | 0 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (15):** 13 sample type · 2 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [91 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [16 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 13 samples that pass QC</summary>
+
+**Mean depth 14.7×** (IQR 13.8–15.7), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 7 | ██████████████████████████████ |
-| 15–20× | 5 | █████████████████████ |
+| 15–20× | 4 | █████████████████ |
 | 20–30× | 0 |  |
 | 30–40× | 1 | ████ |
 | 40–60× | 0 |  |
 | 60–100× | 1 | ████ |
-| 100×+ | 1 | ████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 15.4× | 12.2× `SAMN15907225` – 139.8× `SAMN15667284` |
+| Mean depth | 14.7× | 12.2× `SAMN15907225` – 75.6× `SAMN24443466` |
 | Reads mapped | 99.4% | 95.0% `SAMN11618026` – 99.4% `SAMN15907216` |
-| Properly paired | 95.1% | 84.6% `SAMN11618026` – 97.0% `SAMN24443466` |
-| Missingness F_MISS | 0.063 | 0.037 `SAMN24443466` – 0.192 `SAMN11618027` |
-| Inbreeding coefficient F | 0.009 | -1.258 `SAMN15667284` – 0.927 `SAMN24443466` |
+| Properly paired | 95.3% | 84.6% `SAMN11618026` – 97.0% `SAMN24443466` |
+| Missingness F_MISS | 0.063 | 0.037 `SAMN24443466` – 0.079 `SAMEA3673148` |
+| Inbreeding coefficient F | 0.013 | -0.004 `SAMN15907219` – 0.927 `SAMN24443466` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 105 pairs, 58 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 30 | ██████████████████████████████ |  |
-| 0.088–0.133 | 12 | ████████████ | second degree from here |
-| 0.133–0.177 | 1 | █ |  |
-| 0.177–0.221 | 0 |  | first degree from here |
-| 0.221–0.265 | 2 | ██ |  |
-| 0.265–0.309 | 2 | ██ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963854745.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_963854745.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 15 samples (0 of 4 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 15 of 15 samples (4 of 4 BioProjects).
 
 - **[PRJNA649485](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA649485)** · 11 samples · Chromosome differentiaion between Z and W potentially involved in sex determination in turbot
-  - *citation not yet reviewed*
+  - Martínez P, Robledo D, Taboada X, Blanco A, Moser M, Maroso F, Hermida M, Gómez-Tato A, Álvarez-Blázquez B, Cabaleiro S, Piferrer F, Bouza C, Lien S, Viñas AM 2021. A genome-wide association study, supported by a new chromosome-level genome assembly, suggests sox2 as a main driver of the undifferentiatiated ZZ/ZW sex determination of turbot (Scophthalmus maximus). Genomics 113(4):1705-1718 [doi:10.1016/j.ygeno.2021.04.007](https://doi.org/10.1016/j.ygeno.2021.04.007) · [evidence](sample_qc/papers.md#prjna649485)
 - **[PRJNA542243](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA542243)** · 2 samples · Draft genomes of female and male turbot (Scophthalmus maximus)
-  - *citation not yet reviewed*
+  - Xu X-W, Shao C-W, Xu H, Zhou Q, You F, Wang N, Li W-L, Li M, Chen S-L 2020. Draft genomes of female and male turbot Scophthalmus maximus. Scientific Data 7:90 [doi:10.1038/s41597-020-0426-6](https://doi.org/10.1038/s41597-020-0426-6) · [evidence](sample_qc/papers.md#prjna542243)
 - **[PRJEB11743](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB11743)** · 1 sample · WHOLE GENOME SEQUENCING OF TURBOT: A FISH ADAPTED TO DEMERSAL LIFE
-  - *citation not yet reviewed*
+  - Figueras A, Robledo D, Corvelo A, Hermida M, Pereiro P, Rubiolo JA, et al. (31 authors, last Martínez P) 2016. Whole genome sequencing of turbot (Scophthalmus maximus; Pleuronectiformes): a fish adapted to demersal life. DNA Research 23(3):181-192 [doi:10.1093/dnares/dsw007](https://doi.org/10.1093/dnares/dsw007) · [evidence](sample_qc/papers.md#prjeb11743)
 - **[PRJNA792617](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA792617)** · 1 sample · Identification of stress-related genes by co-expression network analysis based on the improved turbot genome
-  - *citation not yet reviewed*
+  - Xu X-W, Zheng W, Meng Z, Xu W, Liu Y, Chen S 2022. Identification of stress-related genes by co-expression network analysis based on the improved turbot genome. Scientific Data 9:374 [doi:10.1038/s41597-022-01458-4](https://doi.org/10.1038/s41597-022-01458-4) · [evidence](sample_qc/papers.md#prjna792617)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -94,21 +115,25 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (15 of 15):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/scophthalmus-maximus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/scophthalmus-maximus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 983.7 MiB file
+# every sample that passes QC (13 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# the VCF with only the samples in one list; reads the whole 983.7 MiB file
 bcftools view -S pass.txt -Oz -o scophthalmus-maximus.pass.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/vcfs/raw.vcf.gz
 
-# their alignments, 121.3 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/bams/$s.bam.bai ./bams/
+# alignments for every sample that passes QC, 77.0 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_963854745.1/bams/$s.bam.bai" ./bams/
 done < pass.txt
 ```
 

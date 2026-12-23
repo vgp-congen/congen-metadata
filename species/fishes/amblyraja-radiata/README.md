@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 50 *Amblyraja radiata* samples ([NCBI taxon 386614](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=386614)), produced by snpArcher against `GCA_010909765.2` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_010909765.2`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 50 *Amblyraja radiata* samples ([NCBI taxon
 | Reference assembly | [`GCA_010909765.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_010909765.2/) — sAmbRad1.1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 50 across 55 sheet rows, all from SRA runs |
-| Pass sample QC | **49** of 50 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 49 wild |
-| Location, passing | 49 with coordinates |
+| Pass sample QC | **49** of 50 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **47** of 50 · strict subset 47 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 195,960,383 |
 
 <details>
@@ -39,37 +41,70 @@ Population-genomic variant calls for 50 *Amblyraja radiata* samples ([NCBI taxon
 
 ## Sample QC
 
-The 49 of 50 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 23.6×** (IQR 21.7–25.6), over mapped reads.
+**47 of 50** samples in the default cohort across 2 populations; **49 of 50** pass QC; **47** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Northeast Atlantic | 28 | 27 | 27 | 27 | 27 |
+| Northwest Atlantic | 22 | 22 | 22 | 20 | 20 |
+| **Total** | 50 | 49 | 49 | 47 | 47 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (3):** 2 DNA quality · 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 47 pass · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [1,225 measured pairs](sample_qc/kinship.tsv) · [53 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 49 samples that pass QC</summary>
+
+**Mean depth 23.2×** (IQR 21.7–25.6), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
-| 15–20× | 6 | █████ |
-| 20–30× | 39 | ██████████████████████████████ |
+| 15–20× | 7 | ██████ |
+| 20–30× | 38 | ██████████████████████████████ |
 | 30–40× | 2 | ██ |
 | 40–60× | 2 | ██ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 23.6× | 18.8× `SAMN44979976` – 48.6× `SAMN44979993` |
-| Reads mapped | 99.5% | 97.8% `SAMN44979982` – 99.6% `SAMN44979977` |
-| Properly paired | 91.0% | 87.9% `SAMN44979982` – 94.4% `SAMN44979972` |
-| Missingness F_MISS | 0.058 | 0.042 `SAMN44979967` – 0.104 `SAMN44979972` |
-| Inbreeding coefficient F | 0.092 | -0.078 `SAMN44979951` – 0.141 `SAMN44979956` |
+| Mean depth | 23.2× | 16.5× `SAMN09948523` – 48.6× `SAMN44979993` |
+| Reads mapped | 99.5% | 97.7% `SAMN09948523` – 99.6% `SAMN44979977` |
+| Properly paired | 91.0% | 74.7% `SAMN09948523` – 94.4% `SAMN44979972` |
+| Missingness F_MISS | 0.058 | 0.042 `SAMN44979967` – 0.213 `SAMN09948523` |
+| Inbreeding coefficient F | 0.095 | 0.027 `SAMN44979980` – 0.220 `SAMN09948523` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,176 pairs, 1,176 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_010909765.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_010909765.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 50 samples (0 of 2 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 50 of 50 samples (2 of 2 BioProjects).
 
 - **[PRJNA1189519](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1189519)** · 49 samples · Whole Genome data of the thorny skate (Amblyraja radiata) and the arctic skate (Amblyraja hyperborea)
-  - *citation not yet reviewed*
+  - Lesturgie P, Denton JSS, Yang L, Corrigan S, Kneebone J, Laso-Jadart R, Lynghammar A, Fedrigo O, Mona S, Naylor GJP (2025). Short-term evolutionary implications of an introgressed size-determining supergene in a vulnerable population. Nature Communications 16:1096 [doi:10.1038/s41467-025-56126-z](https://doi.org/10.1038/s41467-025-56126-z) · [evidence](sample_qc/papers.md#prjna1189519)
 - **[PRJNA1008113](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008113)** · 1 sample · Amblyraja radiata (thorny skate) genome, sAmbRad1, sequence data.
-  - *citation not yet reviewed*
+  - Rhie A, McCarthy SA, Fedrigo O, Damas J, Formenti G, Koren S et al. (2021). Towards complete and error-free genome assemblies of all vertebrate species. Nature 592:737-746 [doi:10.1038/s41586-021-03451-0](https://doi.org/10.1038/s41586-021-03451-0) · [evidence](sample_qc/papers.md#prjna1008113)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -77,22 +112,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (49 of 50):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/amblyraja-radiata/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/amblyraja-radiata
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 83.9 GiB file
-bcftools view -S pass.txt -Oz -o amblyraja-radiata.pass.vcf.gz \
+# the default cohort (47 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (47 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (49 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (49 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 83.9 GiB file
+bcftools view -S default.txt -Oz -o amblyraja-radiata.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/vcfs/filtered.vcf.gz
 
-# their alignments, 1651.3 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 1582.4 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_010909765.2/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

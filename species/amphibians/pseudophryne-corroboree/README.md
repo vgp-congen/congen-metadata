@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 20 *Pseudophryne corroboree* samples ([NCBI taxon 495146](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=495146)), produced by snpArcher against `GCA_028390025.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_028390025.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 20 *Pseudophryne corroboree* samples ([NCBI
 | Reference assembly | [`GCA_028390025.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028390025.1/) — aPseCor3.hap2, Chromosome |
 | Variant caller | — |
 | Samples | 20, all from SRA runs |
-| Pass sample QC | **20** of 20 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 20 wild |
-| Location, passing | 20 with a place name only |
+| Pass sample QC | **20** of 20 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **19** of 20 · strict subset 19 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 67,810,043 |
 
 <details>
@@ -38,17 +40,41 @@ Population-genomic variant calls for 20 *Pseudophryne corroboree* samples ([NCBI
 
 ## Sample QC
 
-The 20 of 20 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**19 of 20** samples in the default cohort across 2 populations; **20 of 20** pass QC; **19** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Manjar | 4 | 4 | 4 | 4 | 4 |
+| Non-Manjar founders | 16 | 16 | 16 | 15 | 15 |
+| **Total** | 20 | 20 | 20 | 19 | 19 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (1):** 1 relatedness. Each sample's reason is in the [summary](sample_qc/README.md).
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [190 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [20 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 20 samples that pass QC</summary>
 
 **Mean depth 13.3×** (IQR 12.5–14.3), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 17 | ██████████████████████████████ |
 | 15–20× | 2 | ████ |
 | 20–30× | 1 | ██ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 13.3× | 11.5× `SAMN40463426` – 27.1× `SAMN40463429` |
 | Reads mapped | 99.8% | 99.6% `SAMN40463432` – 99.8% `SAMN40463435` |
@@ -56,23 +82,20 @@ The 20 of 20 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.130 | 0.087 `SAMN40463429` – 0.141 `SAMN40463417` |
 | Inbreeding coefficient F | 0.165 | -0.076 `SAMN40463421` – 0.281 `SAMN40463420` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 190 pairs, 181 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 3 | ██████████████████ |  |
-| 0.088–0.133 | 5 | ██████████████████████████████ | second degree from here |
-| 0.133–0.177 | 0 |  |  |
-| 0.177–0.221 | 1 | ██████ | first degree from here |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028390025.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028390025.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 20 samples (0 of 1 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 20 of 20 samples (1 of 1 BioProjects).
 
 - **[PRJNA1088171](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1088171)** · 20 samples · Pseudophryne corroboree whole genome sequencing
-  - *citation not yet reviewed*
+  - Davidson MJ, Zenger KR, Keogh JS, Berger L, Skerratt LF, Kosch TA. 2026. Design and Application of a Genome-Wide SNP Array to Improve Conservation Outcomes in the Critically Endangered Southern Corroboree Frog. Molecular Ecology Resources 26(3): e70080 (PMC12981369, PMID 41818040). Cited with its Supplemental Information (Figure S1, Tables S1-S7) [doi:10.1111/1755-0998.70080](https://doi.org/10.1111/1755-0998.70080) · [evidence](sample_qc/papers.md#prjna1088171)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -80,22 +103,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (20 of 20):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/amphibians/pseudophryne-corroboree/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/amphibians/pseudophryne-corroboree
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 10.0 GiB file
-bcftools view -S pass.txt -Oz -o pseudophryne-corroboree.pass.vcf.gz \
+# the default cohort (19 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (19 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (20 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (20 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 10.0 GiB file
+bcftools view -S default.txt -Oz -o pseudophryne-corroboree.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/vcfs/filtered.vcf.gz
 
-# their alignments, 991.1 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 944.6 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028390025.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

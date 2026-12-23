@@ -8,7 +8,9 @@ Population-genomic variant calls for 31 *Neofelis nebulosa* samples ([NCBI taxon
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · only 2 of 23 passing samples are wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 2 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 31 *Neofelis nebulosa* samples ([NCBI taxon
 | Reference assembly | [`GCA_028018385.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028018385.1/) — mNeoNeb1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 31, all from SRA runs |
-| Pass sample QC | **23** of 31 · 8 fail: non-WGS 1, QC problem 2, duplicate 5 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 2 wild · 5 captive breeding · 2 captive, origin unknown · 14 unknown |
-| Location, passing | 3 with coordinates · 5 with a place name only · 15 with none |
+| Pass sample QC | **23** of 31 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **2** of 31 · strict subset 2 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 15,594,164 |
 
 <details>
@@ -41,51 +43,69 @@ Population-genomic variant calls for 31 *Neofelis nebulosa* samples ([NCBI taxon
 
 ## Sample QC
 
-The 23 of 31 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**2 of 31** samples in the default cohort; **23 of 31** pass QC; **2** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+**Outside the default cohort (29):** 21 sample type · 8 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!WARNING]
+> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
+>
+> - [DEC19](sample_qc/decisions.md#dec19) · Are the P1 animals sampled at Hekou (S3, with its copy S2) and Ruili (S5) wild-born? *interim: wild (possible) for all three, so SAMN32324409 and SAMN32324411 form the default cohort; the alternative reading, unknown, would leave the cohort empty.* (3 samples)
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [435 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [36 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 23 samples that pass QC</summary>
 
 **Mean depth 22.3×** (IQR 20.5–26.5), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 15–20× | 5 | ████████████ |
 | 20–30× | 13 | ██████████████████████████████ |
 | 30–40× | 4 | █████████ |
 | 40–60× | 1 | ██ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 22.3× | 17.2× `SAMN46900642` – 51.9× `SAMN32324426` |
+| Mean depth | 22.3× | 17.2× `SAMN40727541` – 51.9× `SAMN32324426` |
 | Reads mapped | 99.9% | 99.5% `SAMN32324422` – 100.0% `SAMN38116531` |
 | Properly paired | 98.8% | 97.7% `SAMN32324420` – 99.3% `SAMN32324426` |
 | Missingness F_MISS | 0.047 | 0.034 `SAMN32324411` – 0.059 `SAMN38116526` |
 | Inbreeding coefficient F | 0.125 | -0.096 `SAMN40727540` – 0.261 `SAMN32324414` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 253 pairs, 239 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 6 | ██████████████████████████████ |  |
-| 0.088–0.133 | 2 | ██████████ | second degree from here |
-| 0.133–0.177 | 3 | ███████████████ |  |
-| 0.177–0.221 | 2 | ██████████ | first degree from here |
-| 0.221–0.265 | 1 | █████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028018385.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028018385.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 31 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 29 of 31 samples (5 of 5 BioProjects).
 
 - **[PRJNA914225](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA914225)** · 21 samples · Neofelis
-  - *citation not yet reviewed*
+  - Yuan J, Wang G, Zhao L, Kitchener AC, Sun T, Chen W, Huang C, Wang C, Xu X, Wang J, Lu H, Xu L, Jiangzuo Q, Murphy WJ, Wu D, Li G (2023) How genomic insights into the evolutionary history of clouded leopards inform their conservation. Science Advances 9(40):eadh9143 [doi:10.1126/sciadv.adh9143](https://doi.org/10.1126/sciadv.adh9143) · [evidence](sample_qc/papers.md#prjna914225)
 - **[PRJNA1031634](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031634)** · 5 samples · Neofelis nebulosa Raw sequence reads
-  - *citation not yet reviewed*
+  - Armstrong EE, Carey SB, Harkess A, Zenato Lazzari G, Solari KA, Maldonado JE, Fleischer RC, Aziz N, Walsh P, Koepfli KP, Eizirik E, Petrov DA, Campana MG (2025) Parameterizing Pantherinae: de novo mutation rate estimates from Panthera and Neofelis pedigrees. Genome Biology and Evolution 17(4):evaf060 [doi:10.1093/gbe/evaf060](https://doi.org/10.1093/gbe/evaf060) · 3 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna1031634-1)
+  - *no publication found* · 2 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna1031634-2)
 - **[PRJNA1092733](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1092733)** · 3 samples · Mutation rate of the Pantherinae
-  - *citation not yet reviewed*
+  - Armstrong EE, Carey SB, Harkess A, Zenato Lazzari G, Solari KA, Maldonado JE, Fleischer RC, Aziz N, Walsh P, Koepfli KP, Eizirik E, Petrov DA, Campana MG (2025) Parameterizing Pantherinae: de novo mutation rate estimates from Panthera and Neofelis pedigrees. Genome Biology and Evolution 17(4):evaf060 [doi:10.1093/gbe/evaf060](https://doi.org/10.1093/gbe/evaf060) · [evidence](sample_qc/papers.md#prjna1092733)
 - **[PRJNA555324](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA555324)** · 1 sample · Neofelis nebulosa and Neofelis diardi Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Bursell MG, Dikow RB, Figueiró HV, Dudchenko O, Flanagan JP, Aiden EL, Goossens B, Nathan SK, Johnson WE, Koepfli KP, Frandsen PB (2022) Whole genome analysis of clouded leopard species reveals an ancient divergence and distinct demographic histories. iScience 25(12):105647 [doi:10.1016/j.isci.2022.105647](https://doi.org/10.1016/j.isci.2022.105647) · [evidence](sample_qc/papers.md#prjna555324)
 - **[PRJNA611920](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA611920)** · 1 sample · The evolutionary history of extinct and living lions
-  - *citation not yet reviewed*
+  - de Manuel M, Barnett R, Sandoval-Velasco M, Yamaguchi N, Garrett Vieira F, Zepeda Mendoza ML, Liu S, Martin MD, Sinding MHS, Mak SST, Carøe C, Liu S, Guo C, Zheng J, Zazula G, Baryshnikov G, Eizirik E, Koepfli KP, Johnson WE, Antunes A, Sicheritz-Ponten T, Gopalakrishnan S, Larson G, Yang H, O'Brien SJ, Hansen AJ, Zhang G, Marques-Bonet T, Gilbert MTP (2020) The evolutionary history of extinct and living lions. Proceedings of the National Academy of Sciences USA 117(20):10927-10934 [doi:10.1073/pnas.1919423117](https://doi.org/10.1073/pnas.1919423117) · [evidence](sample_qc/papers.md#prjna611920)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -93,22 +113,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (23 of 31):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/neofelis-nebulosa/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/neofelis-nebulosa
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 5.2 GiB file
-bcftools view -S pass.txt -Oz -o neofelis-nebulosa.pass.vcf.gz \
+# the default cohort (2 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (2 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (23 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (2 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 5.2 GiB file
+bcftools view -S default.txt -Oz -o neofelis-nebulosa.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/vcfs/filtered.vcf.gz
 
-# their alignments, 578.4 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 66.5 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

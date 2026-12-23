@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 21 *Dryobates pubescens* samples ([NCBI taxon 118200](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=118200)), produced by snpArcher against `GCA_014839835.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_014839835.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 21 *Dryobates pubescens* samples ([NCBI tax
 | Reference assembly | [`GCA_014839835.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014839835.1/) — bDryPub1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 21 across 22 sheet rows, all from SRA runs |
-| Pass sample QC | **20** of 21 · 1 fail: QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 20 wild |
-| Location, passing | 8 with coordinates · 11 with a place name only · 1 with none |
+| Pass sample QC | **21** of 21 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **20** of 21 · strict subset 20 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 40,940,451 |
 
 <details>
@@ -39,43 +41,78 @@ Population-genomic variant calls for 21 *Dryobates pubescens* samples ([NCBI tax
 
 ## Sample QC
 
-The 20 of 21 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 17.5×** (IQR 10.4–20.2), over mapped reads.
+**20 of 21** samples in the default cohort across 3 populations; **21 of 21** pass QC; **20** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| East | 16 | 16 | 16 | 15 | 15 |
+| Rocky Mountains | 2 | 2 | 2 | 2 | 2 |
+| Pacific Northwest | 2 | 2 | 2 | 2 | 2 |
+| *Unassigned* | 1 | 1 | 1 | 1 | 1 |
+| **Total** | 21 | 21 | 21 | 20 | 20 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (1):** 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 20 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [210 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [34 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 21 samples that pass QC</summary>
+
+**Mean depth 19.2×** (IQR 10.4–21.5), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 3 | ███████████████ |
 | 10–15× | 6 | ██████████████████████████████ |
 | 15–20× | 6 | ██████████████████████████████ |
-| 20–30× | 5 | █████████████████████████ |
+| 20–30× | 6 | ██████████████████████████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 17.5× | 8.8× `SAMN32543631` – 29.3× `SAMN48575285` |
+| Mean depth | 19.2× | 8.8× `SAMN32543631` – 29.3× `SAMN48575285` |
 | Reads mapped | 99.2% | 98.4% `SAMN32543622` – 99.5% `SAMN48575279` |
-| Properly paired | 96.8% | 94.8% `SAMN32543622` – 97.5% `SAMN48575279` |
-| Missingness F_MISS | 0.033 | 0.023 `SAMN48575285` – 0.057 `SAMN09081280` |
-| Inbreeding coefficient F | 0.073 | -0.001 `SAMN48575285` – 0.284 `SAMN32543619` |
+| Properly paired | 96.8% | 91.3% `SAMN12629497` – 97.5% `SAMN48575279` |
+| Missingness F_MISS | 0.034 | 0.023 `SAMN48575285` – 0.192 `SAMN12629497` |
+| Inbreeding coefficient F | 0.073 | -0.135 `SAMN12629497` – 0.284 `SAMN32543619` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 190 pairs, 190 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_014839835.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_014839835.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 21 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 20 of 21 samples (4 of 5 BioProjects).
 
 - **[PRJNA1264660](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1264660)** · 10 samples · whole genome resequencing of downy and hairy woodpeckers for comparative analysis
-  - *citation not yet reviewed*
+  - Osipova E, Balakrishnan CN, Spottiswoode CN, Lund J, DaCosta JM, Hauber ME, Warren WC, Sorenson MD, Sackton TB (2026) Comparative population genomics reveals convergent adaptation across independent origins of avian obligate brood parasitism. Nature Ecology & Evolution 10(1):128-139 [doi:10.1038/s41559-025-02919-w](https://doi.org/10.1038/s41559-025-02919-w) · [evidence](sample_qc/papers.md#prjna1264660)
 - **[PRJNA917637](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA917637)** · 8 samples · Population genomics of Dryobates woodpeckers
-  - *citation not yet reviewed*
+  - Moreira LR, Smith BT (2023) Convergent genomic signatures of local adaptation across a continental-scale environmental gradient. Science Advances 9(20):eadd0560 [doi:10.1126/sciadv.add0560](https://doi.org/10.1126/sciadv.add0560) · [evidence](sample_qc/papers.md#prjna917637)
 - **[PRJNA1462765](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1462765)** · 1 sample · Dryobates pubescens (downy woodpecker) genome, bDryPub1, sequence data
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1462765)
 - **[PRJNA212874](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA212874)** · 1 sample · Dryobates pubescens Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Zhang G, Li C, Li Q, Li B, Larkin DM, Lee C, et al. (2014) Comparative genomics reveals insights into avian genome evolution and adaptation. Science 346(6215):1311-1320 [doi:10.1126/science.1251385](https://doi.org/10.1126/science.1251385) · [evidence](sample_qc/papers.md#prjna212874)
 - **[PRJNA464344](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA464344)** · 1 sample · Piciformes transposable elements
-  - *citation not yet reviewed*
+  - Manthey JD, Moyle RG, Boissinot S (2018) Multiple and independent phases of transposable element amplification in the genomes of Piciformes (woodpeckers and allies). Genome Biology and Evolution 10(6):1445-1456 [doi:10.1093/gbe/evy105](https://doi.org/10.1093/gbe/evy105) · [evidence](sample_qc/papers.md#prjna464344)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -83,22 +120,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (20 of 21):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/dryobates-pubescens/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/dryobates-pubescens
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 6.7 GiB file
-bcftools view -S pass.txt -Oz -o dryobates-pubescens.pass.vcf.gz \
+# the default cohort (20 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (20 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (21 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (21 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 6.7 GiB file
+bcftools view -S default.txt -Oz -o dryobates-pubescens.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/vcfs/raw.vcf.gz
 
-# their alignments, 186.8 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/bams/$s.bam.bai ./bams/
-done < pass.txt
+# alignments for the default cohort, 186.8 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014839835.1/bams/$s.bam.bai" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 66 *Cyclopterus lumpus* samples ([NCBI taxon 8103](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8103)), produced by snpArcher against `GCA_009769545.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_009769545.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 66 *Cyclopterus lumpus* samples ([NCBI taxo
 | Reference assembly | [`GCA_009769545.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009769545.1/) — fCycLum1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 66 across 68 sheet rows, all from SRA runs |
-| Pass sample QC | **64** of 66 · 2 fail: QC problem 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 64 wild |
-| Location, passing | 64 with a place name only |
+| Pass sample QC | **66** of 66 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **64** of 66 · strict subset 64 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 11,157,720 |
 
 <details>
@@ -39,38 +41,73 @@ Population-genomic variant calls for 66 *Cyclopterus lumpus* samples ([NCBI taxo
 
 ## Sample QC
 
-The 64 of 66 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 13.6×** (IQR 13.2–15.4), over mapped reads.
+**64 of 66** samples in the default cohort across 2 populations; **66 of 66** pass QC; **64** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Norwegian coast | 64 | 64 | 64 | 64 | 64 |
+| Northwest Atlantic | 2 | 2 | 0 | 0 | 0 |
+| **Total** | 66 | 66 | 64 | 64 | 64 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (2):** 1 DNA quality · 1 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 64 pass · 1 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [2,145 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [103 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 66 samples that pass QC</summary>
+
+**Mean depth 13.6×** (IQR 13.2–15.7), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 46 | ██████████████████████████████ |
 | 15–20× | 10 | ███████ |
-| 20–30× | 8 | █████ |
+| 20–30× | 9 | ██████ |
+| 30–40× | 0 |  |
+| 40–60× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 13.6× | 11.2× `SAMN46524662` – 26.6× `SAMN46524708` |
-| Reads mapped | 98.9% | 98.4% `SAMN46524704` – 99.1% `SAMN46524677` |
-| Properly paired | 97.3% | 96.8% `SAMN46524696` – 97.7% `SAMN46524677` |
-| Missingness F_MISS | 0.168 | 0.130 `SAMN46524708` – 0.182 `SAMN46524662` |
-| Inbreeding coefficient F | 0.049 | -0.008 `SAMN46524665` – 0.099 `SAMN46524677` |
+| Mean depth | 13.6× | 11.2× `SAMN46524662` – 57.2× `SAMN23286145` |
+| Reads mapped | 98.9% | 98.2% `SAMN12629502` – 99.1% `SAMN46524677` |
+| Properly paired | 97.3% | 76.3% `SAMN23286145` – 97.7% `SAMN46524677` |
+| Missingness F_MISS | 0.168 | 0.130 `SAMN46524708` – 0.268 `SAMN23286145` |
+| Inbreeding coefficient F | 0.049 | -0.080 `SAMN12629502` – 0.099 `SAMN46524677` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 2,016 pairs, 2,016 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_009769545.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_009769545.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 64 of 66 samples (1 of 3 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 65 of 66 samples (2 of 3 BioProjects).
 
 - **[PRJNA1218516](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1218516)** · 64 samples · ALLOCHRONY IN ATLANTIC LUMPFISH: GENOMIC AND OTOLITH SHAPE DIVERGENCE BETWEEN SPRING AND AUTUMN SPAWNERS
-  - Horaud M et al. (2025) Allochrony in Atlantic Lumpfish: Genomic and Otolith Shape Divergence Between Spring and Autumn Spawners [10.1002/ece3.70946](https://doi.org/10.1002/ece3.70946)
+  - Horaud M, Raventós N, Præbel K, Galià-Camps C, Pegueroles C, Carreras C, Pascual M, Tuset VM, Bhat S, Lynghammar A (2025). Allochrony in Atlantic Lumpfish: Genomic and Otolith Shape Divergence Between Spring and Autumn Spawners. Ecology and Evolution 15(2):e70946 [doi:10.1002/ece3.70946](https://doi.org/10.1002/ece3.70946) · [evidence](sample_qc/papers.md#prjna1218516)
 - **[PRJNA1462766](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1462766)** · 1 sample · Cyclopterus lumpus (lumpfish) genome, fCycLum1, sequence data
-  - *citation not yet reviewed*
+  - Holborn MK, Einfeldt AL, Kess T, Duffy SJ, Messmer AM, Langille BL, Brachmann MK, Gauthier J, Bentzen P, Knutsen TM, Kent M, Boyce D, Bradbury IR (2022). Reference genome of lumpfish Cyclopterus lumpus Linnaeus provides evidence of male heterogametic sex determination through the AMH pathway. Molecular Ecology Resources 22(4):1427-1439 [doi:10.1111/1755-0998.13565](https://doi.org/10.1111/1755-0998.13565) · [evidence](sample_qc/papers.md#prjna1462766)
 - **[PRJNA781657](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA781657)** · 1 sample · Cyclopterus lumpus isolate:Atl_lumpfish Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna781657)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -78,22 +115,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009769545.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (64 of 66):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/cyclopterus-lumpus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/cyclopterus-lumpus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 4.4 GiB file
-bcftools view -S pass.txt -Oz -o cyclopterus-lumpus.pass.vcf.gz \
+# the default cohort (64 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (64 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (66 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (64 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 4.4 GiB file
+bcftools view -S default.txt -Oz -o cyclopterus-lumpus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009769545.1/vcfs/raw.vcf.gz
 
-# their alignments, 232.6 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009769545.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009769545.1/bams/$s.bam.bai ./bams/
-done < pass.txt
+# alignments for the default cohort, 232.6 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009769545.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_009769545.1/bams/$s.bam.bai" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

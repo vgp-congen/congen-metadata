@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 105 *Lateolabrax maculatus* samples ([NCBI taxon 315492](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=315492)), produced by snpArcher against `GCA_031216445.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_031216445.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 105 *Lateolabrax maculatus* samples ([NCBI 
 | Reference assembly | [`GCA_031216445.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_031216445.1/) — YSFRI_Lmacu_1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 105 across 106 sheet rows, all from SRA runs |
-| Pass sample QC | **101** of 105 · 4 fail: pool-seq 2, non-WGS 1, QC problem 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 95 wild · 5 wild (possible) · 1 unknown |
-| Location, passing | 100 with coordinates · 1 with none |
+| Pass sample QC | **101** of 105 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **99** of 105 · strict subset 96 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 27,711,856 |
 
 <details>
@@ -38,11 +40,42 @@ Population-genomic variant calls for 105 *Lateolabrax maculatus* samples ([NCBI 
 
 ## Sample QC
 
-The 101 of 105 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**99 of 105** samples in the default cohort across 3 populations; **101 of 105** pass QC; **96** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Bohai (BH) | 37 | 37 | 36 | 35 | 35 |
+| Intermediate (IM) | 34 | 34 | 34 | 34 | 34 |
+| Beibu Gulf (BB) | 30 | 30 | 30 | 30 | 27 |
+| *Unassigned* | 4 | 0 | 0 | 0 | 0 |
+| **Total** | 105 | 101 | 100 | 99 | 96 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (6):** 4 QC failure · 1 DNA quality · 1 sample type. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 97 pass · 3 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [5,151 measured pairs](sample_qc/kinship.tsv) · [147 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 101 samples that pass QC</summary>
 
 **Mean depth 15.7×** (IQR 14.8–16.7), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 1 | █ |
 | 10–15× | 31 | ██████████████ |
@@ -53,7 +86,7 @@ The 101 of 105 samples that pass sample QC. Per-sample values are in [`qc_report
 | 60–100× | 0 |  |
 | 100×+ | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 15.7× | 8.2× `SAMN17882392` – 105.1× `SAMN04959071` |
 | Reads mapped | 99.6% | 96.1% `SAMN17882367` – 99.8% `SAMN17882439` |
@@ -61,24 +94,28 @@ The 101 of 105 samples that pass sample QC. Per-sample values are in [`qc_report
 | Missingness F_MISS | 0.034 | 0.022 `SAMN04959071` – 0.064 `SAMN17882392` |
 | Inbreeding coefficient F | 0.024 | -0.109 `SAMN17882445` – 0.166 `SAMN17882392` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 5,050 pairs, 5,050 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_031216445.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_031216445.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 100 of 105 samples (1 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 102 of 105 samples (3 of 5 BioProjects).
 
 - **[PRJNA701455](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA701455)** · 100 samples · Whole genome re-sequencing of spotted sea bass
-  - Chen B et al. (2023) Genome-wide evolutionary signatures of climate adaptation in spotted sea bass inhabiting different latitudinal regions [10.1111/eva.13551](https://doi.org/10.1111/eva.13551)
+  - Chen B, Zhou Z, Shi Y, Gong J, Li C, Zhou T, Li Y, Zhang D, Xu P (2023) Genome-wide evolutionary signatures of climate adaptation in spotted sea bass inhabiting different latitudinal regions. Evolutionary Applications 16:1029-1043 [doi:10.1111/eva.13551](https://doi.org/10.1111/eva.13551) · [evidence](sample_qc/papers.md#prjna701455)
 - **[PRJNA625614](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA625614)** · 2 samples · BSA analysis of Lateolabrax maculatus alkalinity resistance
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna625614)
 - **[PRJNA320912](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA320912)** · 1 sample · Lateolabrax maculatus Raw sequence reads
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna320912)
 - **[PRJNA407434](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA407434)** · 1 sample · Whole genome sequencing of the Chinese seabass (Lateolabrax maculatus)
-  - *citation not yet reviewed*
+  - Chen B, Li Y, Peng W, Zhou Z, Shi Y, Pu F, Luo X, Chen L, Xu P (2019) Chromosome-level assembly of the Chinese seabass (Lateolabrax maculatus) genome. Frontiers in Genetics 10:275 [doi:10.3389/fgene.2019.00275](https://doi.org/10.3389/fgene.2019.00275) · [evidence](sample_qc/papers.md#prjna407434)
 - **[PRJNA506801](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA506801)** · 1 sample · High-throughput chromosome conformation capture of liver in Chinese Spotted Seabass (Lateolabrax maculatus)
-  - *citation not yet reviewed*
+  - Chen B, Li Y, Peng W, Zhou Z, Shi Y, Pu F, Luo X, Chen L, Xu P (2019) Chromosome-level assembly of the Chinese seabass (Lateolabrax maculatus) genome. Frontiers in Genetics 10:275 [doi:10.3389/fgene.2019.00275](https://doi.org/10.3389/fgene.2019.00275) · [evidence](sample_qc/papers.md#prjna506801)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -86,22 +123,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (101 of 105):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/lateolabrax-maculatus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/lateolabrax-maculatus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 23.3 GiB file
-bcftools view -S pass.txt -Oz -o lateolabrax-maculatus.pass.vcf.gz \
+# the default cohort (99 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (96 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (101 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (100 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 23.3 GiB file
+bcftools view -S default.txt -Oz -o lateolabrax-maculatus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/vcfs/filtered.vcf.gz
 
-# their alignments, 498.9 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 463.7 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_031216445.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

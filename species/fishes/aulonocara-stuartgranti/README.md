@@ -8,7 +8,9 @@ Population-genomic variant calls for 35 *Aulonocara stuartgranti* samples ([NCBI
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · only 6 of 35 passing samples are wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 4 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 35 *Aulonocara stuartgranti* samples ([NCBI
 | Reference assembly | [`GCA_965226115.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965226115.1/) — fAulStu2.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 35 across 54 sheet rows, all from SRA runs |
-| Pass sample QC | **35** of 35 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 4 wild · 2 wild (possible) · 24 cross/hybrid · 4 lab strain/research colony (possible) · 1 unknown |
-| Location, passing | 28 with coordinates · 6 with a place name only · 1 with none |
+| Pass sample QC | **34** of 35 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **4** of 35 · strict subset 4 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 14,453,012 |
 
 <details>
@@ -41,48 +43,76 @@ Population-genomic variant calls for 35 *Aulonocara stuartgranti* samples ([NCBI
 
 ## Sample QC
 
-The 35 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 16.7×** (IQR 15.7–18.5), over mapped reads.
+**4 of 35** samples in the default cohort across 4 populations; **34 of 35** pass QC; **4** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Nkhata Bay | 3 | 3 | 3 | 3 | 3 |
+| Cape Maclear (Thumbi West) | 1 | 1 | 1 | 1 | 1 |
+| Cambridge lab stock | 24 | 23 | 0 | 0 | 0 |
+| Usisya lab strain | 6 | 6 | 0 | 0 | 0 |
+| *Unassigned* | 1 | 1 | 0 | 0 | 0 |
+| **Total** | 35 | 34 | 4 | 4 | 4 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (31):** 28 sample type · 2 DNA quality · 1 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 32 pass · 2 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [595 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [136 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 34 samples that pass QC</summary>
+
+**Mean depth 16.6×** (IQR 15.6–18.5), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 6 | ████████ |
-| 15–20× | 24 | ██████████████████████████████ |
+| 15–20× | 23 | ██████████████████████████████ |
 | 20–30× | 3 | ████ |
-| 30–40× | 2 | ██ |
+| 30–40× | 2 | ███ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 16.7× | 13.7× `SAMEA117805487` – 30.5× `SAMEA1920096` |
+| Mean depth | 16.6× | 13.7× `SAMEA117805487` – 30.5× `SAMEA1920096` |
 | Reads mapped | 99.7% | 99.2% `SAMEA117805548` – 99.8% `SAMEA2661294` |
-| Properly paired | 95.6% | 94.8% `SAMEA115844151` – 98.2% `SAMEA2661292` |
+| Properly paired | 95.7% | 94.8% `SAMEA115844151` – 98.2% `SAMEA2661292` |
 | Missingness F_MISS | 0.097 | 0.070 `SAMEA117806133` – 0.130 `SAMEA1877489` |
-| Inbreeding coefficient F | 0.060 | -0.469 `SAMEA115844138` – 0.396 `SAMEA117806133` |
+| Inbreeding coefficient F | 0.062 | -0.117 `SAMEA115844173` – 0.396 `SAMEA117806133` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 595 pairs, 439 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 23 | ██████████ |  |
-| 0.088–0.133 | 12 | █████ | second degree from here |
-| 0.133–0.177 | 21 | █████████ |  |
-| 0.177–0.221 | 69 | ██████████████████████████████ | first degree from here |
-| 0.221–0.265 | 28 | ████████████ |  |
-| 0.265–0.309 | 3 | █ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_965226115.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_965226115.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 35 samples (0 of 3 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 11 of 35 samples (2 of 3 BioProjects).
 
 - **[PRJEB48145](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB48145)** · 24 samples · WGS_from_laboratory_crosses_of_cichlid_fish
-  - *citation not yet reviewed*
+  - *unpublished: the BioProject describes the data as unpublished, and no paper was found* · [evidence](sample_qc/papers.md#prjeb48145)
 - **[PRJEB1254](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB1254)** · 6 samples · Cichlid_diversity_sequencing___WTMGM_student_project
-  - *citation not yet reviewed*
+  - Malinsky M, Svardal H, Tyers AM, Miska EA, Genner MJ, Turner GF, Durbin R (2018). Whole genome sequences of Malawi cichlids reveal multiple radiations interconnected by gene flow. Nature Ecology & Evolution 2(12):1940-1955 [doi:10.1038/s41559-018-0717-x](https://doi.org/10.1038/s41559-018-0717-x) · 3 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb1254-1)
+  - Malinsky M, Svardal H, Tyers AM, Miska EA, Genner MJ, Turner GF, Durbin R (2018). Whole genome sequences of Malawi cichlids reveal multiple radiations interconnected by gene flow. Nature Ecology & Evolution 2(12):1940-1955 [doi:10.1038/s41559-018-0717-x](https://doi.org/10.1038/s41559-018-0717-x) · 3 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjeb1254-2)
 - **[PRJEB21343](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB21343)** · 5 samples · Whole_genome_sequences_of_Lake_Malawi_haplochromine_cichlid_fish
-  - *citation not yet reviewed*
+  - Blumer LM, Burskaia V, Artiushin I, Saha J, Camacho Garcia J, et al., Durbin R, Svardal H (2025). Introgression dynamics of sex-linked chromosomal inversions shape the Malawi cichlid radiation. Science 388(6752):eadr9961 [doi:10.1126/science.adr9961](https://doi.org/10.1126/science.adr9961) · [evidence](sample_qc/papers.md#prjeb21343)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -90,22 +120,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (35 of 35):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/aulonocara-stuartgranti/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/aulonocara-stuartgranti
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 3.4 GiB file
-bcftools view -S pass.txt -Oz -o aulonocara-stuartgranti.pass.vcf.gz \
+# the default cohort (4 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (4 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (34 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (4 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 3.4 GiB file
+bcftools view -S default.txt -Oz -o aulonocara-stuartgranti.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/vcfs/raw.vcf.gz
 
-# their alignments, 305.7 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 27.7 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_965226115.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

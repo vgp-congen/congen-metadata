@@ -8,7 +8,9 @@ Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 512
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Sample QC** · only 9 of 11 samples pass (non-WGS 1, QC problem 1). See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 7 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 512
 | Reference assembly | [`GCA_014108235.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_014108235.2/) — mMyoMyo1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 11, all from SRA runs |
-| Pass sample QC | **9** of 11 · 2 fail: non-WGS 1, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 9 wild |
-| Location, passing | 1 with coordinates · 8 with a place name only |
+| Pass sample QC | **8** of 11 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **7** of 11 · strict subset 7 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 47,765,561 |
 
 <details>
@@ -40,42 +42,70 @@ Population-genomic variant calls for 11 *Myotis myotis* samples ([NCBI taxon 512
 
 ## Sample QC
 
-The 9 of 11 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 14.3×** (IQR 12.8–16.6), over mapped reads.
+**7 of 11** samples in the default cohort across 1 population; **8 of 11** pass QC; **7** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Moravia (Czech Republic) | 7 | 7 | 7 | 7 | 7 |
+| *Unassigned* | 4 | 1 | 1 | 0 | 0 |
+| **Total** | 11 | 8 | 8 | 7 | 7 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (4):** 3 QC failure · 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [45 measured pairs](sample_qc/kinship.tsv) · [15 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 8 samples that pass QC</summary>
+
+**Mean depth 13.8×** (IQR 12.8–22.5), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 5 | ██████████████████████████████ |
-| 15–20× | 2 | ████████████ |
+| 15–20× | 1 | ██████ |
 | 20–30× | 0 |  |
 | 30–40× | 0 |  |
 | 40–60× | 2 | ████████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 14.3× | 12.4× `SAMN38777305` – 41.6× `SAMN38777300` |
-| Reads mapped | 99.4% | 99.0% `SAMN38777304` – 99.7% `SAMN07678038` |
-| Properly paired | 95.9% | 86.7% `SAMN37977959` – 98.1% `SAMN07678038` |
-| Missingness F_MISS | 0.027 | 0.009 `SAMN07678038` – 0.078 `SAMN37977959` |
-| Inbreeding coefficient F | 0.297 | -0.028 `SAMN37977959` – 0.325 `SAMN07678038` |
+| Mean depth | 13.8× | 12.4× `SAMN38777305` – 41.6× `SAMN38777300` |
+| Reads mapped | 99.3% | 99.0% `SAMN38777304` – 99.7% `SAMN07678038` |
+| Properly paired | 95.9% | 95.6% `SAMN38777303` – 98.1% `SAMN07678038` |
+| Missingness F_MISS | 0.025 | 0.009 `SAMN07678038` – 0.029 `SAMN38777303` |
+| Inbreeding coefficient F | 0.299 | 0.267 `SAMN38777300` – 0.325 `SAMN07678038` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 36 pairs, 36 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_014108235.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_014108235.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 11 samples (0 of 4 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 11 of 11 samples (4 of 4 BioProjects).
 
 - **[PRJNA1051501](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1051501)** · 7 samples · Myotis Phylogenomics
-  - *citation not yet reviewed*
+  - Twort VG, Laine VN, Field KA, Whiting-Fawcett F, Ito F, Reiman M, Bartonicka T, Fritze M, Ilyukha VA, Belkin VV, Khizhkin EA, Reeder DM, Fukui D, Jiang TL, Lilley TM (2024). Signals of positive selection in genomes of palearctic Myotis-bats coexisting with a fungal pathogen. BMC Genomics 25: 828 [doi:10.1186/s12864-024-10722-3](https://doi.org/10.1186/s12864-024-10722-3) · [evidence](sample_qc/papers.md#prjna1051501)
 - **[PRJNA1031993](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1031993)** · 2 samples · Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation.
-  - *citation not yet reviewed*
+  - Foley NM, Harris AJ, Bredemeyer KR, Ruedi M, Puechmaille SJ, Teeling EC, Criscitiello MF, Murphy WJ (2024). Karyotypic stasis and swarming influenced the evolution of viral tolerance in a species-rich bat radiation. Cell Genomics 4(2): 100482 [doi:10.1016/j.xgen.2023.100482](https://doi.org/10.1016/j.xgen.2023.100482) · [evidence](sample_qc/papers.md#prjna1031993)
 - **[PRJNA399444](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA399444)** · 1 sample · Myotis myotis isolate:US100 Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Zoonomia Consortium: Genereux DP, Serres A, Armstrong J, Johnson J, Marinescu VD, Murén E, Juan D, Bejerano G, Casewell NR, Chemnick LG, et al. (2020). A comparative genomics multitool for scientific discovery and conservation. Nature 587(7833): 240-245 [doi:10.1038/s41586-020-2876-6](https://doi.org/10.1038/s41586-020-2876-6) · [evidence](sample_qc/papers.md#prjna399444)
 - **[PRJNA628559](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA628559)** · 1 sample · Myotis myotis isolate:mMyoMyo1 Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Jebb D, Huang Z, Pippel M, Hughes GM, Lavrichenko K, Devanna P, Winkler S, Jermiin LS, Skirmuntt EC, Katzourakis A, Burkitt-Gray L, Ray DA, Sullivan KAM, Roscito JG, Kirilenko BM, Dávalos LM, Corthals AP, Power ML, Jones G, Ransome RD, Dechmann DKN, Locatelli AG, Puechmaille SJ, Fedrigo O, Jarvis ED, Hiller M, Vernes SC, Myers EW, Teeling EC (2020). Six reference-quality genomes reveal evolution of bat adaptations. Nature 583(7817): 578-584 [doi:10.1038/s41586-020-2486-3](https://doi.org/10.1038/s41586-020-2486-3) · [evidence](sample_qc/papers.md#prjna628559)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -83,22 +113,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (9 of 11):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/myotis-myotis/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/myotis-myotis
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 4.5 GiB file
-bcftools view -S pass.txt -Oz -o myotis-myotis.pass.vcf.gz \
+# the default cohort (7 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (7 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (8 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (8 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 4.5 GiB file
+bcftools view -S default.txt -Oz -o myotis-myotis.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/vcfs/raw.vcf.gz
 
-# their alignments, 178.5 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam.bai ./bams/
-done < pass.txt
+# alignments for the default cohort, 108.9 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_014108235.2/bams/$s.bam.bai" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

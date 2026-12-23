@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 58 *Anguilla anguilla* samples ([NCBI taxon 7936](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=7936)), produced by snpArcher against `GCA_013347855.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_013347855.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 58 *Anguilla anguilla* samples ([NCBI taxon
 | Reference assembly | [`GCA_013347855.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_013347855.1/) — fAngAng1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 58 across 61 sheet rows, all from SRA runs |
-| Pass sample QC | **57** of 58 · 1 fail: non-WGS 1, QC problem 1 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 57 wild |
-| Location, passing | 6 with coordinates · 51 with a place name only |
+| Pass sample QC | **53** of 58 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **49** of 58 · strict subset 47 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 157,754,950 |
 
 <details>
@@ -39,51 +41,81 @@ Population-genomic variant calls for 58 *Anguilla anguilla* samples ([NCBI taxon
 
 ## Sample QC
 
-The 57 of 58 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 10.1×** (IQR 9.3–12.6), over mapped reads.
+**49 of 58** samples in the default cohort across 1 population; **53 of 58** pass QC; **47** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| European eel (panmictic) | 55 | 50 | 50 | 49 | 47 |
+| *Unassigned* | 3 | 3 | 3 | 0 | 0 |
+| **Total** | 58 | 53 | 53 | 49 | 47 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (9):** 5 QC failure · 3 ancestry · 1 reference animal. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 50 pass · 3 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [1,596 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [82 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 53 samples that pass QC</summary>
+
+**Mean depth 10.0×** (IQR 9.3–16.3), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 26 | ██████████████████████████████ |
-| 10–15× | 17 | ████████████████████ |
+| 10–15× | 13 | ███████████████ |
 | 15–20× | 7 | ████████ |
 | 20–30× | 6 | ███████ |
 | 30–40× | 0 |  |
 | 40–60× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 10.1× | 8.2× `SAMN26366593` – 54.3× `SAMN16492742` |
+| Mean depth | 10.0× | 8.2× `SAMN26366593` – 54.3× `SAMN16492742` |
 | Reads mapped | 98.9% | 94.7% `SAMN26366594` – 99.3% `SAMN16492506` |
-| Properly paired | 94.6% | 80.8% `SAMN12623627` – 96.8% `SAMN16492506` |
+| Properly paired | 94.5% | 80.8% `SAMN12623627` – 96.8% `SAMN16492506` |
 | Missingness F_MISS | 0.060 | 0.037 `SAMN16492742` – 0.181 `SAMN12623627` |
-| Inbreeding coefficient F | 0.101 | -0.122 `SAMN26366609` – 0.156 `SAMN26366573` |
+| Inbreeding coefficient F | 0.103 | -0.122 `SAMN26366609` – 0.156 `SAMN26366573` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,596 pairs, 1,595 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 1 | ██████████████████████████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_013347855.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_013347855.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 58 samples (0 of 6 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 57 of 58 samples (5 of 6 BioProjects).
 
 - **[PRJNA812038](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA812038)** · 50 samples · Genome-wide methylation in the panmictic European eel (Anguilla anguilla)
-  - *citation not yet reviewed*
+  - Liu S, Tengstedt ANB, Jacobsen MW, Pujolar JM, Jónsson B, Lobón-Cervià J, Bernatchez L, Hansen MM (2022) Genome-wide methylation in the panmictic European eel (Anguilla anguilla). Molecular Ecology 31(16): 4286-4306 [doi:10.1111/mec.16586](https://doi.org/10.1111/mec.16586) · [evidence](sample_qc/papers.md#prjna812038)
 - **[PRJNA668259](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA668259)** · 3 samples · Low-coverage re-sequencing of European eel and American eel individuals
-  - *citation not yet reviewed*
+  - Enbody ED, Pettersson ME, Sprehn CG, Palm S, Wickström H, Andersson L (2021) Ecological adaptation in European eels is based on phenotypic plasticity. Proceedings of the National Academy of Sciences USA 118(4): e2022620118 [doi:10.1073/pnas.2022620118](https://doi.org/10.1073/pnas.2022620118) · [evidence](sample_qc/papers.md#prjna668259)
 - **[PRJNA554219](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA554219)** · 2 samples · Study of speciation history of the Atlantic eels
-  - *citation not yet reviewed*
+  - Nikolic N, Liu S, Jacobsen MW, Jónsson B, Bernatchez L, Gagnaire P-A, Hansen MM (2020) Speciation history of European (Anguilla anguilla) and American eel (A. rostrata), analysed using genomic data. Molecular Ecology 29(3): 565-577 [doi:10.1111/mec.15342](https://doi.org/10.1111/mec.15342) · [evidence](sample_qc/papers.md#prjna554219)
 - **[PRJNA1007610](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1007610)** · 1 sample · Anguilla anguilla (European eel) genome, fAngAng1, sequence data.
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1007610)
 - **[PRJNA693699](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA693699)** · 1 sample · Anguilla anguilla isolate:tag_6206 Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Parey E, Louis A, Montfort J, Bouchez O, Roques C, Iampietro C, Lluch J, Castinel A, Donnadieu C, Desvignes T, Floi Bucao C, Jouanno E, Wen M, Mejri S, Dirks R, Jansen H, Henkel C, Chen W-J, Zahm M, Cabau C, Klopp C, Thompson AW, Robinson-Rechavi M, Braasch I, Lecointre G, Bobe J, Postlethwait JH, Berthelot C, Roest Crollius H, Guiguen Y (2023) Genome structures resolve the early diversification of teleost fishes. Science 379(6632): 572-575 [doi:10.1126/science.abq4257](https://doi.org/10.1126/science.abq4257) · [evidence](sample_qc/papers.md#prjna693699)
 - **[PRJNA73577](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA73577)** · 1 sample · Anguilla anguilla Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Henkel CV, Burgerhout E, de Wijze DL, Dirks RP, Minegishi Y, Jansen HJ, Spaink HP, Dufour S, Weltzien F-A, Tsukamoto K, van den Thillart GEEJM (2012) Primitive duplicate Hox clusters in the European eel's genome. PLoS ONE 7(2): e32231 [doi:10.1371/journal.pone.0032231](https://doi.org/10.1371/journal.pone.0032231) · 1 sample of this BioProject (matched by run) · [evidence](sample_qc/papers.md#prjna73577-1)
+  - *no publication found* · 1 sample of this BioProject (matched by run) · [evidence](sample_qc/papers.md#prjna73577-2)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -91,22 +123,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_013347855.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (57 of 58):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/anguilla-anguilla/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/anguilla-anguilla
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 51.9 GiB file
-bcftools view -S pass.txt -Oz -o anguilla-anguilla.pass.vcf.gz \
+# the default cohort (49 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (47 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (53 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (53 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 51.9 GiB file
+bcftools view -S default.txt -Oz -o anguilla-anguilla.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_013347855.1/vcfs/raw.vcf.gz
 
-# their alignments, 448.3 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_013347855.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_013347855.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 385.7 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_013347855.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_013347855.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

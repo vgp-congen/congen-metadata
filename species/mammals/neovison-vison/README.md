@@ -8,7 +8,9 @@ Population-genomic variant calls for 19 *Neovison vison* samples ([NCBI taxon 45
 >
 > Metadata agrees with the data published on GenomeArk.
 >
-> **Wild** · only 7 of 16 passing samples are wild. See [Dataset](#dataset).
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
+>
+> **Sample QC** · only 6 samples are in the default cohort. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -20,9 +22,9 @@ Population-genomic variant calls for 19 *Neovison vison* samples ([NCBI taxon 45
 | Reference assembly | [`GCA_964106545.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964106545.1/) — mNeoVis2.hap1.1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 19 across 23 sheet rows, all from SRA runs |
-| Pass sample QC | **16** of 19 · 3 fail: pool-seq 2, non-WGS 1, QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 7 wild · 9 domesticated |
-| Location, passing | 12 with a place name only · 4 with none |
+| Pass sample QC | **15** of 19 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **6** of 19 · strict subset 6 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 21,594,354 |
 
 <details>
@@ -40,53 +42,78 @@ Population-genomic variant calls for 19 *Neovison vison* samples ([NCBI taxon 45
 
 ## Sample QC
 
-The 16 of 19 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-23. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 14.6×** (IQR 9.1–23.5), over mapped reads.
+**6 of 19** samples in the default cohort across 2 populations; **15 of 19** pass QC; **6** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Maine | 7 | 6 | 6 | 6 | 6 |
+| Farm mink | 9 | 9 | 0 | 0 | 0 |
+| *Unassigned* | 3 | 0 | 0 | 0 | 0 |
+| **Total** | 19 | 15 | 6 | 6 | 6 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (13):** 9 sample type · 4 QC failure. Each sample's reason is in the [summary](sample_qc/README.md).
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [120 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [18 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 15 samples that pass QC</summary>
+
+**Mean depth 15.7×** (IQR 9.6–23.8), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
-| 5–10× | 5 | ██████████████████████████████ |
+| 5–10× | 4 | ████████████████████████ |
 | 10–15× | 3 | ██████████████████ |
 | 15–20× | 1 | ██████ |
 | 20–30× | 5 | ██████████████████████████████ |
 | 30–40× | 0 |  |
 | 40–60× | 2 | ████████████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 14.6× | 6.8× `SAMN43901137` – 42.6× `SAMN38466838` |
-| Reads mapped | 99.8% | 90.4% `SAMN43901137` – 99.9% `SAMN43901136` |
-| Properly paired | 98.7% | 89.7% `SAMN43901137` – 99.4% `SAMEA4516831` |
-| Missingness F_MISS | 0.040 | 0.014 `SAMN38466838` – 0.124 `SAMN43901137` |
-| Inbreeding coefficient F | 0.209 | 0.061 `SAMN38466841` – 0.404 `SAMN43901136` |
+| Mean depth | 15.7× | 8.6× `SAMN43901134` – 42.6× `SAMN38466838` |
+| Reads mapped | 99.8% | 99.0% `SAMN43901130` – 99.9% `SAMN43901136` |
+| Properly paired | 98.7% | 95.5% `SAMEA4493343` – 99.4% `SAMEA4516831` |
+| Missingness F_MISS | 0.036 | 0.014 `SAMN38466838` – 0.062 `SAMN43901130` |
+| Inbreeding coefficient F | 0.204 | 0.061 `SAMN38466841` – 0.404 `SAMN43901136` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 120 pairs, 118 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 1 | ██████████████████████████████ |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 1 | ██████████████████████████████ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_964106545.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_964106545.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 19 samples (0 of 6 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 10 of 19 samples (4 of 6 BioProjects).
 
 - **[PRJNA1164432](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1164432)** · 7 samples · Fur Trade Project
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna1164432)
 - **[PRJNA660737](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA660737)** · 7 samples · Genome analysis of American mink fur colour variations
-  - *citation not yet reviewed*
+  - Manakhov AD, Mintseva MY, Andreev IA, Uralsky LI, Andreeva TV, Trapezov OV, Rogaev EI. 2020. Genome analysis of American minks reveals link of mutations in Ras-related protein-38 gene to Moyle brown coat phenotype. Scientific Reports 10:15876 [doi:10.1038/s41598-020-72239-5](https://doi.org/10.1038/s41598-020-72239-5) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna660737-1)
+  - Manakhov AD, Mintseva MY, Andreeva TV, Trapezov OV, Rogaev EI. 2022. Shadow coat colour in American mink associated with a missense mutation in the KIT gene. Animal Genetics [doi:10.1111/age.13202](https://doi.org/10.1111/age.13202) · 1 sample of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna660737-2)
+  - Manakhov AD, Aarakelyan NA, Lapteacru AV, Andreeva TV, Trapezov OV, Rogaev EI. 2024. Genomic analysis links the American mink Royal pastel coat phenotype to retroviral element type 1 insertion in the HPS3 gene. Animal Genetics [doi:10.1111/age.13461](https://doi.org/10.1111/age.13461) · 5 samples of this BioProject (matched by sample) · [evidence](sample_qc/papers.md#prjna660737-3)
 - **[PRJNA687044](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA687044)** · 2 samples · Genes enhancing disease resistance in Aleutian disease virus (ADV) infected American mink (Neovison vison)
-  - *citation not yet reviewed*
+  - *no publication found* · [evidence](sample_qc/papers.md#prjna687044)
 - **[PRJEB15663](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB15663)** · 1 sample · The first draft reference genome of the American mink (Neovison vison)
-  - *citation not yet reviewed*
+  - Cai Z, Petersen B, Sahana G, Madsen LB, Larsen K, Thomsen B, Bendixen C, Lund MS et al. 2017. The first draft reference genome of the American mink (Neovison vison). Scientific Reports 7:14564 [doi:10.1038/s41598-017-15169-z](https://doi.org/10.1038/s41598-017-15169-z) · [evidence](sample_qc/papers.md#prjeb15663)
 - **[PRJEB16307](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB16307)** · 1 sample · American mink genome sequencing
-  - *citation not yet reviewed*
+  - Cai Z, Petersen B, Sahana G, Madsen LB, Larsen K, Thomsen B, Bendixen C, Lund MS et al. 2017. The first draft reference genome of the American mink (Neovison vison). Scientific Reports 7:14564 [doi:10.1038/s41598-017-15169-z](https://doi.org/10.1038/s41598-017-15169-z) · [evidence](sample_qc/papers.md#prjeb16307)
 - **[PRJNA741394](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA741394)** · 1 sample · Neogale vison isolate:M4711 Genome sequencing and assembly
-  - *citation not yet reviewed*
+  - Karimi K, Do DN, Wang J, Easley J, Borzouie S, Sargolzaei M, Plastow G, Wang Z et al. 2022. A chromosome-level genome assembly reveals genomic characteristics of the American mink (Neogale vison). Communications Biology 5:1381 [doi:10.1038/s42003-022-04341-5](https://doi.org/10.1038/s42003-022-04341-5) · [evidence](sample_qc/papers.md#prjna741394)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -94,22 +121,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (16 of 19):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/neovison-vison/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/mammals/neovison-vison
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 3.4 GiB file
-bcftools view -S pass.txt -Oz -o neovison-vison.pass.vcf.gz \
+# the default cohort (6 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (6 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (15 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (6 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 3.4 GiB file
+bcftools view -S default.txt -Oz -o neovison-vison.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/vcfs/raw.vcf.gz
 
-# their alignments, 354.6 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 64.4 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

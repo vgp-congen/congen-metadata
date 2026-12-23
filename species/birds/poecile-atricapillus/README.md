@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 35 *Poecile atricapillus* samples ([NCBI taxon 48891](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48891)), produced by snpArcher against `GCA_030490865.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_030490865.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 35 *Poecile atricapillus* samples ([NCBI ta
 | Reference assembly | [`GCA_030490865.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_030490865.1/) — bPoeAtr1.hap1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 35, all from SRA runs |
-| Pass sample QC | **35** of 35 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 35 wild |
-| Location, passing | 18 with coordinates · 17 with a place name only |
+| Pass sample QC | **35** of 35 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **29** of 35 · strict subset 28 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 45,171,309 |
 
 <details>
@@ -39,17 +41,46 @@ Population-genomic variant calls for 35 *Poecile atricapillus* samples ([NCBI ta
 
 ## Sample QC
 
-The 35 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**29 of 35** samples in the default cohort across 1 population; **35 of 35** pass QC; **28** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Colorado Front Range (Boulder) | 32 | 32 | 32 | 28 | 28 |
+| *Unassigned* | 3 | 3 | 3 | 1 | 0 |
+| **Total** | 35 | 35 | 35 | 29 | 28 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (6):** 4 relatedness · 2 ancestry. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 34 pass · 1 pass with notes. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [595 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [47 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 35 samples that pass QC</summary>
 
 **Mean depth 11.3×** (IQR 10.0–12.2), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 5–10× | 8 | ██████████ |
 | 10–15× | 23 | ██████████████████████████████ |
 | 15–20× | 4 | █████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 11.3× | 8.6× `SAMN31432729` – 18.6× `SAMN12253993` |
 | Reads mapped | 100.0% | 95.6% `SAMN12253993` – 100.0% `SAMN31432733` |
@@ -57,25 +88,22 @@ The 35 of 35 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.086 | 0.050 `SAMN31432734` – 0.186 `SAMN12253993` |
 | Inbreeding coefficient F | 0.184 | -0.415 `SAMN31432734` – 0.231 `SAMN31432709` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 595 pairs, 586 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 1 | █████ |  |
-| 0.088–0.133 | 0 |  | second degree from here |
-| 0.133–0.177 | 6 | ██████████████████████████████ |  |
-| 0.177–0.221 | 2 | ██████████ | first degree from here |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_030490865.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_030490865.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 35 samples (0 of 2 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 35 of 35 samples (2 of 2 BioProjects).
 
 - **[PRJNA893818](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA893818)** · 34 samples · Disturbance-mediated hybridization leads to extensive local introgression in common backyard birds
-  - *citation not yet reviewed*
+  - Grabenstein KC, Theodosopoulos AN, Semenov GA, Kenyon HL, Pravosudov VV, Taylor SA (2025). Extensive local introgression despite rare contemporary hybridization between two backyard songbirds. Evolution 79(12):2819-2833 [doi:10.1093/evolut/qpaf198](https://doi.org/10.1093/evolut/qpaf198) · [evidence](sample_qc/papers.md#prjna893818)
 - **[PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)** · 1 sample · Bird 10,000 Genomes (B10K) Project - Family phase
-  - *citation not yet reviewed*
+  - Feng S, Stiller J, Deng Y, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587(7833):252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -83,22 +111,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030490865.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (35 of 35):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/poecile-atricapillus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/poecile-atricapillus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 9.1 GiB file
-bcftools view -S pass.txt -Oz -o poecile-atricapillus.pass.vcf.gz \
+# the default cohort (29 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (28 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (35 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (35 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 9.1 GiB file
+bcftools view -S default.txt -Oz -o poecile-atricapillus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_030490865.1/vcfs/raw.vcf.gz
 
-# their alignments, 201.2 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030490865.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030490865.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 168.8 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030490865.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_030490865.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

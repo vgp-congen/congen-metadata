@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 473 *Gadus morhua* samples ([NCBI taxon 8049](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8049)), produced by snpArcher against `GCA_902167405.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_902167405.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 473 *Gadus morhua* samples ([NCBI taxon 804
 | Reference assembly | [`GCA_902167405.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_902167405.1/) — gadMor3.0, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 473, all from SRA runs |
-| Pass sample QC | **473** of 473 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 369 wild · 43 cross/hybrid · 61 hatchery/farmed stock (possible) |
-| Location, passing | 9 with coordinates · 360 with a place name only · 104 with none |
+| Pass sample QC | **393** of 473 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **286** of 473 · strict subset 283 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 89,931,898 |
 
 <details>
@@ -39,59 +41,83 @@ Population-genomic variant calls for 473 *Gadus morhua* samples ([NCBI taxon 804
 
 ## Sample QC
 
-The 473 of 473 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 10.9×** (IQR 9.7–15.4), over mapped reads.
+**286 of 473** samples in the default cohort across 2 populations; **393 of 473** pass QC; **283** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Northwest Atlantic | 34 | 34 | 34 | 33 | 32 |
+| Northeast Atlantic | 335 | 255 | 255 | 253 | 251 |
+| *Unassigned* | 104 | 104 | 0 | 0 | 0 |
+| **Total** | 473 | 393 | 289 | 286 | 283 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (187):** 104 sample type · 80 QC failure · 3 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 386 pass · 4 pass with notes · 3 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [111,628 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [784 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 393 samples that pass QC</summary>
+
+**Mean depth 11.4×** (IQR 9.9–16.3), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
-| 5–10× | 152 | ███████████████████████ |
-| 10–15× | 199 | ██████████████████████████████ |
-| 15–20× | 102 | ███████████████ |
+| 5–10× | 108 | ████████████████████ |
+| 10–15× | 163 | ██████████████████████████████ |
+| 15–20× | 102 | ███████████████████ |
 | 20–30× | 18 | ███ |
 | 30–40× | 1 | █ |
 | 40–60× | 1 | █ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 10.9× | 8.0× `SAMN16170837` – 40.9× `SAMEA4984338` |
-| Reads mapped | 97.4% | 90.8% `SAMN17207318` – 98.5% `SAMN16170845` |
-| Properly paired | 92.5% | 60.4% `SAMEA117628968` – 95.5% `SAMEA4984596` |
-| Missingness F_MISS | 0.139 | 0.082 `SAMN16170938` – 0.227 `SAMEA117628968` |
-| Inbreeding coefficient F | 0.107 | -0.658 `SAMN16170909` – 0.265 `SAMEA4984598` |
+| Mean depth | 11.4× | 8.0× `SAMN16170924` – 40.9× `SAMEA4984338` |
+| Reads mapped | 97.2% | 90.8% `SAMN17207318` – 98.3% `SAMN16170973` |
+| Properly paired | 92.7% | 60.4% `SAMEA117628968` – 95.5% `SAMEA4984596` |
+| Missingness F_MISS | 0.134 | 0.082 `SAMN16170938` – 0.227 `SAMEA117628968` |
+| Inbreeding coefficient F | 0.119 | -0.057 `SAMEA4984633` – 0.265 `SAMEA4984598` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 111,628 pairs, 107,478 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 2102 | ██████████████████████████████ |  |
-| 0.088–0.133 | 1947 | ████████████████████████████ | second degree from here |
-| 0.133–0.177 | 25 | █ |  |
-| 0.177–0.221 | 18 | █ | first degree from here |
-| 0.221–0.265 | 43 | █ |  |
-| 0.265–0.309 | 14 | █ |  |
-| 0.309–0.354 | 1 | █ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_902167405.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_902167405.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 473 samples (0 of 7 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 473 of 473 samples (7 of 7 BioProjects).
 
 - **[PRJNA663624](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA663624)** · 154 samples · Genomic coalescent-based evidence of sweepstakes reproduction in Atlantic cod
-  - *citation not yet reviewed*
+  - Árnason E, Koskela J, Halldórsdóttir K, Eldon B (2023) Sweepstakes reproductive success via pervasive and recurrent selective sweeps. eLife 12:e80781 [doi:10.7554/eLife.80781](https://doi.org/10.7554/eLife.80781) · [evidence](sample_qc/papers.md#prjna663624)
 - **[PRJEB12803](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB12803)** · 104 samples · Two adjacent inversions maintain genomic differentiation between migratory and stationary ecotypes of Atlantic cod
-  - *citation not yet reviewed*
+  - Kirubakaran TG, Grove H, Kent MP, Sandve SR, Baranski M, Nome T, De Rosa MC, Righino B, Johansen T, Otterå H, Sonesson A, Lien S, Andersen Ø (2016) Two adjacent inversions maintain genomic differentiation between migratory and stationary ecotypes of Atlantic cod. Molecular Ecology 25:2130-2143 [doi:10.1111/mec.13592](https://doi.org/10.1111/mec.13592) · [evidence](sample_qc/papers.md#prjeb12803)
 - **[PRJEB29231](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB29231)** · 98 samples · Disentangling structural genomic and behavioral barriers in a sea of connectivity
-  - *citation not yet reviewed*
+  - Barth JMI, Villegas-Ríos D, Freitas C, Moland E, Star B, André C, Knutsen H, Bradbury I, Dierking J, Petereit C, Righton D, Metcalfe J, Jakobsen KS, Olsen EM, Jentoft S (2019) Disentangling structural genomic and behavioural barriers in a sea of connectivity. Molecular Ecology 28:1394-1411 [doi:10.1111/mec.15010](https://doi.org/10.1111/mec.15010) · [evidence](sample_qc/papers.md#prjeb29231)
 - **[PRJEB83307](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB83307)** · 52 samples · A century of anthropogenic perturbations impact genomic signatures of the iconic migratory Atlantic cod (2)
-  - *citation not yet reviewed*
+  - Helmerson C, Durant JM, Hoff SNK, Brieuc MSO, Berg PR, Jorde PE, Maurstad MF, Bradbury I, Kjesbu OS, Godiksen JA, Stenseth NC, Star B, Jakobsen KS, Jentoft S (2025) A century of anthropogenic perturbations impact genomic signatures of the iconic migratory Atlantic cod. Science Advances 11:eadp3342 [doi:10.1126/sciadv.adp3342](https://doi.org/10.1126/sciadv.adp3342) · [evidence](sample_qc/papers.md#prjeb83307)
 - **[PRJEB41431](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB41431)** · 37 samples · Genomic stability through time despite decades of exploitation in cod on both sides of the Atlantic
-  - *citation not yet reviewed*
+  - Pinsky ML, Eikeset AM, Helmerson C, Bradbury IR, Bentzen P, Morris C, Gondek-Wyrozemska AT, Baalsrud HT, Brieuc MSO, Kjesbu OS, Godiksen JA, Barth JMI, Matschiner M, Stenseth NC, Jakobsen KS, Jentoft S, Star B (2021) Genomic stability through time despite decades of exploitation in cod on both sides of the Atlantic. PNAS 118:e2025453118 [doi:10.1073/pnas.2025453118](https://doi.org/10.1073/pnas.2025453118) · [evidence](sample_qc/papers.md#prjeb41431)
 - **[PRJNA689357](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA689357)** · 19 samples · WG North Sea Skagerrak Atlantic cod
-  - *citation not yet reviewed*
+  - Sodeland M, Jentoft S, Jorde PE, Mattingsdal M, Albretsen J, Kleiven AR, Synnes AEW, Espeland SH, Olsen EM, André C, Stenseth NC, Knutsen H (2022) Stabilizing selection on Atlantic cod supergenes through a millennium of extensive exploitation. PNAS 119:e2114904119 [doi:10.1073/pnas.2114904119](https://doi.org/10.1073/pnas.2114904119) · [evidence](sample_qc/papers.md#prjna689357)
 - **[PRJEB43149](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB43149)** · 9 samples · Origin and fate of supergenes in Atlantic cod
-  - *citation not yet reviewed*
+  - Matschiner M, Barth JMI, Tørresen OK, Star B, Baalsrud HT, Brieuc MSO, Pampoulie C, Bradbury I, Jakobsen KS, Jentoft S (2022) Supergene origin and maintenance in Atlantic cod. Nature Ecology & Evolution 6:469-481 [doi:10.1038/s41559-022-01661-x](https://doi.org/10.1038/s41559-022-01661-x) · [evidence](sample_qc/papers.md#prjeb43149)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -99,22 +125,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (473 of 473):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/gadus-morhua/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/gadus-morhua
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 261.6 GiB file
-bcftools view -S pass.txt -Oz -o gadus-morhua.pass.vcf.gz \
+# the default cohort (286 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (283 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (393 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (289 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 261.6 GiB file
+bcftools view -S default.txt -Oz -o gadus-morhua.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/vcfs/filtered.vcf.gz
 
-# their alignments, 2306.5 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 1135.1 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

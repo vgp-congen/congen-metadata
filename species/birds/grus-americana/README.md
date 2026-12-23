@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 57 *Grus americana* samples ([NCBI taxon 9117](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9117)), produced by snpArcher against `GCA_028858705.1` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_028858705.1`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 57 *Grus americana* samples ([NCBI taxon 91
 | Reference assembly | [`GCA_028858705.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028858705.1/) — bGruAme1.mat, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 57 across 102 sheet rows, all from SRA runs |
-| Pass sample QC | **55** of 57 · 2 fail: duplicate 2 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 40 wild · 1 wild (possible) · 13 captive breeding · 1 captive breeding (possible) |
-| Location, passing | 20 with coordinates · 35 with a place name only |
+| Pass sample QC | **39** of 57 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **25** of 57 · strict subset 25 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 61,390,344 |
 
 <details>
@@ -39,54 +41,78 @@ Population-genomic variant calls for 57 *Grus americana* samples ([NCBI taxon 91
 
 ## Sample QC
 
-The 55 of 57 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-21. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
 
-**Mean depth 15.2×** (IQR 12.9–17.6), over mapped reads.
+**25 of 57** samples in the default cohort across 2 populations; **39 of 57** pass QC; **25** in the strict subset (default cohort with `dna_quality = pass`).
 
-| mean depth | samples |  |
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| modern (post-bottleneck) | 41 | 39 | 29 | 25 | 25 |
+| historical (pre-bottleneck, 1867–1893) | 16 | 0 | 0 | 0 | 0 |
+| **Total** | 57 | 39 | 29 | 25 | 25 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (32):** 18 QC failure · 10 sample type · 2 reference animal · 1 DNA quality · 1 relatedness. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 37 pass · 1 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [1,596 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [73 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 39 samples that pass QC</summary>
+
+**Mean depth 15.8×** (IQR 14.7–18.4), over mapped reads.
+
+| Mean depth | Samples |  |
 |---|---:|---|
-| 5–10× | 4 | █████ |
-| 10–15× | 22 | █████████████████████████████ |
-| 15–20× | 23 | ██████████████████████████████ |
-| 20–30× | 3 | ████ |
+| 10–15× | 12 | ████████████████ |
+| 15–20× | 22 | ██████████████████████████████ |
+| 20–30× | 2 | ███ |
 | 30–40× | 0 |  |
 | 40–60× | 0 |  |
 | 60–100× | 3 | ████ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
-| Mean depth | 15.2× | 6.9× `SAMEA116096742` – 66.2× `SAMN32775697` |
-| Reads mapped | 99.8% | 92.2% `SAMEA116096730` – 99.9% `SAMEA116096723` |
-| Properly paired | 96.7% | 90.1% `SAMN12253918` – 98.4% `SAMN32775745` |
-| Missingness F_MISS | 0.034 | 0.009 `SAMN32775745` – 0.318 `SAMN32775697` |
-| Inbreeding coefficient F | 0.396 | -3.103 `SAMEA116096745` – 0.676 `SAMN12253918` |
+| Mean depth | 15.8× | 10.2× `SAMEA116096724` – 66.2× `SAMN32775697` |
+| Reads mapped | 99.8% | 99.4% `SAMN32775697` – 99.9% `SAMEA116096723` |
+| Properly paired | 97.1% | 90.1% `SAMN12253918` – 98.4% `SAMN32775745` |
+| Missingness F_MISS | 0.030 | 0.009 `SAMN32775745` – 0.318 `SAMN32775697` |
+| Inbreeding coefficient F | 0.449 | 0.341 `SAMN32775697` – 0.676 `SAMN12253918` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 1,485 pairs, 1,278 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
 
-| KING | pairs |  |  |
-|---|---:|---|---|
-| 0.044–0.088 | 68 | ███████████████████ |  |
-| 0.088–0.133 | 110 | ██████████████████████████████ | second degree from here |
-| 0.133–0.177 | 22 | ██████ |  |
-| 0.177–0.221 | 3 | █ | first degree from here |
-| 0.221–0.265 | 4 | █ |  |
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028858705.1`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_028858705.1`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 57 samples (0 of 5 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 57 of 57 samples (5 of 5 BioProjects).
 
 - **[PRJEB80530](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB80530)** · 53 samples · Persistent genomic erosion in whooping cranes despite demographic recovery
-  - *citation not yet reviewed*
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjeb80530)
 - **[PRJNA1008089](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008089)** · 1 sample · Grus americana (whooping crane) genome, bGruAme1, sequence data.
-  - *citation not yet reviewed*
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1008089)
 - **[PRJNA1219299](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1219299)** · 1 sample · Grus americana (whooping crane) genome, bGruAme2, sequence data
-  - *citation not yet reviewed*
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1219299)
 - **[PRJNA1219300](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1219300)** · 1 sample · Grus americana (whooping crane) genome, bGruAme3, sequence data
-  - *citation not yet reviewed*
+  - Fontsere C, Speak SA, Caven AJ, Rodríguez JA, Wang X, Pacheco C, Cassatt-Johnstone M, Femerling G, Maloney B, Balacco J, Collins J, Sims Y, Abueg L, Fedrigo O, Jarvis ED, Hartup BK, Shapiro B, Gilbert MTP, van Oosterhout C, Morales HE (2025). Persistent genomic erosion in whooping cranes despite demographic recovery. Molecular Ecology 34(23):e70088 [doi:10.1111/mec.70088](https://doi.org/10.1111/mec.70088) · [evidence](sample_qc/papers.md#prjna1219300)
 - **[PRJNA545868](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA545868)** · 1 sample · Bird 10,000 Genomes (B10K) Project - Family phase
-  - *citation not yet reviewed*
+  - Feng S, Stiller J, Deng Y, Armstrong J, Fang Q, Reeve AH, et al. (2020). Dense sampling of bird diversity increases power of comparative genomics. Nature 587:252-257 [doi:10.1038/s41586-020-2873-9](https://doi.org/10.1038/s41586-020-2873-9) · [evidence](sample_qc/papers.md#prjna545868)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -94,22 +120,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (55 of 57):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/grus-americana/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/birds/grus-americana
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 24.3 GiB file
-bcftools view -S pass.txt -Oz -o grus-americana.pass.vcf.gz \
+# the default cohort (25 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (25 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (39 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (29 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 24.3 GiB file
+bcftools view -S default.txt -Oz -o grus-americana.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/vcfs/filtered.vcf.gz
 
-# their alignments, 625.0 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 191.4 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_028858705.1/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |

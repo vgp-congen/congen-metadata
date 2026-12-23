@@ -3,10 +3,12 @@
 
 Population-genomic variant calls for 24 *Archocentrus centrarchus* samples ([NCBI taxon 63155](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=63155)), produced by snpArcher against `GCA_007364275.2` and published on GenomeArk.
 
-> [!TIP]
+> [!IMPORTANT]
 > **PASS** · validated 2026-12-03 · `GCA_007364275.2`
 >
 > Metadata agrees with the data published on GenomeArk.
+>
+> **Sample QC** · **Unreviewed: awaiting human review**. The default cohort, exclusions and source papers were prepared by AI review agents and may change. See [Sample QC](#sample-qc).
 >
 > Full report: [`VALIDATION.md`](VALIDATION.md) · check definitions: [`CHECKS.md`](../../../CHECKS.md) · baseline description: [`README.txt`](README.txt)
 
@@ -18,9 +20,9 @@ Population-genomic variant calls for 24 *Archocentrus centrarchus* samples ([NCB
 | Reference assembly | [`GCA_007364275.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_007364275.2/) — fArcCen1, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 24, all from SRA runs |
-| Pass sample QC | **21** of 24 · 3 fail: non-WGS 3, QC problem 3 · [`sample_qc.tsv`](sample_qc.tsv) · [evidence](sample_qc_evidence.md) · [rules](../../../SAMPLE_QC.md) |
-| Sample type, passing | 21 wild |
-| Location, passing | 20 with a place name only · 1 with none |
+| Pass sample QC | **21** of 24 · [`sample_qc.tsv`](sample_qc.tsv) |
+| Default cohort | **20** of 24 · strict subset 19 · [`unrelated.tsv`](unrelated.tsv) |
+| Sample QC review | **Unreviewed** · awaiting human review · [summary](sample_qc/README.md) |
 | Variant sites | 10,490,150 |
 
 <details>
@@ -39,11 +41,41 @@ Population-genomic variant calls for 24 *Archocentrus centrarchus* samples ([NCB
 
 ## Sample QC
 
-The 21 of 24 samples that pass sample QC. Per-sample values are in [`qc_report.tsv`][qc/qc_report.tsv], [`individuals.imiss`][qc/individuals.imiss] and [`individuals.het`][qc/individuals.het]; plots in [the snpArcher QC dashboard][qc/qc_dashboard.html].
+> [!IMPORTANT]
+> **Unreviewed: awaiting human review.** Prepared by AI review agents on 2026-12-22. No person has yet signed off on the species as a whole. Counts, exclusions and source papers may change when someone does.
+>
+> [Provenance](sample_qc/provenance.json)
+
+**20 of 24** samples in the default cohort across 2 populations; **21 of 24** pass QC; **19** in the strict subset (default cohort with `dna_quality = pass`).
+
+The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
+
+| Population | Samples | Pass QC | Wild, passing | Default cohort | Strict |
+|---|---:|---:|---:|---:|---:|
+| Lake Managua | 10 | 10 | 10 | 10 | 9 |
+| Lake Xiloá | 10 | 10 | 10 | 10 | 10 |
+| *Unassigned* | 4 | 1 | 0 | 0 | 0 |
+| **Total** | 24 | 21 | 20 | 20 | 19 |
+
+Membership and the evidence for each population: [`populations.tsv`](populations.tsv).
+
+**Outside the default cohort (4):** 3 QC failure · 1 DNA quality. Each sample's reason is in the [summary](sample_qc/README.md).
+
+> [!CAUTION]
+> **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
+>
+> DNA quality among samples that pass QC: 19 pass · 1 pass with notes · 1 pass with concern. The strict subset keeps default cohort members with `dna_quality = pass`.
+
+[**Sample selection, figures and per-sample reasons**](sample_qc/README.md) · [Decisions](sample_qc/decisions.md) · [Source papers](sample_qc/papers.md) · [Working record](sample_qc/calls.md) · [Sample lists to download](#getting-the-data) · [How sample QC works](../../../SAMPLE_QC.md)
+
+**Kinship** · [210 measured pairs](sample_qc/kinship.tsv) · [plot](sample_qc/figures/relatedness.png) · [25 pairs reviewed individually](sample_qc/pairs.tsv)
+
+<details>
+<summary>Pipeline QC for the 21 samples that pass QC</summary>
 
 **Mean depth 24.2×** (IQR 17.9–27.7), over mapped reads.
 
-| mean depth | samples |  |
+| Mean depth | Samples |  |
 |---|---:|---|
 | 10–15× | 2 | ██████ |
 | 15–20× | 5 | ███████████████ |
@@ -51,7 +83,7 @@ The 21 of 24 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | 30–40× | 3 | █████████ |
 | 40–60× | 1 | ███ |
 
-|  | median | range |
+| Pipeline metric | Median | Range |
 |---|---|---|
 | Mean depth | 24.2× | 12.7× `SAMN16988351` – 40.6× `SAMN16993269` |
 | Reads mapped | 99.6% | 99.5% `SAMN16993269` – 99.6% `SAMN16993276` |
@@ -59,20 +91,24 @@ The 21 of 24 samples that pass sample QC. Per-sample values are in [`qc_report.t
 | Missingness F_MISS | 0.058 | 0.048 `SAMN16993269` – 0.283 `SAMN16988351` |
 | Inbreeding coefficient F | 0.033 | -0.248 `SAMN16988351` – 0.127 `SAMN16993269` |
 
-**Kinship between these samples** (KING, [`plink.king`](sample_qc/genomeark/plink.king)): 210 pairs, 210 of them below 0.044 and not shown. Bin edges fall on the standard KING cutoffs.
+[`qc_report.tsv`][qc/qc_report.tsv] · [`individuals.imiss`][qc/individuals.imiss] · [`individuals.het`][qc/individuals.het] · [`qc_dashboard.html`][qc/qc_dashboard.html]
+
+</details>
 
 ## References
 
-These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_007364275.2`. The reads they were called from were generated by other people; please cite the BioProjects below.
+These calls were produced by the VGP Conservation Genomics project and published on GenomeArk under `GCA_007364275.2`. The reads they were called from were generated by other people; please cite the studies that generated them, listed below by BioProject.
 
-Citations are recorded for 0 of 24 samples (0 of 3 BioProjects).
+The species review links each BioProject to the study that generated its reads; the evidence is in [`papers.md`](sample_qc/papers.md). **These matches await human review.**
+
+Source papers are recorded for 24 of 24 samples (3 of 3 BioProjects).
 
 - **[PRJNA682530](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA682530)** · 20 samples · Archocentrus centrarchus demographic analysis
-  - *citation not yet reviewed*
+  - Xiong P, Hulsey CD, Fruciano C, Wong WY, Nater A, Kautt AF, Simakov O, Pippel M, Kuraku S, Meyer A, Franchini P. 2021. The comparative genomic landscape of adaptive radiation in crater lake cichlid fishes. Molecular Ecology 30(4):955-972. Supporting information MEC-30-955-s002.xlsx (Tables S1-S15) cited as P1:Table S1 etc. [doi:10.1111/mec.15774](https://doi.org/10.1111/mec.15774) · [evidence](sample_qc/papers.md#prjna682530)
 - **[PRJNA376394](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA376394)** · 3 samples · quaddRAD protocol
-  - *citation not yet reviewed*
+  - Franchini P, Monné Parera D, Kautt AF, Meyer A. 2017. quaddRAD: a new high-multiplexing and PCR duplicate removal ddRAD protocol produces novel evolutionary insights in a nonradiating cichlid lineage. Molecular Ecology 26(10):2783-2795 [doi:10.1111/mec.14077](https://doi.org/10.1111/mec.14077) · [evidence](sample_qc/papers.md#prjna376394)
 - **[PRJNA682377](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA682377)** · 1 sample · Amphilophus citrinellus and Archocentrus centrarchus de novo genome sequencing
-  - *citation not yet reviewed*
+  - Xiong P, Hulsey CD, Fruciano C, Wong WY, Nater A, Kautt AF, Simakov O, Pippel M, Kuraku S, Meyer A, Franchini P. 2021. The comparative genomic landscape of adaptive radiation in crater lake cichlid fishes. Molecular Ecology 30(4):955-972. Supporting information MEC-30-955-s002.xlsx (Tables S1-S15) cited as P1:Table S1 etc. [doi:10.1111/mec.15774](https://doi.org/10.1111/mec.15774) · [evidence](sample_qc/papers.md#prjna682377)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -80,22 +116,35 @@ Variants were called with snpArcher and GATK against a Vertebrate Genomes Projec
 
 Everything below is under `s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/`. The bucket is public and needs no credentials, but the AWS CLI needs `--no-sign-request` or it will try to sign the request and fail.
 
-**Only the samples that pass sample QC** (21 of 24):
+**Sample lists from the sample QC.** Fetch [`sample_qc.tsv`](sample_qc.tsv) and [`unrelated.tsv`](unrelated.tsv), then make the list you want:
 
 ```bash
-# their IDs; add  && $4 ~ /^wild/  to keep wild and wild (possible) only
-curl -sL https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/archocentrus-centrarchus/sample_qc.tsv \
-  | awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' > pass.txt
+base=https://raw.githubusercontent.com/vgp-congen/congen-metadata/main/species/fishes/archocentrus-centrarchus
+curl -sLO "$base/sample_qc.tsv"
+curl -sLO "$base/unrelated.tsv"
 
-# the VCF with only those samples; reads the whole 2.0 GiB file
-bcftools view -S pass.txt -Oz -o archocentrus-centrarchus.pass.vcf.gz \
+# the default cohort (20 samples)
+awk -F'\t' 'NR > 1 && $3 == "yes" { print $1 }' unrelated.tsv > default.txt
+
+# the strict subset: default cohort with dna_quality = pass (19 samples)
+awk -F'\t' 'NR == FNR { if (FNR > 1 && $3 == "yes") keep[$1] = 1; next } FNR > 1 && ($1 in keep) && $4 == "pass" { print $1 }' unrelated.tsv sample_qc.tsv > strict.txt
+
+# every sample that passes QC (21 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" { print $1 }' sample_qc.tsv > pass.txt
+
+# wild or possibly wild samples that pass QC (20 samples)
+awk -F'\t' 'NR > 1 && $2 == "pass" && ($5 == "wild" || $5 == "wild (possible)") { print $1 }' sample_qc.tsv > wild.txt
+
+# the VCF with only the samples in one list; reads the whole 2.0 GiB file
+bcftools view -S default.txt -Oz -o archocentrus-centrarchus.default.vcf.gz \
   https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/vcfs/raw.vcf.gz
 
-# their alignments, 235.1 GiB
-while read s; do
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/bams/$s.bam ./bams/
-  aws s3 cp --no-sign-request s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/bams/$s.bam.csi ./bams/
-done < pass.txt
+# alignments for the default cohort, 224.9 GiB
+mkdir -p bams
+while read -r s; do
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/bams/$s.bam" ./bams/
+  aws s3 cp --no-sign-request "s3://genomeark/downstream_analyses/conservation_genomics/variant_calling/GCA_007364275.2/bams/$s.bam.csi" ./bams/
+done < default.txt
 ```
 
 |  | Size |  |
