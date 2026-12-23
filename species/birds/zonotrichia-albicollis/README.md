@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_047830755.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_047830755.1/) · **bZonAlb1.hap1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**146 wild samples** · **14.5×** median depth (1.3–66.2×) · **118,038,698** sites · **76** in the default cohort
+**146 wild samples** · **76** in the default cohort · **28.7×** median cohort depth (5.2–66.2×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -285,7 +285,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bZonAlb1.hap1 · `GCA_047830755.1` · paired RefSeq `GCF_047830755.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 147 sheet rows · 146 samples · 179 contigs |
-| Depth | Median and range across all 146 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 76 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

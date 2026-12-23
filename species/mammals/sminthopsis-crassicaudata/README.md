@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_048593235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048593235.1/) · **ASM4859323v1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**13 samples** · **11.9×** median depth (8.2–49.5×) · **620,289,024** sites · **1** passes individual QC
+**13 samples** · **1** passes individual QC · **49.5×** depth among samples passing QC
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -138,7 +138,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | ASM4859323v1 · `GCA_048593235.1` · paired RefSeq `GCF_048593235.1` |
 | Pipeline | snpArcher ·  · ploidy None · heterozygosity prior None |
 | Dataset | 48 sheet rows · 13 samples · 7 contigs |
-| Depth | Median and range across all 13 samples of per-sample mean mapped read depth |
+| Depth | Mean mapped read depth for 1 sample passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

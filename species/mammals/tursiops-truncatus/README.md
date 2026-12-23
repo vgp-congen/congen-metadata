@@ -20,7 +20,6 @@ Population-genomic variant calls for 65 *Tursiops truncatus* samples ([NCBI taxo
 | Reference assembly | [`GCA_011762595.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_011762595.2/) — mTurTru1.mat.Y, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 65 across 71 sheet rows, all from SRA runs |
-| Variant sites | 44,820,036 |
 
 <details>
 <summary>Assembly and pipeline detail</summary>

@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_963457725.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963457725.1/) · **fSprSpr1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**19 pools** · **43.2×** median pool depth (30.6–66.2×) · **44,793,943** sites · **0** individual genomes
+**19 pools** · **0** individual genomes · **43.2×** median pool depth (30.6–66.2×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -93,7 +93,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fSprSpr1.1 · `GCA_963457725.1` · paired RefSeq `GCF_963457725.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 19 sheet rows · 19 samples · 387 contigs |
-| Depth | Median and range across all 19 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 19 pools |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

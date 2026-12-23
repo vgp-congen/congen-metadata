@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_963854745.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963854745.1/) · **fScoMax1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**15 samples** · **15.4×** median depth (12.2–139.8×) · **6,239,765** sites · **13** pass individual QC
+**15 samples** · **13** pass individual QC · **14.7×** median depth among samples passing QC (12.2–75.6×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -136,7 +136,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fScoMax1.1 · `GCA_963854745.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 23 sheet rows · 15 samples · 108 contigs |
-| Depth | Median and range across all 15 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 13 samples passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

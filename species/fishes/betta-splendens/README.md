@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_900634795.4](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900634795.4/) · **fBetSpl5.4** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**150 samples** · **18.0×** median depth (6.8–161.0×) · **56,907,702** sites · **19** in the default cohort
+**150 samples** · **19** in the default cohort · **24.9×** median cohort depth (22.1–75.5×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -310,7 +310,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fBetSpl5.4 · `GCA_900634795.4` · paired RefSeq `GCF_900634795.4` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 151 sheet rows · 150 samples · 35 contigs |
-| Depth | Median and range across all 150 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 19 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

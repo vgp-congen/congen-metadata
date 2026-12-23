@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_028564815.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028564815.2/) · **mEubGla1.1.hap2.+ XY** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**15 samples** · **32.2×** median depth (9.9–64.4×) · **13,909,137** sites · **9** in the default cohort
+**15 samples** · **9** in the default cohort · **36.8×** median cohort depth (26.6–64.4×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -145,7 +145,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mEubGla1.1.hap2.+ XY · `GCA_028564815.2` · paired RefSeq `GCF_028564815.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 18 sheet rows · 15 samples · 788 contigs |
-| Depth | Median and range across all 15 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 9 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

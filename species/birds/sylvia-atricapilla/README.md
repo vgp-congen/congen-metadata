@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_009819655.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_009819655.1/) · **bSylAtr1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**262 samples** · **22.3×** median depth (5.3–112.2×) · **137,299,078** sites · **252** in the default cohort
+**262 samples** · **252** in the default cohort · **22.2×** median cohort depth (5.3–112.2×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -257,7 +257,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bSylAtr1.pri · `GCA_009819655.1` · paired RefSeq `GCF_009819655.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 1036 sheet rows · 262 samples · 190 contigs |
-| Depth | Median and range across all 262 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 252 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

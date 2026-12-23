@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_023634155.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023634155.1/) · **bFalPer1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**91 wild samples** · **14.6×** median depth (2.4–74.3×) · **26,025,040** sites · **72** in the default cohort
+**91 wild samples** · **72** in the default cohort · **14.9×** median cohort depth (8.9–74.3×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -210,7 +210,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bFalPer1.pri · `GCA_023634155.1` · paired RefSeq `GCF_023634155.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 109 sheet rows · 91 samples · 124 contigs |
-| Depth | Median and range across all 91 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 72 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

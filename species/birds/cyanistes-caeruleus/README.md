@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_971803275.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_971803275.1/) · **bCyaCae1.hap1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**76 wild samples** · **20.5×** median depth (13.8–50.2×) · **61,775,415** sites · **61** in the default cohort
+**76 wild samples** · **61** in the default cohort · **21.2×** median cohort depth (13.8–50.2×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -144,7 +144,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bCyaCae1.hap1.1 · `GCA_971803275.1` · paired RefSeq `GCF_971803275.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 76 sheet rows · 76 samples · 456 contigs |
-| Depth | Median and range across all 76 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 61 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

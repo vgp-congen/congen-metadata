@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_900880675.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900880675.2/) · **fSpaAur1.2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**75 samples** · **60.0×** median depth (10.8–86.1×) · **32,752,924** sites · **3** pass individual QC
+**75 samples** · **3** pass individual QC · **15.6×** median depth among samples passing QC (12.6–16.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -226,7 +226,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fSpaAur1.2 · `GCA_900880675.2` · paired RefSeq `GCF_900880675.2` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 78 sheet rows · 75 samples · 176 contigs |
-| Depth | Median and range across all 75 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 3 samples passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

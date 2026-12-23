@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_903992535.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_903992535.2/) · **mArvAmp1.2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**29 samples** · **23.8×** median depth (17.9–27.8×) · **33,740,898** sites · **7** in the default cohort
+**29 samples** · **7** in the default cohort · **24.2×** median cohort depth (18.0–27.4×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -173,7 +173,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mArvAmp1.2 · `GCA_903992535.2` · paired RefSeq `GCF_903992535.2` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 31 sheet rows · 29 samples · 215 contigs |
-| Depth | Median and range across all 29 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 7 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

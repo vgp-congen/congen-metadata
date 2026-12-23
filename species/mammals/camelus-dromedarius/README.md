@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_036321535.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036321535.1/) · **mCamDro1.pat** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**109 samples** · **17.4×** median depth (3.2–36.6×) · **37,570,670** sites · **101** pass individual QC
+**109 samples** · **101** pass individual QC · **19.7×** median depth among samples passing QC (8.1–36.6×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -284,7 +284,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mCamDro1.pat · `GCA_036321535.1` · paired RefSeq `GCF_036321535.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 136 sheet rows · 109 samples · 172 contigs |
-| Depth | Median and range across all 109 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 101 samples passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

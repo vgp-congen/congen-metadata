@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_042477335.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_042477335.2/) · **ARS-UI_OviCan_v2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**17 samples** · **17.1×** median depth (6.9–25.6×) · **15,114,857** sites · **6** in the default cohort
+**17 samples** · **6** in the default cohort · **18.1×** median cohort depth (17.1–19.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -144,7 +144,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | ARS-UI_OviCan_v2 · `GCA_042477335.2` · paired RefSeq `GCF_042477335.2` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 24 sheet rows · 17 samples · 41 contigs |
-| Depth | Median and range across all 17 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 6 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

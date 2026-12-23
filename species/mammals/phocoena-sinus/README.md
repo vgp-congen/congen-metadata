@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_008692025.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_008692025.1/) · **mPhoSin1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**20 wild samples** · **44.6×** median depth (8.3–53.0×) · **6,465,635** sites · **12** in the default cohort
+**20 wild samples** · **12** in the default cohort · **45.6×** median cohort depth (39.1–53.0×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -142,7 +142,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mPhoSin1.pri · `GCA_008692025.1` · paired RefSeq `GCF_008692025.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 21 sheet rows · 20 samples · 65 contigs |
-| Depth | Median and range across all 20 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 12 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

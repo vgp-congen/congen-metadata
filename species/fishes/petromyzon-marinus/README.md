@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_048934315.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_048934315.1/) · **UKy_Petmar_22M1.pri1.0** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**14 samples** · **57.6×** median depth (2.4–119.0×) · **32,564,742** sites · **9** in the default cohort
+**14 samples** · **9** in the default cohort · **81.2×** median cohort depth (12.6–119.0×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -164,7 +164,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | UKy_Petmar_22M1.pri1.0 · `GCA_048934315.1` · paired RefSeq `GCF_048934315.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 14 sheet rows · 14 samples · 1203 contigs |
-| Depth | Median and range across all 14 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 9 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

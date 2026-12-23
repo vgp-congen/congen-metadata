@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_052056855.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_052056855.1/) · **bStuVul1.hap1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**78 wild samples** · **14.3×** median depth (0.0–69.1×) · **41,268,775** sites · **56** in the default cohort
+**78 wild samples** · **56** in the default cohort · **17.1×** median cohort depth (10.8–69.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -176,7 +176,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bStuVul1.hap1 · `GCA_052056855.1` · paired RefSeq `GCF_052056855.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 86 sheet rows · 78 samples · 1011 contigs |
-| Depth | Median and range across all 78 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 56 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

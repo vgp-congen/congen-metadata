@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_900324485.3](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900324485.3/) · **fMasArm1.3** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**28 samples** · **12.5×** median depth (7.0–57.5×) · **20,809,341** sites · **27** pass individual QC
+**28 samples** · **27** pass individual QC · **12.5×** median depth among samples passing QC (7.0–36.0×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -152,7 +152,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fMasArm1.3 · `GCA_900324485.3` · paired RefSeq `GCF_900324485.3` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 28 sheet rows · 28 samples · 123 contigs |
-| Depth | Median and range across all 28 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 27 samples passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

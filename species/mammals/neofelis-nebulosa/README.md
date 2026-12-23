@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_028018385.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028018385.1/) · **mNeoNeb1.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**31 samples** · **22.3×** median depth (4.0–69.3×) · **15,594,164** sites · **2** in the default cohort
+**31 samples** · **2** in the default cohort · **33.5×** median cohort depth (33.0–34.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -179,7 +179,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mNeoNeb1.pri · `GCA_028018385.1` · paired RefSeq `GCF_028018385.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 31 sheet rows · 31 samples · 34 contigs |
-| Depth | Median and range across all 31 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 2 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

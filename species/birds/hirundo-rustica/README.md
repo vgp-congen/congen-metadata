@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_015227805.3](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_015227805.3/) · **bHirRus1.pri.v3** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**149 wild samples** · **10.9×** median depth (1.1–29.8×) · **117,188,679** sites · **136** in the default cohort
+**149 wild samples** · **136** in the default cohort · **10.9×** median cohort depth (5.7–29.8×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -172,7 +172,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bHirRus1.pri.v3 · `GCA_015227805.3` · paired RefSeq `GCF_015227805.2` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 152 sheet rows · 149 samples · 617 contigs |
-| Depth | Median and range across all 149 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 136 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

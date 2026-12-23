@@ -20,7 +20,6 @@ Population-genomic variant calls for 11 *Shinisaurus crocodilurus* samples ([NCB
 | Reference assembly | [`GCA_021292165.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_021292165.1/) — IOZ_Scro_1.0, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 11 across 12 sheet rows, from 1 local FASTQ, 11 SRA runs |
-| Variant sites | 31,999,026 |
 
 <details>
 <summary>Assembly and pipeline detail</summary>

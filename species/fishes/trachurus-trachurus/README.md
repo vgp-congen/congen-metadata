@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_905171665.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_905171665.2/) · **fTraTra1.2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**12 wild samples** · **91.4×** median depth (19.3–122.5×) · **42,076,196** sites · **1** passes individual QC
+**12 wild samples** · **1** passes individual QC · **19.3×** depth among samples passing QC
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -125,7 +125,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fTraTra1.2 · `GCA_905171665.2` · paired RefSeq `GCF_905171665.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 12 sheet rows · 12 samples · 153 contigs |
-| Depth | Median and range across all 12 samples of per-sample mean mapped read depth |
+| Depth | Mean mapped read depth for 1 sample passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

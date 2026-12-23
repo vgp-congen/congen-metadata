@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_046562875.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_046562875.2/) · **mPanOnc1 haplotype 2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**35 samples** · **19.1×** median depth (6.9–66.1×) · **28,088,735** sites · **18** in the default cohort
+**35 samples** · **18** in the default cohort · **21.4×** median cohort depth (13.0–28.2×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -165,7 +165,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mPanOnc1 haplotype 2 · `GCA_046562875.2` · paired RefSeq `GCF_046562875.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 36 sheet rows · 35 samples · 85 contigs |
-| Depth | Median and range across all 35 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 18 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_949316345.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_949316345.1/) · **fPunPun2.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**150 samples** · **10.9×** median depth (7.9–54.6×) · **33,773,354** sites · **141** in the default cohort
+**150 samples** · **141** in the default cohort · **10.8×** median cohort depth (7.9–37.0×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -160,7 +160,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fPunPun2.1 · `GCA_949316345.1` · paired RefSeq `GCF_949316345.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 150 sheet rows · 150 samples · 175 contigs |
-| Depth | Median and range across all 150 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 141 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

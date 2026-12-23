@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_910594005.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_910594005.2/) · **mCerEla1.hap1.2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**94 samples** · **9.4×** median depth (4.6–57.1×) · **259,631,575** sites · **82** in the default cohort
+**94 samples** · **82** in the default cohort · **9.6×** median cohort depth (7.8–29.0×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -162,7 +162,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mCerEla1.hap1.2 · `GCA_910594005.2` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 96 sheet rows · 94 samples · 965 contigs |
-| Depth | Median and range across all 94 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 82 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

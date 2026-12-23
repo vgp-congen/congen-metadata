@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_031216445.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_031216445.1/) · **YSFRI_Lmacu_1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**105 samples** · **15.7×** median depth (8.2–105.1×) · **27,711,856** sites · **99** in the default cohort
+**105 samples** · **99** in the default cohort · **15.7×** median cohort depth (8.2–20.2×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -149,7 +149,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | YSFRI_Lmacu_1.1 · `GCA_031216445.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 106 sheet rows · 105 samples · 109 contigs |
-| Depth | Median and range across all 105 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 99 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

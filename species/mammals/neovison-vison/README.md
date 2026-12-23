@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_964106545.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964106545.1/) · **mNeoVis2.hap1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**19 samples** · **13.4×** median depth (0.5–42.6×) · **21,594,354** sites · **6** in the default cohort
+**19 samples** · **6** in the default cohort · **9.4×** median cohort depth (8.6–13.4×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -170,7 +170,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mNeoVis2.hap1.1 · `GCA_964106545.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 23 sheet rows · 19 samples · 435 contigs |
-| Depth | Median and range across all 19 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 6 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

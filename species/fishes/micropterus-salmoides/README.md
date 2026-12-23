@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_019677235.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_019677235.1/) · **HNU_Msal_1.0** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**150 samples** · **9.4×** median depth (8.5–34.1×) · **13,284,715** sites · **124** pass individual QC
+**150 samples** · **124** pass individual QC · **9.4×** median depth among samples passing QC (8.5–11.9×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -300,7 +300,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | HNU_Msal_1.0 · `GCA_019677235.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 150 sheet rows · 150 samples · 202 contigs |
-| Depth | Median and range across all 150 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 124 samples passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

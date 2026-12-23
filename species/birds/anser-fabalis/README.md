@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_965250395.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965250395.1/) · **bAnsFab1.1** · Chromosome level &nbsp; · &nbsp; ⚠️ [GenomeArk validation pass with notes](VALIDATION.md)
 
-**10 samples** · **24.4×** median depth (18.7–28.3×) · **27,098,403** sites · **7** in the default cohort
+**10 samples** · **7** in the default cohort · **24.6×** median cohort depth (20.9–28.3×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -127,7 +127,7 @@ GenomeArk validation · pass with notes on 2026-12-03. This checks consistency b
 | Reference | bAnsFab1.1 · `GCA_965250395.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 14 sheet rows · 10 samples · 879 contigs |
-| Depth | Median and range across all 10 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 7 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

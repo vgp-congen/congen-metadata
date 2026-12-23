@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_040955705.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040955705.1/) · **LycPic1.final.hap2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**28 samples** · **7.6×** median depth (6.1–48.6×) · **18,879,346** sites · **17** in the default cohort
+**28 samples** · **17** in the default cohort · **7.8×** median cohort depth (6.3–48.6×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -168,7 +168,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | LycPic1.final.hap2 · `GCA_040955705.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 28 sheet rows · 28 samples · 76 contigs |
-| Depth | Median and range across all 28 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 17 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

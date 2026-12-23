@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_054100595.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_054100595.1/) · **fSalAlp3.hap1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**148 samples** · **12.0×** median depth (7.2–29.1×) · **323,575,561** sites · **90** in the default cohort
+**148 samples** · **90** in the default cohort · **11.1×** median cohort depth (7.2–16.5×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -225,7 +225,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fSalAlp3.hap1 · `GCA_054100595.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 169 sheet rows · 148 samples · 1443 contigs |
-| Depth | Median and range across all 148 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 90 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

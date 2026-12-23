@@ -20,7 +20,6 @@ Population-genomic variant calls for 76 *Gallus gallus* samples ([NCBI taxon 903
 | Reference assembly | [`GCA_016700215.2`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_016700215.2/) — bGalGal1.pat.whiteleghornlayer.GRCg7w_WZ, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 76 across 77 sheet rows, all from SRA runs |
-| Variant sites | 61,909,450 |
 
 <details>
 <summary>Assembly and pipeline detail</summary>

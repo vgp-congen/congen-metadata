@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_964276395.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964276395.1/) · **fGasAcu3.hap1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**31 samples** · **13.0×** median depth (7.5–56.1×) · **17,227,202** sites · **15** in the default cohort
+**31 samples** · **15** in the default cohort · **13.8×** median cohort depth (7.5–23.9×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -189,7 +189,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fGasAcu3.hap1.1 · `GCA_964276395.1` · paired RefSeq `GCF_964276395.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 31 sheet rows · 31 samples · 130 contigs |
-| Depth | Median and range across all 31 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 15 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

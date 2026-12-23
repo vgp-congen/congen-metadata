@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_028583425.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028583425.1/) · **MPM_Emac_v1.0** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**26 samples** · **22.1×** median depth (0.7–43.6×) · **33,627,754** sites · **6** pass individual QC
+**26 samples** · **6** pass individual QC · **22.1×** median depth among samples passing QC (15.7–42.3×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -156,7 +156,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | MPM_Emac_v1.0 · `GCA_028583425.1` · paired RefSeq `GCF_028583425.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 29 sheet rows · 26 samples · 75 contigs |
-| Depth | Median and range across all 26 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 6 samples passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

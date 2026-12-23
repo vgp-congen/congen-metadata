@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_028390025.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028390025.1/) · **aPseCor3.hap2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**20 wild samples** · **13.3×** median depth (11.5–27.1×) · **67,810,043** sites · **19** in the default cohort
+**20 wild samples** · **19** in the default cohort · **13.6×** median cohort depth (11.5–27.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -151,7 +151,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | aPseCor3.hap2 · `GCA_028390025.1` · paired RefSeq `GCF_028390025.1` |
 | Pipeline | snpArcher ·  · ploidy None · heterozygosity prior None |
 | Dataset | 20 sheet rows · 20 samples · 3127 contigs |
-| Depth | Median and range across all 20 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 19 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

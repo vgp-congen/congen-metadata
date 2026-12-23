@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_947347685.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947347685.1/) · **fPlePla1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**22 wild samples** · **9.1×** median depth (6.6–44.8×) · **29,972,689** sites · **22** in the default cohort
+**22 wild samples** · **22** in the default cohort · **9.1×** median cohort depth (6.6–44.8×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -115,7 +115,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fPlePla1.1 · `GCA_947347685.1` · paired RefSeq `GCF_947347685.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 53 sheet rows · 22 samples · 356 contigs |
-| Depth | Median and range across all 22 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 22 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

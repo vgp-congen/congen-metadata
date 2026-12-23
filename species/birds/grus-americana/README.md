@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_028858705.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_028858705.1/) · **bGruAme1.mat** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**57 samples** · **15.2×** median depth (6.9–66.2×) · **61,390,344** sites · **25** in the default cohort
+**57 samples** · **25** in the default cohort · **15.7×** median cohort depth (10.2–20.0×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -200,7 +200,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bGruAme1.mat · `GCA_028858705.1` · paired RefSeq `GCF_028858705.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 102 sheet rows · 57 samples · 930 contigs |
-| Depth | Median and range across all 57 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 25 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

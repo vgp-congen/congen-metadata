@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_005190385.4](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_005190385.4/) · **mMonMon2.pri** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**65 wild samples** · **19.2×** median depth (1.6–61.1×) · **15,785,487** sites · **60** in the default cohort
+**65 wild samples** · **60** in the default cohort · **19.3×** median cohort depth (9.1–61.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -146,7 +146,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mMonMon2.pri · `GCA_005190385.4` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 67 sheet rows · 65 samples · 91 contigs |
-| Depth | Median and range across all 65 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 60 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

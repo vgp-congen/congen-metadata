@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_040805955.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_040805955.1/) · **T2T-sheep1.0** · Complete Genome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**26 samples** · **14.1×** median depth (4.0–40.7×) · **121,265,678** sites · **3** in the default cohort
+**26 samples** · **3** in the default cohort · **19.5×** median cohort depth (18.5–19.7×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -193,7 +193,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | T2T-sheep1.0 · `GCA_040805955.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 31 sheet rows · 26 samples · 28 contigs |
-| Depth | Median and range across all 26 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 3 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

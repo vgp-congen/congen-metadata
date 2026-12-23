@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_964106825.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964106825.2/) · **mVulVul1.hap1.2** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**43 samples** · **18.0×** median depth (7.9–64.0×) · **52,036,066** sites · **23** in the default cohort
+**43 samples** · **23** in the default cohort · **18.0×** median cohort depth (7.9–52.3×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -160,7 +160,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mVulVul1.hap1.2 · `GCA_964106825.2` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 69 sheet rows · 43 samples · 461 contigs |
-| Depth | Median and range across all 43 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 23 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

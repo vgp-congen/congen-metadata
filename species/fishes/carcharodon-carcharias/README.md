@@ -20,7 +20,6 @@ Population-genomic variant calls for 20 *Carcharodon carcharias* samples ([NCBI 
 | Reference assembly | [`GCA_017639515.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_017639515.1/) — sCarCar2.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 20 across 31 sheet rows, all from SRA runs |
-| Variant sites | 40,760,809 |
 
 <details>
 <summary>Assembly and pipeline detail</summary>

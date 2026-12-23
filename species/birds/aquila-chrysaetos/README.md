@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_900496995.4](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900496995.4/) · **bAquChr1.4** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**18 wild samples** · **12.4×** median depth (11.0–20.3×) · **9,140,526** sites · **17** in the default cohort
+**18 wild samples** · **17** in the default cohort · **12.3×** median cohort depth (11.0–20.3×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -144,7 +144,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bAquChr1.4 · `GCA_900496995.4` · paired RefSeq `GCF_900496995.4` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 18 sheet rows · 18 samples · 145 contigs |
-| Depth | Median and range across all 18 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 17 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

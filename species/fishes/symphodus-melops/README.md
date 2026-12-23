@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_947650265.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_947650265.1/) · **fSymMel2.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**15 wild samples** · **11.7×** median depth (9.4–18.5×) · **7,314,074** sites · **13** in the default cohort
+**15 wild samples** · **13** in the default cohort · **12.6×** median cohort depth (9.5–18.5×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -102,7 +102,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fSymMel2.1 · `GCA_947650265.1` · paired RefSeq `GCF_947650265.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 15 sheet rows · 15 samples · 395 contigs |
-| Depth | Median and range across all 15 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 13 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

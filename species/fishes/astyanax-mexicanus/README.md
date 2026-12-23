@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_023375975.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_023375975.1/) · **AstMex3_surface** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**149 samples** · **19.8×** median depth (6.4–45.6×) · **111,377,525** sites · **107** in the default cohort
+**149 samples** · **107** in the default cohort · **19.4×** median cohort depth (6.4–26.9×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -309,7 +309,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | AstMex3_surface · `GCA_023375975.1` · paired RefSeq `GCF_023375975.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 170 sheet rows · 149 samples · 109 contigs |
-| Depth | Median and range across all 149 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 107 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

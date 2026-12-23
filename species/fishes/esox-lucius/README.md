@@ -20,7 +20,6 @@ Population-genomic variant calls for 65 *Esox lucius* samples ([NCBI taxon 8010]
 | Reference assembly | [`GCA_011004845.1`](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_011004845.1/) — fEsoLuc1.pri, Chromosome |
 | Variant caller | gatk 4.6.2.0 |
 | Samples | 65 across 70 sheet rows, all from SRA runs |
-| Variant sites | 14,545,542 |
 
 <details>
 <summary>Assembly and pipeline detail</summary>

@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_964188315.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964188315.1/) · **rPodMur119.hap1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**312 samples** · **12.7×** median depth (9.2–81.6×) · **276,662,296** sites · **299** in the default cohort
+**312 samples** · **299** in the default cohort · **12.8×** median cohort depth (9.2–81.6×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -289,7 +289,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | rPodMur119.hap1.1 · `GCA_964188315.1` · paired RefSeq `GCF_964188315.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 312 sheet rows · 312 samples · 185 contigs |
-| Depth | Median and range across all 312 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 299 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

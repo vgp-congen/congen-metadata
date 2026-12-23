@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_007364275.2](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_007364275.2/) · **fArcCen1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**24 samples** · **21.3×** median depth (0.4–40.6×) · **10,490,150** sites · **20** in the default cohort
+**24 samples** · **20** in the default cohort · **24.7×** median cohort depth (14.3–40.6×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -154,7 +154,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fArcCen1 · `GCA_007364275.2` · paired RefSeq `GCF_007364275.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 24 sheet rows · 24 samples · 189 contigs |
-| Depth | Median and range across all 24 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 20 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_043728065.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_043728065.1/) · **ASM4372806v1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**24 wild samples** · **13.4×** median depth (10.7–20.1×) · **89,564,132** sites · **22** in the default cohort
+**24 wild samples** · **22** in the default cohort · **13.3×** median cohort depth (10.7–20.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -134,7 +134,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | ASM4372806v1 · `GCA_043728065.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 24 sheet rows · 24 samples · 2194 contigs |
-| Depth | Median and range across all 24 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 22 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

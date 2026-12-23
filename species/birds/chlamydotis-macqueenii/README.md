@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_036417535.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_036417535.1/) · **bChlMac1.mat** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**33 samples** · **18.8×** median depth (15.1–67.5×) · **25,692,823** sites · **31** in the default cohort
+**33 samples** · **31** in the default cohort · **15.6×** median cohort depth (15.1–40.6×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -130,7 +130,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | bChlMac1.mat · `GCA_036417535.1` · paired RefSeq `GCF_036417535.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 34 sheet rows · 33 samples · 329 contigs |
-| Depth | Median and range across all 33 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 31 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>

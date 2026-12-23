@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_963924675.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_963924675.1/) · **mPhoPho1.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**70 samples** · **11.2×** median depth (3.0–65.0×) · **56,973,123** sites · **61** in the default cohort
+**70 samples** · **61** in the default cohort · **10.9×** median cohort depth (8.5–65.0×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -156,7 +156,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | mPhoPho1.1 · `GCA_963924675.1` · paired RefSeq `GCF_963924675.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 76 sheet rows · 70 samples · 440 contigs |
-| Depth | Median and range across all 70 samples of per-sample mean mapped read depth |
+| Depth | Median and range of mean mapped read depth across 61 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
