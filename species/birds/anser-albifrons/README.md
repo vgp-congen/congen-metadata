@@ -13,7 +13,7 @@
 
 No default samples have coordinates. **9** have only a place name. **1** has no reported location. The PCA uses **10 fitted samples** and 73,537 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
 
-No population structure: the first four axes each explain about 11% of variance and each is driven by one or two individual birds; the 2016 bird (PRJEB20373) falls inside the cloud of the 2023 Dutch birds.
+The first four axes each explain about 11% of the variance, with one or two birds driving each axis. AnAl01U02 (PRJEB20373) falls among the birds collected in the Netherlands. We see no clear population structure in this sample.
 
 [Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
@@ -44,11 +44,11 @@ No population structure: the first four axes each explain about 11% of variance 
 
 ## Sample quality and selection
 
-**11 of 11** pass sample QC. **10** enter the default cohort. 8 remain with the strict DNA filter.
+**11 of 11** pass sample QC. **10** enter the default cohort. 7 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
@@ -58,6 +58,11 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Why do three birds lose more genotype calls?](sample_qc/notes.md#why-do-three-birds-lose-more-genotype-calls)
+- [Why do apparent heterozygotes cluster near the end of Z?](sample_qc/notes.md#why-do-apparent-heterozygotes-cluster-near-the-end-of-z)
 
 ## Getting the data
 

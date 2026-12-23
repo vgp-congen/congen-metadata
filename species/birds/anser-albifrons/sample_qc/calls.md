@@ -73,6 +73,15 @@ Checks against the cohort (kinship/chromosome_stats.tsv):
   mapping to Z where the assembly has no W, concentrated in one Z region. Z is outside the primary panel, so this
   affects no decision; it is a caution for anyone using Z genotypes of females.
 
+**Publication check.** Grouped by Z depth, six inferred ZW and five inferred ZZ birds show a sharp
+change near the end of OZ320938.1. At 75–84 Mb, 408 of 1,167 sites have six heterozygotes in the ZW
+group and one shared homozygous genotype across all five ZZ birds. Of these, 306 have DP >= 6 and
+GQ >= 20 in all eleven birds. From 84 Mb to the chromosome end, none of 302 SNPs shows this pattern.
+Heterozygous calls account for 22.6% and 22.9% of called genotypes respectively in that terminal interval.
+This suggests a possible pseudoautosomal region. The thinned panel cannot establish its limits.
+The Z plot shows the median within each bin of the site-wise ratio of group median depths after dividing
+each bird's depth by its autosomal median. Sex groups are inferred only. No sex metadata or panel changed.
+
 ## Kinship calibration (DEC3)
 
 Primary filtered setting, 55 pairs, 64,376-84,027 joint sites each. One pair stands apart (AnAl01F01-AnAl01M01, KING
@@ -97,8 +106,8 @@ Question: how are they related, and is either a copy of the other?
   SPEC 7.3 does not need the two told apart.
 - Not one animal: discordance 0.51, and Z dosage differs (hemizygous vs diploid). Second degree (KING about 0.125, k0
   about 0.5) does not fit.
-- Records: codes 255-443 and 255-447, both from Maren-Kessel (P1 Table S1). Adjacent codes from one site fit birds
-  collected together, as a family party would be. No dates or ages.
+- Records: codes 255-443 and 255-447, both from Maren-Kessel (P1 Table S1). The collection dates and ages are unknown.
+  We cannot tell whether the two birds were collected together.
 - Pipeline reviewers both accepted the tool's relative proposal on SAMEA112262514 (REV1 king:relative-first, REV2
   king:relative-second).
 
@@ -106,7 +115,7 @@ Call: `close relative`, high confidence, `separate`, both keep QC. The derived c
 lower missingness) and leaves out AnAl01M01. Fable (Q1): close relative, high confidence, `separate`, most likely full
 siblings; parent-offspring fits less well for the same reason. Agreed.
 
-## DNA quality (DEC4)
+## DNA quality (DEC4, updated by DEC8)
 
 Damage screen, all eleven: heterozygote Ti/Tv 2.33-2.51, Ti fraction among skewed heterozygotes 0.686-0.703, C>T
 skew fraction 0.14-0.23 (highest in AnAl01U02, the shallowest sample at 16.4x, where binomial skew is expected),
@@ -148,9 +157,25 @@ alternative pass with concern, rejected because the 6.4 "no satisfactory explana
 residual. Agreed; the note wording follows its suggestion, shortened.
 
 AnAl01U02 is the shallowest sample (16.4x) with the highest pipeline F (0.064) and C>T skew fraction (0.23); filtered
-F (-0.054), het_ratio (1.005) and matched-depth ratios (1.006 at DP >= 8) are ordinary. Pass, no note. Both pipeline
+F (-0.054), het_ratio (1.005) and matched-depth ratios (1.006 at DP >= 8) are ordinary. The initial review assigned a plain pass. Both pipeline
 reviewers flagged it only as the single sample of its BioProject; one added "it looks to be of similar quality to
 others". Neither names a QC problem.
+
+### Coverage update (DEC8, supersedes DEC4)
+
+Tim approved DNA quality notes for AnAl01U02, AnAl01F02 and AnAl01F04. All three remain eligible.
+On the 5,492 QC SNPs passing the site filters on autosomes with at least 50% GC (D1, whole chromosomes),
+retention was 65.1%, 74.7% and 64.4% respectively, compared with a mean of 95.8% for the other eight birds.
+At 32.4% of these sites U02 had depth below eight. For each comparison bird we modelled random read
+retention with probability 16.42 divided by its mean depth. Averaging the binomial probability of fewer
+than eight retained reads over these sites gave 3.8–6.5% across the eight birds. This comparison controls
+only for mean depth. It does not establish a library mechanism. In F02 and F04, respectively, 20.6%
+and 29.6% of sites exceeded the upper cutoff of three times the sample median. On the 42,118 sites on
+autosomes with at most 41% GC, U02 retained 92.0%, F02 86.5% and F04 65.4%. F04 also loses many shallow calls.
+
+Reproduce both figures with
+`python3 species/anser-albifrons/investigations/goose_diagnostics.py OUTPUT_DIRECTORY`
+from the repository root using a new output directory. See `publication/notes.md` for interpretation.
 
 ## Default cohort
 
@@ -158,7 +183,7 @@ Candidates: all eleven (QC pass, `wild`, no genome sample, no concern, none hapl
 partners). The only `separate` link is AnAl01F01-AnAl01M01; derive.py keeps AnAl01F01 (depth 26.2x vs 23.1x).
 Selected 10. No extended family: no other pair is above the background. Population coverage: nine of the ten
 selected are Dutch collection sites (Maren-Kessel 5 after removing AnAl01M01, Lith 2, Kollumerland 2; plus the
-locality-less 2016 bird), so the set represents birds collected in one country.
+bird of unknown locality from P2). The nine birds with a recorded locality were all collected in the Netherlands.
 
 ## Populations (DEC7)
 
@@ -183,7 +208,7 @@ noise; see Populations.
   inputs; pipeline QC VCF via kinship.py, pca.py and investigations/het_by_depth.py. No GenomeArk BAM or full-VCF
   check was needed.
 - Remaining gaps: no collection dates, ages, sexes or coordinates for any bird; AnAl01U02 has no locality; the cause of
-  the uneven coverage in AnAl01F04 and AnAl01F02 is not established; P1's HiSeqX vs ENA HiSeq 2500.
+  the uneven coverage in AnAl01F04, AnAl01F02 and AnAl01U02 is not established; P1's HiSeqX vs ENA HiSeq 2500.
 - Independent check: Fable reviewer on the first-degree pair, DNA quality of AnAl01F04 and sample type and location
   of both groups; agreed on all three. No outstanding review need.
 - Counts: sequenced 11; QC pass 11; passing wild 11; candidates 11; selected 10.
@@ -193,3 +218,7 @@ noise; see Populations.
   exclusion, both source rows and their links, seven settled decisions, DNA quality notes in the QC column, figures:
   relatedness, PCA, heterozygosity, QC; no map because no source gives coordinates).
 - Proposals: none.
+
+## Human review, 2026-12-23
+
+Tim approved the three coverage notes, both publication figures and the clarification that F01 and M01 share a locality. All eleven pass QC. The same ten enter the default cohort, seven of them with an unqualified DNA quality pass.

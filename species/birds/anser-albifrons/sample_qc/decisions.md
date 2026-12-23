@@ -1,6 +1,6 @@
 # *Anser albifrons* · Review decisions
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **7 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -10,7 +10,7 @@ Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README
 | [DEC2](#dec2) | Sample type | What is the origin (sample type) of the PRJEB20373 Greater White-fronted Goose? | settled |
 | [DEC3](#dec3) | QC or identity | How are relationships calibrated in this cohort, and can they be resolved? | settled |
 | [DEC7](#dec7) | QC or identity | Which biological populations are supported among the eleven birds? | settled |
-| [DEC4](#dec4) | Other | Is the genotype set of SAMEA112262512 (and the milder SAMEA112262510) usable for ordinary population genomics? | settled |
+| [DEC8](#dec8) | QC or identity | Does uneven autosomal coverage warrant changing QC status or eligibility for these three birds? | settled |
 | [DEC5](#dec5) | Relatedness | How are AnAl01F01 and AnAl01M01 related, and what does it mean for the default cohort? | settled |
 | [DEC6](#dec6) | Metadata | Which paper generated the PRJEB20373 runs of SAMEA104378305? | settled |
 
@@ -74,20 +74,28 @@ no genetic structure (uniform kinship background, PCA axes each about 11% and dr
 kinship/pairs_stats.tsv; pca/pca_axes.tsv; pca/pca.tsv; P1:Table S1; P2:Table 1; populations.tsv  
 Policy 42
 
-## DEC4
+## DEC8
 
-**Is the genotype set of SAMEA112262512 (and the milder SAMEA112262510) usable for ordinary population genomics?**
+**Does uneven autosomal coverage warrant changing QC status or eligibility for these three birds?**
 
-Other · Settled by an agent · 2026-12-22 · Affects SAMEA112262512; SAMEA112262510
+QC or identity · Settled by Tim (human) · 2026-12-23 · Affects SAMEA104378305; SAMEA112262510; SAMEA112262512
 
-pass with notes for both (DNA quality note on uneven coverage); no concern, no failure
+Pass with DNA quality notes for all three. Keep all three in the default cohort. AnAl01U02 joins the two birds previously annotated in [DEC4](#dec4).
 
 **Rationale**  
-coverage rises from about 14-19x on chromosomes 1-7 to 50-63x on microchromosomes; the filtered-panel heterozygote deficit of SAMEA112262512 (het_ratio 0.957) shrinks to about 1% at matched depth, the same as ordinary SAMEA112262517; allele balance, contamination and damage diagnostics ordinary; genome-wide, not one region
+On autosomes with at least 50% GC, 32.4% of sites fall below eight reads in U02. Depth exceeds the sample-specific cap at 20.6% of sites in F02 and 29.6% in F04. Matched-depth heterozygosity and mixture diagnostics support ordinary use with notes.
 
 **Evidence**  
-kinship/samples_stats.tsv; kinship/chromosome_stats.tsv; kinship/qc_comparisons.tsv; investigations/het_by_depth.py; qc_report.tsv percent_properly_paired; independent Fable review (calls.md "DNA quality")  
-Policy 23, 47, 50
+D1; kinship/samples_stats.tsv; kinship/chromosome_stats.tsv; investigations/het_by_depth.py; investigations/goose_diagnostics.py; calls.md; publication/notes.md  
+Policy 23, 39, 47, 50
+
+<details>
+<summary>Earlier decisions · DEC4</summary>
+
+**DEC4** · 2026-12-22 · agent  
+pass with notes for both (DNA quality note on uneven coverage); no concern, no failure
+
+</details>
 
 ## DEC5
 

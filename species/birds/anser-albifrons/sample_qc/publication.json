@@ -5,17 +5,18 @@
   "group": "birds",
   "assembly": "GCA_976913865.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b87",
-    "released_on": "2026-12-22",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex-review",
+    "released_on": "2026-12-23",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "9289c8dde53661cfcaebf11ed22749e79e8f829c",
     "note": null
   },
   "agents": [
-    "v2-b87"
+    "v2-b87",
+    "codex-review"
   ],
   "counts": {
     "sequenced": 11,
@@ -24,10 +25,10 @@
     "wild_pass": 11,
     "eligible": 11,
     "selected": 10,
-    "strict": 8,
+    "strict": 7,
     "dna_quality": {
-      "pass": 9,
-      "pass with notes": 2
+      "pass": 8,
+      "pass with notes": 3
     }
   },
   "populations": [
@@ -38,7 +39,7 @@
       "pass_qc": 11,
       "wild_pass": 11,
       "selected": 10,
-      "strict": 8
+      "strict": 7
     }
   ],
   "excluded": [
@@ -121,7 +122,7 @@
     {
       "name": "relatedness",
       "file": "figures/relatedness.png",
-      "caption": "One first-degree pair stands far above an unrelated background: AnAl01F01 and AnAl01M01 (KING 0.25, likely full siblings, collected together at Maren-Kessel); AnAl01M01 is left out of the default cohort.",
+      "caption": "AnAl01F01 and AnAl01M01 are first-degree relatives (KING 0.247), most likely full siblings. Both were collected at Maren-Kessel. Collection dates are unknown. Both pass QC and only AnAl01F01 enters the default cohort.",
       "options": "",
       "color_by": "",
       "note": "55 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
@@ -129,7 +130,7 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "No population structure: the first four axes each explain about 11% of variance and each is driven by one or two individual birds; the 2016 bird (PRJEB20373) falls inside the cloud of the 2023 Dutch birds.",
+      "caption": "The first four axes each explain about 11% of the variance, with one or two birds driving each axis. AnAl01U02 (PRJEB20373) falls among the birds collected in the Netherlands. We see no clear population structure in this sample.",
       "options": "1-2 1-3",
       "color_by": "group",
       "note": "10 fitted, 1 projected, 0 not in the PCA. 73,537 SNPs on the autosomal panel. Percentages show variance in the fit."
@@ -137,7 +138,7 @@
     {
       "name": "heterozygosity",
       "file": "figures/heterozygosity.png",
-      "caption": "Filtered F is near -0.05 for most birds; AnAl01F04 and, less so, AnAl01F02 sit higher at lower median genotype depth because their coverage is uneven across chromosomes (DNA quality notes); pipeline F does not single them out.",
+      "caption": "AnAl01F04 and, to a lesser extent, AnAl01F02 have higher filtered F than peers. Both have unusually high depth on GC-rich chromosomes. AnAl01U02 has the opposite coverage pattern and ordinary filtered F.",
       "options": "compare",
       "color_by": "group",
       "note": "11 of 11 samples have filtered estimates. Pipeline F is available for 11 of them."
@@ -149,6 +150,18 @@
       "options": "",
       "color_by": "group",
       "note": "11 of 11 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "depth-loss",
+      "file": "figures/depth-loss.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "goose-Z",
+      "file": "figures/goose-Z.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {
