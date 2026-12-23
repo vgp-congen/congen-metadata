@@ -1,12 +1,12 @@
 # *Hemiscyllium ocellatum* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **No default cohort.** 2 wild or possibly wild samples pass QC; review left none in the cohort. **12 of 12** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -20,7 +20,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Default cohort | **0** |  |
 | Strict subset (also `dna_quality = pass`) | **0** |  |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+No samples are in the default cohort. The [sample metadata (TSV)](../sample_metadata.tsv) records why.
 
 | Outside the cohort | Category | Reason | Decisions |
 | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ One family: parent-offspring pairs have near-zero IBS0, full siblings sit higher
 
 66 pairs plotted. Each panel has its own scales. Dotted lines in the within-group panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species.
 
-[66 of 66 possible pairs](kinship.tsv) among 12 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[66 of 66 possible pairs (TSV)](kinship.tsv) among 12 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Depth and missingness
 
@@ -102,8 +102,8 @@ The offspring's negative F reflects a cohort made of one family (F1 of two paren
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

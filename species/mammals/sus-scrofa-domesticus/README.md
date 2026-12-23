@@ -5,7 +5,7 @@
 
 **14 samples** · **12.3×** median depth (8.2–57.5×) · **49,415,015** sites · **12** pass individual QC
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
 > **No default wild cohort.** All 14 samples are classified as **bred line**.
@@ -16,11 +16,33 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 [![Genetic structure by assigned population. Open symbols indicate projections.](genetic-structure.png)](genetic-structure.png)
 
-11 fitted, 1 projected, 2 not in the PCA. 62,902 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores](sample_qc/pca/pca.tsv) · [Sample roles](sample_qc/pca/pca_cohort.tsv)
+11 fitted, 1 projected, 2 not in the PCA. 62,902 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores (TSV)](sample_qc/pca/pca.tsv) · [Sample roles (TSV)](sample_qc/pca/pca_cohort.tsv)
 
 PC1 (31% of variance) separates the European from the Chinese domestic breeds and the Huai pig sits between them; PC2 and PC3 separate single Chinese breeds. Every animal is a bred line, so none can enter the wild default cohort.
 
-No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes location notes for 14 samples.
+<details>
+<summary>Samples without coordinates (14)</summary>
+
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [BR_GIZH74](https://www.ncbi.nlm.nih.gov/biosample/SAMN20802202/) | Unknown | Guizhonghua breed; ear tissue collected for P3 in China; farm not stated. |
+| [BR_MBH3](https://www.ncbi.nlm.nih.gov/biosample/SAMN20802257/) | Unknown | Minbeihua breed; ear tissue collected for P3 in China; farm not stated. |
+| [CAU-Huaizhu-01](https://www.ncbi.nlm.nih.gov/biosample/SAMN43144123/) | Unknown | Huai pig from Nanjing, Jiangsu, collected by China Agricultural University for genome assembly; farm not stated. P8's coordinates for the animal (31.5267 N, 120.5875 E) do not fall at Nanjing. |
+| [Daweizi7](https://www.ncbi.nlm.nih.gov/biosample/SAMN22234328/) | Unknown | Daweizi breed; the record's isolate field names Changsha county, hunan province, presumably where the animal was sampled; farm not stated. |
+| [ETH_PIG_76](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7059338/) | Unknown | Swiss Large White; the project's boars were sampled from preserved blood provided by SUISAG, the Swiss pig-breeding centre. Herd not stated. |
+| [GPS106801](https://www.ncbi.nlm.nih.gov/biosample/SAMEA13915333/) | Unknown | French Large White boar born in 1977 (ancestral line); DNA from cryopreserved semen or blood held in French biobanks. Herd not stated. |
+| [NSP-01](https://www.ncbi.nlm.nih.gov/biosample/SAMN08035066/) | Unknown | Registered boar of the Nero Siciliano breed (ANAS register ID 163347); farm not stated. |
+| [S21_A96](https://www.ncbi.nlm.nih.gov/biosample/SAMN28745148/) | Unknown | Commercial Duroc; the Durocs newly sequenced for P7 came from Wen's Food Group Co., Ltd. (Yunfu, Guangdong, China). |
+| [Shaziling2](https://www.ncbi.nlm.nih.gov/biosample/SAMN22234330/) | Unknown | Shaziling breed; the record's isolate field names Xiangtan,HunanProvince, presumably where the animal was sampled; farm not stated. |
+| [Shaziling4](https://www.ncbi.nlm.nih.gov/biosample/SAMN22234332/) | Unknown | Shaziling breed; the record's isolate field names Xiangtan,HunanProvince, presumably where the animal was sampled; farm not stated. |
+| [Tongcheng_pool](https://www.ncbi.nlm.nih.gov/biosample/SAMN02646525/) | Unknown | Pooled Tongcheng pigs (a domestic breed) supplied by the Tongcheng County Animal Husbandry Bureau; farm not stated. |
+| [b1a9b31e-23fa-11ef-8995-024293460e78](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115710963/) | Unknown | Domestic pig; blood sampled in the United Kingdom according to the record. Breed, holding and donor origin not recorded. |
+| [b32ccdca-23fa-11ef-8995-024293460e78](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115711046/) | Unknown | Domestic pig; blood sampled in the United Kingdom according to the record. Breed, holding and donor origin not recorded. |
+| [b3aa9624-23fa-11ef-8995-024293460e78](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115711124/) | Unknown | Domestic pig; blood sampled in the United Kingdom according to the record. Breed, holding and donor origin not recorded. |
+
+</details>
+
+No sample has coordinates for a map. The sample table includes location notes for 14 samples.
 
 | Population | Sequenced | Pass QC |
 |---|---:|---:|
@@ -29,7 +51,7 @@ No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes 
 | Unassigned | 2 | 1 |
 | **Total** | **14** | **12** |
 
-[Population assignments and evidence](populations.tsv) · [Sampling and provenance notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
 ## Sample quality and selection
 
@@ -40,28 +62,39 @@ DNA quality among samples passing QC · **12** pass
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
-[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 14 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 12 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 14 samples**. Select `qc = pass` in the [sample table (TSV)](sample_metadata.tsv) to obtain the 12 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/vcfs/raw.vcf.gz.tbi) | 6.7 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/callable_sites/callable_sites.bed) | 6.5 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/qc/plink_input.vcf.gz.csi) | 14.3 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the samples passing QC</strong></summary>
 
-Run from this species directory with `sample_qc.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+awk -F '\t' 'NR > 1 && $5 == "pass" {print $1}' sample_metadata.tsv > pass.txt
 wc -l pass.txt   # expected 12
 ```
 
@@ -79,7 +112,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048338725.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -113,7 +146,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -131,7 +164,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 15 sheet rows · 14 samples · 20 contigs |
 | Depth | Median and range across all 14 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

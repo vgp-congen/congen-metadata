@@ -1,12 +1,12 @@
 # *Aulonocara stuartgranti* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **4 of 35** samples in the default cohort across 4 populations. **34 of 35** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -28,7 +28,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Usisya lab strain | 6 | 6 | 0 | 0 | 0 |
 | *Unassigned* | 1 | 1 | 0 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
 <summary>31 samples outside the default cohort</summary>
@@ -88,7 +88,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 32 pass · 2 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **4 of 4** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **4 of 4** samples in the default cohort.
 
 **90332** (SAMEA115844173) · pass with concern · outside the cohort  
 lab stock; flag: DNA quality concern (low-level second-allele reads at homozygous sites and allele-balance tails, consistent with a minor DNA mixture). Check a read-level contamination estimate from the BAM against population allele frequencies
@@ -104,7 +104,7 @@ Genetic structure of the passing, non-concern fish: the Cambridge lab stock, the
 
 11 fitted, 21 projected, 3 not in the PCA. 38,216 SNPs on the nuclear panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -114,7 +114,7 @@ Filtered KING against IBS0: the recorded Usisya trio anchors parent-offspring an
 
 595 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately.
 
-[595 of 595 possible pairs](kinship.tsv) among 35 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[595 of 595 possible pairs (TSV)](kinship.tsv) among 35 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Heterozygosity
 
@@ -152,8 +152,8 @@ Only the three Nkhata Bay fish have coordinates; the Thumbi West fish and the Us
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

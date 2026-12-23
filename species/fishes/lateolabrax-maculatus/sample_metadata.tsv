@@ -1,0 +1,106 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMN04959071	testis	Bohai (BH)	no	pass	pass	bred line (possible)				no		"No collection or founding place recorded; the strain field reads ""China""."		type bred line (possible)
+SAMN07654063	LM_0001		no	fail	fail	wild (possible)			China	no	QC fail: reference homozygotes preferentially uncalled; spurious excess heterozygosity (F -0.20)	Collected in Xiamen Bay, Fujian, as a wild fish. Its Bohai-like ancestry leaves open a northern or farm origin, so the bay is kept as the collection place only.	mate pair; genome fish of the Chen et al. 2019 assembly (not the mapped assembly)	fails QC
+SAMN10473954	LM_OUC00001		no	fail	fail	wild (possible)				no	non-WGS: Hi-C/Chicago	Probably the Hi-C fish of the Chen et al. 2019 assembly, whose sequenced fish was a wild female from Xiamen Bay; the record gives no place and the paper does not say the Hi-C muscle came from that fish.		fails QC
+SAMN14603947	LN_1_clean.fq		no	fail	fail	bred line (possible)				no	pool-seq	Juveniles of one full-sib family from artificial breeding, born in captivity in Shandong, China. Origin of the parents unknown.	flag: deliberate cross (pooled full-sib juveniles from artificial breeding)	fails QC
+SAMN14603948	LY_1_clean.fq		no	fail	fail	bred line (possible)				no	pool-seq	Juveniles of one full-sib family from artificial breeding, born in captivity in Shandong, China. Origin of the parents unknown.	flag: deliberate cross (pooled full-sib juveniles from artificial breeding)	fails QC
+SAMN17882350	DS1	Intermediate (IM)	yes	pass	pass	wild	23.7700	117.6900	China: Dongshan	yes				selected by default
+SAMN17882351	DS2	Intermediate (IM)	yes	pass	pass	wild	23.7700	117.6900	China: Dongshan	yes				selected by default
+SAMN17882352	DS3	Intermediate (IM)	yes	pass	pass	wild	23.7700	117.6900	China: Dongshan	yes				selected by default
+SAMN17882353	DS4	Intermediate (IM)	yes	pass	pass	wild	23.7700	117.6900	China: Dongshan	yes				selected by default
+SAMN17882354	DS5	Intermediate (IM)	yes	pass	pass	wild	23.7700	117.6900	China: Dongshan	yes				selected by default
+SAMN17882355	FC4	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882356	FC6	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882357	FC10	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882358	FC12	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882359	FC17	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882360	FC23	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882361	FC26	Beibu Gulf (BB)	yes	pass	pass with notes	wild	21.4000	108.3700	China: Fangchenggang	yes			DNA quality note: extra other-allele reads at homozygous calls without effect on called heterozygosity or kinship	selected by default
+SAMN17882362	FC29	Beibu Gulf (BB)	yes	pass	pass with notes	wild	21.4000	108.3700	China: Fangchenggang	yes			DNA quality note: extra other-allele reads at homozygous calls without effect on called heterozygosity or kinship	selected by default
+SAMN17882363	FC41	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882364	FC42	Beibu Gulf (BB)	yes	pass	pass	wild	21.4000	108.3700	China: Fangchenggang	yes				selected by default
+SAMN17882365	HK2	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882366	HK4	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882367	HK5	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882368	HK6	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882369	HK7	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882370	HK8	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882371	HK9	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882372	HK10	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882373	HK11	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882374	HK15	Beibu Gulf (BB)	yes	pass	pass	wild	20.6800	109.6700	China: Haikanggang	yes				selected by default
+SAMN17882375	LS2	Intermediate (IM)	yes	pass	pass	wild	32.1300	121.9000	China: Lvsi	yes				selected by default
+SAMN17882376	LS3	Intermediate (IM)	yes	pass	pass	wild	32.1300	121.9000	China: Lvsi	yes				selected by default
+SAMN17882377	LS7	Intermediate (IM)	yes	pass	pass	wild	32.1300	121.9000	China: Lvsi	yes				selected by default
+SAMN17882378	LS9	Intermediate (IM)	yes	pass	pass	wild	32.1300	121.9000	China: Lvsi	yes				selected by default
+SAMN17882379	LS11	Intermediate (IM)	yes	pass	pass	wild	32.1300	121.9000	China: Lvsi	yes				selected by default
+SAMN17882380	LY7	Intermediate (IM)	yes	pass	pass	wild	35.0200	119.4300	China: Lianyungang	yes				selected by default
+SAMN17882381	LY14	Bohai (BH)	yes	pass	pass	wild	35.0200	119.4300	China: Lianyungang	yes				selected by default
+SAMN17882382	LY21	Intermediate (IM)	yes	pass	pass	wild	35.0200	119.4300	China: Lianyungang	yes				selected by default
+SAMN17882383	LY42	Intermediate (IM)	yes	pass	pass	wild	35.0200	119.4300	China: Lianyungang	yes				selected by default
+SAMN17882384	LY43	Intermediate (IM)	yes	pass	pass	wild	35.0200	119.4300	China: Lianyungang	yes				selected by default
+SAMN17882385	ST16	Intermediate (IM)	yes	pass	pass	wild	23.2500	116.9200	China: Shantou	yes				selected by default
+SAMN17882386	ST31	Intermediate (IM)	yes	pass	pass	wild	23.2500	116.9200	China: Shantou	yes				selected by default
+SAMN17882387	ST32	Intermediate (IM)	yes	pass	pass	wild	23.2500	116.9200	China: Shantou	yes				selected by default
+SAMN17882388	ST33	Intermediate (IM)	yes	pass	pass	wild	23.2500	116.9200	China: Shantou	yes				selected by default
+SAMN17882389	ST34	Intermediate (IM)	yes	pass	pass	wild	23.2500	116.9200	China: Shantou	yes				selected by default
+SAMN17882390	SZ3	Bohai (BH)	yes	pass	pass	wild (possible)			China	yes		Collected at Shenzhen (22.52 N, 114.69 E). The authors suggest these fish may be aquaculture escapees or their offspring, so the birthplace is uncertain: Shenzhen waters, the Bohai Gulf or north Yellow Sea (source of farm fry) or a hatchery. The sampling point is not used as provenance.	possible aquaculture escapee or offspring of escapees	selected by default
+SAMN17882391	SZ4	Bohai (BH)	yes	pass	pass	wild (possible)			China	yes		Collected at Shenzhen (22.52 N, 114.69 E). The authors suggest these fish may be aquaculture escapees or their offspring, so the birthplace is uncertain: Shenzhen waters, the Bohai Gulf or north Yellow Sea (source of farm fry) or a hatchery. The sampling point is not used as provenance.	possible aquaculture escapee or offspring of escapees	selected by default
+SAMN17882392	SZ5	Bohai (BH)	yes	pass	pass	wild (possible)			China	yes		Collected at Shenzhen (22.52 N, 114.69 E). The authors suggest these fish may be aquaculture escapees or their offspring, so the birthplace is uncertain: Shenzhen waters, the Bohai Gulf or north Yellow Sea (source of farm fry) or a hatchery. The sampling point is not used as provenance.	possible aquaculture escapee or offspring of escapees	selected by default
+SAMN17882393	SZ22	Bohai (BH)	yes	pass	pass	wild (possible)			China	yes		Collected at Shenzhen (22.52 N, 114.69 E). The authors suggest these fish may be aquaculture escapees or their offspring, so the birthplace is uncertain: Shenzhen waters, the Bohai Gulf or north Yellow Sea (source of farm fry) or a hatchery. The sampling point is not used as provenance.	possible aquaculture escapee or offspring of escapees	selected by default
+SAMN17882394	SZ23	Bohai (BH)	yes	pass	pass	wild (possible)			China	yes		Collected at Shenzhen (22.52 N, 114.69 E). The authors suggest these fish may be aquaculture escapees or their offspring, so the birthplace is uncertain: Shenzhen waters, the Bohai Gulf or north Yellow Sea (source of farm fry) or a hatchery. The sampling point is not used as provenance.	possible aquaculture escapee or offspring of escapees	selected by default
+SAMN17882395	TJ1	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882396	TJ4	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882397	TJ5	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882398	TJ6	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882399	TJ7	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882400	TJ8	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882401	TJ9	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882402	TJ10	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882403	TJ11	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882404	TJ12	Bohai (BH)	yes	pass	pass	wild	38.9100	117.6800	China: Tianjin	yes				selected by default
+SAMN17882405	TS4	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882406	TS6	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882407	TS17	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882408	TS23	Beibu Gulf (BB)	yes	pass	pass with notes	wild	21.3500	109.3300	China: Tieshangang	yes			DNA quality note: allele-balance shift and extra other-allele reads at homozygotes with slightly raised heterozygosity and kinship to its group (a milder form of the YT15 pattern)	selected by default
+SAMN17882409	TS31	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882410	TS33	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882411	TS34	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882412	TS35	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882413	TS36	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882414	TS37	Beibu Gulf (BB)	yes	pass	pass	wild	21.3500	109.3300	China: Tieshangang	yes				selected by default
+SAMN17882415	WD40	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882416	WD41	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882417	WD44	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882418	WD45	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882419	WD46	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882420	WD47	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882421	WD48	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882422	WD49	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882423	WD50	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882424	WD51	Bohai (BH)	yes	pass	pass	wild	37.0200	122.0300	China: Wendeng	yes				selected by default
+SAMN17882425	WZ1	Intermediate (IM)	yes	pass	pass	wild	27.8500	121.3300	China: Wenzhou	yes			flag: anomalous pattern in QC review (excess heterozygosity)	selected by default
+SAMN17882426	WZ21	Intermediate (IM)	yes	pass	pass	wild	27.8500	121.3300	China: Wenzhou	yes				selected by default
+SAMN17882427	WZ22	Intermediate (IM)	yes	pass	pass	wild	27.8500	121.3300	China: Wenzhou	yes				selected by default
+SAMN17882428	WZ24	Intermediate (IM)	yes	pass	pass	wild	27.8500	121.3300	China: Wenzhou	yes				selected by default
+SAMN17882429	WZ26	Intermediate (IM)	yes	pass	pass	wild	27.8500	121.3300	China: Wenzhou	yes				selected by default
+SAMN17882430	YT3	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882431	YT4	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882432	YT5	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882433	YT9	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882434	YT11	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882435	YT13	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882436	YT14	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882437	YT15	Bohai (BH)	no	pass	pass with concern	wild	37.7600	121.5700	China: Yantai	no			flag: DNA quality concern (allele-imbalanced excess heterozygotes and other-allele reads at homozygous calls). Check a read-level estimate of foreign reads against Bohai controls	flag: DNA quality concern (allele-imbalanced excess heterozygotes and other-allele reads at homozygous calls). Check a read-level estimate of foreign reads against Bohai controls
+SAMN17882438	YT16	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882439	YT17	Bohai (BH)	yes	pass	pass	wild	37.7600	121.5700	China: Yantai	yes				selected by default
+SAMN17882440	ZJ3	Intermediate (IM)	yes	pass	pass	wild	21.0500	110.4500	China: Zhanjiang	yes				selected by default
+SAMN17882441	ZJ7	Intermediate (IM)	yes	pass	pass	wild	21.0500	110.4500	China: Zhanjiang	yes				selected by default
+SAMN17882442	ZJ8	Intermediate (IM)	yes	pass	pass	wild	21.0500	110.4500	China: Zhanjiang	yes				selected by default
+SAMN17882443	ZJ9	Intermediate (IM)	yes	pass	pass	wild	21.0500	110.4500	China: Zhanjiang	yes				selected by default
+SAMN17882444	ZJ12	Intermediate (IM)	yes	pass	pass	wild	21.0500	110.4500	China: Zhanjiang	yes				selected by default
+SAMN17882445	ZS19	Intermediate (IM)	yes	pass	pass	wild	29.9200	122.6300	China: Zhoushan	yes			flag: anomalous pattern in QC review (excess heterozygosity)	selected by default
+SAMN17882446	ZS21	Intermediate (IM)	yes	pass	pass	wild	29.9200	122.6300	China: Zhoushan	yes				selected by default
+SAMN17882447	ZS23	Intermediate (IM)	yes	pass	pass	wild	29.9200	122.6300	China: Zhoushan	yes				selected by default
+SAMN17882448	ZS24	Intermediate (IM)	yes	pass	pass	wild	29.9200	122.6300	China: Zhoushan	yes				selected by default
+SAMN17882449	ZS25	Intermediate (IM)	yes	pass	pass	wild	29.9200	122.6300	China: Zhoushan	yes				selected by default

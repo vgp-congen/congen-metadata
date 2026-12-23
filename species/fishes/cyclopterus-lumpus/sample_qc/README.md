@@ -1,12 +1,12 @@
 # *Cyclopterus lumpus* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **64 of 66** samples in the default cohort across 2 populations. **66 of 66** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Norwegian coast | 64 | 64 | 64 | 64 | 64 |
 | Northwest Atlantic | 2 | 2 | 0 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -111,7 +111,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 64 pass · 1 pass with notes · 1 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **64 of 64** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **64 of 64** samples in the default cohort.
 
 **Atl_lmp** (SAMN23286145) · pass with concern · outside the cohort  
 flag: PCA outlier; flag: DNA quality concern (allele-imbalanced heterozygotes in both directions on every chromosome, excess heterozygosity after strict filters and frequency-dependent other-allele reads at homozygotes, from an undocumented library with very uneven coverage). Check a read-level contamination estimate and the library structure, including insert sizes and read-filter failures, against SAMN12629502 and Norwegian controls
@@ -135,7 +135,7 @@ PC2 partly separates spring from autumn spawners at both grounds, as the source 
 
 65 fitted, 0 projected, 1 not in the PCA. 21,062 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Depth and missingness
 
@@ -153,7 +153,7 @@ The 2016 Norwegian pairs form one unrelated cloud, so no wild fish is pruned; th
 
 2145 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species.
 
-[2145 of 2145 possible pairs](kinship.tsv) among 66 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[2145 of 2145 possible pairs (TSV)](kinship.tsv) among 66 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Populations
 
@@ -167,8 +167,8 @@ The 2016 Norwegian pairs form one unrelated cloud, so no wild fish is pruned; th
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

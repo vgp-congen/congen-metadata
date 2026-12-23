@@ -5,7 +5,7 @@
 
 **17 samples** · **14.5×** median depth (7.9–27.3×) · **37,066,910** sites · **16** pass individual QC
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
 > **No default wild cohort.** All 17 samples are classified as **bred line**.
@@ -16,11 +16,36 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 [![Genetic structure by assigned population. Open symbols indicate projections.](genetic-structure.png)](genetic-structure.png)
 
-15 fitted, 0 projected, 2 not in the PCA. 58,788 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores](sample_qc/pca/pca.tsv) · [Sample roles](sample_qc/pca/pca_cohort.tsv)
+15 fitted, 0 projected, 2 not in the PCA. 58,788 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores (TSV)](sample_qc/pca/pca.tsv) · [Sample roles (TSV)](sample_qc/pca/pca_cohort.tsv)
 
 Genetic structure of the passing goats by study group; all are bred-line domestic animals, so the usable wild set is empty and the PCA only describes breed structure.
 
-No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes location notes for 17 samples.
+<details>
+<summary>Samples without coordinates (17)</summary>
+
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [B34](https://www.ncbi.nlm.nih.gov/biosample/SAMN17776788/) | Unknown | BoHuai goat from the Shenqiu County BoHuai goat breeding farm, Henan, China. Farm, not a wild origin. |
+| [C01M4](https://www.ncbi.nlm.nih.gov/biosample/SAMN40876990/) | Unknown | Shanbei cashmere goat sampled in Shaanxi, China (collected 2023; P18 writes Shanxi). Domestic breed, not a wild origin. |
+| [ETCH-ABR-0034](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6619284/) | Unknown | Abergelle breed goat from northern Ethiopia; P1 gives district "Abergelle area" and animal coordinates 13.3333, 38.8333. Domestic breed, not a wild origin. |
+| [FRCH-SAV-0022](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6675403/) | Unknown | Savoie breed goat sampled in the Savoie region of France (record coordinates 45.7050, 5.9577). Domestic breed, not a wild origin. |
+| [Fellata goat 18](https://www.ncbi.nlm.nih.gov/biosample/SAMN39410416/) | Unknown | Fellata goat sampled from farmers' flocks at Kurmuk, Benishangul-Gumuz, Ethiopia (collected 2019-10-04); P17 gives 10.34, 34.22 as the Fellata population location. Domestic population, not a wild origin. |
+| [ISCH-ICE-8100](https://www.ncbi.nlm.nih.gov/biosample/SAMEA12598460/) | Unknown | Icelandic breed goat sampled in Iceland (record coordinates 64.6163, -21.7552). Domestic breed, not a wild origin. |
+| [Iraq-1-11](https://www.ncbi.nlm.nih.gov/biosample/SAMN25290621/) | Unknown | Indigenous goat sampled in Iraq (collected 2017); no locality given. Domestic population, not a wild origin. |
+| [MGCH-AND-0005](https://www.ncbi.nlm.nih.gov/biosample/SAMEA5555687/) | Unknown | Androy breed goat sampled in southern Madagascar (record and P1 animal coordinates -25.3123, 45.4854; collected 2014). Domestic breed, not a wild origin. |
+| [NZCH-BOE-0300](https://www.ncbi.nlm.nih.gov/biosample/SAMEA5555809/) | Unknown | Boer breed goat sampled in New Zealand (collected 2014); P1 gives only country-level coordinates. Domestic breed, not a wild origin. |
+| [SAMIN0010478-SUR-63](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117791219/) | Unknown | Surti breed goat sampled in the breed's home tract in India (collected 2012-08-23); P5 places the Surti breed in Gujarat, western India. Breed tract, not a wild origin. |
+| [STG012](https://www.ncbi.nlm.nih.gov/biosample/SAMN10743912/) | Unknown | St. Gallen Booted goat sampled in Switzerland; P1 lists the same animal (CHCH-STG-0012, SRS4252014) with district St. Gallen. Domestic breed, not a wild origin. |
+| [STG082](https://www.ncbi.nlm.nih.gov/biosample/SAMN10743927/) | Unknown | St. Gallen Booted goat sampled in Switzerland; P1 lists the same animal (CHCH-STG-0082, SRS4252095) with district St. Gallen. Domestic breed, not a wild origin. |
+| [Wm102-3](https://www.ncbi.nlm.nih.gov/biosample/SAMN10391534/) | Unknown | Born at the Black Goat Farm of the Guangxi Institute of Animal Science, Nanning, China, from a Yunling black (record: Longlin) dam and a Nubian sire. Farm, not a wild origin. |
+| [XN33A](https://www.ncbi.nlm.nih.gov/biosample/SAMN41901033/) | Unknown | Xinong Saanen goat from the Northwest A&F University experimental farm, Yangling, Shaanxi, China (collected 2023-01-12). Farm, not a wild origin. |
+| [boer0511](https://www.ncbi.nlm.nih.gov/biosample/SAMN16533909/) | Unknown | Boer goat of a herd imported from Australia in 2013 and kept at the Southwest University farm, Chongqing, China. Farm, not a wild origin. |
+| [low melatonin-2-1](https://www.ncbi.nlm.nih.gov/biosample/SAMN33620009/) | Unknown | Dairy goat studied by China Agricultural University; breed and farm not stated. Not a wild origin. |
+| [m16](https://www.ncbi.nlm.nih.gov/biosample/SAMN14422751/) | Unknown | Yunshang black goat from an intensive farm in Mile City, Honghe, Yunnan, China. Farm, not a wild origin. |
+
+</details>
+
+No sample has coordinates for a map. The sample table includes location notes for 17 samples.
 
 ## Sample quality and selection
 
@@ -31,28 +56,39 @@ DNA quality among samples passing QC · **15** pass · **1** pass with concern
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
-[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 17 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 16 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 17 samples**. Select `qc = pass` in the [sample table (TSV)](sample_metadata.tsv) to obtain the 16 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/vcfs/raw.vcf.gz.tbi) | 5.1 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/callable_sites.bed) | 8.6 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/plink_input.vcf.gz.csi) | 14.6 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the samples passing QC</strong></summary>
 
-Run from this species directory with `sample_qc.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+awk -F '\t' 'NR > 1 && $5 == "pass" {print $1}' sample_metadata.tsv > pass.txt
 wc -l pass.txt   # expected 16
 ```
 
@@ -70,7 +106,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_041735815.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -116,7 +152,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -134,7 +170,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 17 sheet rows · 17 samples · 31 contigs |
 | Depth | Median and range across all 17 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

@@ -1,12 +1,12 @@
 # *Amblyraja radiata* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **47 of 50** samples in the default cohort across 2 populations. **49 of 50** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Northeast Atlantic | 28 | 27 | 27 | 27 | 27 |
 | Northwest Atlantic | 22 | 22 | 22 | 20 | 20 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 47 pass · 2 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **47 of 47** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **47 of 47** samples in the default cohort.
 
 **GN19413** (SAMN44979980) · pass with concern · outside the cohort  
 flag: DNA quality concern (other-allele reads at homozygous calls rising with allele frequency). Check read-level allele fractions at deep homozygous sites, or the mitochondrial reads for a second haplotype
@@ -119,7 +119,7 @@ PC1 (14%) separates the Northeast and Northwest Atlantic clusters with no sample
 
 47 fitted, 0 projected, 3 not in the PCA. 31,898 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Depth and missingness
 
@@ -149,8 +149,8 @@ Filtered F is higher in Northeast than Northwest Atlantic samples against pooled
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

@@ -5,7 +5,7 @@
 
 **19 samples** · **13.4×** median depth (0.5–42.6×) · **21,594,354** sites · **6** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
 > Only 6 samples are in the default cohort.
@@ -14,7 +14,11 @@
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **6** have only a place name. The PCA uses **14 fitted samples** and 55,182 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **6** have only a place name. The PCA uses **14 fitted samples** and 55,182 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+PC1 separates the Maine field mink from all farm mink; PC2 is the related Novosibirsk Royal pastel family; Maine samples spread individually on PC3 (the hollow point is a Royal pastel relative projected under the separate rule)
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -23,11 +27,21 @@ No default samples have coordinates. **6** have only a place name. The PCA uses 
 | Unassigned | Unknown | 3 | 0 | 0 |
 | **Total** | | **19** | **6** | **0** |
 
-**Place names without coordinates** · USA: Maine, Addison, Big Nash Island (1) · USA: Maine, Albion (1) · USA: Maine, Bucksport (1) · USA: Maine, Holden (1) · USA: Maine, Newport (2). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (6)</summary>
 
-PC1 separates the Maine field mink from all farm mink; PC2 is the related Novosibirsk Royal pastel family; Maine samples spread individually on PC3 (the hollow point is a Royal pastel relative projected under the separate rule) [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [17T20](https://www.ncbi.nlm.nih.gov/biosample/SAMN43901138/) | USA: Maine, Holden | — |
+| [17T21](https://www.ncbi.nlm.nih.gov/biosample/SAMN43901139/) | USA: Maine, Bucksport | — |
+| [9T32](https://www.ncbi.nlm.nih.gov/biosample/SAMN43901134/) | USA: Maine, Newport | — |
+| [9T40](https://www.ncbi.nlm.nih.gov/biosample/SAMN43901136/) | USA: Maine, Newport | — |
+| [BNI5](https://www.ncbi.nlm.nih.gov/biosample/SAMN43901130/) | USA: Maine, Addison, Big Nash Island | — |
+| [ML9](https://www.ncbi.nlm.nih.gov/biosample/SAMN43901140/) | USA: Maine, Albion | — |
+
+</details>
 
 ## Sample quality and selection
 
@@ -35,7 +49,7 @@ PC1 separates the Maine field mink from all farm mink; PC2 is the related Novosi
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (13)</summary>
@@ -61,26 +75,37 @@ The **default cohort** is a suggested starting set for population genetic analys
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 19 samples**. The [cohort table](unrelated.tsv) identifies the 6 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 19 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **6 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/vcfs/raw.vcf.gz.tbi) | 3.4 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/callable_sites/callable_sites.bed) | 9.5 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/qc/plink_input.vcf.gz.csi) | 15.9 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the default cohort</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 6
 ```
 
@@ -98,7 +123,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964106545.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -128,7 +153,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -146,7 +171,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 23 sheet rows · 19 samples · 435 contigs |
 | Depth | Median and range across all 19 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

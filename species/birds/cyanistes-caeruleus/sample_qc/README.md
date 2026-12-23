@@ -1,12 +1,12 @@
 # *Cyanistes caeruleus* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **61 of 76** samples in the default cohort across 1 population. **76 of 76** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -24,7 +24,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | --- | --- | --- | --- | --- | --- |
 | Westerholz (southern Germany) | 76 | 76 | 76 | 61 | 59 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 74 pass · 2 pass with notes.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **59 of 61** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **59 of 61** samples in the default cohort.
 
 **BT333_1** (SAMN03734925) · pass with notes · in the default cohort  
 reference individual of an earlier blue tit assembly (BT333_1), not the mapped one; DNA quality note: lone conventional (non-10x) library, its F, missingness and KING against the 10x birds are not comparable across protocols
@@ -136,7 +136,7 @@ reference individual of an earlier blue tit assembly (BT333_1), not the mapped o
 
 2850 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species.
 
-[2850 of 2850 possible pairs](kinship.tsv) among 76 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[2850 of 2850 possible pairs (TSV)](kinship.tsv) among 76 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Population structure
 
@@ -146,7 +146,7 @@ No population structure: each axis explains under 3 % and its extremes are famil
 
 61 fitted, 15 projected, 0 not in the PCA. 21,010 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Heterozygosity
 
@@ -172,8 +172,8 @@ Every bird passes both numerical criteria; linked-read libraries show missingnes
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

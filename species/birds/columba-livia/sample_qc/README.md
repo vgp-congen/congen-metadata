@@ -1,12 +1,12 @@
 # *Columba livia* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **3 of 227** samples in the default cohort across 1 population. **220 of 227** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | domestic and feral rock pigeon | 226 | 220 | 3 | 3 | 3 |
 | *Unassigned* | 1 | 0 | 0 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
 <summary>224 samples outside the default cohort</summary>
@@ -277,7 +277,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 217 pass · 1 pass with notes · 2 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **3 of 3** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **3 of 3** samples in the default cohort.
 
 **s46_KIZ-HOP16** (SAMN12697399) · pass with concern · outside the cohort  
 flag: DNA quality concern (widespread allele-balance distortion with other-allele reads at homozygous calls). Check a read-level contamination estimate against depth-matched controls before use
@@ -296,7 +296,7 @@ The three free-living feral pigeons (blue) sit between the racing homers (right 
 
 217 fitted, 1 projected, 9 not in the PCA. 54,262 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Heterozygosity
 
@@ -314,7 +314,7 @@ Six BioSamples of the 2013 reference-genome Danish tumbler form a same-genome cl
 
 25425 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11312 within-population pairs with KING below -0.5 are drawn at -0.5.
 
-[25425 of 25425 possible pairs](kinship.tsv) among 226 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[25425 of 25425 possible pairs (TSV)](kinship.tsv) among 226 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Depth and missingness
 
@@ -332,8 +332,8 @@ Depth and missingness pass the fixed criteria for every sample; rings mark revie
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

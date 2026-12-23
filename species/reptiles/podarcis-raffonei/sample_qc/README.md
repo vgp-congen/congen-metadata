@@ -1,12 +1,12 @@
 # *Podarcis raffonei* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **18 of 21** samples in the default cohort across 2 populations. **21 of 21** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | La Canna | 10 | 10 | 10 | 8 | 8 |
 | Strombolicchio | 11 | 11 | 11 | 10 | 9 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 19 pass · 1 pass with notes · 1 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **17 of 18** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **17 of 18** samples in the default cohort.
 
 **ST03** (SAMN40540468) · pass with concern · outside the cohort  
 flag: DNA quality concern (excess private low-allele-fraction heterozygotes). Check base and mapping quality of the ALT reads at its private sites against ST01 and ST05
@@ -98,7 +98,7 @@ Within Strombolicchio KING forms a continuum around 0.10 with no first-degree cl
 
 210 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species.
 
-[210 of 210 possible pairs](kinship.tsv) among 21 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[210 of 210 possible pairs (TSV)](kinship.tsv) among 21 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Population structure
 
@@ -108,7 +108,7 @@ Ten Strombolicchio and eight La Canna animals fit the axes; LC11 and LC13, the s
 
 18 fitted, 2 projected, 1 not in the PCA. 58,537 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Populations
 
@@ -122,8 +122,8 @@ Ten Strombolicchio and eight La Canna animals fit the axes; LC11 and LC13, the s
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

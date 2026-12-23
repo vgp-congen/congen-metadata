@@ -1,12 +1,12 @@
 # *Zonotrichia albicollis* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **76 of 146** samples in the default cohort across 1 population. **77 of 146** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Eastern North America (single population) | 145 | 77 | 77 | 76 | 71 |
 | *Unassigned* | 1 | 0 | 0 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
 <summary>70 samples outside the default cohort</summary>
@@ -196,7 +196,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 71 pass · 5 pass with notes · 1 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **71 of 76** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **71 of 76** samples in the default cohort.
 
 **1108** (SAMN26814193) · pass with concern · outside the cohort  
 flag: DNA quality concern (reads of the other allele at homozygous calls rise with its population frequency and heterozygote allele-balance tails are well outside the range of comparable samples, consistent with low-level mixed DNA). Check a read-level contamination estimate on the BAM against batch peers
@@ -248,7 +248,7 @@ Report PCA of 76 QC-passing birds on autosomes without the inversion chromosomes
 
 76 fitted, 0 projected, 70 not in the PCA. 19,399 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -258,7 +258,7 @@ Filtered KING against IBS0: the only close pairs are eight same-genome pairs (se
 
 8641 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 57 within-population pairs with KING below -0.5 are drawn at -0.5.
 
-[8641 of 10440 possible pairs](kinship.tsv) among 145 samples were measured. 1799 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs](pairs.tsv) records the decisions.
+[8641 of 10440 possible pairs (TSV)](kinship.tsv) among 145 samples were measured. 1799 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Populations
 
@@ -268,8 +268,8 @@ Filtered KING against IBS0: the only close pairs are eight same-genome pairs (se
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

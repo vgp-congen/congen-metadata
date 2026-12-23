@@ -1,12 +1,12 @@
 # *Haliaeetus albicilla* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **52 of 96** samples in the default cohort across 3 populations. **61 of 96** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -26,7 +26,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | East Asia | 2 | 2 | 2 | 2 | 2 |
 | Greenland | 1 | 1 | 1 | 1 | 1 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
 <summary>44 samples outside the default cohort</summary>
@@ -147,7 +147,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 50 pass · 7 pass with notes · 4 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **46 of 52** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **46 of 52** samples in the default cohort.
 
 **95593** (SAMEA117070488) · pass with concern · outside the cohort  
 flag: DNA quality concern (low-level mixed DNA: secondary allele-balance modes near 10-15% and 85-95% ALT and other-allele reads at homozygous calls). Check a read-based contamination estimate before use; translocated as a nestling from Scotland to the Isle of Wight (reintroduction); reintroduced population (Scotland)
@@ -206,7 +206,7 @@ European birds form one continuous cloud with no split by collection; the two Ea
 
 52 fitted, 5 projected, 39 not in the PCA. 36,408 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -216,7 +216,7 @@ Four first-degree or likely first-degree pairs among passing wild birds; one of 
 
 4095 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species.
 
-[4095 of 4560 possible pairs](kinship.tsv) among 96 samples were measured. 465 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs](pairs.tsv) records the decisions.
+[4095 of 4560 possible pairs (TSV)](kinship.tsv) among 96 samples were measured. 465 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Populations
 
@@ -234,8 +234,8 @@ Four first-degree or likely first-degree pairs among passing wild birds; one of 
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

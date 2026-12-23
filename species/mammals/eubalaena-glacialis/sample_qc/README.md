@@ -1,12 +1,12 @@
 # *Eubalaena glacialis* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **9 of 15** samples in the default cohort across 1 population. **14 of 15** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Western North Atlantic right whale | 14 | 13 | 13 | 9 | 8 |
 | *Unassigned* | 1 | 1 | 1 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 11 pass · 2 pass with notes · 1 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **8 of 9** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **8 of 9** samples in the default cohort.
 
 **Egl013-3qa** (SAMN32366530) · pass with concern · outside the cohort  
 flag: DNA quality concern (excess private allele-imbalanced C&gt;A and T&gt;G heterozygotes, about 10% more heterozygous calls than peers after standard filters). Check calls made from the 2023 run SRR22863740 alone against depth-matched peers
@@ -87,7 +87,7 @@ Two parent-offspring pairs (KING about 0.24, almost no opposite homozygotes) sta
 
 105 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 1 measured samples are assigned to no population; their pairs are shown separately.
 
-[105 of 105 possible pairs](kinship.tsv) among 15 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[105 of 105 possible pairs (TSV)](kinship.tsv) among 15 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Heterozygosity
 
@@ -105,7 +105,7 @@ Report PCA of passing right whales: each axis is driven by single individuals or
 
 10 fitted, 3 projected, 2 not in the PCA. 24,329 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Depth and missingness
 
@@ -123,8 +123,8 @@ Depth against missingness: all samples pass the fixed criteria; SAMN32366534 fai
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

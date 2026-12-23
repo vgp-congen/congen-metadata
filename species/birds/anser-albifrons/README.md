@@ -5,24 +5,42 @@
 
 **11 wild samples** · **23.4×** median depth (16.4–27.3×) · **32,832,926** sites · **10** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 ## Sampling and population structure
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **9** have only a place name. **1** has no reported location. The PCA uses **10 fitted samples** and 73,537 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **9** have only a place name. **1** has no reported location. The PCA uses **10 fitted samples** and 73,537 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+No population structure: the first four axes each explain about 11% of variance and each is driven by one or two individual birds; the 2016 bird (PRJEB20373) falls inside the cloud of the 2023 Dutch birds.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
 | A. albifrons, one unstructured group | Netherlands, unknown | 11 | 10 | 0 |
 | **Total** | | **11** | **10** | **0** |
 
-**Place names without coordinates** · Netherlands: Kollumerland (2) · Netherlands: Lith (2) · Netherlands: Maren-Kessel (5). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (10)</summary>
 
-No population structure: the first four axes each explain about 11% of variance and each is driven by one or two individual birds; the 2016 bird (PRJEB20373) falls inside the cloud of the 2023 Dutch birds. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [AnAl01F01](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262509/) | Netherlands: Maren-Kessel | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01F02](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262510/) | Netherlands: Lith | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01F03](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262511/) | Netherlands: Kollumerland | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01F04](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262512/) | Netherlands: Maren-Kessel | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01F05](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262513/) | Netherlands: Maren-Kessel | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01M02](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262515/) | Netherlands: Lith | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01M03](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262516/) | Netherlands: Kollumerland | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01M04](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262517/) | Netherlands: Maren-Kessel | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01M05](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262518/) | Netherlands: Maren-Kessel | Collection locality of a dead bird (G. Müskens collection). The paper gives no coordinates, collection date or breeding origin. |
+| [AnAl01U02](https://www.ncbi.nlm.nih.gov/biosample/SAMEA104378305/) | Unknown | Blood sample of a wild bird provided via the Müskens collection. P2 and P3 give no sampling locality. |
+
+</details>
 
 ## Sample quality and selection
 
@@ -30,7 +48,7 @@ No population structure: the first four axes each explain about 11% of variance 
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
@@ -39,25 +57,36 @@ The **default cohort** is a suggested starting set for population genetic analys
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 11 samples**. The [cohort table](unrelated.tsv) identifies the 10 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 11 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **10 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_976913865.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_976913865.1/vcfs/raw.vcf.gz.tbi) | 3.5 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_976913865.1/callable_sites/callable_sites.bed) | 9.6 MiB | BED mask |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the default cohort</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 10
 ```
 
@@ -72,7 +101,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJEB20373](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB20373)
   - Ottenburghs J, Megens HJ, Kraus RHS, Madsen O, van Hooft P, van Wieren SE, Crooijmans RPMA, Ydenberg RC, Groenen MAM, Prins HHT (2016). A tree of geese: A phylogenomic perspective on the evolutionary history of True Geese. Molecular Phylogenetics and Evolution 101:303-313 [doi:10.1016/j.ympev.2016.05.021](https://doi.org/10.1016/j.ympev.2016.05.021) · [evidence](sample_qc/papers.md#prjeb20373)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -90,7 +119,7 @@ GenomeArk validation · passed on 2026-12-09. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 13 sheet rows · 11 samples · 1337 contigs |
 | Depth | Median and range across all 11 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

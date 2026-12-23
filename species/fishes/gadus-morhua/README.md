@@ -5,13 +5,17 @@
 
 **473 samples** · **10.9×** median depth (8.0–40.9×) · **89,931,898** sites · **286** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 ## Sampling and population structure
 
 [![Sampling locations and PCA](overview.png)](overview.png)
 
-The map shows **153 of 286** default samples. Larger symbols indicate more samples at a site. **133** have only a place name. The PCA uses **346 fitted samples** and 19,883 SNPs. The detailed report includes 44 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+The map shows **153 of 286** default samples. Larger symbols indicate more samples at a site. **133** have only a place name. The PCA uses **346 fitted samples** and 19,883 SNPs. The detailed report includes 44 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+Report PCA of QC-passing fish on 18 autosomes without the inversion chromosomes: PC1 separates the Northwest Atlantic (Newfoundland, Gulf of Maine, Labrador) from the east; PC2 is a gradient from Iceland and Lofoten to Skagerrak coastal and fjord cod; PC3 and PC4 pick out breeding-programme families (hollow points are projected close relatives).
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -20,11 +24,148 @@ The map shows **153 of 286** default samples. Larger symbols indicate more sampl
 | Unassigned | Norway | 104 | 0 | 0 |
 | **Total** | | **473** | **286** | **153** |
 
-**Place names without coordinates** · Canada: Gulf of Maine (14) · Iceland: South and south-east coast (75) · Norway: Lofoten (44). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (133)</summary>
 
-Report PCA of QC-passing fish on 18 autosomes without the inversion chromosomes: PC1 separates the Northwest Atlantic (Newfoundland, Gulf of Maine, Labrador) from the east; PC2 is a gradient from Iceland and Lofoten to Skagerrak coastal and fjord cod; PC3 and PC4 pick out breeding-programme families (hollow points are projected close relatives). [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [117646Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170923/) | Iceland: South and south-east coast | — |
+| [117787Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170924/) | Iceland: South and south-east coast | — |
+| [117788Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170925/) | Iceland: South and south-east coast | — |
+| [117864Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170927/) | Iceland: South and south-east coast | — |
+| [117866Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170928/) | Iceland: South and south-east coast | — |
+| [117873Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170929/) | Iceland: South and south-east coast | — |
+| [117877Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170930/) | Iceland: South and south-east coast | — |
+| [117886Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170931/) | Iceland: South and south-east coast | — |
+| [117913Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170933/) | Iceland: South and south-east coast | — |
+| [117922Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170934/) | Iceland: South and south-east coast | — |
+| [119342Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170935/) | Iceland: South and south-east coast | — |
+| [119344Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170936/) | Iceland: South and south-east coast | — |
+| [119346Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170937/) | Iceland: South and south-east coast | — |
+| [119351Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170938/) | Iceland: South and south-east coast | — |
+| [119353Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170939/) | Iceland: South and south-east coast | — |
+| [119354Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170940/) | Iceland: South and south-east coast | — |
+| [119405Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170941/) | Iceland: South and south-east coast | — |
+| [119418Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170942/) | Iceland: South and south-east coast | — |
+| [119420Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170943/) | Iceland: South and south-east coast | — |
+| [119427Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170944/) | Iceland: South and south-east coast | — |
+| [119444Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170945/) | Iceland: South and south-east coast | — |
+| [119450Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170946/) | Iceland: South and south-east coast | — |
+| [119465Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170947/) | Iceland: South and south-east coast | — |
+| [119468Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170948/) | Iceland: South and south-east coast | — |
+| [119481Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170949/) | Iceland: South and south-east coast | — |
+| [119483Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170950/) | Iceland: South and south-east coast | — |
+| [119486Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170951/) | Iceland: South and south-east coast | — |
+| [119498Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170952/) | Iceland: South and south-east coast | — |
+| [119534Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170953/) | Iceland: South and south-east coast | — |
+| [119544Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170954/) | Iceland: South and south-east coast | — |
+| [119548Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170955/) | Iceland: South and south-east coast | — |
+| [119549Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170956/) | Iceland: South and south-east coast | — |
+| [119559Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170957/) | Iceland: South and south-east coast | — |
+| [119568Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170958/) | Iceland: South and south-east coast | — |
+| [119569Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170959/) | Iceland: South and south-east coast | — |
+| [119588Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170960/) | Iceland: South and south-east coast | — |
+| [124331Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170961/) | Iceland: South and south-east coast | — |
+| [124334Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170962/) | Iceland: South and south-east coast | — |
+| [124352Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170963/) | Iceland: South and south-east coast | — |
+| [124360Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170964/) | Iceland: South and south-east coast | — |
+| [124447Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170965/) | Iceland: South and south-east coast | — |
+| [124819Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170966/) | Iceland: South and south-east coast | — |
+| [124831Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170967/) | Iceland: South and south-east coast | — |
+| [124837Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170968/) | Iceland: South and south-east coast | — |
+| [3007Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170969/) | Iceland: South and south-east coast | — |
+| [3033Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170970/) | Iceland: South and south-east coast | — |
+| [3066Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170971/) | Iceland: South and south-east coast | — |
+| [3077Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170972/) | Iceland: South and south-east coast | — |
+| [3078Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170973/) | Iceland: South and south-east coast | — |
+| [3080Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170974/) | Iceland: South and south-east coast | — |
+| [3083Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170975/) | Iceland: South and south-east coast | — |
+| [3084Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170976/) | Iceland: South and south-east coast | — |
+| [3098Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170977/) | Iceland: South and south-east coast | — |
+| [3102Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170978/) | Iceland: South and south-east coast | — |
+| [3106Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170979/) | Iceland: South and south-east coast | — |
+| [3109Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170980/) | Iceland: South and south-east coast | — |
+| [3110Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170981/) | Iceland: South and south-east coast | — |
+| [3137Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170982/) | Iceland: South and south-east coast | — |
+| [3159Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170983/) | Iceland: South and south-east coast | — |
+| [3160Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170984/) | Iceland: South and south-east coast | — |
+| [3167Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170985/) | Iceland: South and south-east coast | — |
+| [3168Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170986/) | Iceland: South and south-east coast | — |
+| [3202Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170988/) | Iceland: South and south-east coast | — |
+| [3284Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170989/) | Iceland: South and south-east coast | — |
+| [3293Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170990/) | Iceland: South and south-east coast | — |
+| [3338Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170991/) | Iceland: South and south-east coast | — |
+| [3340Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170992/) | Iceland: South and south-east coast | — |
+| [3344Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170993/) | Iceland: South and south-east coast | — |
+| [3350Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170994/) | Iceland: South and south-east coast | — |
+| [3397Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170996/) | Iceland: South and south-east coast | — |
+| [3512Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170997/) | Iceland: South and south-east coast | — |
+| [3520Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170998/) | Iceland: South and south-east coast | — |
+| [3521Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16170999/) | Iceland: South and south-east coast | — |
+| [3525Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16171000/) | Iceland: South and south-east coast | — |
+| [3529Ice.bam](https://www.ncbi.nlm.nih.gov/biosample/SAMN16171001/) | Iceland: South and south-east coast | — |
+| [GOM0907001](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628954/) | Canada: Gulf of Maine | — |
+| [GOM0907004](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628955/) | Canada: Gulf of Maine | — |
+| [GOM0907006](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628956/) | Canada: Gulf of Maine | — |
+| [GOM0907009](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628957/) | Canada: Gulf of Maine | — |
+| [GOM0907010](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628958/) | Canada: Gulf of Maine | — |
+| [GOM0907011](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628959/) | Canada: Gulf of Maine | — |
+| [GOM0907012](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628960/) | Canada: Gulf of Maine | — |
+| [GOM0907013](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628961/) | Canada: Gulf of Maine | — |
+| [GOM0907014](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628962/) | Canada: Gulf of Maine | — |
+| [GOM0907015](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628963/) | Canada: Gulf of Maine | — |
+| [GOM0907016](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628964/) | Canada: Gulf of Maine | — |
+| [GOM0907017](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628965/) | Canada: Gulf of Maine | — |
+| [GOM0907018](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628966/) | Canada: Gulf of Maine | — |
+| [GOM0907019](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628967/) | Canada: Gulf of Maine | — |
+| [LOF1403001_HM_309](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587969/) | Norway: Lofoten | — |
+| [LOF1403002_HM_310](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587970/) | Norway: Lofoten | — |
+| [LOF1403003_HM_311](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587971/) | Norway: Lofoten | — |
+| [LOF1403004_HM_312](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587972/) | Norway: Lofoten | — |
+| [LOF1403005_HM_313](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587973/) | Norway: Lofoten | — |
+| [LOF1403006_HM_314](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587974/) | Norway: Lofoten | — |
+| [LOF1403007_HM_315](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587975/) | Norway: Lofoten | — |
+| [LOF1403008_HM_316](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587976/) | Norway: Lofoten | — |
+| [LOF1403009_HM_317](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587977/) | Norway: Lofoten | — |
+| [LOF1403010_HM_318](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587978/) | Norway: Lofoten | — |
+| [LOF1403011_HM_319](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587979/) | Norway: Lofoten | — |
+| [LOF1403012_HM_320](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587980/) | Norway: Lofoten | — |
+| [LOF1403014_HM_322](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587982/) | Norway: Lofoten | — |
+| [LOF1403015_HM_323](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587983/) | Norway: Lofoten | — |
+| [LOF1403016_HM_324](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587984/) | Norway: Lofoten | — |
+| [LOF1403017_HM_325](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587985/) | Norway: Lofoten | — |
+| [LOF1403018_HM_326](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587986/) | Norway: Lofoten | — |
+| [LOF1403019_HM_327](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587987/) | Norway: Lofoten | — |
+| [LOF1403023_HM_331](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587991/) | Norway: Lofoten | — |
+| [LOF1403024_HM_332](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7587992/) | Norway: Lofoten | — |
+| [LOF1408001](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628927/) | Norway: Lofoten | — |
+| [LOF1408002](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628928/) | Norway: Lofoten | — |
+| [LOF1408003](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628929/) | Norway: Lofoten | — |
+| [LOF1408004](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628930/) | Norway: Lofoten | — |
+| [LOF1408005](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117633231/) | Norway: Lofoten | — |
+| [LOF1408007](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628932/) | Norway: Lofoten | — |
+| [LOF1408008](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628933/) | Norway: Lofoten | — |
+| [LOF1408009](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628934/) | Norway: Lofoten | — |
+| [LOF1408010](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628935/) | Norway: Lofoten | — |
+| [LOF1408011](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628936/) | Norway: Lofoten | — |
+| [LOF1408012](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628937/) | Norway: Lofoten | — |
+| [LOF1408013](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117633232/) | Norway: Lofoten | — |
+| [LOF1408015](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628939/) | Norway: Lofoten | — |
+| [LOF1408016](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628940/) | Norway: Lofoten | — |
+| [LOF1408017](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628941/) | Norway: Lofoten | — |
+| [LOF1408018](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628942/) | Norway: Lofoten | — |
+| [LOF1408019](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628943/) | Norway: Lofoten | — |
+| [LOF1408020](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628944/) | Norway: Lofoten | — |
+| [LOF1408021](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628945/) | Norway: Lofoten | — |
+| [LOF1408022](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628946/) | Norway: Lofoten | — |
+| [LOF1408023](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628952/) | Norway: Lofoten | — |
+| [LOF1408025](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628947/) | Norway: Lofoten | — |
+| [LOF1408026](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628948/) | Norway: Lofoten | — |
+| [LOF1408027](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117628949/) | Norway: Lofoten | — |
+
+</details>
 
 ## Sample quality and selection
 
@@ -32,7 +173,7 @@ Report PCA of QC-passing fish on 18 autosomes without the inversion chromosomes:
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (187)</summary>
@@ -232,11 +373,22 @@ The **default cohort** is a suggested starting set for population genetic analys
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 473 samples**. The [cohort table](unrelated.tsv) identifies the 286 default samples by `sample_id`.
+The VCFs contain **all 473 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **286 default samples**. The `sample_id` column matches the VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
@@ -244,20 +396,20 @@ The VCFs contain **all 473 samples**. The [cohort table](unrelated.tsv) identifi
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/vcfs/raw.vcf.gz.tbi) | 164.8 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/callable_sites/callable_sites.bed) | 4.3 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/qc/plink_input.vcf.gz.csi) | 218.6 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally. This reads the entire **261.6 GiB** filtered VCF and keeps every chromosome.
+Run from this species directory with `sample_metadata.tsv` available locally. This reads the entire **261.6 GiB** filtered VCF and keeps every chromosome.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 286
 
+set -o pipefail
 base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1
-bcftools view -S default.txt -Oz -o gadus-morhua.default.vcf.gz \
-  "$base/vcfs/filtered.vcf.gz"
+bcftools view -S default.txt -Ou "$base/vcfs/filtered.vcf.gz" | bcftools +fill-tags -Oz -o gadus-morhua.default.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
 bcftools index gadus-morhua.default.vcf.gz
 ```
 
@@ -275,7 +427,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_902167405.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -305,7 +457,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -323,7 +475,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 473 sheet rows · 473 samples · 226 contigs |
 | Depth | Median and range across all 473 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

@@ -1,0 +1,25 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMN06379698	pool_2		no	fail	fail	wild			Nicaragua	no	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.90); depth below 5× (0.4×)	Pool of 9 or 12 fish collected in 2012 in Lake Managua and/or crater Lake Xiloá; which lake each contributor came from is in P2 Table S4, not obtained.		fails QC
+SAMN06379700	pool_4		no	fail	fail	wild			Nicaragua	no	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.91); depth below 5× (0.4×)	Pool of 9 or 12 fish collected in 2012 in Lake Managua and/or crater Lake Xiloá; which lake each contributor came from is in P2 Table S4, not obtained.		fails QC
+SAMN06379701	pool_5		no	fail	fail	wild			Nicaragua	no	pool-seq; non-WGS: RAD/GBS; QC fail: missingness above 0.50 (f_miss 0.93); depth below 5× (0.4×)	Pool of 9 or 12 fish collected in 2012 in Lake Managua and/or crater Lake Xiloá; which lake each contributor came from is in P2 Table S4, not obtained.		fails QC
+SAMN16988351	Flyer cichlid		no	pass	pass with concern	captive				no		Lab-bred F1 offspring of wild-caught parents; where the parents were caught is not stated.	mate pair; parents wild-caught; flag: DNA quality concern (genome-wide excess heterozygosity on a mate-pair library, filtered F -0.50). Check heterozygosity in the same female's paired-end runs SRR13192256-SRR13192260 against these calls	flag: DNA quality concern (genome-wide excess heterozygosity on a mate-pair library, filtered F -0.50). Check heterozygosity in the same female's paired-end runs SRR13192256-SRR13192260 against these calls
+SAMN16993257	ArhcCentr_Managua_01	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993258	ArhcCentr_Managua_02	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993259	ArhcCentr_Managua_03	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993260	ArhcCentr_Managua_04	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993261	ArhcCentr_Managua_05	Lake Managua	yes	pass	pass with notes	wild			Nicaragua: Lake Managua	yes			DNA quality note: other-allele reads at homozygous calls rise with population allele frequency about three times as steeply as in the other lake fish (c_hom 0.0083 vs 0.0015-0.0035), with ordinary heterozygosity and allele balance	selected by default
+SAMN16993262	ArhcCentr_Managua_06	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993263	ArhcCentr_Managua_07	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993264	ArhcCentr_Managua_08	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993265	ArhcCentr_Managua_09	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993266	ArhcCentr_Managua_10	Lake Managua	yes	pass	pass	wild			Nicaragua: Lake Managua	yes				selected by default
+SAMN16993267	ArhcCentr_Xiloa_01	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993268	ArhcCentr_Xiloa_02	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993269	ArhcCentr_Xiloa_03	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993270	ArhcCentr_Xiloa_04	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993271	ArhcCentr_Xiloa_05	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993272	ArhcCentr_Xiloa_06	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993273	ArhcCentr_Xiloa_07	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993274	ArhcCentr_Xiloa_08	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993275	ArhcCentr_Xiloa_09	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default
+SAMN16993276	ArhcCentr_Xiloa_10	Lake Xiloá	yes	pass	pass	wild			Nicaragua: Lake Xiloá	yes				selected by default

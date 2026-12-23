@@ -1,12 +1,12 @@
 # *Takifugu rubripes* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **25 of 62** samples in the default cohort across 2 populations. **61 of 62** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Japan | 26 | 25 | 19 | 19 | 19 |
 | China | 36 | 36 | 10 | 6 | 4 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
 <summary>37 samples outside the default cohort</summary>
@@ -121,7 +121,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 55 pass · 6 pass with notes.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **23 of 25** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **23 of 25** samples in the default cohort.
 
 **DH-Torafugu** (SAMD00019953) · pass with notes · outside the cohort  
 flag: doubled haploid (mitotic gynogenesis, mother WT-1 SAMD00019954); flag: insufficient kinship information; DNA quality note: the few heterozygous calls are mostly allele-imbalanced, as expected for a doubled haploid
@@ -157,7 +157,7 @@ PC1 separates every Japanese fish from every Chinese fish; Chinese fish spread b
 
 49 fitted, 12 projected, 1 not in the PCA. 28,579 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -167,7 +167,7 @@ Filtered KING against IBS0: the Japanese wild-caught fish are all unrelated, the
 
 1891 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 49 within-population pairs with KING below -0.5 are drawn at -0.5.
 
-[1891 of 1891 possible pairs](kinship.tsv) among 62 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[1891 of 1891 possible pairs (TSV)](kinship.tsv) among 62 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Heterozygosity
 
@@ -189,8 +189,8 @@ Filtered F against median genotype depth: doubled haploids sit near F 1 and the 
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

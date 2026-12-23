@@ -1,0 +1,95 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMEA7523615	5fa2ad117b78180001145505	Isle of Rum	no	pass	pass	wild	57.0000	-6.3470	United Kingdom: Scotland, Isle of Rum	no		Born on Rum in 1993, hand-reared, and later moved to Reediehill Deer Farm, Fife, where the blood was sampled in 2020. Coordinates are de Jong et al.'s island-level point for Rum, not a birth site.	10x; genome sample; reference individual of the mapped assembly: her alleles define the reference, so she is never called homozygous for a non-reference allele and her heterozygosity at the QC SNPs is inflated; restocked population (Isle of Rum)	genome individual (mapped assembly animal)
+SAMN05196248	Red deer from Hungary	Continental Europe	no	pass	pass	bred line				no		Bred and sampled at the Bőszénfa Deer Farm of Kaposvár University, Hungary. The wild origin of the farm stock is not documented. de Jong et al. list this accession (Hungary1) at 47.93, 19.84, which is neither the farm nor a documented origin.	recorded subspecies: hippelaphus; individual sequenced for the CerEla1.0 assembly (not the mapped assembly)	type bred line
+SAMN44812624	AustriaWest1	Continental Europe	yes	pass	pass	wild	47.3300	11.2200	Austria: Tyrol, Seefeld in Tirol	yes				selected by default
+SAMN44812625	AustriaWest2	Continental Europe	yes	pass	pass	wild	47.3300	11.2200	Austria: Tyrol, Seefeld in Tirol	yes				selected by default
+SAMN44812628	Belarus2	Continental Europe	yes	pass	pass	wild	55.3400	29.8400	Belarus: Vitebsk	yes				selected by default
+SAMN44812629	Belarus4	Continental Europe	yes	pass	pass	wild	53.3300	28.7500	Belarus: Mogilev	yes				selected by default
+SAMN44812634	Croatia1	Continental Europe	yes	pass	pass	wild	45.1700	15.3900	Croatia	yes				selected by default
+SAMN44812635	CzechiaCentral1	Continental Europe	yes	pass	pass	wild	48.9400	13.7300	Czechia: Šumava	yes				selected by default
+SAMN44812636	CzechiaEast	Continental Europe	yes	pass	pass	wild	49.1500	17.3500	Czechia: Chřiby (Salaš)	yes				selected by default
+SAMN44812639	CzechiaSouth	Continental Europe	yes	pass	pass	wild	49.0570	15.2400	Czechia: Javořická vrchovina (Telč)	yes				selected by default
+SAMN44812641	CzechiaWest	Continental Europe	no	pass	pass	wild	49.4400	12.7000	Czechia: Český les (Nemanice)	no			flag: hybrid between Cervus elaphus and Cervus nippon	flag: hybrid between Cervus elaphus and Cervus nippon
+SAMN44812645	FranceNorth1	Continental Europe	yes	pass	pass	wild	48.8600	7.3200	France: La Petite Pierre	yes				selected by default
+SAMN44812646	FranceNorth2	Continental Europe	yes	pass	pass	wild	48.8600	7.3200	France: La Petite Pierre	yes				selected by default
+SAMN44812647	FranceNorth3	Continental Europe	yes	pass	pass	wild	48.8600	7.3200	France: La Petite Pierre	yes				selected by default
+SAMN44812650	GermanyCentral2	Continental Europe	yes	pass	pass	wild	50.3200	9.5400	Germany: Hesse, Hohenzell	yes				selected by default
+SAMN44812652	GermanyNE1	Continental Europe	yes	pass	pass	wild	54.4200	12.5300	Germany: Mecklenburg-Vorpommern, Darss	yes				selected by default
+SAMN44812654	GermanyNE3	Continental Europe	yes	pass	pass	wild	54.4400	12.5300	Germany: Mecklenburg-Vorpommern, Darss	yes				selected by default
+SAMN44812655	GermanyNorth1	Continental Europe	yes	pass	pass	wild	54.0100	10.1900	Germany: Schleswig-Holstein, Rickling	yes				selected by default
+SAMN44812656	GermanyNorth2	Continental Europe	yes	pass	pass	wild	53.9100	10.1500	Germany: Schleswig-Holstein, Allthorst	yes				selected by default
+SAMN44812657	GermanyW1	Continental Europe	yes	pass	pass	wild	51.1700	7.0800	Germany: North Rhine-Westphalia, Merscheid	yes				selected by default
+SAMN44812658	Greece1	Greece (Parnitha)	yes	pass	pass	wild	38.1700	23.7200	Greece: Parnitha Mountain	yes				selected by default
+SAMN44812659	Greece2	Greece (Parnitha)	yes	pass	pass	wild	38.1700	23.7200	Greece: Parnitha Mountain	yes				selected by default
+SAMN44812660	Greece3	Greece (Parnitha)	yes	pass	pass	wild	38.1700	23.7200	Greece: Parnitha Mountain	yes				selected by default
+SAMN44812661	Hungary2	Continental Europe	yes	pass	pass	wild	47.2600	17.7700	Hungary: Bakony Mountains, Herend	yes				selected by default
+SAMN44812663	Hungary4	Continental Europe	yes	pass	pass	wild	46.5600	16.8100	Hungary: Bánokszentgyörgy	yes				selected by default
+SAMN44812664	HungaryNorth	Continental Europe	yes	pass	pass	wild	47.9600	19.6300	Hungary	yes		Population HN (Hungary North) of Carranza et al. 2024. de Jong et al. Table S1 gives the locality as unknown; its point, in northern Hungary, is used (POLICY 52).		selected by default
+SAMN44812665	HungarySouth	Continental Europe	yes	pass	pass	wild			Hungary: Gemenc	yes		Population HS (Hungary South, Gemenc) of Carranza et al. 2024. de Jong et al. Table S1 gives the locality as unknown, and its point (46.39, 20.17) lies about 100 km east of Gemenc, so it is not used.		selected by default
+SAMN44812666	Iran1	Caspian (Iran)	yes	pass	pass	wild	36.8700	54.6700	Iran: Golestan, Qoroq	yes		Hyrcanian forests. de Jong et al. note that the positions drawn in their Fig. 1 and 4 maps are incorrect; the table point is used. Museum specimen (Senckenberg).		selected by default
+SAMN44812667	Iran2	Caspian (Iran)	yes	pass	pass	wild	36.8700	54.6700	Iran: Golestan, Qoroq	yes		Hyrcanian forests. Longitude printed as 5467 in de Jong et al. Table S1; read as 54.67, the value given for the other samples from Qoroq. Museum specimen (Senckenberg).		selected by default
+SAMN44812670	Ireland1	Killarney (Ireland)	yes	pass	pass	wild	52.0600	-9.5300	Ireland: Killarney National Park, Bogfield Knockreer	yes				selected by default
+SAMN44812671	Ireland2	Killarney (Ireland)	yes	pass	pass	wild	52.0400	-9.5900	Ireland: Killarney National Park, Tomies Wood	yes				selected by default
+SAMN44812672	Ireland3	Killarney (Ireland)	yes	pass	pass	wild	52.0000	-9.5500	Ireland: Killarney National Park, Kingsboro	yes				selected by default
+SAMN44812673	Italy1	Mesola	yes	pass	pass	wild	44.8500	12.2600	Italy: Mesola	yes				selected by default
+SAMN44812674	Italy2	Mesola	yes	pass	pass	wild	44.8500	12.2600	Italy: Mesola	yes				selected by default
+SAMN44812675	Italy3	Mesola	yes	pass	pass	wild	44.8500	12.2600	Italy: Mesola	yes				selected by default
+SAMN44812676	Italy4	Mesola	yes	pass	pass	wild	44.8500	12.2600	Italy: Mesola	yes				selected by default
+SAMN44812679	Lithuania1	Continental Europe	yes	pass	pass	wild	55.0667	25.6333	Lithuania	yes		"de Jong et al. Table S1 gives coordinates but ""?"" for the place name."		selected by default
+SAMN44812680	Lithuania2	Continental Europe	yes	pass	pass	wild	55.0667	24.9500	Lithuania: Sirvintos	yes				selected by default
+SAMN44812682	Luxembourg1	Continental Europe	yes	pass	pass	wild	49.8450	6.1000	Luxembourg: Ettelbruck	yes				selected by default
+SAMN44812683	Luxembourg2	Continental Europe	yes	pass	pass	wild	49.8450	6.0650	Luxembourg: Niederfeulen	yes				selected by default
+SAMN44812684	Luxembourg3	Continental Europe	yes	pass	pass	wild	49.8100	6.0920	Luxembourg: Colmar-Berg	yes				selected by default
+SAMN44812685	Netherlands1	Continental Europe	yes	pass	pass	wild	52.1284	5.8084	Netherlands: Harskamp	yes				selected by default
+SAMN44812686	Netherlands2	Continental Europe	yes	pass	pass	wild	52.0244	5.9632	Netherlands: Rozendaal	yes				selected by default
+SAMN44812688	NorthAfrica2	Barbary deer (zoo)	no	pass	pass	captive				no		Hair sample from a female Barbary deer held at Tierpark Berlin. Birthplace and founders not recorded. de Jong et al. Table S1 lists the point 36.77, 8.7 (in the subspecies' North African range) for the three Berlin deer; it is not this animal's recorded origin and is not used.	zoo animal; Barbary deer (Cervus elaphus barbarus)	type captive
+SAMN44812689	NorthAfrica3	Barbary deer (zoo)	no	pass	pass	captive				no		Hair sample from a female Barbary deer held at Tierpark Berlin. Birthplace and founders not recorded. de Jong et al. Table S1 lists the point 36.77, 8.7 (in the subspecies' North African range) for the three Berlin deer; it is not this animal's recorded origin and is not used.	zoo animal; Barbary deer (Cervus elaphus barbarus)	type captive
+SAMN44812691	NorwayCE1	Scandinavia	yes	pass	pass	wild	63.4700	10.9600	Norway: Stjordal	yes				selected by default
+SAMN44812692	NorwayCE2	Scandinavia	yes	pass	pass	wild	63.4700	10.9600	Norway: Stjordal	yes				selected by default
+SAMN44812693	NorwayCE3	Scandinavia	yes	pass	pass	wild	63.4700	10.9600	Norway: Stjordal	yes				selected by default
+SAMN44812694	PolandEast1	Continental Europe	yes	pass	pass	wild	49.5490	22.5940	Poland: Bieszczady Mountains, Jureczkowa	yes				selected by default
+SAMN44812695	PolandEast2	Continental Europe	yes	pass	pass	wild	49.6750	22.4740	Poland: Bieszczady Mountains, Bircza	yes				selected by default
+SAMN44812696	PolandNorth1	Continental Europe	yes	pass	pass	wild	54.5908	18.0340	Poland: Gdansk, Stzrebielino	yes				selected by default
+SAMN44812697	PolandNorth2	Continental Europe	yes	pass	pass	wild	54.6348	17.9040	Poland: Gdansk, Wysokie	yes				selected by default
+SAMN44812699	PolandSouth2	Continental Europe	yes	pass	pass	wild	49.4478	21.7090	Poland: Krosno, Barwinek	yes				selected by default
+SAMN44812700	PolandWest1	Continental Europe	yes	pass	pass	wild	52.2163	23.4778	Poland: Knyszyn Forest	yes		Eastern Poland. de Jong et al. mark the sample name (PolandWest) as mislabeled.		selected by default
+SAMN44812701	PolandWest2	Continental Europe	yes	pass	pass	wild	52.7480	23.7725	Poland: Bialowieza Forest	yes		Eastern Poland. de Jong et al. mark the sample name (PolandWest) as mislabeled.		selected by default
+SAMN44812702	PolandWest3	Continental Europe	yes	pass	pass	wild	52.2163	23.4778	Poland: Knyszyn Forest	yes		Eastern Poland. de Jong et al. mark the sample name (PolandWest) as mislabeled.		selected by default
+SAMN44812711	Rum1	Isle of Rum	yes	pass	pass	wild	57.0000	-6.3470	United Kingdom: Scotland, Isle of Rum	yes		Coordinates are de Jong et al.'s island-level point for Rum.	restocked population (Isle of Rum)	selected by default
+SAMN44812712	Rum2	Isle of Rum	yes	pass	pass	wild	57.0000	-6.3470	United Kingdom: Scotland, Isle of Rum	yes		Coordinates are de Jong et al.'s island-level point for Rum.	restocked population (Isle of Rum)	selected by default
+SAMN44812713	RumaniaCE1	Continental Europe	yes	pass	pass	wild	46.2400	23.0900	Romania	yes		"de Jong et al. Table S1 gives the locality as unknown; its point, in the Apuseni Mountains, is used (POLICY 52). The specimen ID ""C.e. brasov spec"" may refer to Brasov, about 200 km east, or to a collection there."		selected by default
+SAMN44812714	Russia1	Continental Europe	yes	pass	pass	wild	55.1667	34.3333	Russia: Smolensk Oblast	yes			introgression: sika-type alleles heterozygous at 25 scattered sika-diagnostic sites on 13 autosomes, without ancestry tracts, donor lineage and timing unresolved	selected by default
+SAMN44812715	Russia2	Continental Europe	yes	pass	pass	wild	52.9465	34.2280	Russia: Bryansk Oblast	yes				selected by default
+SAMN44812716	Russia3	Continental Europe	yes	pass	pass	wild	52.9465	34.2280	Russia	yes		"de Jong et al. Table S1 gives ""?"" for the place name; the point is the one given for Russia2 (Bryansk Oblast)."		selected by default
+SAMN44812717	Sardinia1	Sardinia	no	pass	pass	wild	40.0900	9.0500	Italy: Sardinia	yes		Island-level point for Sardinia.	introduced population (Sardinia)	close relative (separate) with SAMN44812718
+SAMN44812718	Sardinia2	Sardinia	yes	pass	pass	wild	40.0900	9.0500	Italy: Sardinia	yes		Island-level point for Sardinia.	introduced population (Sardinia)	selected by default
+SAMN44812719	Sardinia3	Sardinia	yes	pass	pass	wild	40.0900	9.0500	Italy: Sardinia	yes		Island-level point for Sardinia.	introduced population (Sardinia)	selected by default
+SAMN44812721	Scotland1	Mainland Scotland	yes	pass	pass	wild	57.9000	-4.3400	United Kingdom: Scotland, North Highlands, Strath Kyle	yes				selected by default
+SAMN44812722	Scotland2	Mainland Scotland	yes	pass	pass	wild	55.5800	-5.6300	United Kingdom: Scotland, Argyll, Kintyre	yes				selected by default
+SAMN44812723	Scotland3	Mainland Scotland	no	pass	pass	wild	55.5800	-5.6300	United Kingdom: Scotland, Argyll, Kintyre	no			flag: hybrid between Cervus elaphus and Cervus nippon	flag: hybrid between Cervus elaphus and Cervus nippon
+SAMN44812724	Scotland4	Mainland Scotland	yes	pass	pass	wild	57.1700	-3.8100	United Kingdom: Scotland, Cairngorms, Rothiemurchus	yes				selected by default
+SAMN44812725	Scotland5	Mainland Scotland	yes	pass	pass	wild	56.5500	-4.3500	United Kingdom: Scotland	yes		Population SC of Carranza et al. 2024. de Jong et al. Table S1 gives the locality as unknown; its point, shared by Scotland5-7, lies in the central Scottish Highlands and is used (POLICY 52).		selected by default
+SAMN44812726	Scotland6	Mainland Scotland	yes	pass	pass	wild	56.5500	-4.3500	United Kingdom: Scotland	yes		Population SC of Carranza et al. 2024. de Jong et al. Table S1 gives the locality as unknown; its point, shared by Scotland5-7, lies in the central Scottish Highlands and is used (POLICY 52).		selected by default
+SAMN44812727	Scotland7	Mainland Scotland	yes	pass	pass	wild	56.5500	-4.3500	United Kingdom: Scotland	yes		Population SC of Carranza et al. 2024. de Jong et al. Table S1 gives the locality as unknown; its point, shared by Scotland5-7, lies in the central Scottish Highlands and is used (POLICY 52).		selected by default
+SAMN44812728	Serbia1		no	fail	fail	wild	45.1400	19.7200	Serbia: Karakusa	no	QC fail: depth below 5× (4.6×)	"de Jong et al. give the locality as ""Karakusa_(Fruska_Gora?)"", with a question mark."	flag: insufficient kinship information	fails QC
+SAMN44812729	Serbia2		no	pass	pass with notes	wild	43.8500	19.4200	Serbia: Tara National Park	no			flag: PCA outlier; flag: genetically divergent (another species or a highly structured population); flag: insufficient kinship information; DNA quality note: missingness and poor pairing and coverage breadth reflect reference mismatch from its divergence rather than low depth, and its calls show no sign of a second genome	haploid-like (filtered F 0.9768): withheld until reviewed
+SAMN44812730	Sika1		no	fail	fail	wild	57.9700	-4.4600	United Kingdom: Scotland, North Highlands, Achany	no	other species: Cervus nippon		introduced population (Scotland)	fails QC
+SAMN44812731	Sika2		no	fail	fail	wild	55.5800	-5.6300	United Kingdom: Scotland, Argyll, Kintyre	no	other species: Cervus nippon		introduced population (Scotland)	fails QC
+SAMN44812733	Slovenia1	Continental Europe	yes	pass	pass	wild	45.9700	14.4900	Slovenia: Tomiselj	yes				selected by default
+SAMN44812734	Slovenia2	Continental Europe	yes	pass	pass	wild	46.3600	13.9400	Slovenia: Triglav National Park	yes				selected by default
+SAMN44812735	Slovenia3	Continental Europe	yes	pass	pass	wild	46.3600	13.9400	Slovenia: Triglav National Park	yes				selected by default
+SAMN44812736	SpainCenter1	Iberia	yes	pass	pass	wild	38.0300	-4.7400	Spain: Cordoba	yes		Population SM1 (western Sierra Morena) of Carranza et al. 2024.		selected by default
+SAMN44812742	SpainCenter2	Iberia	yes	pass	pass	wild	38.0300	-4.7400	Spain: Cordoba	yes		Population SM1 (western Sierra Morena) of Carranza et al. 2024.		selected by default
+SAMN44812743	SpainCenter3	Iberia	yes	pass	pass	wild	38.0300	-4.7400	Spain: Cordoba	yes		Population SM1 (western Sierra Morena) of Carranza et al. 2024.		selected by default
+SAMN44812744	SpainCenter4	Iberia	yes	pass	pass	wild	38.0300	-4.7400	Spain: Cordoba	yes		Population SM1 (western Sierra Morena) of Carranza et al. 2024.		selected by default
+SAMN44812745	SpainCenter5	Iberia	yes	pass	pass	wild	38.0300	-4.7400	Spain: Cordoba	yes		Population SM1 (western Sierra Morena) of Carranza et al. 2024.		selected by default
+SAMN44812746	SpainCenter6	Iberia	yes	pass	pass	wild	37.7700	-3.8200	Spain: Jaen	yes		"Close to population SM2 (eastern Sierra Morena) of Carranza et al. 2024 (""≈SM2"" in de Jong et al. Table S1)."		selected by default
+SAMN44812750	SpainWest1	Iberia	yes	pass	pass	wild	39.4900	-6.2100	Spain: Caceres	yes		Population SP1 (eastern Sierra de San Pedro) of Carranza et al. 2024.		selected by default
+SAMN44812751	SpainWest2	Iberia	yes	pass	pass	wild	39.4900	-6.2100	Spain: Caceres	yes		Population SP1 (eastern Sierra de San Pedro) of Carranza et al. 2024.		selected by default
+SAMN44812752	SpainWest3	Iberia	yes	pass	pass	wild	39.4900	-6.2100	Spain: Caceres	yes		Population SP1 (eastern Sierra de San Pedro) of Carranza et al. 2024.		selected by default
+SAMN44812753	SpainWest4	Iberia	yes	pass	pass	wild	39.4900	-6.2100	Spain: Caceres	yes		Population SP1 (eastern Sierra de San Pedro) of Carranza et al. 2024.		selected by default
+SAMN44812754	SpainWest5	Iberia	yes	pass	pass	wild	39.4900	-6.2100	Spain: Caceres	yes		Population SP1 (eastern Sierra de San Pedro) of Carranza et al. 2024.		selected by default
+SAMN44812755	SpainWest6	Iberia	yes	pass	pass	wild	39.4900	-6.2100	Spain: Caceres	yes		Population SP1 (eastern Sierra de San Pedro) of Carranza et al. 2024.	flag: anomalous pattern in QC review (low mapping rate)	selected by default
+SAMN44812761	Sweden3	Scandinavia	yes	pass	pass	wild	56.0300	13.8200	Sweden: Skane	yes				selected by default
+SAMN44812763	Turkey4	Anatolia (Turkey)	no	fail	fail	wild	40.8200	32.1500	Turkey	no	QC fail: widespread allele-balance distortion (excess skewed heterozygous calls)			fails QC
+SAMN44812765	Ukraine2	Continental Europe	yes	pass	pass	wild	48.9529	23.9424	Ukraine	yes		"de Jong et al. Table S1 gives coordinates but ""?"" for the place name."		selected by default

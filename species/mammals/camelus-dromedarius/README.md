@@ -5,7 +5,7 @@
 
 **109 samples** · **17.4×** median depth (3.2–36.6×) · **37,570,670** sites · **101** pass individual QC
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
 > **No default wild cohort.** All 109 samples are classified as **bred line**.
@@ -16,11 +16,128 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 [![Genetic structure by assigned population. Open symbols indicate projections.](genetic-structure.png)](genetic-structure.png)
 
-98 fitted, 3 projected, 8 not in the PCA. 33,585 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores](sample_qc/pca/pca.tsv) · [Sample roles](sample_qc/pca/pca_cohort.tsv)
+98 fitted, 3 projected, 8 not in the PCA. 33,585 SNPs on the autosomal panel. Percentages show variance in the fit. [PCA scores (TSV)](sample_qc/pca/pca.tsv) · [Sample roles (TSV)](sample_qc/pca/pca_cohort.tsv)
 
 Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels separate on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.
 
-No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes location notes for 109 samples.
+<details>
+<summary>Samples without coordinates (109)</summary>
+
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604919/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [10](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604928/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [10a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626148/) | Unknown | Domestic camel of the Awarik population (southwest Saudi Arabia) sampled from an owner (P2 Table 1). No wild origin. |
+| [11](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604929/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [12](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604930/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [13](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604931/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [14](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604932/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [15](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604933/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [16](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604934/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [17](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604935/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [18](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604936/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [18](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577327/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); no breed or herd given. No wild origin. |
+| [19](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604937/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [1a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626142/) | Unknown | Domestic camel of the Awarik population (southwest Saudi Arabia) sampled from an owner (P2 Table 1). No wild origin. |
+| [2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604920/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [20](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604938/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [21](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604939/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [22](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604940/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [23](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604941/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [24](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604942/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [25](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604943/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [26](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604944/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [27](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604945/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [28](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604946/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [29](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604947/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [2a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626143/) | Unknown | Domestic camel of the Awarik population (southwest Saudi Arabia) sampled from an owner (P2 Table 1). No wild origin. |
+| [3](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604921/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [30](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604948/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [37](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577328/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); no breed or herd given. No wild origin. |
+| [38](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577329/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); no breed or herd given. No wild origin. |
+| [4](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604922/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [41](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577330/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); no breed or herd given. No wild origin. |
+| [42](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577331/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); no breed or herd given. No wild origin. |
+| [5](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604923/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [5a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626144/) | Unknown | Domestic camel of the Awarik population (southwest Saudi Arabia) sampled from an owner (P2 Table 1). No wild origin. |
+| [6](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604924/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [6a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626145/) | Unknown | Domestic camel of the Awarik population (southwest Saudi Arabia) sampled from an owner (P2 Table 1). No wild origin. |
+| [7](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604925/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [7a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626146/) | Unknown | Domestic camel of the Awarik population (southwest Saudi Arabia) sampled from an owner (P2 Table 1). No wild origin. |
+| [8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604926/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [8a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626147/) | Unknown | Domestic camel of the Awarik population (southwest Saudi Arabia) sampled from an owner (P2 Table 1). No wild origin. |
+| [9](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604927/) | Unknown | Domestic camel sampled from an owner in northern Oman (P1 sampled the Muscat, Al-Batinah and Al-Sharqiya governorates; this animal's governorate is not identified). No wild origin. |
+| [Animal sample from father of Camelus dromedarius (Arabian camel) for VGP reference genome, mCamDro2](https://www.ncbi.nlm.nih.gov/biosample/SAMN39296381/) | Unknown | Born and kept at the Mr. Shabat bin Saqar Al-Muraikhi camel breeding farm, Qatar; the record coordinates mark the farm. No wild origin. |
+| [Animal sample from mother of Camelus dromedarius (Arabian camel) for VGP reference genome, mCamDro3](https://www.ncbi.nlm.nih.gov/biosample/SAMN39296382/) | Unknown | Born and kept at the Mr. Shabat bin Saqar Al-Muraikhi camel breeding farm, Qatar; the record coordinates mark the farm. No wild origin. |
+| [BGI-Dromedary](https://www.ncbi.nlm.nih.gov/biosample/SAMN03000646/) | Unknown | Domestic male of breed "Arabia" recorded from Riyadh, Saudi Arabia; the paper gives no sampling locality. No wild origin. |
+| [Camel-DNA-1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626139/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); probably one of the four Hadana camels of west Saudi Arabia in P2 (inferred). No wild origin. |
+| [Camel-DNA-3](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626140/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); probably one of the four Hadana camels of west Saudi Arabia in P2 (inferred). No wild origin. |
+| [Camel-DNA-4](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626141/) | Unknown | Domestic camel sampled in Saudi Arabia (P3 Table S10); probably one of the four Hadana camels of west Saudi Arabia in P2 (inferred). No wild origin. |
+| [Camelus dromedarius (Targui breed)](https://www.ncbi.nlm.nih.gov/biosample/SAMN04455907/) | Unknown | Slaughtered for human consumption at the El Golea slaughterhouse, central Algerian Sahara (P15); the record coordinates mark El Golea. No wild origin. |
+| [Drom439](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365955/) | Unknown | Domestic camel sampled at Qatar, Jordan border (P7 Supplementary Data 1). No wild origin. |
+| [Drom795](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365956/) | Unknown | Domestic camel sampled at Al jouf Camel breeding Center, Saudi Arabia (P7 Supplementary Data 1). No wild origin. |
+| [Drom796](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365957/) | Unknown | Domestic camel sampled at Al jouf Camel breeding Center, Saudi Arabia (P7 Supplementary Data 1). No wild origin. |
+| [Drom797](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365958/) | Unknown | Domestic camel sampled at Al jouf Camel breeding Center, Saudi Arabia (P7 Supplementary Data 1). No wild origin. |
+| [Drom800](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365959/) | Unknown | Domestic camel sampled at Eithental, Austria (alternate ID "Waris") (P7 Supplementary Data 1). No wild origin. |
+| [Drom802](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365960/) | Unknown | Domestic camel sampled at Camelicious Dariy Farm, Dubai, UAE (P7 Supplementary Data 1). No wild origin. |
+| [Drom806](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365961/) | Unknown | Domestic camel sampled at Kisima Farm, Kenya ("Kisima Farm Bred") (P7 Supplementary Data 1). No wild origin. |
+| [Drom816](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365962/) | Unknown | Domestic camel sampled at Khartoum, Umdurman, Sudan (P7 Supplementary Data 1). No wild origin. |
+| [Drom820](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365963/) | Unknown | Domestic camel sampled at Quetta, Pakistan (P7 Supplementary Data 1). No wild origin. |
+| [Hybrid3](https://www.ncbi.nlm.nih.gov/biosample/SAMN26082892/) | Unknown | Domestic hybrid recorded as born in Moghan, Ardabil province, Iran. No wild origin. |
+| [Hybrid4](https://www.ncbi.nlm.nih.gov/biosample/SAMN26082893/) | Unknown | Domestic hybrid recorded as born in Meshkin, Ardabil province, Iran. No wild origin. |
+| [ID2](https://www.ncbi.nlm.nih.gov/biosample/SAMN25390691/) | Unknown | Domestic camel from Iran; P14 sampled Semnan, Yazd and Ardabil provinces without a per-sample province for ID2. No wild origin. |
+| [KW-H76](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626137/) | Unknown | Domestic camel of the Omani population (southeast Arabian Peninsula, Oman) sampled from an owner (P2 Table 1). No wild origin. |
+| [KW-H77](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626138/) | Unknown | Domestic camel of the Omani population (southeast Arabian Peninsula, Oman) sampled from an owner (P2 Table 1). No wild origin. |
+| [KW-RC-02](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577333/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW-RC-03](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577334/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW-RC-04](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577335/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW-RC-05](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577336/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KWC](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626149/) | Unknown | Domestic camel of the Magaheem (Kuwait) population (Kuwait) sampled from an owner (P2 Table 1). No wild origin. |
+| [KWH](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577342/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW_RC_06](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577337/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW_RC_07](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577338/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW_RC_08](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577339/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW_RC_09](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577340/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [KW_RC_10](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577341/) | Unknown | Domestic camel sampled in Kuwait (P3 Table S10); no breed or herd given. No wild origin. |
+| [QA45](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4521412/) | Unknown | Domestic camel from a private owner in Qatar (P6 Table 1, origin Qatar). No wild origin. |
+| [QA48](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4521413/) | Unknown | Domestic camel from a private owner in Qatar (P6 Table 1, origin Qatar). No wild origin. |
+| [QA49](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4521414/) | Unknown | Domestic camel from a private owner in Qatar (P6 Table 1, origin Qatar). No wild origin. |
+| [QA69](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4521415/) | Unknown | Domestic camel from a private owner in Qatar (P6 Table 1, origin Qatar). No wild origin. |
+| [QC70](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4521416/) | Unknown | Domestic camel from a private owner in Qatar (P6 Table 1, origin Qatar). No wild origin. |
+| [Racing_1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485869/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_10](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485877/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_11](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485878/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_12](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485879/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485870/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_3](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485871/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_5](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485872/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_6](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485873/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_7](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485874/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485875/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [Racing_9](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117485876/) | Unknown | Domestic racing camel sampled in Oman (P4); herd or ranch not given. No wild origin. |
+| [S26](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626133/) | Unknown | Domestic camel of the Omani population (southeast Arabian Peninsula, Oman) sampled from an owner (P2 Table 1). No wild origin. |
+| [S42](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626129/) | Unknown | Domestic camel of the Omani population (southeast Arabian Peninsula, Oman) sampled from an owner (P2 Table 1). No wild origin. |
+| [S43](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626130/) | Unknown | Domestic camel of the Omani population (southeast Arabian Peninsula, Oman) sampled from an owner (P2 Table 1). No wild origin. |
+| [S45](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626135/) | Unknown | Domestic camel of the Omani population (southeast Arabian Peninsula, Oman) sampled from an owner (P2 Table 1). No wild origin. |
+| [SFR_1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626127/) | Unknown | Domestic camel of the Sofor (Kuwait) population (Kuwait) sampled from an owner (P2 Table 1). No wild origin. |
+| [SFR_2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626132/) | Unknown | Domestic camel of the Sofor (Kuwait) population (Kuwait) sampled from an owner (P2 Table 1). No wild origin. |
+| [SWFR](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626134/) | Unknown | Domestic camel of the Sofor (Kuwait) population (Kuwait) sampled from an owner (P2 Table 1). No wild origin. |
+| [Sample_192](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759211/) | Unknown | Domestic camel from owners or farmers in Ardabil province, Iran (P12 Supplementary Table 1, "Ardabili"). No wild origin. |
+| [Sample_194](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759212/) | Unknown | Domestic camel from owners or farmers in Ardabil province, Iran (P12 Supplementary Table 1, "Ardabili"). No wild origin. |
+| [Sample_199](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759213/) | Unknown | Domestic camel from owners or farmers in Ardabil province, Iran (P12 Supplementary Table 1, "Ardabili"). No wild origin. |
+| [Sample_200](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759214/) | Unknown | Domestic camel from owners or farmers in Ardabil province, Iran (P12 Supplementary Table 1, "Ardabili"). No wild origin. |
+| [TrD](https://www.ncbi.nlm.nih.gov/biosample/SAMN07962211/) | Unknown | Domestic female from Trod station, Semnan Province, Iran (P13). No wild origin. |
+| [US1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4516826/) | Unknown | Domestic camel from a private owner's farm in the USA (US Farm 1 in P6 Table 1). No wild origin. |
+| [US3](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4515529/) | Unknown | Domestic camel from a private owner's farm in the USA (US Farm 1 in P6 Table 1). No wild origin. |
+| [US4](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4515540/) | Unknown | Domestic camel from a private owner's farm in the USA (US Farm 2 in P6 Table 1). No wild origin. |
+| [US6](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4515581/) | Unknown | Domestic camel from a private owner's farm in the USA (US Farm 3 in P6 Table 1). No wild origin. |
+| [Varis](https://www.ncbi.nlm.nih.gov/biosample/SAMN03252735/) | Unknown | Kept at the First Austrian Camel Riding School, Eitental, Austria; mother from the Canary Islands population, father of North African origin (P8). Domestic animal; no wild origin. |
+| [WED_1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626128/) | Unknown | Domestic camel of the Wodeh (Kuwait) population (Kuwait) sampled from an owner (P2 Table 1). No wild origin. |
+| [YaD](https://www.ncbi.nlm.nih.gov/biosample/SAMN07962184/) | Unknown | Domestic female from Yazd station, Yazd Province, Iran (P13). No wild origin. |
+
+</details>
+
+No sample has coordinates for a map. The sample table includes location notes for 109 samples.
 
 | Population | Sequenced | Pass QC |
 |---|---:|---:|
@@ -28,7 +145,7 @@ No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes 
 | Unassigned | 19 | 15 |
 | **Total** | **109** | **101** |
 
-[Population assignments and evidence](populations.tsv) · [Sampling and provenance notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
 ## Sample quality and selection
 
@@ -39,18 +156,29 @@ DNA quality among samples passing QC · **99** pass · **2** pass with notes
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 > [!NOTE]
 > **[Open question](sample_qc/decisions.md#dec9)** · Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression?
 >
 > Current decision — introgression note only, no hybrid flag.
 
-[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 109 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 101 passing samples. This selection can include relatives and individuals with ancestry flags.
+The VCFs contain **all 109 samples**. Select `qc = pass` in the [sample table (TSV)](sample_metadata.tsv) to obtain the 101 passing samples. This selection can include relatives and individuals with ancestry flags.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
@@ -58,20 +186,20 @@ The VCFs contain **all 109 samples**. Select `qc = pass` in [sample_qc.tsv](samp
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/vcfs/raw.vcf.gz.tbi) | 18.8 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/callable_sites/callable_sites.bed) | 6.5 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/qc/plink_input.vcf.gz.csi) | 63.0 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>Extract the samples passing QC across the whole genome with bcftools</strong></summary>
 
-Run from this species directory with `sample_qc.tsv` available locally. This reads the entire **27.0 GiB** filtered VCF and keeps every chromosome.
+Run from this species directory with `sample_metadata.tsv` available locally. This reads the entire **27.0 GiB** filtered VCF and keeps every chromosome.
 
 ```bash
-awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+awk -F '\t' 'NR > 1 && $5 == "pass" {print $1}' sample_metadata.tsv > pass.txt
 wc -l pass.txt   # expected 101
 
+set -o pipefail
 base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1
-bcftools view -S pass.txt -Oz -o camelus-dromedarius.pass.vcf.gz \
-  "$base/vcfs/filtered.vcf.gz"
+bcftools view -S pass.txt -Ou "$base/vcfs/filtered.vcf.gz" | bcftools +fill-tags -Oz -o camelus-dromedarius.pass.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
 bcftools index camelus-dromedarius.pass.vcf.gz
 ```
 
@@ -89,7 +217,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036321535.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -139,7 +267,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -157,7 +285,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 136 sheet rows · 109 samples · 172 contigs |
 | Depth | Median and range across all 109 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

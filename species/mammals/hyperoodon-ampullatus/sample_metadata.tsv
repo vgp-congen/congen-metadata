@@ -1,0 +1,36 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMN26138163	HamLB03-1	western North Atlantic	yes	pass	pass	wild	57.3100	-59.0000	Atlantic Ocean: Labrador	yes				selected by default
+SAMN26138164	HamLB03-2	western North Atlantic	yes	pass	pass	wild	56.0000	-58.4300	Atlantic Ocean: Labrador	yes				selected by default
+SAMN26138165	HamLB03-3	western North Atlantic	yes	pass	pass	wild	56.7500	-58.3500	Atlantic Ocean: Labrador	yes				selected by default
+SAMN26138166	Hyam-2016-06-pooled	western North Atlantic	no	fail	fail	wild	48.2100	-47.0000	Atlantic Ocean: Newfoundland	no	duplicate of SAMN26138173			fails QC; same genome (separate) with SAMN26138173
+SAMN26138168	NBW-13-702-507	western North Atlantic	yes	pass	pass	wild	68.5600	-59.6700	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138169	NBW-15-708-507	western North Atlantic	yes	pass	pass	wild	68.5600	-59.6700	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138170	NBW-16-705-509	western North Atlantic	yes	pass	pass	wild	68.5600	-59.6700	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138171	NBW-2016-02-706-509	western North Atlantic	yes	pass	pass	wild	48.1900	-47.2200	Atlantic Ocean: Newfoundland	yes				selected by default
+SAMN26138172	NBW-2016-05-715-506	western North Atlantic	no	fail	fail	wild	48.1200	-46.9900	Atlantic Ocean: Newfoundland	no	QC fail: depth below 5× (2.4×)		flag: insufficient kinship information	fails QC
+SAMN26138173	NBW-2016-06	western North Atlantic	yes	pass	pass	wild	48.2100	-47.0000	Atlantic Ocean: Newfoundland	yes				selected by default
+SAMN26138174	NBW-2016-09	Scotian Shelf	yes	pass	pass	wild	43.8300	-58.8800	Atlantic Ocean: Scotian Shelf	yes				selected by default
+SAMN26138175	NBW-2016-10-706-505	Scotian Shelf	yes	pass	pass	wild	43.8600	-58.8800	Atlantic Ocean: Scotian Shelf	yes			reported first-degree kin pair (KIN1) with BKW0474, which is not in this dataset	selected by default
+SAMN26138176	NBW-2016-11	Scotian Shelf	yes	pass	pass	wild	44.2000	-57.9700	Atlantic Ocean: Scotian Shelf	yes				selected by default
+SAMN26138178	NBW-2016-13-707-505	Scotian Shelf	yes	pass	pass	wild	44.2300	-57.9600	Atlantic Ocean: Scotian Shelf	yes				selected by default
+SAMN26138182	NBW-2017-03	western North Atlantic	yes	pass	pass	wild	48.1300	-47.2600	Atlantic Ocean: Newfoundland	yes				selected by default
+SAMN26138184	NBW-2017-2-705-505	western North Atlantic	no	fail	fail	wild	48.1300	-47.2600	Atlantic Ocean: Newfoundland	no	QC fail: widespread excess heterozygosity with allele-balance distortion			fails QC
+SAMN26138188	Ha14-01-711-503	Jan Mayen	no	fail	fail	wild	69.6400	-11.6900	Atlantic Ocean: Jan Mayen	no	duplicate of SAMN26138192			fails QC; same genome (separate) with SAMN26138192
+SAMN26138189	Ha14-03-717-504	Jan Mayen	yes	pass	pass	wild	69.3100	-6.4800	Atlantic Ocean: Jan Mayen	yes				selected by default
+SAMN26138192	Ha14-07-718-502	Jan Mayen	yes	pass	pass	wild	69.6400	-11.6900	Atlantic Ocean: Jan Mayen	yes				selected by default
+SAMN26138193	Ha14-08-710-503	Jan Mayen	yes	pass	pass	wild	70.9700	-6.6700	Atlantic Ocean: Jan Mayen	yes				selected by default
+SAMN26138194	NBW-2019-B10-718-504	western North Atlantic	yes	pass	pass	wild	64.1100	-58.4000	Atlantic Ocean: Arctic	yes			reported duplicate pair (DUP2) with BKW1314, which is not in this dataset	selected by default
+SAMN26138195	NBW-2019-B11-718-505	western North Atlantic	yes	pass	pass	wild	64.1100	-58.5800	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138197	NBW1904-718-503	Scotian Shelf	yes	pass	pass	wild	43.8600	-58.9300	Atlantic Ocean: Scotian Shelf	yes				selected by default
+SAMN26138198	NBW1906-710-504	Scotian Shelf	yes	pass	pass	wild	43.8400	-58.9100	Atlantic Ocean: Scotian Shelf	yes				selected by default
+SAMN26138199	Ha14-13-716-505	Jan Mayen	yes	pass	pass	wild	70.8100	-6.0800	Atlantic Ocean: Jan Mayen	yes				selected by default
+SAMN26138201	Ha14-18-717-505	Jan Mayen	yes	pass	pass	wild	69.3100	-6.6800	Atlantic Ocean: Jan Mayen	yes				selected by default
+SAMN26138202	NBW-2019-B13-711-505	western North Atlantic	yes	pass	pass	wild	64.1100	-58.5800	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138203	NBW-2019-B14-712-505	western North Atlantic	yes	pass	pass	wild	64.1100	-58.5800	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138205	NBW-2019-B16-717-503	western North Atlantic	yes	pass	pass	wild	64.1100	-58.5400	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138206	NBW-2019-B17-716-503	western North Atlantic	yes	pass	pass	wild	64.1100	-58.5400	Atlantic Ocean: Arctic	yes				selected by default
+SAMN26138207	NBW-2019-B3-716-504	western North Atlantic	no	fail	fail	wild	64.1100	-58.3800	Atlantic Ocean: Arctic	no	duplicate of SAMN26138195			fails QC; same genome (separate) with SAMN26138195
+SAMN26138208	NBW19-03-712-504	Scotian Shelf	yes	pass	pass	wild	43.8600	-58.9300	Atlantic Ocean: Scotian Shelf	yes				selected by default
+SAMN26138209	NBW1908-711-504	Scotian Shelf	no	pass	pass	wild	43.8900	-58.9600	Atlantic Ocean: Scotian Shelf	no			genome sample	genome individual (mapped assembly animal)
+SAMN26138210	Ha14-06-716-502-2	Jan Mayen	yes	pass	pass	wild	70.8200	-6.0700	Atlantic Ocean: Jan Mayen	yes				selected by default
+SAMN26263697	BKW0485	Scotian Shelf	no	pass	pass with concern	wild	43.8027	-58.8724	Atlantic Ocean: Scotian Shelf	no			10x; flag: PCA outlier; flag: DNA quality concern (excess heterozygous calls, many private, allele-imbalanced and transversion-rich, in the only linked-read library). Check heterozygosity and PCA position after re-calling with linked-read barcodes trimmed, against the NovaSeq samples	flag: DNA quality concern (excess heterozygous calls, many private, allele-imbalanced and transversion-rich, in the only linked-read library). Check heterozygosity and PCA position after re-calling with linked-read barcodes trimmed, against the NovaSeq samples

@@ -1,12 +1,12 @@
 # *Acanthopagrus latus* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
 **115 of 142** samples in the default cohort across 1 population. **137 of 142** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -25,7 +25,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | South China coast | 123 | 118 | 118 | 115 | 112 |
 | *Unassigned* | 19 | 19 | 1 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
 <summary>27 samples outside the default cohort</summary>
@@ -192,7 +192,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 114 pass · 20 pass with notes · 3 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **112 of 115** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **112 of 115** samples in the default cohort.
 
 **DS8** (SAMN43268677) · pass with notes · in the default cohort  
 DNA quality note: allele-balance shift of 0.10 and the lowest mapping rate among A. latus samples (93.5%), with heterozygosity and allele-balance tails near peers
@@ -287,7 +287,7 @@ Report PCA of passing A. latus: no geographic structure (each axis about 1.1% of
 
 116 fitted, 18 projected, 8 not in the PCA. 10,944 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -297,7 +297,7 @@ Filtered KING against IBS0: two same-genome pairs near 0.5, one possible first-d
 
 10011 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 19 measured samples are assigned to no population; their pairs are shown separately.
 
-[10011 of 10011 possible pairs](kinship.tsv) among 142 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[10011 of 10011 possible pairs (TSV)](kinship.tsv) among 142 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Zhanjiang kinship
 
@@ -309,12 +309,12 @@ Filtered KING against IBS0: two same-genome pairs near 0.5, one possible first-d
 
 123 samples. One broad population of A. latus from Beibu Gulf (Guangxi) to Quanzhou (Fujian). P2 found no differentiation among six sites from Beihai to Quanzhou (pairwise Fst all slightly negative, no clustering by site) [P2:Table 3]; in the report PCA of these samples the first four axes explain about 1.1% each and sites intermix, with small offsets between studies and axes driven by relative pairs. P8 reports "two distinct population structures, despite high gene flow between sites" (east and west of the South China coast) [P8:Abstract], which these data cannot resolve and P8 full text (site membership) was not obtained. The divergent ZJ_ group (PRJNA1380438) and ZH_01 (SAMN53911172) are left unassigned.
 
-[Additional notes](notes.md)
+[Apparent relatedness in the divergent Zhanjiang group](notes.md)
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

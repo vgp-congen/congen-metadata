@@ -5,7 +5,7 @@
 
 **24 samples** · **13.9×** median depth (8.6–29.7×) · **30,801,496** sites · **18** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
 > **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
@@ -16,7 +16,11 @@
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **18** have only a place name. The PCA uses **21 fitted samples** and 49,016 SNPs. The detailed report includes 2 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **18** have only a place name. The PCA uses **21 fitted samples** and 49,016 SNPs. The detailed report includes 2 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+PC1 separates the Swedish birds from the Russian and Norwegian birds, which form one cluster; captive and unknown-origin birds and the Swedish sibling pair SWE01-SWE06 lie between them.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -25,11 +29,33 @@ No default samples have coordinates. **18** have only a place name. The PCA uses
 | Unassigned | Sweden, unknown | 4 | 0 | 0 |
 | **Total** | | **24** | **18** | **0** |
 
-**Place names without coordinates** · Norway: Finnmark (4) · Russia: Nenets Autonomous Okrug (4) · Sweden: Hudiksvall (9) · Sweden: Hälsingland, Hudiksvall (1). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (18)</summary>
 
-PC1 separates the Swedish birds from the Russian and Norwegian birds, which form one cluster; captive and unknown-origin birds and the Swedish sibling pair SWE01-SWE06 lie between them. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [AnEr01U03](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262534/) | Sweden: Hälsingland, Hudiksvall | Museum specimen collected at Hudiksvall, a moulting and staging site of the Swedish breeding population. |
+| [P7752_101](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456484/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_102](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456485/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_103](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456486/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_104](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456487/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_105](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456488/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_107](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456490/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_108](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456491/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_109](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456492/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_111](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456494/) | Sweden: Hudiksvall | Caught and ringed at Hudiksvall, a moulting and staging site of the Swedish breeding population; breeding site not recorded. |
+| [P7752_113](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456496/) | Russia: Nenets Autonomous Okrug | Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme. |
+| [P7752_114](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456497/) | Russia: Nenets Autonomous Okrug | Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme. |
+| [P7752_115](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456498/) | Russia: Nenets Autonomous Okrug | Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme. |
+| [P7752_116](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456499/) | Russia: Nenets Autonomous Okrug | Captured as a gosling on the breeding grounds; later held at Moscow Zoo and exported to Sweden as a founder of the captive breeding programme. |
+| [P7752_117](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456500/) | Norway: Finnmark | BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row. Submitted under lab ID P7752_117 (RUS17, Russia: Nenets Autonomous Okrug), but its run is the file of P7752_119 (NOR19); origin follows the file (DEC3). |
+| [P7752_119](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456501/) | Norway: Finnmark | BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row. |
+| [P7752_120](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456502/) | Norway: Finnmark | BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row. |
+| [P7752_121](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456503/) | Norway: Finnmark | BirdLife Norway collection sample of 2000; P1 describes the birds as local nesting birds except one caught at a spring stopover, not identified by row. |
+
+</details>
 
 ## Sample quality and selection
 
@@ -37,7 +63,7 @@ PC1 separates the Swedish birds from the Russian and Norwegian birds, which form
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
@@ -51,26 +77,37 @@ The **default cohort** is a suggested starting set for population genetic analys
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 24 samples**. The [cohort table](unrelated.tsv) identifies the 18 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 24 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **18 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965277985.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965277985.1/vcfs/raw.vcf.gz.tbi) | 5.7 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965277985.1/callable_sites/callable_sites.bed) | 4.1 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965277985.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_965277985.1/qc/plink_input.vcf.gz.csi) | 19.5 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the default cohort</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 18
 ```
 
@@ -87,7 +124,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJEB20373](https://www.ncbi.nlm.nih.gov/bioproject/PRJEB20373)
   - Ottenburghs J, Megens HJ, Kraus RHS, van Hooft P, van Wieren SE, Crooijmans RPMA, Ydenberg RC, Groenen MAM, Prins HHT (2017). A history of hybrids? Genomic patterns of introgression in the True Geese. BMC Evolutionary Biology 17:201 [doi:10.1186/s12862-017-1048-2](https://doi.org/10.1186/s12862-017-1048-2) · [evidence](sample_qc/papers.md#prjeb20373)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -105,7 +142,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 26 sheet rows · 24 samples · 926 contigs |
 | Depth | Median and range across all 24 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

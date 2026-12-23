@@ -5,7 +5,7 @@
 
 **31 samples** · **22.3×** median depth (4.0–69.3×) · **15,594,164** sites · **2** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
 > Only 2 samples are in the default cohort.
@@ -19,16 +19,23 @@
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **2** have no reported location. The PCA uses **20 fitted samples** and 58,560 SNPs. The detailed report includes 3 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **2** have no reported location. The PCA uses **20 fitted samples** and 58,560 SNPs. The detailed report includes 3 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+Axes follow source collections and captive families, not geography: the P1 China-sampled animals (including the two default-cohort animals from Hekou and Ruili) cluster together, the NZCBI colony sits apart, and the museum (UK) animals split into family clusters; PC3 is driven by a single museum animal (SAMN32324420).
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
 | Unassigned | Unknown | 31 | 2 | 0 |
 | **Total** | | **31** | **2** | **0** |
 
-[PCA scores](sample_qc/pca/pca.tsv)
+**Samples without coordinates**
 
-Axes follow source collections and captive families, not geography: the P1 China-sampled animals (including the two default-cohort animals from Hekou and Ruili) cluster together, the NZCBI colony sits apart, and the museum (UK) animals split into family clusters; PC3 is driven by a single museum animal (SAMN32324420). [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [Neofelis_nebulosa_nebulosa-S3](https://www.ncbi.nlm.nih.gov/biosample/SAMN32324409/) | Unknown | P1 gives the sample origin place as Hekou, Yunnan, China (a town on the China-Viet Nam border); where the animal was caught or born, and how it came to be sampled there, is not stated. Its same-genome copy SAMN32324408 is recorded only as from China, with a point near Kunming. |
+| [Neofelis_nebulosa_nebulosa-S5](https://www.ncbi.nlm.nih.gov/biosample/SAMN32324411/) | Unknown | P1 gives the sample origin place as Ruili, Yunnan, China (a town on the China-Myanmar border); where the animal was caught or born, and how it came to be sampled there, is not stated. |
 
 ## Sample quality and selection
 
@@ -36,7 +43,7 @@ Axes follow source collections and captive families, not geography: the P1 China
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (28)</summary>
@@ -74,16 +81,27 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 </details>
 
-**Excluded by design** · [SAMN38116531](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
+**Excluded by design** · [SAMN38116531](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. See [individual results (TSV)](sample_metadata.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 31 samples**. The [cohort table](unrelated.tsv) identifies the 2 default samples by `sample_id`.
+The VCFs contain **all 31 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **2 default samples**. The `sample_id` column matches the VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
@@ -91,20 +109,20 @@ The VCFs contain **all 31 samples**. The [cohort table](unrelated.tsv) identifie
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/vcfs/raw.vcf.gz.tbi) | 4.0 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/callable_sites/callable_sites.bed) | 3.7 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/qc/plink_input.vcf.gz.csi) | 24.4 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally. This reads the entire **5.2 GiB** filtered VCF and keeps every chromosome.
+Run from this species directory with `sample_metadata.tsv` available locally. This reads the entire **5.2 GiB** filtered VCF and keeps every chromosome.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 2
 
+set -o pipefail
 base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1
-bcftools view -S default.txt -Oz -o neofelis-nebulosa.default.vcf.gz \
-  "$base/vcfs/filtered.vcf.gz"
+bcftools view -S default.txt -Ou "$base/vcfs/filtered.vcf.gz" | bcftools +fill-tags -Oz -o neofelis-nebulosa.default.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
 bcftools index neofelis-nebulosa.default.vcf.gz
 ```
 
@@ -122,7 +140,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_028018385.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -144,7 +162,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJNA611920](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA611920)
   - de Manuel M, Barnett R, Sandoval-Velasco M, Yamaguchi N, Garrett Vieira F, Zepeda Mendoza ML, Liu S, Martin MD, Sinding MHS, Mak SST, Carøe C, Liu S, Guo C, Zheng J, Zazula G, Baryshnikov G, Eizirik E, Koepfli KP, Johnson WE, Antunes A, Sicheritz-Ponten T, Gopalakrishnan S, Larson G, Yang H, O'Brien SJ, Hansen AJ, Zhang G, Marques-Bonet T, Gilbert MTP (2020) The evolutionary history of extinct and living lions. Proceedings of the National Academy of Sciences USA 117(20):10927-10934 [doi:10.1073/pnas.1919423117](https://doi.org/10.1073/pnas.1919423117) · [evidence](sample_qc/papers.md#prjna611920)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -162,7 +180,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 31 sheet rows · 31 samples · 34 contigs |
 | Depth | Median and range across all 31 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

@@ -5,7 +5,7 @@
 
 **40 samples** · **14.1×** median depth (8.2–30.9×) · **26,039,499** sites · **13** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!NOTE]
 > **GenomeArk validation · PASS WITH NOTES**
@@ -16,7 +16,11 @@
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **13** have only a place name. The PCA uses **38 fitted samples** and 33,706 SNPs. The detailed report includes 2 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **13** have only a place name. The PCA uses **38 fitted samples** and 33,706 SNPs. The detailed report includes 2 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the eastern greylags (Iran, Kazakhstan) from the Swedish and Finnish birds, with the Greek bird at the eastern end.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -28,11 +32,28 @@ No default samples have coordinates. **13** have only a place name. The PCA uses
 | Yili goose (breed) | Unknown | 1 | 0 | 0 |
 | **Total** | | **40** | **13** | **0** |
 
-**Place names without coordinates** · Finland: Hailuoto (1) · Finland: Kimito (1) · Finland: Lumijoki (1) · Finland: Mustasaari (1) · Finland: Ylöjärvi (1) · Greece: Miliónas (1) · Iran: Fereydunkenar (2) · Iran: Gilan (2) · Kazakhstan: Kulykol (1) · Sweden: Uppland (1) · Sweden: Öland (1). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (13)</summary>
 
-PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the eastern greylags (Iran, Kazakhstan) from the Swedish and Finnish birds, with the Greek bird at the eastern end. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [AnAn01U01](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262519/) | Sweden: Uppland | — |
+| [AnAn01U02b](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262520/) | Sweden: Öland | — |
+| [AnAn01U04](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262521/) | Iran: Gilan | Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown. |
+| [AnAn01U05](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262522/) | Iran: Gilan | Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown. |
+| [AnAn01U06](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262523/) | Iran: Fereydunkenar | Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown. |
+| [AnAn01U07](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262524/) | Iran: Fereydunkenar | Collected in the wintering season (as P5 states for this collector's Iranian samples); breeding origin unknown. |
+| [AnAn01U08](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262525/) | Kazakhstan: Kulykol | — |
+| [AnAn01U09](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262526/) | Greece: Miliónas | — |
+| [AnAn01U11](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262527/) | Finland: Ylöjärvi | — |
+| [AnAn01U12](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262528/) | Finland: Hailuoto | — |
+| [AnAn01U13](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262529/) | Finland: Kimito | — |
+| [AnAn01U14](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262530/) | Finland: Lumijoki | — |
+| [AnAn01U15](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262531/) | Finland: Mustasaari | — |
+
+</details>
 
 ## Sample quality and selection
 
@@ -40,7 +61,7 @@ PC1-PC2 separate the wild greylags from the domestic breeds; PC3 separates the e
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (27)</summary>
@@ -80,26 +101,37 @@ The **default cohort** is a suggested starting set for population genetic analys
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 40 samples**. The [cohort table](unrelated.tsv) identifies the 13 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 40 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **13 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/vcfs/raw.vcf.gz.tbi) | 6.4 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/callable_sites/callable_sites.bed) | 3.0 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/qc/plink_input.vcf.gz.csi) | 26.5 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the default cohort</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 13
 ```
 
@@ -117,7 +149,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_964211835.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -145,7 +177,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -163,7 +195,7 @@ GenomeArk validation · pass with notes on 2026-12-03. This checks consistency b
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 42 sheet rows · 40 samples · 819 contigs |
 | Depth | Median and range across all 40 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

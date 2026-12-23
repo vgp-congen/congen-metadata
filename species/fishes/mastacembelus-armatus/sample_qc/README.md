@@ -1,12 +1,12 @@
 # *Mastacembelus armatus* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **No default cohort.** None of the 28 samples is a wild or possibly wild sample that passes QC. **27 of 28** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -26,7 +26,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | zengcheng | 4 | 4 | 0 | 0 | 0 |
 | *Unassigned* | 4 | 3 | 0 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+No samples are in the default cohort. The [sample metadata (TSV)](../sample_metadata.tsv) records why.
 
 <details>
 <summary>28 samples outside the default cohort</summary>
@@ -96,7 +96,7 @@ Genetic structure of the QC-passing Chinese fish: ZCF7 and ZCF6 separate from al
 
 21 fitted, 6 projected, 1 not in the PCA. 12,059 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -106,7 +106,7 @@ Filtered KING against IBS0: five full-sib-like pairs and a half-sib web among th
 
 351 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately.
 
-[351 of 351 possible pairs](kinship.tsv) among 27 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[351 of 351 possible pairs (TSV)](kinship.tsv) among 27 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Depth and missingness
 
@@ -136,8 +136,8 @@ Filtered F against median genotype depth: the Fujian fish are uniformly less het
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

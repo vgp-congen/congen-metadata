@@ -5,13 +5,17 @@
 
 **50 wild samples** · **8.4×** median depth (1.1–35.5×) · **89,797,357** sites · **33** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 ## Sampling and population structure
 
 [![Sampling locations and PCA](overview.png)](overview.png)
 
-The map shows **24 of 33** default samples. Larger symbols indicate more samples at a site. **8** have only a place name. **1** has no reported location. The PCA uses **34 fitted samples** and 14,947 SNPs. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+The map shows **24 of 33** default samples. Larger symbols indicate more samples at a site. **8** have only a place name. **1** has no reported location. The PCA uses **34 fitted samples** and 14,947 SNPs. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+PC1 separates coastal from inland ancestry, with hybrid-zone birds spread between the parental samples.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -21,11 +25,24 @@ The map shows **24 of 33** default samples. Larger symbols indicate more samples
 | inland subspecies group | Canada, USA | 9 | 4 | 4 |
 | **Total** | | **50** | **33** | **24** |
 
-**Place names without coordinates** · Canada: British Columbia (8). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (9)</summary>
 
-PC1 separates coastal from inland ancestry, with hybrid-zone birds spread between the parental samples. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [AH25H01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616070/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [BI05H03_S185_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616229/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [CH28H03_S42_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616267/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [CH28H04_S43_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616268/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [CH28H06_S44_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616269/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [CI03H02_S84_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616306/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [CI04H05_S93_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616313/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [CI04H08_S96_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616316/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
+| [LF09K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616355/) | Unknown | Hybrid-zone adult fitted with an archival tag; the study tagged adults at Hope and Pemberton (British Columbia), Hyder (Alaska) and Cle Elum (Washington), and no site is given for this bird in the sources read. |
+
+</details>
 
 ## Sample quality and selection
 
@@ -33,7 +50,7 @@ PC1 separates coastal from inland ancestry, with hybrid-zone birds spread betwee
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (16)</summary>
@@ -59,31 +76,42 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 </details>
 
-**Excluded by design** · [SAMN12618602](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
+**Excluded by design** · [SAMN12618602](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. See [individual results (TSV)](sample_metadata.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 50 samples**. The [cohort table](unrelated.tsv) identifies the 33 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 50 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **33 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/vcfs/raw.vcf.gz.tbi) | 21.0 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/callable_sites/callable_sites.bed) | 3.9 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_009819885.2/qc/plink_input.vcf.gz.csi) | 27.0 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the default cohort</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 33
 ```
 
@@ -114,7 +142,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -132,7 +160,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 55 sheet rows · 50 samples · 161 contigs |
 | Depth | Median and range across all 50 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

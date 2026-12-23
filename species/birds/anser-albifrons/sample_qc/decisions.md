@@ -2,7 +2,7 @@
 
 Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README.md)
 
-**7 current decisions** · 0 open · [Full history](decisions.tsv) · [Working record](calls.md)
+**7 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |

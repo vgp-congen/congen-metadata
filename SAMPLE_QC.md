@@ -7,7 +7,7 @@ pass validation and have no usable samples, for example when every sample is a D
 Sample QC is decided in a per-species review outside this repository and published here as a package. AI review agents
 prepare each species: they read the sample records and the papers that generated the reads, examine the pipeline's QC
 output and kinship, and record every judgement with its evidence. A person then reviews the species as a whole. Every
-species README states in its top callout whether its sample QC is **Reviewed** (by whom, when) or **Unreviewed:
+species report states whether its sample QC is **Reviewed** (by whom, when) or **Unreviewed:
 awaiting human review**. Unreviewed results can change, including counts, exclusions and source papers.
 
 Species without a package show "Sample QC is not available for this species yet."
@@ -16,9 +16,7 @@ Species without a package show "Sample QC is not available for this species yet.
 
 | File | Contents |
 |---|---|
-| `sample_qc.tsv` | One row per sample: whether it passes QC and why not, DNA quality, sample type, location |
-| `unrelated.tsv` | The default cohort: `in_set = yes` for members, with the reason for every sample left out |
-| `populations.tsv` | The biological populations the review supports, with their members and evidence |
+| `sample_metadata.tsv` | One row per VCF sample with labels, population, cohort membership, QC and location |
 | `sample_qc/README.md` | The summary: how samples were chosen, exclusions, populations, figures and open questions |
 | `sample_qc/decisions.md`, `decisions.tsv` | Every decision, open or settled, with who made it, the evidence and its history |
 | `sample_qc/papers.md` | Which study generated the reads of each BioProject, and the evidence for each match |
@@ -28,13 +26,26 @@ Species without a package show "Sample QC is not available for this species yet.
 | `sample_qc/publication.json` | Counts, exclusions, open decisions and paper matches, read by the README renderer |
 | `sample_qc/provenance.json` | Review status, the evidence commit, the agents that worked the species and every file written |
 
-Join tables on `sample_id` (the BioSample accession, as in `sample_sheet.csv`). The species README gives commands to
-download each sample list.
+## Using `sample_metadata.tsv`
 
-## `sample_qc.tsv`
+Read this as a tab-delimited file with standard double-quote escaping.
+Join to the VCF on `sample_id`. For the default set, select `default_cohort = yes`.
+Population evidence is in the **Populations** section of the detailed QC
+report wherever the review assigned populations.
+
+This table replaces `sample_qc.tsv`, `unrelated.tsv` and `populations.tsv`.
+Existing scripts can replace `in_set` with `default_cohort`, `candidate` with
+`cohort_candidate` and `reason` with `cohort_reason`. All original QC columns
+retain their names. Read fields by header because column positions changed.
 
 | Column | Meaning |
 |---|---|
+| `sample_id` | BioSample accession used in the VCF and sequencing sheet |
+| `label` | Study label when available, otherwise the accession. Labels may repeat |
+| `population` | Assigned population, blank for unassigned samples |
+| `default_cohort` | Final membership, `yes` or `no` |
+| `cohort_candidate` | Whether the review considered the sample for selection before pruning |
+| `cohort_reason` | Recorded reason for inclusion or exclusion |
 | `qc` | `pass` or `fail` |
 | `qc_reason` | Why a sample fails, in this order, joined with `; `: `pool-seq`; `non-WGS: <kind>`; `QC fail: <problems>`; `other species: <name>` or `long-term cell line`; `duplicate of <kept>` or a same-genome copy |
 | `dna_quality` | `fail` when `qc = fail`; otherwise `pass with concern` (possible foreign DNA), `pass with notes`, or `pass` |
@@ -60,6 +71,22 @@ download each sample list.
 
 A missing kinship measurement is not evidence that two samples are unrelated: each summary says how many of the
 possible pairs were measured.
+
+## After changing samples or genotypes
+
+> [!WARNING]
+> Recalculate allele frequencies and missingness on the final genotypes before using them to filter sites.
+> Existing INFO fields can still describe the original callset.
+
+For an already subset VCF, use [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html).
+
+```bash
+bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+bcftools index subset.updated.vcf.gz
+```
+
+This updates those five tags only. Site-level depth, quality and filtering decisions still come from the original calls.
+For pooled DNA, individual genotype counts do not estimate allele counts among the animals in each pool.
 
 ## Source papers
 

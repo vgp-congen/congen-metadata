@@ -1,12 +1,12 @@
 # *Astyanax mexicanus* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **107 of 149** samples in the default cohort across 10 populations. **123 of 149** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -34,7 +34,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Subterráneo cave | 5 | 5 | 5 | 5 | 5 |
 | *Unassigned* | 13 | 8 | 0 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
 <summary>42 samples outside the default cohort</summary>
@@ -208,7 +208,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 120 pass · 2 pass with notes · 1 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **105 of 107** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **105 of 107** samples in the default cohort.
 
 **Arroyo_1Boro** (SAMN30594026) · pass with notes · in the default cohort  
 admixed population; DNA quality note: raw heterozygous calls show an excess with ALT fraction above 80% relative to cave-like Arroyo peers, filtered heterozygosity in line with peers
@@ -227,7 +227,7 @@ Genetic structure of passing fish: cave and surface groups separate clearly; hol
 
 114 fitted, 8 projected, 27 not in the PCA. 28,245 SNPs on the nuclear panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -237,7 +237,7 @@ Filtered KING against IBS0: the Chica, Pachón and Escondido duplicates sit at t
 
 10585 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11 measured samples are assigned to no population; their pairs are shown separately. 168 within-population pairs with KING below -0.5 are drawn at -0.5.
 
-[10585 of 10731 possible pairs](kinship.tsv) among 147 samples were measured. 146 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs](pairs.tsv) records the decisions.
+[10585 of 10731 possible pairs (TSV)](kinship.tsv) among 147 samples were measured. 146 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Heterozygosity
 
@@ -299,8 +299,8 @@ Depth against missingness: no fish breaks the fixed criteria; the judgement fail
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

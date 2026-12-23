@@ -1,12 +1,12 @@
 # *Mustela erminea* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **3 of 13** samples in the default cohort across 4 populations. **6 of 13** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -28,7 +28,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | North Pacific Coast island lineage (M. haidarum under DEC1) | 1 | 0 | 0 | 0 | 0 |
 | *Unassigned* | 3 | 3 | 3 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 5 pass · 1 pass with notes.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **3 of 3** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **3 of 3** samples in the default cohort.
 
 **Stoat sample for G10K-VGP reference genome** (SAMN12611999) · pass with notes · outside the cohort  
 10x; genome sample; introduced population (New Zealand); DNA quality note: raw calls show excess allele-imbalanced private heterozygotes with low Ti/Tv (10x library), most removed by standard filters
@@ -106,7 +106,7 @@ Filtered KING against IBS0 for the six cohort members: no pair is closely relate
 
 15 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 3 measured samples are assigned to no population; their pairs are shown separately.
 
-[15 of 15 possible pairs](kinship.tsv) among 6 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[15 of 15 possible pairs (TSV)](kinship.tsv) among 6 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Populations
 
@@ -128,8 +128,8 @@ Filtered KING against IBS0 for the six cohort members: no pair is closely relate
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

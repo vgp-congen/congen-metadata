@@ -5,13 +5,17 @@
 
 **142 samples** · **8.1×** median depth (5.2–45.5×) · **83,057,266** sites · **115** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 ## Sampling and population structure
 
 [![Sampling locations and PCA](overview.png)](overview.png)
 
-The map shows **54 of 115** default samples. Larger symbols indicate more samples at a site. **61** have only a place name. The PCA uses **116 fitted samples** and 10,944 SNPs. The detailed report includes 18 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+The map shows **54 of 115** default samples. Larger symbols indicate more samples at a site. **61** have only a place name. The PCA uses **116 fitted samples** and 10,944 SNPs. The detailed report includes 18 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+Report PCA of passing A. latus: no geographic structure (each axis about 1.1% of variance); outlying points are relative pairs, not populations. The divergent ZH_01 and 17 ZJ_ fish (projected, not fitted) fall near the centre only because projection onto A. latus axes cannot show their divergence.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -19,15 +23,76 @@ The map shows **54 of 115** default samples. Larger symbols indicate more sample
 | Unassigned | China, unknown | 19 | 0 | 0 |
 | **Total** | | **142** | **115** | **54** |
 
-**Place names without coordinates** · China (21) · China: Fujian, Xiamen–Wuyu coastal area (1) · China: Guangdong, Chaozhou (20) · China: Guangdong, Zhuhai (19). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (61)</summary>
 
-## Species notes
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [CZ_01](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911131/) | China: Guangdong, Chaozhou | — |
+| [CZ_02](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911132/) | China: Guangdong, Chaozhou | — |
+| [CZ_03](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911133/) | China: Guangdong, Chaozhou | — |
+| [CZ_04](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911134/) | China: Guangdong, Chaozhou | — |
+| [CZ_05](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911135/) | China: Guangdong, Chaozhou | — |
+| [CZ_06](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911136/) | China: Guangdong, Chaozhou | — |
+| [CZ_07](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911137/) | China: Guangdong, Chaozhou | — |
+| [CZ_08](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911138/) | China: Guangdong, Chaozhou | — |
+| [CZ_09](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911139/) | China: Guangdong, Chaozhou | — |
+| [CZ_10](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911140/) | China: Guangdong, Chaozhou | — |
+| [CZ_11](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911141/) | China: Guangdong, Chaozhou | — |
+| [CZ_12](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911142/) | China: Guangdong, Chaozhou | — |
+| [CZ_13](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911143/) | China: Guangdong, Chaozhou | — |
+| [CZ_14](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911144/) | China: Guangdong, Chaozhou | — |
+| [CZ_15](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911145/) | China: Guangdong, Chaozhou | — |
+| [CZ_16](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911146/) | China: Guangdong, Chaozhou | — |
+| [CZ_17](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911147/) | China: Guangdong, Chaozhou | — |
+| [CZ_18](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911148/) | China: Guangdong, Chaozhou | — |
+| [CZ_19](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911149/) | China: Guangdong, Chaozhou | — |
+| [CZ_20](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911150/) | China: Guangdong, Chaozhou | — |
+| [QZ_01](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911151/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_02](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911152/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_03](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911153/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_04](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911154/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_05](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911155/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_06](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911156/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_07](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911157/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_08](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911158/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_09](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911159/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_10](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911160/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_11](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911161/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_12](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911162/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_13](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911163/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_14](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911164/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_15](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911165/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_16](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911166/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_17](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911167/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_18](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911168/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_19](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911169/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_20](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911170/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [QZ_21](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911171/) | China | The sequencing study names the site Quanzhou but labels it Guangdong, and the BioSample gives China: Guangdong; Quanzhou is a coastal city in Fujian. Province unresolved. |
+| [WA10](https://www.ncbi.nlm.nih.gov/biosample/SAMN42898525/) | China: Fujian, Xiamen–Wuyu coastal area | WA10 (Wuyu Island) and XM3 (waters near Xiamen) represent one fish. The capture site is unresolved. Use only for regional analyses. |
+| [ZH_02](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911173/) | China: Guangdong, Zhuhai | — |
+| [ZH_04](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911175/) | China: Guangdong, Zhuhai | — |
+| [ZH_05](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911176/) | China: Guangdong, Zhuhai | — |
+| [ZH_06](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911177/) | China: Guangdong, Zhuhai | — |
+| [ZH_07](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911178/) | China: Guangdong, Zhuhai | — |
+| [ZH_08](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911179/) | China: Guangdong, Zhuhai | — |
+| [ZH_09](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911180/) | China: Guangdong, Zhuhai | — |
+| [ZH_10](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911181/) | China: Guangdong, Zhuhai | — |
+| [ZH_11](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911182/) | China: Guangdong, Zhuhai | — |
+| [ZH_12](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911183/) | China: Guangdong, Zhuhai | — |
+| [ZH_13](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911184/) | China: Guangdong, Zhuhai | — |
+| [ZH_14](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911185/) | China: Guangdong, Zhuhai | — |
+| [ZH_15](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911186/) | China: Guangdong, Zhuhai | — |
+| [ZH_16](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911187/) | China: Guangdong, Zhuhai | — |
+| [ZH_17](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911188/) | China: Guangdong, Zhuhai | — |
+| [ZH_18](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911189/) | China: Guangdong, Zhuhai | — |
+| [ZH_19](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911190/) | China: Guangdong, Zhuhai | — |
+| [ZH_20](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911191/) | China: Guangdong, Zhuhai | — |
+| [ZH_21](https://www.ncbi.nlm.nih.gov/biosample/SAMN53911192/) | China: Guangdong, Zhuhai | — |
 
-Report PCA of passing A. latus: no geographic structure (each axis about 1.1% of variance); outlying points are relative pairs, not populations. The divergent ZH_01 and 17 ZJ_ fish (projected, not fitted) fall near the centre only because projection onto A. latus axes cannot show their divergence. [Full PCA and interpretation](sample_qc/README.md#population-structure)
-
-[Read the species notes](sample_qc/notes.md)
+</details>
 
 ## Sample quality and selection
 
@@ -35,7 +100,7 @@ Report PCA of passing A. latus: no geographic structure (each axis about 1.1% of
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (26)</summary>
@@ -71,31 +136,44 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 </details>
 
-**Excluded by design** · [SAMN15589920](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
+**Excluded by design** · [SAMN15589920](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. See [individual results (TSV)](sample_metadata.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings** · [Apparent relatedness in the divergent Zhanjiang group](sample_qc/notes.md)
 
 ## Getting the data
 
-The VCFs contain **all 142 samples**. The [cohort table](unrelated.tsv) identifies the 115 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 142 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **115 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/vcfs/raw.vcf.gz.tbi) | 42.1 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/callable_sites/callable_sites.bed) | 0.9 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_904848185.1/qc/plink_input.vcf.gz.csi) | 55.6 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the default cohort</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 115
 ```
 
@@ -116,7 +194,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJNA688781](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA688781)
   - Pan C, Gao C, Chen T, Chen X, Yang C, Zeng D, Feng P, Jiang W, Peng M (2021). The complete mitochondrial genome of yellowfin seabream, Acanthopagrus latus (Percoiformes, Sparidae) from Beibu Bay. Mitochondrial DNA Part B 6(4) [doi:10.1080/23802359.2021.1907804](https://doi.org/10.1080/23802359.2021.1907804) · [evidence](sample_qc/papers.md#prjna688781)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -134,7 +212,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 142 sheet rows · 142 samples · 65 contigs |
 | Depth | Median and range across all 142 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

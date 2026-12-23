@@ -1,12 +1,12 @@
 # *Vulpes vulpes* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **23 of 43** samples in the default cohort across 6 populations. **43 of 43** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -29,7 +29,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | North Africa | 1 | 1 | 1 | 1 | 1 |
 | North American farm-bred stock | 5 | 5 | 0 | 0 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 37 pass · 2 pass with notes · 4 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **22 of 23** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **22 of 23** samples in the default cohort.
 
 **LAS_F01** (SAMN43533628) · pass with notes · in the default cohort  
 DNA quality note: missingness high for its depth and most of its few private heterozygotes allele-imbalanced, as in the other Lassen samples, while its allele-balance shift is within the range of other samples
@@ -128,7 +128,7 @@ PC1 splits Old World from North American foxes; PC2 and PC3 separate the farm-br
 
 36 fitted, 3 projected, 4 not in the PCA. 45,534 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Kinship
 
@@ -138,7 +138,7 @@ Three WAC foxes form one family and two ORC foxes are full-sibling-like: one mem
 
 903 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 75 within-population pairs with KING below -0.5 are drawn at -0.5.
 
-[903 of 903 possible pairs](kinship.tsv) among 43 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[903 of 903 possible pairs (TSV)](kinship.tsv) among 43 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Depth and missingness
 
@@ -184,8 +184,8 @@ Filtered F against depth: the Pacific mountain foxes, Lassen and Sierra Nevada a
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.

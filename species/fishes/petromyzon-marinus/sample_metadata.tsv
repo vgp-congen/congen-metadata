@@ -1,0 +1,15 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMN06921184	Petromyzon marinus Blood DNA Male1.2015	Great Lakes (landlocked, introduced)	yes	pass	pass	wild			Great Lakes	yes		Spawning-run adult from the Great Lakes; no lake, tributary or country recorded.	introduced population (Great Lakes)	selected by default
+SAMN08109816	Pm144	Europe	yes	pass	pass	wild			Rhine River	yes		River named in P2 Table S1; site and country not given.		selected by default
+SAMN08109817	Sea_Lamprey	Great Lakes (landlocked, introduced)	yes	pass	pass	wild (possible)				yes		P2 lists this larva (Pm#1) from the River Rhine, but its genotypes group with the Great Lakes samples rather than the European ones; origin unresolved.		selected by default
+SAMN23067069	Blood DNA Male7219	Great Lakes (landlocked, introduced)	no	fail	fail	wild			USA: Great Lakes	no	duplicate of SAMN44282437		introduced population (Great Lakes)	fails QC; same genome (separate) with SAMN44282437
+SAMN37687925	Pm_female_A	Europe	yes	pass	pass	wild			France: Oir river	yes				selected by default
+SAMN37687927	Pm_female_C	Europe	yes	pass	pass	wild			France: Oir river	yes				selected by default
+SAMN37687929	Pm_male_3	Europe	yes	pass	pass	wild			France: Oir river	yes				selected by default
+SAMN37687931	Pm_male_5	Europe	yes	pass	pass	wild			France: Oir river	yes				selected by default
+SAMN37687933	Pm_Maryland	Native North American Atlantic	yes	pass	pass	wild (possible)			USA: Maryland, Leonardtown	yes				selected by default
+SAMN44282437	Petromyzon marinus liver DNA	Great Lakes (landlocked, introduced)	yes	pass	pass	wild			USA: Great Lakes	yes			introduced population (Great Lakes)	selected by default
+SAMN52826238	Petromyzon_marinus_USNM:FISH:477833	Native North American Atlantic	no	fail	fail	wild	41.3888	-71.0607	USA (Atlantic Ocean)	no	QC fail: depth below 5× (2.9×)		flag: insufficient kinship information	fails QC
+SAMN55037059	Genome skim of Petromyzon marinus USNM:FISH:423959		no	fail	fail	wild	38.9970	-75.7840	USA: Maryland, Caroline County, Gravelly Branch, Choptank River	no	QC fail: depth below 5× (2.4×)		flag: insufficient kinship information	fails QC
+SAMN55037060	Genome skim of Petromyzon marinus USNM:FISH:423829	Native North American Atlantic	no	fail	fail	wild	39.4320	-76.2980	USA: Maryland, Harford County, Bush River, Otter Point Creek	no	QC fail: depth below 5× (2.5×)		flag: insufficient kinship information	fails QC
+SAMN57239938	Genome skim of Petromyzon marinus USNM:FISH:483638	Native North American Atlantic	no	fail	fail	wild	41.0785	-68.5371	USA (Atlantic Ocean)	no	QC fail: depth below 5× (2.5×)		flag: insufficient kinship information	fails QC

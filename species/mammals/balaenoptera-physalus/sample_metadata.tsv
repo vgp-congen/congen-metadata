@@ -1,0 +1,100 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMN02192672	FinWhale-01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild			USA: west coast	yes		Stranding site on the US west coast; no locality or coordinates are given.		selected by default
+SAMN04486080	FinWhale-02	North Pacific (outside the Gulf of California)	yes	pass	pass	wild				yes		Accidentally killed whale investigated by the Korean maritime police; no locality is given.		selected by default
+SAMN07201755	Bph_4966_PE300_1		no	fail	fail	wild (possible)				no	long-term cell line	Cell culture established 1969-1974 by the P6 first author; the donor animal and its locality are not described.	flag: DNA from cultured cells	fails QC
+SAMN19876165	F09025	Iceland (North Atlantic)	yes	pass	pass	wild	64.8000	-28.6000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19931247	F09027	Iceland (North Atlantic)	yes	pass	pass	wild	64.3000	-27.9000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19931250	F09026	Iceland (North Atlantic)	yes	pass	pass with notes	wild	64.9000	-28.6000	Iceland (North Atlantic Ocean)	yes			DNA quality note: raw calls show more minority-allele reads at homozygous sites and slightly more low-fraction heterozygotes than its SciLifeLab batch, while filtered heterozygosity is ordinary	selected by default
+SAMN19945396	F18004	Iceland (North Atlantic)	yes	pass	pass	wild	64.1000	-26.4000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19945405	F18003	Iceland (North Atlantic)	yes	pass	pass	wild	64.4000	-26.9000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19945452	F09029	Iceland (North Atlantic)	yes	pass	pass	wild	64.5000	-29.4000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19945453	F09028	Iceland (North Atlantic)	yes	pass	pass	wild	64.5000	-29.3000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19986687	F18008	Iceland (North Atlantic)	yes	pass	pass	wild	64.6000	-26.6000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19986730	F18007	Iceland (North Atlantic)	yes	pass	pass	wild	64.3000	-27.4000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN19986731	F18006	Iceland (North Atlantic)	yes	pass	pass	wild	64.4000	-27.4000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20060781	F18009	Iceland (North Atlantic)	yes	pass	pass	wild	63.9000	-28.5000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20061546	F18011	Iceland (North Atlantic)	yes	pass	pass	wild	64.0000	-27.2000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20061548	F18013	Iceland (North Atlantic)	yes	pass	pass	wild	63.8000	-26.0000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20078045	F18014	Iceland (North Atlantic)	yes	pass	pass	wild	63.8000	-26.0000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20133549	F18015	Iceland (North Atlantic)	yes	pass	pass	wild	63.8000	-26.9000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20133632	F89019	Iceland (North Atlantic)	no	fail	fail	wild	63.4000	-26.2000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20133633	F89018	Iceland (North Atlantic)	no	fail	fail	wild	63.4000	-26.2000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC; same genome (separate) with SAMN27398039
+SAMN20133646	F8901	Iceland (North Atlantic)	no	fail	fail	wild	63.6000	-26.2000	Iceland (North Atlantic Ocean)	no	duplicate with conflicting metadata: SAMN20193013			fails QC
+SAMN20192972	F89020	Iceland (North Atlantic)	no	fail	fail	wild	63.6000	-27.2000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20193013	F8902	Iceland (North Atlantic)	no	fail	fail	wild	63.6000	-27.8000	Iceland (North Atlantic Ocean)	no	duplicate with conflicting metadata: SAMN20133646			fails QC
+SAMN20193070	F89030	Iceland (North Atlantic)	no	fail	fail	wild	62.9000	-25.2000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20193124	F89031	Iceland (North Atlantic)	no	fail	fail	wild	62.9000	-25.8000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20322173	F89032	Iceland (North Atlantic)	no	fail	fail	wild	62.9000	-25.8000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20322261	F89033	Iceland (North Atlantic)	no	fail	fail	wild	63.1000	-25.8000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20322297	F89035	Iceland (North Atlantic)	no	pass	pass with concern	wild	63.1000	-26.8000	Iceland (North Atlantic Ocean)	no			flag: DNA quality concern (excess low-fraction heterozygotes and minority-allele reads at homozygous sites, as in its failed high-volume batch). Check a read-level contamination estimate before use	flag: DNA quality concern (excess low-fraction heterozygotes and minority-allele reads at homozygous sites, as in its failed high-volume batch). Check a read-level contamination estimate before use
+SAMN20325795	F89036	Iceland (North Atlantic)	no	fail	fail	wild	63.4000	-26.8000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20516725	F89038	Iceland (North Atlantic)	no	fail	fail	wild	63.1000	-26.2000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN20516737	F8903	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-27.8000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20516739	F8905	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-27.2000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20858610	F8907	Iceland (North Atlantic)	yes	pass	pass	wild	63.6000	-26.8000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN20858611	F8908	Iceland (North Atlantic)	no	fail	fail	wild	63.6000	-26.5000	Iceland (North Atlantic Ocean)	no	QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)			fails QC
+SAMN23245407	Sample2549	North Pacific (outside the Gulf of California)	yes	pass	pass	wild				yes		Collected by The Marine Mammal Center under a US stranding-response permit; the stranding locality is not recorded.		selected by default
+SAMN26364551	F8910	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-26.8000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN27397966	F8911	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-26.8000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN27397976	F8912	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-27.2000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN27397977	F8913	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-26.8000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN27397978	F8914	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-26.8000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN27398037	F8916	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-26.8000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN27398039	F8918	Iceland (North Atlantic)	yes	pass	pass	wild	63.4000	-26.2000	Iceland (North Atlantic Ocean)	yes				selected by default
+SAMN33439338	MAC020710.06	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	56.8333	-153.2167	USA: off Alaska	yes				selected by default
+SAMN33439339	CP030801.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	55.9833	-156.8500	USA: off Alaska	yes				selected by default
+SAMN33439340	CP030808.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	59.4833	-149.3500	USA: off Alaska	yes				selected by default
+SAMN33439341	CP030811.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	57.7167	-154.0500	USA: off Alaska	yes				selected by default
+SAMN33439342	MAC040711.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	58.8000	-140.0333	USA: off Alaska	yes				selected by default
+SAMN33439343	MAC040713.06	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	59.0500	-141.9333	USA: off Alaska	yes				selected by default
+SAMN33439344	MAC040713.07	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	59.1500	-141.1167	USA: off Alaska	yes				selected by default
+SAMN33439345	MAC040714.11	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	59.6500	-142.6833	USA: off Alaska	yes				selected by default
+SAMN33439346	MAC040715.02	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	59.0000	-144.1500	USA: off Alaska	yes				selected by default
+SAMN33439347	MAC040724.18	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	57.0833	-151.5167	USA: off Alaska	yes				selected by default
+SAMN33439348	MAC041006.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	58.9833	-150.4000	USA: off Alaska	yes				selected by default
+SAMN33439349	MAC041006.05	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	58.5333	-150.1333	USA: off Alaska	yes				selected by default
+SAMN33439350	BCFW06-05	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	52.6000	-130.1667	Canada: off British Columbia	yes				selected by default
+SAMN33439351	BCFW07-09	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	51.1167	-132.0000	Canada: off British Columbia	yes				selected by default
+SAMN33439352	BCFW98-01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	54.3167	-132.7000	Canada: off British Columbia	yes				selected by default
+SAMN33439353	DSJ960803.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	33.3833	-119.5000	USA: off California	yes			admixed between Eastern North Pacific and Gulf of California ancestry	selected by default
+SAMN33439354	DSJ010804.03	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	36.6167	-126.8667	USA: off California	yes				selected by default
+SAMN33439355	DSJ011108.02	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	34.9500	-122.1333	USA: off California	yes				selected by default
+SAMN33439356	DSJ051110.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	32.8667	-120.5000	USA: off California	yes				selected by default
+SAMN33439357	MAC090930.59	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	33.1333	-117.7000	USA: off California	yes				selected by default
+SAMN33439358	DSJ140919.03	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	41.1000	-127.5000	USA: off California	yes				selected by default
+SAMN33439359	DSJ140921.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	39.7167	-124.9500	USA: off California	yes				selected by default
+SAMN33439360	DSJ141012.08	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	34.8333	-121.5000	USA: off California	yes				selected by default
+SAMN33439361	METR-20170522-PHY-01		yes	pass	pass	wild	36.6260	-122.4107	USA: off California	yes			admixed between Eastern North Pacific and Gulf of California ancestry	selected by default
+SAMN33439362	DSJ140820.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	45.6333	-128.2333	USA: off Oregon	yes				selected by default
+SAMN33439363	DSJ140901.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	44.2667	-128.2667	USA: off Oregon	yes				selected by default
+SAMN33439364	MAC050707.01	North Pacific (outside the Gulf of California)	yes	pass	pass with notes	wild	45.2833	-126.1333	USA: off Oregon	yes			DNA quality note: uneven coverage leaves fewer genotypes passing depth filters than its peers, while allele-balance diagnostics are ordinary	selected by default
+SAMN33439365	DSJ140822.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	44.1167	-126.5667	USA: off Oregon	yes				selected by default
+SAMN33439366	DSJ010903.01	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	47.1167	-127.9333	USA: off Washington	yes				selected by default
+SAMN33439367	DSJ010904.07	North Pacific (outside the Gulf of California)	yes	pass	pass	wild	47.4833	-126.0833	USA: off Washington	yes				selected by default
+SAMN33439368	BGC300505-01 Bp	Gulf of California	yes	pass	pass	wild	24.3359	-110.5066	Mexico: Gulf of California, Bahía de La Paz	yes				selected by default
+SAMN33439369	BGC070605-08 Bp	Gulf of California	yes	pass	pass	wild	24.3777	-110.5349	Mexico: Gulf of California, Bahía de La Paz	yes				selected by default
+SAMN33439370	BGC070705-04 Bp		yes	pass	pass	wild	24.4587	-110.6120	Mexico: Gulf of California, Bahía de La Paz	yes			admixed between Eastern North Pacific and Gulf of California ancestry	selected by default
+SAMN33439371	BGC150705-45 Bp	Gulf of California	yes	pass	pass	wild	28.9565	-113.3442	Mexico: Gulf of California, Bahía de los Ángeles	yes				selected by default
+SAMN33439372	BGC160705-61 Bp	Gulf of California	yes	pass	pass	wild	29.7018	-112.9190	Mexico: Gulf of California, Puerto Refugio	yes				selected by default
+SAMN33439373	BGC230106-04 Bp	Gulf of California	yes	pass	pass	wild	25.8926	-111.1343	Mexico: Gulf of California, Bahía de Loreto	yes				selected by default
+SAMN33439374	BGC250106-10 Bp	Gulf of California	yes	pass	pass	wild	25.5379	-110.9627	Mexico: Gulf of California, Bahía de Loreto	yes				selected by default
+SAMN33439375	200200-03 Bp	Gulf of California	yes	pass	pass	wild			Mexico: Gulf of California, Bahía de Loreto	yes		P2 prints the point 24.73563, 110.11558 without a minus sign; even with the sign restored it lies about 120-150 km from the other Bahía de Loreto points, so no coordinates are given.		selected by default
+SAMN33439376	290200-01 Bp	Gulf of California	yes	pass	pass	wild	25.7756	-111.1126	Mexico: Gulf of California, Bahía de Loreto	yes		Longitude sign restored: P2 prints 25.77556, 111.1126 without a minus sign; the corrected point lies in Bahía de Loreto with the other Loreto samples.		selected by default
+SAMN33439377	120300-02 Bp	Gulf of California	yes	pass	pass	wild	25.7700	-111.1147	Mexico: Gulf of California, Bahía de Loreto	yes		Longitude sign restored: P2 prints 25.76998, 111.1147 without a minus sign; the corrected point lies in Bahía de Loreto with the other Loreto samples.		selected by default
+SAMN33439378	310301-01 Bp	Gulf of California	yes	pass	pass	wild	25.9118	-111.1053	Mexico: Gulf of California, Bahía de Loreto	yes		Longitude sign restored: P2 prints 25.91183, 111.10533 without a minus sign; the corrected point lies in Bahía de Loreto with the other Loreto samples.		selected by default
+SAMN33439379	SC950095 Bp	Gulf of California	no	pass	pass	wild	29.1429	-113.5785	Mexico: Gulf of California, Bahía de los Ángeles	yes				close relative (separate) with SAMN33439369
+SAMN33439380	BLA190604-21 Bp	Gulf of California	yes	pass	pass	wild	29.0186	-113.4773	Mexico: Gulf of California, Bahía de los Ángeles	yes				selected by default
+SAMN33439381	BLA050704-65 Bp	Gulf of California	yes	pass	pass	wild	28.9980	-113.3089	Mexico: Gulf of California, Bahía de los Ángeles	yes				selected by default
+SAMN33439382	BGC120804-59 Bp	Gulf of California	yes	pass	pass	wild	28.9550	-113.3630	Mexico: Gulf of California, Bahía de los Ángeles	yes				selected by default
+SAMN33439383	01 08 99 PC#18 Bp	Gulf of California	yes	pass	pass	wild			Mexico: Gulf of California, Bahía Kino	yes				selected by default
+SAMN33439384	BGCBK05-13 Bp	Gulf of California	yes	pass	pass	wild	28.6937	-112.2473	Mexico: Gulf of California, Bahía Kino	yes				selected by default
+SAMN33439385	BGCBK05-34 Bp	Gulf of California	yes	pass	pass	wild	28.6988	-112.2825	Mexico: Gulf of California, Bahía Kino	yes				selected by default
+SAMN33439386	110403-85 Bp BLF	Gulf of California	yes	pass	pass	wild			Mexico: Gulf of California, Bahía Los Frailes	yes				selected by default
+SAMN33439387	BGCI03-21 Bp 10110	Gulf of California	yes	pass	pass	wild	29.3636	-112.5922	Mexico: Gulf of California, north of Isla Tiburón	yes				selected by default
+SAMN48763556	MED02	Mediterranean	yes	pass	pass	wild			Italy (Ligurian Sea)	yes				selected by default
+SAMN48763557	MED03	Mediterranean	yes	pass	pass	wild			Italy (Ligurian Sea)	yes				selected by default
+SAMN48763559	MED05	Mediterranean	yes	pass	pass	wild			Italy (Ligurian Sea)	yes				selected by default
+SAMN48763562	MED08	Mediterranean	yes	pass	pass	wild			Italy (Ligurian Sea)	yes				selected by default
+SAMN48763564	MED10	Mediterranean	yes	pass	pass	wild			Italy (Ligurian Sea)	yes				selected by default
+SAMN48763565	MED11	Mediterranean	yes	pass	pass	wild			Italy (Ligurian Sea)	yes			admixed between Mediterranean and North Atlantic ancestry	selected by default
+SAMN48763568	SOC01	Gulf of California	yes	pass	pass	wild			Mexico: Gulf of California, Bahía de La Paz	yes		"The BioSample says ""USA: Gulf of California""; the Gulf of California lies in Mexico, and P3 places SOC01 in Bahía de La Paz with sampling under Mexican permits."		selected by default

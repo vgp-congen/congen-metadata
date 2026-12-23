@@ -5,7 +5,7 @@
 
 **13 samples** · **11.9×** median depth (8.2–49.5×) · **620,289,024** sites · **1** passes individual QC
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!IMPORTANT]
 > **No default wild cohort.** No passing sample is classified as wild or possibly wild.
@@ -14,7 +14,28 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 ## Sample composition
 
-No sample has coordinates for a map. The [sample table](sample_qc.tsv) includes location notes for 13 samples.
+<details>
+<summary>Samples without coordinates (13)</summary>
+
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E10 pooled embryos, biological replicate 1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519483/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E10 pooled embryos, biological replicate 2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519484/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E12 pooled embryos, biological replicate 1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519485/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E12 pooled embryos, biological replicate 2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519486/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E13 pooled embryos, biological replicate 1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519487/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E13 pooled embryos, biological replicate 2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519488/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E9 pooled embryos, biological replicate 1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519489/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) E9 pooled embryos, biological replicate 2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519490/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) adult female liver, biological replicate 1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519481/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) adult female liver, biological replicate 2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519482/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) sperm, biological replicate 1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519491/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [E-MTAB-16076:Enzymatic methyl-seq of fat-tailed dunnart (Sminthopsis crassicaudata) sperm, biological replicate 2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA120519492/) | Unknown | Macquarie University breeding colony; the wild origin of the colony's founders is not documented. |
+| [Scras1](https://www.ncbi.nlm.nih.gov/biosample/SAMN26430055/) | Unknown | University of Melbourne research colony; the record's coordinates and country describe the colony's location, not a wild origin. The wild origin of the colony's founders is not documented. |
+
+</details>
+
+No sample has coordinates for a map. The sample table includes location notes for 13 samples.
 
 ## Sample quality and selection
 
@@ -29,13 +50,24 @@ DNA quality among samples passing QC · **1** pass with notes
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 [Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 13 samples**. Select `qc = pass` in [sample_qc.tsv](sample_qc.tsv) to obtain the 1 passing samples. This selection can include relatives and individuals with ancestry flags.
+The VCFs contain **all 13 samples**. Select `qc = pass` in the [sample table (TSV)](sample_metadata.tsv) to obtain the 1 passing samples. This selection can include relatives and individuals with ancestry flags.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
@@ -43,20 +75,20 @@ The VCFs contain **all 13 samples**. Select `qc = pass` in [sample_qc.tsv](sampl
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/vcfs/raw.vcf.gz) | 50.5 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/callable_sites.bed) | 13.1 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/plink_input.vcf.gz.csi) | 13.5 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>Extract the samples passing QC across the whole genome with bcftools</strong></summary>
 
-Run from this species directory with `sample_qc.tsv` available locally. This reads the entire **50.7 GiB** filtered VCF and keeps every chromosome.
+Run from this species directory with `sample_metadata.tsv` available locally. This reads the entire **50.7 GiB** filtered VCF and keeps every chromosome.
 
 ```bash
-awk -F '\t' 'NR > 1 && $2 == "pass" {print $1}' sample_qc.tsv > pass.txt
+awk -F '\t' 'NR > 1 && $5 == "pass" {print $1}' sample_metadata.tsv > pass.txt
 wc -l pass.txt   # expected 1
 
+set -o pipefail
 base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1
-bcftools view -S pass.txt -Oz -o sminthopsis-crassicaudata.pass.vcf.gz \
-  "$base/vcfs/filtered.vcf.gz"
+bcftools view -S pass.txt -Ou "$base/vcfs/filtered.vcf.gz" | bcftools +fill-tags -Oz -o sminthopsis-crassicaudata.pass.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
 bcftools index sminthopsis-crassicaudata.pass.vcf.gz
 ```
 
@@ -74,7 +106,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_048593235.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -89,7 +121,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJNA812859](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA812859)
   - Feigin C, Frankenberg S, Pask A (2022). A chromosome-scale hybrid genome assembly of the extinct Tasmanian tiger (Thylacinus cynocephalus). Genome Biology and Evolution 14(4):evac048 [doi:10.1093/gbe/evac048](https://doi.org/10.1093/gbe/evac048) · [evidence](sample_qc/papers.md#prjna812859)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 

@@ -5,7 +5,7 @@
 
 **323 samples** · **13.4×** median depth (5.2–90.2×) · **121,907,737** sites · **248** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
 > **2 open decisions.** They must be resolved before this species can be accepted; until then the interim decision applies.
@@ -17,7 +17,11 @@
 
 [![Sampling locations and PCA](overview.png)](overview.png)
 
-The map shows **239 of 248** default samples. Larger symbols indicate more samples at a site. **9** have only a place name. The PCA uses **248 fitted samples** and 44,351 SNPs. The detailed report includes 55 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+The map shows **239 of 248** default samples. Larger symbols indicate more samples at a site. **9** have only a place name. The PCA uses **248 fitted samples** and 44,351 SNPs. The detailed report includes 55 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+PC1 splits western from eastern birds, with Ural-Yenisei and Xinjiang birds in between; PC2 sets apart the Guizhou bakeri and the Xinjiang birds, which PC3 separates. Hollow points are close relatives set aside from the fit.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -27,11 +31,24 @@ The map shows **239 of 248** default samples. Larger symbols indicate more sampl
 | Western Eurasia | Belarus, Bulgaria, China, Czechia, Denmark … | 193 | 164 | 159 |
 | **Total** | | **323** | **248** | **239** |
 
-**Place names without coordinates** · Bulgaria (4) · China (4) · Poland (1). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (9)</summary>
 
-PC1 splits western from eastern birds, with Ural-Yenisei and Xinjiang birds in between; PC2 sets apart the Guizhou bakeri and the Xinjiang birds, which PC3 separates. Hollow points are close relatives set aside from the fit. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [001_CC_ORW_CHN_F](https://www.ncbi.nlm.nih.gov/biosample/SAMN14427322/) | China | Two accounts of the sampling point disagree by about 99 km (record 46.8 N 123.85 E; authors' metadata 47.5166, 124.6166); coordinates left blank. |
+| [002_CC_ORW_CHN_M](https://www.ncbi.nlm.nih.gov/biosample/SAMN14427323/) | China | Two accounts of the sampling point disagree by about 99 km (record 46.8 N 123.85 E; authors' metadata 47.5166, 124.6166); coordinates left blank. |
+| [005_CB_ORW_CHN_M](https://www.ncbi.nlm.nih.gov/biosample/SAMN14427326/) | China | Two accounts of the sampling point disagree by about 16 km (record 31.42 N 121.83 E; authors' metadata 31.509501, 121.962126); coordinates left blank. |
+| [060_CC_GRW_BGR_F](https://www.ncbi.nlm.nih.gov/biosample/SAMN14589821/) | Bulgaria | — |
+| [068_CC_GRW_BGR_F](https://www.ncbi.nlm.nih.gov/biosample/SAMN14589829/) | Bulgaria | — |
+| [076_CC_MSH_BGR_M](https://www.ncbi.nlm.nih.gov/biosample/SAMN14589837/) | Bulgaria | — |
+| [077_CC_MSH_BGR_M](https://www.ncbi.nlm.nih.gov/biosample/SAMN14589838/) | Bulgaria | — |
+| [099_CC_ERW_POL_F](https://www.ncbi.nlm.nih.gov/biosample/SAMN14589860/) | Poland | — |
+| [209_CC_ORW_CHN_F](https://www.ncbi.nlm.nih.gov/biosample/SAMN18520290/) | China | Same genome as SAMN18520291, whose record gives a nest point 13 km away (47.6667 N, 124.65 E); a third sample with this genome (SAMN18521675, mixed) gives 47.4167 N, 124.4 E. Coordinates left blank; all three are Heilongjiang nestlings of 2019. |
+
+</details>
 
 ## Sample quality and selection
 
@@ -39,7 +56,7 @@ PC1 splits western from eastern birds, with Ural-Yenisei and Xinjiang birds in b
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (75)</summary>
@@ -127,11 +144,22 @@ The **default cohort** is a suggested starting set for population genetic analys
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 323 samples**. The [cohort table](unrelated.tsv) identifies the 248 default samples by `sample_id`.
+The VCFs contain **all 323 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **248 default samples**. The `sample_id` column matches the VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
@@ -139,20 +167,20 @@ The VCFs contain **all 323 samples**. The [cohort table](unrelated.tsv) identifi
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/vcfs/raw.vcf.gz.tbi) | 159.7 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/callable_sites/callable_sites.bed) | 1.3 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/qc/plink_input.vcf.gz.csi) | 158.9 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally. This reads the entire **249.5 GiB** filtered VCF and keeps every chromosome.
+Run from this species directory with `sample_metadata.tsv` available locally. This reads the entire **249.5 GiB** filtered VCF and keeps every chromosome.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 248
 
+set -o pipefail
 base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1
-bcftools view -S default.txt -Oz -o cuculus-canorus.default.vcf.gz \
-  "$base/vcfs/filtered.vcf.gz"
+bcftools view -S default.txt -Ou "$base/vcfs/filtered.vcf.gz" | bcftools +fill-tags -Oz -o cuculus-canorus.default.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
 bcftools index cuculus-canorus.default.vcf.gz
 ```
 
@@ -170,7 +198,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_017976375.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -192,7 +220,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJNA212870](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA212870)
   - Zhang G, Li B, Li C, Gilbert MTP, Jarvis ED, Wang J, Avian Genome Consortium (2014). Comparative genomic data of the Avian Phylogenomics Project. GigaScience 3:26 [doi:10.1186/2047-217X-3-26](https://doi.org/10.1186/2047-217X-3-26) · [evidence](sample_qc/papers.md#prjna212870)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -210,7 +238,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 530 sheet rows · 323 samples · 151 contigs |
 | Depth | Median and range across all 323 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

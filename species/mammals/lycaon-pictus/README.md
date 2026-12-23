@@ -5,13 +5,17 @@
 
 **28 samples** · **7.6×** median depth (6.1–48.6×) · **18,879,346** sites · **17** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 ## Sampling and population structure
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **17** have only a place name. The PCA uses **20 fitted samples** and 41,343 SNPs. The detailed report includes 5 additional projections. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **17** have only a place name. The PCA uses **20 fitted samples** and 41,343 SNPs. The detailed report includes 5 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+Report PCA of passing animals: PC1 separates the Zimbabwean free-roaming cluster and PC2 the managed metapopulation; PC3 reflects single families. Unassigned animals (grey) are the Hwange sister, the Kruger female, the US centre animal and the two Rennes-collection animals; hollow points are relatives projected onto the fit.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -21,11 +25,32 @@ No default samples have coordinates. **17** have only a place name. The PCA uses
 | Unassigned | Kenya, South Africa, Zimbabwe, unknown | 7 | 3 | 0 |
 | **Total** | | **28** | **17** | **0** |
 
-**Place names without coordinates** · Kenya: Laikipia County (1) · South Africa (7) · South Africa: Kruger National Park (1) · South Africa: KwaZulu-Natal, Hluhluwe-Imfolozi Park (1) · Zimbabwe: Hwange National Park (1) · Zimbabwe: Savé Valley Conservancy (6). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+<details>
+<summary>Samples without coordinates (17)</summary>
 
-Report PCA of passing animals: PC1 separates the Zimbabwean free-roaming cluster and PC2 the managed metapopulation; PC3 reflects single families. Unassigned animals (grey) are the Hwange sister, the Kruger female, the US centre animal and the two Rennes-collection animals; hollow points are relatives projected onto the fit. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [FRM03](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885751/) | South Africa | Free-roaming population of northern South Africa. The paper places South African FRM sampling in the Waterberg region and Limpopo; this animal's site is in the unobtained Table S1. |
+| [FRM04](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885752/) | South Africa | Free-roaming population of northern South Africa. The paper places South African FRM sampling in the Waterberg region and Limpopo; this animal's site is in the unobtained Table S1. |
+| [FRM05](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885753/) | Zimbabwe: Savé Valley Conservancy | — |
+| [FRM06](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885754/) | Zimbabwe: Savé Valley Conservancy | — |
+| [FRM07](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885755/) | Zimbabwe: Savé Valley Conservancy | — |
+| [FRM08](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885756/) | Zimbabwe: Savé Valley Conservancy | — |
+| [FRM09](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885757/) | Zimbabwe: Savé Valley Conservancy | — |
+| [FRM10](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885758/) | Zimbabwe: Savé Valley Conservancy | — |
+| [Kenya (WDF20)](https://www.ncbi.nlm.nih.gov/biosample/SAMN04312209/) | Kenya: Laikipia County | — |
+| [MTP01](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885739/) | South Africa | Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained. |
+| [MTP02](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885740/) | South Africa | Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained. |
+| [MTP05](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885743/) | South Africa | Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained. |
+| [MTP06](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885744/) | South Africa | Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained. |
+| [MTP09](https://www.ncbi.nlm.nih.gov/biosample/SAMN50885747/) | South Africa | Managed metapopulation in South African private reserves, sampled during translocation operations. The reserve is given only in the paper's Table S1, which was not obtained. |
+| [RKW481_SF5](https://www.ncbi.nlm.nih.gov/biosample/SAMN09924608/) | South Africa: Kruger National Park | — |
+| [Sister 1](https://www.ncbi.nlm.nih.gov/biosample/SAMN09917439/) | Zimbabwe: Hwange National Park | — |
+| [South Africa (Ananku)](https://www.ncbi.nlm.nih.gov/biosample/SAMN04312208/) | South Africa: KwaZulu-Natal, Hluhluwe-Imfolozi Park | Born in Hluhluwe-Imfolozi Park, a reintroduced population managed within the South African wild dog metapopulation, to parents translocated from Limpopo Province in 2003. Sampled October 2007. |
+
+</details>
 
 ## Sample quality and selection
 
@@ -33,7 +58,7 @@ Report PCA of passing animals: PC1 separates the Zimbabwean free-roaming cluster
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (11)</summary>
@@ -57,26 +82,37 @@ The **default cohort** is a suggested starting set for population genetic analys
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 28 samples**. The [cohort table](unrelated.tsv) identifies the 17 default samples by `sample_id`. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 28 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **17 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/vcfs/raw.vcf.gz.tbi) | 3.7 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/callable_sites.bed) | 3.6 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/plink_input.vcf.gz.csi) | 19.7 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>List the default cohort</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally.
+Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 17
 ```
 
@@ -94,7 +130,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_040955705.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -115,7 +151,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJNA488093](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA488093)
   - Chavez DE, Gronau I, Hains T, Kliver S, Koepfli KP, Wayne RK (2019). Comparative genomics provides new insights into the remarkable adaptations of the African wild dog (Lycaon pictus). Scientific Reports 9:8329 [doi:10.1038/s41598-019-44772-5](https://doi.org/10.1038/s41598-019-44772-5) · [evidence](sample_qc/papers.md#prjna488093)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -133,7 +169,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 28 sheet rows · 28 samples · 76 contigs |
 | Depth | Median and range across all 28 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

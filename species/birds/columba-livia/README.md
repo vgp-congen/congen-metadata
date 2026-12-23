@@ -5,7 +5,7 @@
 
 **227 samples** · **12.0×** median depth (7.4–49.8×) · **53,747,450** sites · **3** in the default cohort
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!WARNING]
 > Only 3 samples are in the default cohort.
@@ -14,7 +14,11 @@
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **3** have only a place name. The PCA uses **217 fitted samples** and 54,262 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **3** have only a place name. The PCA uses **217 fitted samples** and 54,262 SNPs. The detailed report includes 1 additional projection. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+
+The three free-living feral pigeons (blue) sit between the racing homers (right on PC1) and the fancy breeds; every other bird is a domestic breed (orange). The three wild birds are the whole default subset.
+
+[Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
@@ -22,11 +26,15 @@ No default samples have coordinates. **3** have only a place name. The PCA uses 
 | domestic and feral rock pigeon | South Korea, USA, unknown | 226 | 3 | 0 |
 | **Total** | | **227** | **3** | **0** |
 
-**Place names without coordinates** · South Korea (1) · USA: Utah, Salt Lake City (1) · USA: Virginia, Lake Anna (1). [Location notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
-[Population assignments and evidence](populations.tsv) · [PCA scores](sample_qc/pca/pca.tsv)
+**Samples without coordinates**
 
-The three free-living feral pigeons (blue) sit between the racing homers (right on PC1) and the fancy breeds; every other bird is a domestic breed (orange). The three wild birds are the whole default subset. [Full PCA and interpretation](sample_qc/README.md#population-structure)
+| Sample | Recorded origin | Location notes |
+|---|---|---|
+| [BGI_PI-BB](https://www.ncbi.nlm.nih.gov/biosample/SAMN01057572/) | USA: Virginia, Lake Anna | — |
+| [BGI_PI-BC](https://www.ncbi.nlm.nih.gov/biosample/SAMN01057539/) | USA: Utah, Salt Lake City | — |
+| [Cl](https://www.ncbi.nlm.nih.gov/biosample/SAMN28200689/) | South Korea | Two accounts: P13 Table 1 gives "Goyang, Gyungki-do, Korea" for this sample; P14 says the study's feral pigeons were captured where they "had infiltrated the habitat of hill pigeons" (hill pigeons sampled at Gurye-gun and Goheung-gun, Jeollanam-do). Only the shared country is kept. |
 
 ## Sample quality and selection
 
@@ -34,7 +42,7 @@ The three free-living feral pigeons (blue) sit between the racing homers (right 
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (222)</summary>
@@ -266,16 +274,27 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 </details>
 
-**Excluded by design** · [SAMN43039852](sample_qc/README.md#choosing-samples) · Parent of the reference individual · [SAMN43039853](sample_qc/README.md#choosing-samples) · Parent of the reference individual. The default cohort always omits the reference individual and its identified parents. Their individual QC results remain in the [sample table](sample_qc.tsv).
+**Excluded by design** · [SAMN43039852](sample_qc/README.md#choosing-samples) · Parent of the reference individual · [SAMN43039853](sample_qc/README.md#choosing-samples) · Parent of the reference individual. The default cohort always omits the reference individual and its identified parents. See [individual results (TSV)](sample_metadata.tsv).
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+[Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain **all 227 samples**. The [cohort table](unrelated.tsv) identifies the 3 default samples by `sample_id`.
+The VCFs contain **all 227 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **3 default samples**. The `sample_id` column matches the VCF.
+
+> [!WARNING]
+> **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
+>
+> For an existing subset, run
+> ```bash
+> bcftools +fill-tags subset.vcf.gz -Oz -o subset.updated.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
+> bcftools index subset.updated.vcf.gz
+> ```
+>
+> This updates allele counts, allele number, allele frequencies, called sample count and missing fraction. Other annotations such as `INFO/DP`, genotype likelihoods and site quality are unchanged. Check their meaning before reuse.
 
 | File | Size | Contents |
 |---|---:|---|
@@ -283,20 +302,20 @@ The VCFs contain **all 227 samples**. The [cohort table](unrelated.tsv) identifi
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/vcfs/raw.vcf.gz.tbi) | 50.2 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/callable_sites/callable_sites.bed) | 5.3 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/qc/plink_input.vcf.gz.csi) | 119.8 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Cohort](unrelated.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>Extract the default cohort across the whole genome with bcftools</strong></summary>
 
-Run from this species directory with `unrelated.tsv` available locally. This reads the entire **74.6 GiB** filtered VCF and keeps every chromosome.
+Run from this species directory with `sample_metadata.tsv` available locally. This reads the entire **74.6 GiB** filtered VCF and keeps every chromosome.
 
 ```bash
-awk -F '\t' 'NR > 1 && $3 == "yes" {print $1}' unrelated.tsv > default.txt
+awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
 wc -l default.txt   # expected 3
 
+set -o pipefail
 base=https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2
-bcftools view -S default.txt -Oz -o columba-livia.default.vcf.gz \
-  "$base/vcfs/filtered.vcf.gz"
+bcftools view -S default.txt -Ou "$base/vcfs/filtered.vcf.gz" | bcftools +fill-tags -Oz -o columba-livia.default.vcf.gz -- -t AC,AN,AF,NS,F_MISSING
 bcftools index columba-livia.default.vcf.gz
 ```
 
@@ -314,7 +333,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_036013475.2/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -354,7 +373,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 
 </details>
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 
@@ -372,7 +391,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 229 sheet rows · 227 samples · 870 contigs |
 | Depth | Median and range across all 227 samples of per-sample mean mapped read depth |
-| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
+| Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
 <!-- congen:end body -->

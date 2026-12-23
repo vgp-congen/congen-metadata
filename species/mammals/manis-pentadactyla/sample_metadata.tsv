@@ -1,0 +1,61 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMN01943338	154806	Taiwan Northern	yes	pass	pass	wild (possible)			Taiwan	yes		Collected on Taiwan; locality not reported.		selected by default
+SAMN04155648	zh01	Mainland MPB1 (Yunnan)	no	fail	fail	wild			China: Yunnan	no	duplicate of SAMN11464727			fails QC; same genome (separate) with SAMN11464727
+SAMN11464718	MP01	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 1990.		selected by default
+SAMN11464719	MP02	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 1992.		selected by default
+SAMN11464720	MP03	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 2000.		selected by default
+SAMN11464721	MP04	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 1992.		selected by default
+SAMN11464722	MP05	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 2000.		selected by default
+SAMN11464723	MP06	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 1990.		selected by default
+SAMN11464724	MP08	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 2000.		selected by default
+SAMN11464725	MP09	Mainland MPB1 (Yunnan)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2017. Wild origin unknown.		selected by default
+SAMN11464726	MP10	Mainland MPB1 (Yunnan)	no	fail	fail	wild				no	duplicate of SAMN11464725	Seized from illegal wildlife trade; seizure location Yunnan, China, 2017. Wild origin unknown.		fails QC; same genome (separate) with SAMN11464725
+SAMN11464727	MP11	Mainland MPB1 (Yunnan)	yes	pass	pass	wild			China: Yunnan	yes		Province-level origin as given by the source table; specimen from the Animal Branch of the Germplasm Bank of Wild Species (CAS), sampled 2005.		selected by default
+SAMN11464728	MP12	Mainland MPB1 (Yunnan)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2017. Wild origin unknown.		selected by default
+SAMN11464729	MP13	Mainland MPB1 (Yunnan)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2016. Wild origin unknown.		selected by default
+SAMN11464730	MP14	Mainland MPB1 (Yunnan)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2017. Wild origin unknown.		selected by default
+SAMN11464731	MP15	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2016. Wild origin unknown.		selected by default
+SAMN11464732	MP16	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Sino-Burmese border, 2014. Wild origin unknown.		selected by default
+SAMN11464733	MP17	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Sino-Burmese border, 2014. Wild origin unknown.		selected by default
+SAMN11464734	MP18	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Sino-Burmese border, 2014. Wild origin unknown.		selected by default
+SAMN11464735	MP19	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2017. Wild origin unknown.		selected by default
+SAMN11464736	MP21	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2016. Wild origin unknown.		selected by default
+SAMN11464737	MP22	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2016. Wild origin unknown.		selected by default
+SAMN11464738	MP23	MPA lineage (Hu et al. MPB)	yes	pass	pass	wild				yes		Seized from illegal wildlife trade; seizure location Yunnan, China, 2017. Wild origin unknown.		selected by default
+SAMN11464812	MP20		no	fail	fail	wild				no	other species: Manis javanica	"Genome-assembly animal seized from trade: MJ74 seizure location ""Yunnan, China"" (2014); MP20, the animal the BioSample names, was confiscated in Yunnan Province. Wild origin unknown."	mate pair	fails QC
+SAMN41491307	MP-LG	MPB2 (east and south China)	yes	pass	pass	wild				yes		Wild individual rescued by the Guangdong Wildlife Rescue Center, where blood was taken; capture locality not reported.		selected by default
+SAMN43044508	MPP01	Taiwan non-Northern	yes	pass	pass with notes	wild			Taiwan: Kaohsiung	yes		Published point (22.630576 N, 120.306839 E) lies on a street in central Kaohsiung city and is shared by MPP01-MPP03, all of unknown date; it is omitted as a likely place reference rather than the sites where the animals were found.	flag: anomalous pattern in QC review (missingness high for depth); DNA quality note: few genotypes pass standard filters because coverage is uneven (median genotype depth well below mean depth), while the called genotypes have ordinary allele balance	selected by default
+SAMN43044509	MPP02	Taiwan non-Northern	yes	pass	pass with notes	wild			Taiwan: Kaohsiung	yes		Published point (22.630576 N, 120.306839 E) lies on a street in central Kaohsiung city and is shared by MPP01-MPP03, all of unknown date; it is omitted as a likely place reference rather than the sites where the animals were found.	flag: anomalous pattern in QC review (missingness high for depth); DNA quality note: few genotypes pass standard filters because coverage is uneven (median genotype depth well below mean depth), while the called genotypes have ordinary allele balance	selected by default
+SAMN43044510	MPP03	Taiwan non-Northern	yes	pass	pass with notes	wild			Taiwan: Kaohsiung	yes		Published point (22.630576 N, 120.306839 E) lies on a street in central Kaohsiung city and is shared by MPP01-MPP03, all of unknown date; it is omitted as a likely place reference rather than the sites where the animals were found.	flag: anomalous pattern in QC review (missingness high for depth); DNA quality note: few genotypes pass standard filters because coverage is uneven (median genotype depth well below mean depth), while the called genotypes have ordinary allele balance	selected by default
+SAMN43044511	MPP04	Taiwan non-Northern	yes	pass	pass	wild	23.7047	121.3260	Taiwan: Hualien	yes				selected by default
+SAMN43044512	MPP05	Taiwan non-Northern	yes	pass	pass	wild	24.2583	120.8279	Taiwan: Taichung	yes				selected by default
+SAMN43044513	MPP06	Taiwan non-Northern	yes	pass	pass	wild	23.4665	120.4327	Taiwan: Chiayi	yes				selected by default
+SAMN43044514	MPP07	Taiwan Northern	yes	pass	pass	wild	24.7849	120.9907	Taiwan: Hsinchu	yes		The published point is shared with MPP08 (2002); it may mark a locality reference rather than the exact site.		selected by default
+SAMN43044515	MPP08	Taiwan Northern	yes	pass	pass	wild	24.7849	120.9907	Taiwan: Hsinchu	yes		The published point is shared with MPP07 (2001); it may mark a locality reference rather than the exact site.		selected by default
+SAMN43044516	MPP09	Taiwan non-Northern	yes	pass	pass	wild	23.6642	120.8489	Taiwan: Nantou	yes				selected by default
+SAMN43044517	MPP10	Taiwan non-Northern	yes	pass	pass	wild	23.6934	120.8949	Taiwan: Nantou	yes				selected by default
+SAMN43044518	MPP11	Taiwan non-Northern	no	fail	fail	wild	23.4851	120.4725	Taiwan: Chiayi	no	duplicate of SAMN43044519	The published point is shared by MPP11/MPP12 (2011, one animal) and MPP27 (2009); it may mark a locality reference rather than the exact site.		fails QC; same genome (separate) with SAMN43044519
+SAMN43044519	MPP12	Taiwan non-Northern	yes	pass	pass	wild	23.4851	120.4725	Taiwan: Chiayi	yes		The published point is shared by MPP11/MPP12 (2011, one animal) and MPP27 (2009); it may mark a locality reference rather than the exact site.		selected by default
+SAMN43044520	MPP13	Taiwan non-Northern	yes	pass	pass	wild	23.4788	120.4533	Taiwan: Chiayi	yes			flag: anomalous pattern in QC review (missingness high for depth)	selected by default
+SAMN43044521	MPP14	Taiwan non-Northern	yes	pass	pass	wild	23.9520	120.6627	Taiwan: Nantou	yes				selected by default
+SAMN43044522	MPP15	Taiwan Northern	yes	pass	pass	wild			Taiwan	yes		"Sampling area given only as ""north of Taiwan island""; no coordinates or town."		selected by default
+SAMN43044523	MPP16	Taiwan Northern	yes	pass	pass	wild			Taiwan	yes		"Sampling area given only as ""north of Taiwan island""; no coordinates or town."		selected by default
+SAMN43044524	MPP17	Taiwan non-Northern	yes	pass	pass	wild	23.9196	120.6700	Taiwan: Nantou	yes				selected by default
+SAMN43044525	MPP18	Taiwan non-Northern	yes	pass	pass	wild	23.9630	120.9695	Taiwan: Nantou	yes			flag: anomalous pattern in QC review (missingness high for depth)	selected by default
+SAMN43044526	MPP19	Taiwan non-Northern	yes	pass	pass	wild			Taiwan	yes		"Sampling area given only as ""south of Taiwan island""; no coordinates or town."		selected by default
+SAMN43044527	MPP20	Taiwan Northern	yes	pass	pass	wild	25.1034	121.5197	Taiwan: Taipei	yes				selected by default
+SAMN43044528	MPP21	Taiwan Northern	yes	pass	pass	wild	25.1536	121.5392	Taiwan: Taipei	yes				selected by default
+SAMN43044529	MPP22	Taiwan non-Northern	yes	pass	pass	wild	23.9834	120.7449	Taiwan: Nantou	yes				selected by default
+SAMN43044530	MPP23	Taiwan non-Northern	yes	pass	pass	wild	24.0217	121.1322	Taiwan: Nantou	yes				selected by default
+SAMN43044531	MPP24	Taiwan non-Northern	yes	pass	pass	wild	24.3173	121.1095	Taiwan: Taichung	yes				selected by default
+SAMN43044532	MPP25	Taiwan Northern	yes	pass	pass	wild	24.6640	121.6701	Taiwan: Yilan	yes				selected by default
+SAMN43044533	MPP26	Taiwan non-Northern	yes	pass	pass	wild	23.7793	120.8968	Taiwan: Nantou	yes			flag: anomalous pattern in QC review (missingness high for depth)	selected by default
+SAMN43044534	MPP27	Taiwan non-Northern	yes	pass	pass	wild	23.4851	120.4725	Taiwan: Chiayi	yes		The published point is shared by MPP11/MPP12 (2011, one animal) and MPP27 (2009); it may mark a locality reference rather than the exact site.		selected by default
+SAMN43044535	MPP28	Taiwan Northern	yes	pass	pass	wild	24.6968	120.8843	Taiwan: Miaoli	yes				selected by default
+SAMN43044536	MPP29	Taiwan non-Northern	no	fail	fail	wild	22.9170	121.2443	Taiwan: Taitung	no	QC fail: widespread allele-balance distortion			fails QC
+SAMN43044537	MPP30	Taiwan Northern	yes	pass	pass	wild			Taiwan	yes		"Sampling area given only as ""north of Taiwan island""; no coordinates or town."		selected by default
+SAMN43044538	MPP31	Taiwan Northern	yes	pass	pass	wild	24.9113	121.8508	Taiwan: Yilan	yes				selected by default
+SAMN43044539	MPP32	Taiwan Northern	yes	pass	pass	wild	24.7597	121.7544	Taiwan: Yilan	yes				selected by default
+SAMN43044540	MPP33	Taiwan non-Northern	yes	pass	pass	wild			Taiwan	yes		"Sampling area given only as ""east of Taiwan island""; no coordinates or town."		selected by default
+SAMN43044541	MP95	MPB2 (east and south China)	yes	pass	pass	wild			China: Zhejiang	yes				selected by default
+SAMN43044542	MP96	MPB2 (east and south China)	yes	pass	pass	wild			China: Hainan	yes				selected by default

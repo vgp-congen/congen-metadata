@@ -1,0 +1,51 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMN09948523	Thorny skate tissue for G10K-VGP reference genome	Northwest Atlantic	no	pass	pass with concern	wild	43.1336	-68.3266	USA: Gulf of Maine	no			10x; genome sample; flag: DNA quality concern (heterozygote calls unstable at low depth at called sites). Check heterozygosity and kinship after re-calling with linked-read barcodes trimmed, or against peers downsampled to the same depth at called sites	flag: DNA quality concern (heterozygote calls unstable at low depth at called sites). Check heterozygosity and kinship after re-calling with linked-read barcodes trimmed, or against peers downsampled to the same depth at called sites
+SAMN44979945	GN17911	Northeast Atlantic	yes	pass	pass	wild	74.1800	28.5700	Norway: North Norway	yes				selected by default
+SAMN44979946	GN17919	Northeast Atlantic	yes	pass	pass	wild	73.3000	16.1300	Norway: North Norway	yes				selected by default
+SAMN44979947	GN17920	Northeast Atlantic	yes	pass	pass	wild	72.8983	20.8583	Norway: North Norway	yes				selected by default
+SAMN44979948	GN17923	Northeast Atlantic	yes	pass	pass	wild	69.3380	18.6550	Norway: North Norway	yes				selected by default
+SAMN44979949	GN17927	Northeast Atlantic	yes	pass	pass	wild	69.2620	19.3550	Norway: North Norway	yes				selected by default
+SAMN44979950	GN17937	Northeast Atlantic	yes	pass	pass	wild	66.2500	13.0950	Norway: North Norway	yes				selected by default
+SAMN44979951	GN17945	Northeast Atlantic	no	fail	fail	wild	72.0070	-21.0170	Greenland: East Greenland	no	QC fail: widespread allele-balance distortion with other-allele reads at homozygous calls; excess heterozygosity (F -0.08)			fails QC
+SAMN44979952	GN17946	Northeast Atlantic	yes	pass	pass	wild	72.0070	-21.0170	Greenland: East Greenland	yes				selected by default
+SAMN44979953	GN17954	Northeast Atlantic	yes	pass	pass	wild	71.2330	17.0830	Norway: North Norway	yes				selected by default
+SAMN44979954	GN17970	Northeast Atlantic	yes	pass	pass	wild	71.2500	25.0660	Norway: North Norway	yes				selected by default
+SAMN44979955	GN17982	Northeast Atlantic	yes	pass	pass	wild	76.5800	13.7783	Norway: North Norway	yes				selected by default
+SAMN44979956	GN18018	Northeast Atlantic	yes	pass	pass	wild	57.9755	8.6261	Norway: South Norway	yes				selected by default
+SAMN44979957	GN18025	Northeast Atlantic	yes	pass	pass	wild	64.2500	-37.3900	Greenland: Southeast Greenland	yes				selected by default
+SAMN44979958	GN18026	Northeast Atlantic	yes	pass	pass	wild	64.2500	-37.3900	Greenland: Southeast Greenland	yes				selected by default
+SAMN44979959	GN18027	Northeast Atlantic	yes	pass	pass	wild	64.2500	-37.3900	Greenland: Southeast Greenland	yes				selected by default
+SAMN44979960	GN18036	Northeast Atlantic	yes	pass	pass	wild	63.6750	-52.9880	Greenland: Southwest Greenland	yes				selected by default
+SAMN44979961	GN18041	Northeast Atlantic	yes	pass	pass	wild	65.0880	-54.0130	Greenland: Southwest Greenland	yes				selected by default
+SAMN44979962	GN19133	Northwest Atlantic	yes	pass	pass	wild	47.1030	-55.4190	Canada: Newfoundland	yes				selected by default
+SAMN44979963	GN19140	Northwest Atlantic	yes	pass	pass	wild	47.1640	-55.3280	Canada: Newfoundland	yes				selected by default
+SAMN44979964	GN19146	Northwest Atlantic	yes	pass	pass	wild	47.0740	-56.0070	Canada: Newfoundland	yes				selected by default
+SAMN44979965	GN19147	Northwest Atlantic	yes	pass	pass	wild	47.0740	-56.0070	Canada: Newfoundland	yes				selected by default
+SAMN44979966	GN19163	Northwest Atlantic	yes	pass	pass	wild	45.2300	-55.1440	Canada: Newfoundland	yes				selected by default
+SAMN44979967	GN19235	Northwest Atlantic	yes	pass	pass	wild	43.0868	-69.0732	USA: Gulf of Maine	yes				selected by default
+SAMN44979968	GN19242	Northwest Atlantic	yes	pass	pass	wild	42.9778	-69.1554	USA: Gulf of Maine	yes				selected by default
+SAMN44979969	GN19244	Northwest Atlantic	yes	pass	pass	wild	42.9778	-69.1554	USA: Gulf of Maine	yes				selected by default
+SAMN44979970	GN19247	Northwest Atlantic	yes	pass	pass	wild	43.1538	-69.5412	USA: Gulf of Maine	yes				selected by default
+SAMN44979971	GN19254	Northwest Atlantic	yes	pass	pass	wild	43.1911	-69.6241	USA: Gulf of Maine	yes				selected by default
+SAMN44979972	GN19258	Northwest Atlantic	yes	pass	pass	wild	42.4228	-69.2238	USA: Gulf of Maine	yes				selected by default
+SAMN44979973	GN19262	Northwest Atlantic	yes	pass	pass	wild	42.4228	-69.2238	USA: Gulf of Maine	yes				selected by default
+SAMN44979974	GN19289	Northwest Atlantic	yes	pass	pass	wild	42.6763	-70.0532	USA: Gulf of Maine	yes				selected by default
+SAMN44979975	GN19292	Northwest Atlantic	yes	pass	pass	wild	42.6763	-70.0532	USA: Gulf of Maine	yes				selected by default
+SAMN44979976	GN19333	Northwest Atlantic	yes	pass	pass	wild	42.3102	-70.3491	USA: Gulf of Maine	yes				selected by default
+SAMN44979977	GN19342	Northwest Atlantic	yes	pass	pass	wild	42.3102	-70.3491	USA: Gulf of Maine	yes				selected by default
+SAMN44979978	GN19357	Northwest Atlantic	yes	pass	pass	wild	42.9369	-68.6237	USA: Gulf of Maine	yes				selected by default
+SAMN44979979	GN19387	Northwest Atlantic	yes	pass	pass	wild	40.9367	-66.4850	USA: Gulf of Maine	yes				selected by default
+SAMN44979980	GN19413	Northwest Atlantic	no	pass	pass with concern	wild	42.5812	-69.9864	USA: Gulf of Maine	no			flag: DNA quality concern (other-allele reads at homozygous calls rising with allele frequency). Check read-level allele fractions at deep homozygous sites, or the mitochondrial reads for a second haplotype	flag: DNA quality concern (other-allele reads at homozygous calls rising with allele frequency). Check read-level allele fractions at deep homozygous sites, or the mitochondrial reads for a second haplotype
+SAMN44979981	GN21134	Northeast Atlantic	yes	pass	pass	wild	64.1065	-10.6220	Iceland: East Iceland	yes				selected by default
+SAMN44979982	GN21141	Northeast Atlantic	yes	pass	pass	wild	63.4175	-11.2217	Iceland: East Iceland	yes				selected by default
+SAMN44979983	GN21156	Northeast Atlantic	yes	pass	pass	wild	64.7335	-10.8172	Iceland: East Iceland	yes				selected by default
+SAMN44979984	GN21160	Northeast Atlantic	yes	pass	pass	wild	64.1065	-10.6220	Iceland: East Iceland	yes				selected by default
+SAMN44979985	GN21165	Northeast Atlantic	yes	pass	pass	wild	63.4175	-11.2217	Iceland: East Iceland	yes				selected by default
+SAMN44979986	GN21190	Northeast Atlantic	yes	pass	pass	wild	65.8917	-25.1112	Iceland: West Iceland	yes				selected by default
+SAMN44979987	GN21194	Northeast Atlantic	yes	pass	pass	wild	65.3420	-23.5137	Iceland: West Iceland	yes				selected by default
+SAMN44979988	GN21209	Northeast Atlantic	yes	pass	pass	wild	66.2512	-25.8373	Iceland: West Iceland	yes				selected by default
+SAMN44979989	GN21211	Northeast Atlantic	yes	pass	pass	wild	66.2512	-25.8373	Iceland: West Iceland	yes				selected by default
+SAMN44979990	GN21218	Northeast Atlantic	yes	pass	pass	wild	66.2512	-25.8373	Iceland: West Iceland	yes				selected by default
+SAMN44979991	GN21821	Northwest Atlantic	yes	pass	pass	wild			USA: Gulf of Maine	yes		The BioSample point (42.4343 N, 70.4812 W) is not used: the same point and place were submitted for GN21823, which the paper places in Western Norway, so the block is unreliable for each of the three. Gulf of Maine is supported by the record and the paper's sample counts.		selected by default
+SAMN44979992	GN21822	Northwest Atlantic	yes	pass	pass	wild			USA: Gulf of Maine	yes		The BioSample point (42.4343 N, 70.4812 W) is not used: the same point and place were submitted for GN21823, which the paper places in Western Norway, so the block is unreliable for each of the three. Gulf of Maine is supported by the record and the paper's sample counts.		selected by default
+SAMN44979993	GN21823	Northeast Atlantic	yes	pass	pass	wild			Norway: Western Norway	yes		Inferred correction. The BioSample gives Gulf of Maine (42.4343 N, 70.4812 W), the same block as GN21821 and GN21822. Lesturgie et al. 2025 sequenced one Western Norway animal that their tables do not name; sample counts, sequencing volumes and this animal's Northeast Atlantic genetic cluster identify GN21823 as that animal. No coordinates are published for it.		selected by default

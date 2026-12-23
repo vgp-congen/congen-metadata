@@ -1,0 +1,20 @@
+sample_id	label	population	default_cohort	qc	dna_quality	sample_type	latitude	longitude	location	cohort_candidate	qc_reason	location_notes	notes	cohort_reason
+SAMEA4493343	PE_165	Farm mink	no	pass	pass	bred line				no		Farm-bred mink from the Aarhus University farm, Denmark. Wild origin of the stock not documented.		type bred line
+SAMEA4516831	liver	Farm mink	no	pass	pass	bred line				no		Farm-bred mink obtained from a private farm (P1; country not stated, data submitted by Aarhus University, Denmark). Wild origin not documented.		type bred line
+SAMN15959011	mink_7-317	Farm mink	no	pass	pass	bred line				no		Farm-bred colour type from the Experimental Fur Farm of the Institute of Cytology and Genetics, Novosibirsk, Russia. Wild origin of the stock not documented.		type bred line
+SAMN17132130	GSM4983789		no	fail	fail	bred line (possible)				no	pool-seq; non-WGS: other: multiplexed reduced representation; QC fail: missingness above 0.50 (f_miss 0.94); depth below 5× (0.5×)	Group of about 100 ADV-infected mink; no farm or country stated. GEO contact at the University of Copenhagen, Denmark.		fails QC
+SAMN17132131	GSM4983788		no	fail	fail	bred line (possible)				no	pool-seq; non-WGS: other: multiplexed reduced representation; QC fail: missingness above 0.50 (f_miss 0.92); depth below 5× (0.5×)	Group of about 100 ADV-infected mink; no farm or country stated. GEO contact at the University of Copenhagen, Denmark.		fails QC
+SAMN19764019	M4711		no	fail	fail	bred line				no	non-WGS: Hi-C/Chicago	Commercial farm mink (Millbank Fur Farm, Rockwood, Ontario, Canada). Wild origin not documented.	flag: anomalous pattern in QC review (missingness high for depth)	fails QC
+SAMN22819223	mink_4-523	Farm mink	no	pass	pass	bred line				no		Farm-bred colour type from the Experimental Fur Farm of the Institute of Cytology and Genetics, Novosibirsk, Russia. Wild origin of the stock not documented.		type bred line
+SAMN38466837	mink_5-534	Farm mink	no	pass	pass	bred line				no		Farm-bred Royal pastel colour type supplied by the Institute of Cytology and Genetics, Novosibirsk, Russia (its experimental fur farm). Wild origin of the stock not documented.		type bred line
+SAMN38466838	mink_6-318	Farm mink	no	pass	pass	bred line				no		Farm-bred Royal pastel colour type supplied by the Institute of Cytology and Genetics, Novosibirsk, Russia (its experimental fur farm). Wild origin of the stock not documented.		type bred line
+SAMN38466839	mink_6-319	Farm mink	no	pass	pass	bred line				no		Farm-bred Royal pastel colour type supplied by the Institute of Cytology and Genetics, Novosibirsk, Russia (its experimental fur farm). Wild origin of the stock not documented.		type bred line
+SAMN38466840	mink_6-355	Farm mink	no	pass	pass	bred line				no		Farm-bred Royal pastel colour type supplied by the Institute of Cytology and Genetics, Novosibirsk, Russia (its experimental fur farm). Wild origin of the stock not documented.		type bred line
+SAMN38466841	mink_rp3	Farm mink	no	pass	pass	bred line				no		Farm-bred Royal pastel colour type from the Mermeriny fur farm, Tver region, Russia. Wild origin of the stock not documented.		type bred line
+SAMN43901130	BNI5	Maine	yes	pass	pass	wild			USA: Maine, Addison, Big Nash Island	yes				selected by default
+SAMN43901134	9T32	Maine	yes	pass	pass	wild			USA: Maine, Newport	yes				selected by default
+SAMN43901136	9T40	Maine	yes	pass	pass	wild			USA: Maine, Newport	yes				selected by default
+SAMN43901137	ME.NV.17T.19	Maine	no	fail	fail	wild			USA: Maine, Fish River Lake	no	QC fail: widespread allele-balance distortion			fails QC
+SAMN43901138	17T20	Maine	yes	pass	pass	wild			USA: Maine, Holden	yes				selected by default
+SAMN43901139	17T21	Maine	yes	pass	pass	wild			USA: Maine, Bucksport	yes				selected by default
+SAMN43901140	ML9	Maine	yes	pass	pass	wild			USA: Maine, Albion	yes				selected by default

@@ -5,7 +5,7 @@
 
 **19 pools** · **43.2×** median pool depth (30.6–66.2×) · **44,793,943** sites · **0** individual genomes
 
-[Download data](#getting-the-data) · [Sample metadata](sample_qc.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
+[Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
 > [!CAUTION]
 > **No default cohort.** Each VCF column represents a pool of animals. These calls cannot support individual kinship estimates, individual heterozygosity or individual PCA.
@@ -28,7 +28,7 @@
 
 [Original sampling map and interpretation](sample_qc/README.md#sampling-locations)
 
-[Population assignments and evidence](populations.tsv) · [Sampling and provenance notes](sample_qc.tsv)
+[How populations were assigned](sample_qc/README.md#populations)
 
 ## Sample quality and selection
 
@@ -36,20 +36,20 @@ All 19 pools from wild animals fail individual QC with the flag `pool-seq`. This
 
 For population allele frequencies, use methods that account for pooling and consult the [source study](sample_qc/papers.md) for the sampling design and pool sizes.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review record](sample_qc/provenance.json)
+**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
 
 [Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [How QC works](../../../SAMPLE_QC.md)
 
 ## Getting the data
 
-The VCFs contain pooled samples called with ploidy 2. Use the [sequencing runs](sample_sheet.csv) or the alignments below for analyses that require read counts. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain pooled samples called with ploidy 2. Use the [sequencing runs (CSV)](sample_sheet.csv) or the alignments below for analyses that require read counts. The file inventory lists no filtered whole-genome VCF.
 
 | File | Size | Contents |
 |---|---:|---|
 | [Raw VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/vcfs/raw.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/vcfs/raw.vcf.gz.tbi) | 8.7 GiB | Joint calls before site filtering |
 | [Callable sites](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/callable_sites/callable_sites.bed) | 7.3 MiB | BED mask |
 | [QC VCF](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/qc/plink_input.vcf.gz) · [Index](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/qc/plink_input.vcf.gz.csi) | 19.7 MiB | Thinned panel for sample QC |
-| [Sample metadata and QC](sample_qc.tsv) · [Populations](populations.tsv) | TSV | Locations, QC and selection |
+| [Sample metadata (TSV)](sample_metadata.tsv) | TSV | Population, location, QC and cohort selection |
 
 <details>
 <summary><strong>Download alignments and other files from GenomeArk</strong></summary>
@@ -63,7 +63,7 @@ aws s3 cp --no-sign-request "$prefix/bams/$sample.bam" .
 aws s3 cp --no-sign-request "$prefix/bams/$sample.bam.csi" .
 ```
 
-[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/callable_sites/mappability.bed) · [Pipeline QC](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/qc/qc_report.tsv) · [File inventory](dataset.json)
+[Coverage mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/callable_sites/coverage.bed) · [Mappability mask](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/callable_sites/mappability.bed) · [Pipeline QC (TSV)](https://genomeark.s3.amazonaws.com/downstream_analyses/conservation_genomics/variant_calling/GCA_963457725.1/qc/qc_report.tsv) · [File inventory (JSON)](dataset.json)
 
 A recursive copy of `callable_sites/` can also download thousands of objects in large stores.
 
@@ -76,7 +76,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **19 samples** · [PRJNA1023385](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1023385)
   - Pettersson ME, Quintela M, Besnier F, Deng Q, Berg F, Kvamme C, Bekkevold D, Mosbech M-B, Bunikis I, Lille-Langøy R, Leonori I, Wallberg A, Glover KA, Andersson L. 2024. Limited Parallelism in Genetic Adaptation to Brackish Water Bodies in European Sprat and Atlantic Herring. Genome Biology and Evolution 16(7): evae133 [doi:10.1093/gbe/evae133](https://doi.org/10.1093/gbe/evae133) · [evidence](sample_qc/papers.md#prjna1023385)
 
-[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs](sample_sheet.csv)
+[Study matches and evidence](sample_qc/papers.md) · [Sequencing runs (CSV)](sample_sheet.csv)
 
 Variants were called with snpArcher and GATK against a Vertebrate Genomes Project assembly. Citations for the pipeline and the reference assembly are not recorded yet (`references/tool_citations.yaml`).
 

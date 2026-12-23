@@ -1,12 +1,12 @@
 # *Lycaon pictus* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
 
 **17 of 28** samples in the default cohort across 3 populations. **27 of 28** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-[Sample QC](../sample_qc.tsv) · [Cohort membership](../unrelated.tsv) · [Populations](../populations.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
+[Sample metadata (TSV)](../sample_metadata.tsv) · [Decisions](decisions.md) · [Sources](papers.md)
 
 ## Choosing samples
 
@@ -27,7 +27,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Kruger National Park (KNP) | 1 | 1 | 1 | 1 | 1 |
 | *Unassigned* | 7 | 7 | 4 | 3 | 0 |
 
-For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../unrelated.tsv). Join tables on `sample_id`.
+Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ For the default cohort, select rows with `in_set = yes` in [unrelated.tsv](../un
 
 Among samples that pass QC: 21 pass · 4 pass with notes · 2 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample_qc.tsv](../sample_qc.tsv). That keeps **14 of 17** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **14 of 17** samples in the default cohort.
 
 **Eureka** (SAMN09917480) · pass with notes · outside the cohort  
 captive facility; 10x; DNA quality note: shares the 10x libraries' excess of private, allele-imbalanced heterozygotes (811 private transversion heterozygotes against at most 182 in non-10x libraries) and an allele-balance shift near Sister 2's, and its heterozygosity, the cohort's highest, falls to ordinary without the 10x-private sites; flag: anomalous pattern in QC review (missingness high for depth)
@@ -103,7 +103,7 @@ Filtered KING against IBS0: one same-genome MTP pair (KING 0.47, IBS0 0), first-
 
 378 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 7 measured samples are assigned to no population; their pairs are shown separately.
 
-[378 of 378 possible pairs](kinship.tsv) among 28 samples were measured. [Reviewed pairs](pairs.tsv) records the decisions.
+[378 of 378 possible pairs (TSV)](kinship.tsv) among 28 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
 ## Population structure
 
@@ -113,7 +113,7 @@ Report PCA of passing animals: PC1 separates the Zimbabwean free-roaming cluster
 
 20 fitted, 5 projected, 3 not in the PCA. 41,343 SNPs on the autosomal panel. Percentages show variance in the fit.
 
-[Sample roles](pca/pca_cohort.tsv) · [Scores](pca/pca.tsv) · [Axes](pca/pca_axes.tsv)
+[Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Depth and missingness
 
@@ -147,8 +147,8 @@ Filtered F against median genotype depth, with pipeline F beside it: Sister 2 (1
 
 ## Evidence and history
 
-[Current decisions](decisions.md) · [Decision log](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
+[Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
