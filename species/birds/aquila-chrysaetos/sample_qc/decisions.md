@@ -1,14 +1,14 @@
 # *Aquila chrysaetos* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **11 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
 | [DEC2](#dec2) | Data type | Is the sheet run ERR3316068 whole-genome 10x linked reads? | settled |
-| [DEC7](#dec7) | QC or identity | Do L11's allele-balance anomalies make it a DNA quality concern? | settled |
 | [DEC8](#dec8) | QC or identity | Is GR44's high F (filtered 0.33) a DNA quality problem? | settled |
+| [DEC13](#dec13) | QC or identity | Do the filter and BAM checks change L11’s DNA quality assessment? | settled |
 | [DEC3](#dec3) | Other | Are the current genotypes of the reference individual usable for ordinary population genomics? | settled |
 | [DEC4](#dec4) | Other | How should filtered KING and IBS0 be read in this cohort? | settled |
 | [DEC5](#dec5) | Relatedness | How are C17 and the reference individual related, and does it affect selection? | settled |
@@ -33,21 +33,6 @@ ENA protocol 'Chromium genome' for the run's experiment and the genome note's 10
 D2; D3; P4:Table 1; P4:Methods; reviews.json  
 Policy 11, 32
 
-## DEC7
-
-**Do L11's allele-balance anomalies make it a DNA quality concern?**
-
-QC or identity · Settled by an agent · 2026-12-20 · Affects SAMD00454457
-
-No: pass with an informational note. Raw calls carry a modest excess of allele-imbalanced private heterozygotes (mostly C&gt;A) and an allele-balance shift of 0.037, but heterozygote counts after standard filters, F, missingness and kinship are ordinary and homozygote other-read rates bound any same-species mixture to a fraction of a percent. Independent reviewer leaned to pass with concern (low-moderate confidence)
-
-**Rationale**  
-Anomalies confined to raw, allele-imbalanced private calls; filtered genotypes ordinary against continental peers
-
-**Evidence**  
-kinship/samples_stats.tsv; kinship/substitutions.tsv; kinship/hom_bins.tsv; kinship/pairs_stats.tsv; kinship/chromosome_stats.tsv; qc_report.tsv; calls.md (DNA quality)  
-Policy 23
-
 ## DEC8
 
 **Is GR44's high F (filtered 0.33) a DNA quality problem?**
@@ -62,6 +47,29 @@ High homozygosity with ordinary allele-level measures; independent reviewer agre
 **Evidence**  
 kinship/samples_stats.tsv; kinship/chromosome_stats.tsv; individuals.het; calls.md (DNA quality)  
 Policy 23
+
+## DEC13
+
+**Do the filter and BAM checks change L11’s DNA quality assessment?**
+
+QC or identity · Settled by Tim (human) · 2026-12-23 · Affects SAMD00454457
+
+Retain L11 as pass with notes in Northern Europe. Warn about rare variants, mutation spectra and individual diversity. Withdraw the quantitative mixture bound and the claim that filters remove most of the signal.
+
+**Rationale**  
+Residual private-call distortion and overlapping reads despite ordinary overall filtered heterozygosity and stable continental placement.
+
+**Evidence**  
+kinship/substitutions.tsv, kinship/samples_stats.tsv, GenomeArk BAMs DRR361060 and DRR361061, investigations/eagle_checks.py, calls.md (L11)  
+Policy 23, 39
+
+<details>
+<summary>Earlier decisions · DEC7</summary>
+
+**DEC7** · 2026-12-20 · agent  
+No: pass with an informational note. Raw calls carry a modest excess of allele-imbalanced private heterozygotes (mostly C&gt;A) and an allele-balance shift of 0.037, but heterozygote counts after standard filters, F, missingness and kinship are ordinary and homozygote other-read rates bound any same-species mixture to a fraction of a percent. Independent reviewer leaned to pass with concern (low-moderate confidence)
+
+</details>
 
 ## DEC3
 

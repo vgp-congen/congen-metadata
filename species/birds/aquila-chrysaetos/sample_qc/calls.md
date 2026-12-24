@@ -12,8 +12,7 @@ panel of 26 autosomes (`kinship/panel.json`).
 
 ### Source of PRJDB13385 (DEC1)
 
-The accepted manuscript of Sato, Humble & Ogden (2023) (P2; the version of record P1 is paywalled and not
-obtained) states that the data "are available with given BioSample Accession of SAMD00454443-SAMD00454467 ... or
+Sato, Humble & Ogden (2023, P1 and accepted manuscript P2) state that the data "are available with given BioSample Accession of SAMD00454443-SAMD00454467 ... or
 BioProject Accession of PRJDB13385" [P2:Data accessibility]. That is a direct data statement for the project, so the
 link is `data_availability`. Table S1 [P3] lists 15 of the 17 sheet birds by isolate and accession, and its mean
 depths track the run yields for every row (ratio of published depth to run gigabases 0.61-0.71; `papers_notes.md`).
@@ -30,6 +29,10 @@ on the data (below).
 Other discrepancies, none of which changes a call: the manuscript says HiSeq X, the runs say NovaSeq 6000; N-62's
 provider is University of Copenhagen in Table S1 but Natural History Museum, Vienna in its BioSample;
 SAMD00454443's record title says 060519-01 while its isolate, sample name and Table S1 say 060516-01.
+
+Update 2026-12-23 (f-49): the version of record P1 is now obtained. Its data statement, sample counts, platform
+statement (HiSeq X), origin and relatedness statements and providers match the accepted manuscript, and its
+supplement is byte-identical to P3 (`papers_notes.md`). DEC1, DEC9 and DEC10 are confirmed; no call changes.
 
 ### Source of PRJEB22206 (reference bird)
 
@@ -117,32 +120,47 @@ from the bird's other data might give usable calls but would need a fresh assess
 mixed-DNA diagnosis is made. Confidence: moderate to high. Independent reviewer: fail by judgement, moderate to high
 confidence, with the same caution about resting the call on genotypes rather than on F or missingness.
 
-### L11 SAMD00454457: pass, with an informational note (DEC7)
+### L11 SAMD00454457 — pass with notes (DEC13 supersedes DEC7)
 
-L11 is the only Latvian bird and the only feather sample; it was not analysed by P1. Ordinary: depth 15.0x, F_MISS
-0.041, filtered F 0.049 (continental birds 0.04-0.11), filtered heterozygosity 0.215, an ordinary KING row, and a
-heterozygote count on joint filtered sites 1.03 times that of continental partners (N-62 1.04).
+**Human review, 2026-12-23.** Tim retains this Latvian feather sample. Sato et al. did not include L11 in their
+reported analysis. Its mean depth is 15.0×, F_MISS 0.041, filtered F 0.049 and filtered heterozygosity 0.215.
+On jointly filtered sites its heterozygote count is 1.03 times that of continental partners (N-62 1.04).
+The independent reviewer originally favoured pass with concern at low to moderate confidence and proposed a
+read-level check. We retain the warning for analyses sensitive to rare or individual-specific variants.
 
-Unusual, all in raw allele-level measures: 3,126 private heterozygotes of which 59% are allele-imbalanced
-(depth-matched BE13, C19 and GR43 38-43%; N-62, also the only bird of its region, 41%); private C>A 543 (422
-imbalanced, class skew 0.53) against N-62's 194; allele-balance shift 0.037 (2.5 times the next bird, broad across
-partners 0.029-0.044, so no single donor); `hom_mixed` 0.0020 against 0.0003-0.0008; the highest `het_ab_skew`,
-`ab_mid_def` and `c_hom`; Z heterozygote rate 0.139 for a female-pattern bird against 0.089-0.121 in other
-females. Read-level metrics are slightly weaker (mapping 97.8%, proper pairs 97.0%, shorter submitted reads, 212
-bases on average against about 270).
+**Genotype evidence.** Of 3,126 private heterozygotes at DP ≥10 on the site-filtered autosomal panel, 59% have
+imbalanced allele depths, compared with 41% in N-62 and 38–43% in depth-matched BE13, C19 and GR43.
+Among 543 private C>A/G>T calls, 392 have rounded alternate fraction below 35% and 30 have at least 65%.
+Of those 422, GQ ≥20 alone retains 418, a 20–80% allele-balance filter alone retains 219 and standard filters
+retain 218 (N-62 retains 83 of 116). The excess persists. At other substitution classes L11 also has 1,059
+low-alternate calls compared with 319 in N-62. After standard filtering and excluding all C>A/G>T sites,
+the two northern birds remain together on continental PC1 (14,356 markers versus 48,879 originally, DEC12).
 
-Prediction for a same-species mixture: other-allele reads at homozygous sites rising with the other allele's
-frequency. `c_hom` is 0.0021 (others 0.0005-0.0016), which bounds such a mixture to well under 1%, and
-`vis_homref` 0.0026 is close to I-130's 0.0024. A material mixture is therefore not supported. The excess
-allele-imbalanced private calls (C>A-rich, an oxidative-damage-like or library pattern) are largely removed by the
-standard genotype filters, since the filtered heterozygote count is ordinary.
+**Alternative explanations.** The allele-balance shift is 0.037 across partners (0.029–0.044), with no distinct
+donor. The hom_mixed rate is 0.0020, c_hom 0.0021 and vis_homref 0.0026 (I-130 0.0024). These diagnostics cannot
+estimate or bound a mixture fraction. A substantial mixture has little support. Low-level mixing remains possible.
+Z heterozygosity is 0.139 versus 0.089–0.121 in the other ZW-like birds. Mapping is 97.8% and proper pairs 97.0%.
 
-Call: pass. An informational note tells users that raw calls carry the excess; I did not use the concern flag
-because the filtered genotypes are ordinary and the anomaly does not change ordinary use. Confidence: moderate.
-Disagreement: the independent reviewer leaned to pass with concern (low to moderate confidence), citing the
-correlated allele-level anomalies and the Z excess, and suggested a read-level C>A/G>T check by read position and a
-contamination estimate; it also said pass with an informational note was defensible. If Tim prefers the concern
-category, L11 leaves the default subset (16 birds) and that read-level check is the follow-up.
+**BAM evidence.** GenomeArk GCA_900496995.4, DRR361060 (L11) and DRR361061 (N-62), indexed byte ranges.
+Per bird we randomly sampled 64 low-alternate private C>A/G>T sites, 32 balanced sites of that class and 36
+low-alternate sites of other classes among accessible intervals (seed 59243, singleton ALT, DP ≥10). We grouped
+concordant observations by fragment, using primary proper pairs, no duplicates, MAPQ ≥30, BQ ≥20. The orientation
+predicted for oxidative damage is read 1 forward/read 2 reverse for G>T and the reverse for C>A
+([Costello et al.](https://doi.org/10.1093/nar/gks1443)). Among low-alternate C>A/G>T calls, the predicted
+orientation occurs in 65/92 alternate versus 173/375 reference fragments in L11, and 116/137 versus 240/466 in
+N-62. Balanced alternate fragments give 70/138 and 83/155. Both libraries show an oxidation-like component.
+Its timing and source are unknown. N-62 has far fewer candidate sites (89 versus 392) and remains an ordinary pass.
+
+Of 100 low-alternate sites per bird, 50 in L11 and five in N-62 had VCF AD_ALT=2 with both retained observations
+from one overlapping mate pair. This includes 18/36 other substitutions in L11. After standard filters, the
+corresponding counts are 7/50 and 0/78 across all low-alternate classes. Two reads can come from a single fragment.
+We cannot infer how the caller weighted the mates or extrapolate these rates to the genome.
+
+Run `python3 species/aquila-chrysaetos/investigations/eagle_checks.py` from the evidence root using the archived
+QC VCF. Add `--bam` for the targeted orientation and overlap checks. The GR44 comparison uses 5 Mb windows,
+DP ≥5 and ≤3 times the individual median, GQ ≥20. Heatmap windows require ≥100 calls in the focal bird and
+medians of ≥100 calls and ≥20 heterozygotes among the other Swiss birds. Values are relative to their median
+heterozygous fraction.
 
 ### GR44 SAMD00454455: pass (DEC8)
 
@@ -227,15 +245,11 @@ heterozygotes (note). No `selection.tsv` changes were needed.
 
 ## Populations and figures
 
-`populations.tsv` follows P1's genetic clusters: Scotland (5 plus the reference bird), Central/South Europe (9 Swiss
-including GR44, plus I-130), Northern Europe (N-62). L11 is left unassigned. The report PCA (55,394 sites, 17 fitted
-birds, reference excluded as a QC failure) puts the Scots and continental birds at the two ends of PC1 (15.6%); PC2
-(8.0%) and PC4 (6.2%) are driven by N-62 and L11, and PC3 (6.9%) by GR44, so these axes describe single birds rather
-than populations. Figures: PCA, heterozygosity (with pipeline F), QC and relatedness; no map because no bird has
-coordinates.
-
-**Reassessed:** 2026-12-21 (POLICY 42): L11 joins Northern Europe with N-62 as an extrapolation (DEC12); PC2 is
-shared by the two northern birds rather than a single-bird axis, and only PC4 separates them; see Reassessment.
+The selected birds comprise Scotland (5), Central/South Europe (9 Swiss and I-130) and Northern Europe
+(N-62 and L11, extrapolated for L11 under DEC12). In the report PCA (55,394 sites, 17 fitted birds), PC1
+separates Scotland from continental Europe (15.6%), PC2 distinguishes the two northern birds together (8.0%),
+PC3 reflects GR44 (6.9%) and PC4 separates the northern birds (6.2%). No map is shown because no bird has
+coordinates. See the reassessment for assignment uncertainty.
 
 ## Independent review
 
@@ -328,14 +342,11 @@ failed reference), Central/South Europe 10, Northern Europe 1 → 2, unassigned 
   genome note; P5 (reuse); ENA run reports D1, D2, experiment XML D3; BioProject XML D4; NCBI sequence report D5
   (the only new web request of this review, cached under archive/api/ncbi/); the earlier search log in
   search/aquila-chrysaetos/.
-- Gaps: the version of record of P1 is not obtained (paywalled; the accepted manuscript and publisher supplement
-  were read). P1 gives no reason for leaving GR44 and L11 out of its analyses. No locality below country exists for
-  the 17 DDBJ birds and no coordinates for any bird. No targeted GenomeArk read-level check (SPEC 3.1) was run: for
-  the reference bird the genotype evidence already settles the failure, and for L11 a read-level C>A check would not
-  change a pass resting on ordinary filtered genotypes, unless the concern category is preferred (see DEC7).
+- Remaining gaps after human review: the reasons for omitting GR44 and L11, localities below country for
+  the 17 DDBJ birds and coordinates for all birds. P1 is now available and the L11 BAM check is above.
 - Independent check: Fable reviewed the five consequential questions (reference data type, reference DNA quality,
   L11 DNA quality, the two reference pairs, GR44). It agreed on all but L11, where it leaned to pass with concern;
-  that disagreement is recorded in DEC7 and above and is the one call Tim may want to look at.
+  Tim resolved the disagreement after review of the new evidence (DEC13).
 - Counts: sequenced 18; individual WGS of this species 18; QC pass 17 (SAMEA994725 fails by judgement); passing
   wild 17; candidates 17; selected 17 (5 Scotland, 9 Switzerland, 1 Italy, 1 Norway, 1 Latvia).
 - Open decisions: none.
@@ -345,3 +356,5 @@ failed reference), Central/South Europe 10, Northern Europe 1 → 2, unassigned 
 - Reassessed: POLICY 39 (judgement), 2026-12-21, coordinator at Tim's direction: L11's two DNA quality findings take the `DNA quality note:` prefix (dna_quality pass with notes); the bird's other notes and DEC7 unchanged; no other sample carries an informational DNA quality note; counts unchanged.
 - Coordinator, 2026-12-21 (after release): re-derived under POLICY 41 and 43, mechanical part only. 1 legacy `prefer separate` pair row(s) now read `record`: weaker ties no longer cost samples. Candidates 17; selected 17 → 17. The judgement parts of POLICY 39 and 41–49 are pending (`python3 src/reassess.py`).
 - Reassessed: POLICY 41, 42, 43, 45, 48, 49, 52, 55 (judgement), 2026-12-21, v2-r8: kinship rerun with current code and a new `kinship/sex.tsv` (reference bird only), all earlier statistics unchanged; POLICY 41: no cohort change, C17-reference stays first-degree `separate` (outcome not needed, reference fails QC and is the genome individual), 060516-01-reference `uncertain` now `record` (DEC11), no extended family; POLICY 42: L11 moves from unassigned to Northern Europe by extrapolation (DEC12; Fable agreed, moderate), and the `populations.tsv` evidence now separates P1's direct assignments from extrapolations; POLICY 43: no change (max filtered F 0.333); POLICY 44: Z/W labels confirmed against the cohort and the recorded female, basis in `panel.json`, inferred sexes not recorded; POLICY 45, 55: no change (no pools, no dominant private sites); POLICY 48, 49, 52: no change; L11 DNA quality (Tim's call) not revisited; validation 0 errors, 0 warnings; report rebuilt; counts selected 17 → 17 (Northern Europe 1 → 2, unassigned 1 → 0; QC pass, passing wild and candidates 17 unchanged).
+- Updated: new papers (P1), 2026-12-23, f-49: filed the version of record of Sato, Humble & Ogden 2023 and its supplement ZIP (identical to P3); the statements the calls rest on are unchanged, so DEC1, DEC9 and DEC10 are confirmed and the 2026-12-20 gap 'version of record not obtained' is closed; the HiSeq X vs NovaSeq 6000 discrepancy remains (the version of record repeats HiSeq X); no change to calls; counts unchanged.
+- 2026-12-23 — Tim approved DEC13, the population and kinship decisions and four publication figures. All 17 selected birds remain in the cohort.

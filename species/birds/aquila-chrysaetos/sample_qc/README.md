@@ -1,6 +1,6 @@
 # *Aquila chrysaetos* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
 **17 of 18** samples in the default cohort across 3 populations. **17 of 18** pass QC.
 
@@ -67,7 +67,7 @@ Among samples that pass QC: 16 pass · 1 pass with notes.
 For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **16 of 17** samples in the default cohort.
 
 **L11** (SAMD00454457) · pass with notes · in the default cohort  
-recorded subspecies: chrysaetos; DNA quality note: raw calls show excess allele-imbalanced private heterozygotes (mostly C&gt;A); DNA quality note: standard genotype filters remove most
+recorded subspecies: chrysaetos; DNA quality note: excess imbalanced private heterozygotes, especially C&gt;A and G&gt;T. Some persist after filtering. Use caution for rare variants, mutation spectra and individual diversity.
 
 ## Population structure
 
@@ -105,6 +105,22 @@ One close pair, C17 with the reference bird; every other pair is population back
 
 [153 of 153 possible pairs (TSV)](kinship.tsv) among 18 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
+## Eagle bam
+
+![Eagle bam](figures/eagle-bam.png)
+
+## Gr44 windows
+
+![Gr44 windows](figures/gr44-windows.png)
+
+## L11 continental
+
+![L11 continental](figures/l11-continental.png)
+
+## Reference c17
+
+![Reference c17](figures/reference-c17.png)
+
 ## Populations
 
 ### Scotland
@@ -119,10 +135,12 @@ One close pair, C17 with the reference bird; every other pair is population back
 
 2 samples. Direct: P1 assigns N-62 (SAMD00454458, Norway) alone to "Northern Europe (n = 1, Norway)" on PCA, NGSadmix K = 5 and trees, and states its distinctiveness [P2:Results, lines 239-251] [P2:Discussion, lines 295-297]. Extrapolated (POLICY 42, [DEC12](decisions.md#dec12)): L11 (SAMD00454457, Latvia), not analysed by P1. L11 and N-62 share the leading non-Scottish axis in the report PCA (PC2 -0.78 and -0.49; all 15 others 0.00 to +0.27) and in a continental-only sensitivity PCA (PC1 -0.72 and -0.53; ten Central/South birds +0.05 to +0.31); L11's nearest bird by filtered KING is N-62 (-0.113; transversions -0.110) against -0.154 to -0.192 with Central/South birds. Limits: two birds from distant localities that also separate from each other (report PC4); N-62 is about as close to Central/South birds (KING to BE9 -0.119) as to L11; P1 cites a Baltic gene-flow hub [P2:Introduction, lines 96-100], so L11 may be intermediate; the split from Central/South (median KING -0.135 for N-62) is mild next to Scotland (-0.322).
 
+[Sample quality, inbreeding and relatedness in golden eagles](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.
