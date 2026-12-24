@@ -57,7 +57,7 @@ Scottish and continental birds separate on PC1; the Norwegian and Latvian birds 
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 **Excluded by design** · [SAMEA994725](sample_qc/README.md#choosing-samples) · Reference individual. The default cohort always omits the reference individual and its identified parents. See [individual results (TSV)](sample_metadata.tsv).
 
@@ -65,6 +65,12 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [DNA quality in the Latvian eagle](sample_qc/notes.md#dna-quality-in-the-latvian-eagle)
+- [Extensive homozygosity in a Swiss eagle](sample_qc/notes.md#extensive-homozygosity-in-a-swiss-eagle)
+- [The reference individual and its Scottish relative](sample_qc/notes.md#the-reference-individual-and-its-scottish-relative)
 
 ## Getting the data
 
