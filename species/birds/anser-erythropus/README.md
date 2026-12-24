@@ -7,11 +7,6 @@
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-> [!WARNING]
-> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
->
-> - [DEC8](sample_qc/decisions.md#dec8) · Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird? *interim: unknown (type_basis paper), no location; out of the default cohort. Alternative: wild (possible), which would add one Swedish candidate. An enquiry to the Swedish Museum of Natural History about the specimen history could settle it.* (1 sample)
-
 ## Sampling and population structure
 
 [![PCA](overview.png)](overview.png)
@@ -63,14 +58,14 @@ PC1 separates the Swedish birds from the Russian and Norwegian birds, which form
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
 | [P7752_112](sample_qc/README.md#choosing-samples) | Russian and Norwegian (Western Main and Norwegian Fennoscandian) | relatedness |
 | [P7752_106](sample_qc/decisions.md#dec11) | Swedish (Fennoscandian, Swedish breeding population) | relatedness |
 | [AnEr01U01](sample_qc/decisions.md#dec10) | Unassigned | sample type |
-| [AnEr01U01b](sample_qc/decisions.md#dec8) | Unassigned | sample type |
+| [AnEr01U01b](sample_qc/decisions.md#dec16) | Unassigned | sample type |
 | [AnEr01U02](sample_qc/decisions.md#dec9) | Unassigned | sample type |
 | [P7752_110](sample_qc/decisions.md#dec4) | Unassigned | QC failure |
 
@@ -78,6 +73,14 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Sample identity corrections](sample_qc/notes.md#sample-identity-corrections)
+- [Two individuals combined in one genotype sample](sample_qc/notes.md#two-individuals-combined-in-one-genotype-sample)
+- [Discrepancies in published sex assignments](sample_qc/notes.md#discrepancies-in-published-sex-assignments)
+- [Population structure and relatedness](sample_qc/notes.md#population-structure-and-relatedness)
+- [Museum specimens and uncertain provenance](sample_qc/notes.md#museum-specimens-and-uncertain-provenance)
 
 ## Getting the data
 
