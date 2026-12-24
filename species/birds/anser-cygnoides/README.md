@@ -50,7 +50,7 @@ Domestic breeds spread along a north-south axis (PC1) and breed clusters (PC2); 
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (295)</summary>
@@ -112,7 +112,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 | [GF49](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
 | [G_GE_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
 | [G_GE_2](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
-| [G_GE_3](sample_qc/decisions.md#dec12) | Chinese domestic geese | QC failure |
+| [G_GE_3](sample_qc/decisions.md#dec18) | Chinese domestic geese | QC failure |
 | [G_GE_4](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
 | [G_GE_5](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
 | [G_HY_1](sample_qc/README.md#choosing-samples) | Chinese domestic geese | sample type |
@@ -283,8 +283,8 @@ The **default cohort** is a suggested starting set for population genetic analys
 | [A_9_4](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
 | [A_9_5](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
 | [A_9_6](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
-| [CB01](sample_qc/decisions.md#dec3) | Unassigned | sample type |
-| [Goose assembly](sample_qc/decisions.md#dec3) | Unassigned | sample type |
+| [CB01](sample_qc/decisions.md#dec17) | Unassigned | sample type |
+| [Goose assembly](sample_qc/decisions.md#dec17) | Unassigned | sample type |
 | [HLTG_B0181](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
 | [HLTG_B0244](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
 | [HLTG_B0362](sample_qc/README.md#choosing-samples) | Unassigned | QC failure |
@@ -359,6 +359,13 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [What does the default cohort represent?](sample_qc/notes.md#what-does-the-default-cohort-represent)
+- [Chromosome 36 behaves as sex-linked sequence](sample_qc/notes.md#chromosome-36-behaves-as-sex-linked-sequence)
+- [Greylag goose ancestry in domestic breeds](sample_qc/notes.md#greylag-goose-ancestry-in-domestic-breeds)
+- [DNA quality in domestic geese](sample_qc/notes.md#dna-quality-in-domestic-geese)
 
 ## Getting the data
 
