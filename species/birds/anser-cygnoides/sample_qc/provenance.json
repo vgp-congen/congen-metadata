@@ -3,16 +3,16 @@
   "species": "anser-cygnoides",
   "assembly": "GCA_040182565.1",
   "evidence_repository": "sample-evidence-v2",
-  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "evidence_commit": "ea1bfbb6dccb0b3ce66384dd21b957a041806d37",
   "uncommitted_changes": false,
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-m56",
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
     "released_on": "2026-12-23",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "21b3ea92f726f64eac8da4f5a76bee059e582541",
     "note": null
   },
   "agents": [
@@ -20,8 +20,8 @@
     "v2-m56"
   ],
   "exporter": {
-    "version": "0.1.0",
-    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+    "version": "0.2.0",
+    "commit": "ea1bfbb6dccb0b3ce66384dd21b957a041806d37",
     "modified": false
   },
   "files": [
@@ -34,7 +34,12 @@
     "sample_qc/figures/pca.png",
     "sample_qc/figures/qc.png",
     "sample_qc/figures/relatedness.png",
+    "sample_qc/figures/swan-36.png",
+    "sample_qc/figures/swan-cohort.png",
+    "sample_qc/figures/swan-dna.png",
+    "sample_qc/figures/swan-hybrids.png",
     "sample_qc/kinship.tsv",
+    "sample_qc/notes.md",
     "sample_qc/pairs.tsv",
     "sample_qc/papers.md",
     "sample_qc/pca/pca.tsv",
@@ -43,10 +48,5 @@
     "sample_qc/pca/pca_meta.json",
     "sample_qc/provenance.json",
     "sample_qc/publication.json"
-  ],
-  "table_migration": {
-    "from_schema": 1,
-    "to_schema": 2,
-    "commit": "42709da20aa41cc5459eab5778de926fcd38dbd3"
-  }
+  ]
 }

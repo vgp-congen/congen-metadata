@@ -1,6 +1,6 @@
 # *Anser cygnoides* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
 **7 of 302** samples in the default cohort across 2 populations. **222 of 302** pass QC.
 
@@ -88,7 +88,7 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [GF49](https://www.ncbi.nlm.nih.gov/biosample/SAMN16814005/) (SAMN16814005) | Chinese domestic geese | **Sample type** | type bred line |  |
 | [G_GE_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN26533447/) (SAMN26533447) | Chinese domestic geese | **Sample type** | type bred line |  |
 | [G_GE_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN26533448/) (SAMN26533448) | Chinese domestic geese | **Sample type** | type bred line |  |
-| [G_GE_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN26533449/) (SAMN26533449) | Chinese domestic geese | **QC failure** | QC fail: widespread allele-balance distortion and other-allele reads at homozygous sites (mixed DNA) | [DEC12](decisions.md#dec12) |
+| [G_GE_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN26533449/) (SAMN26533449) | Chinese domestic geese | **QC failure** | QC fail: widespread allele-balance distortion and other-allele reads at homozygous sites (mixed DNA strongly suspected) | [DEC18](decisions.md#dec18) |
 | [G_GE_4](https://www.ncbi.nlm.nih.gov/biosample/SAMN26533450/) (SAMN26533450) | Chinese domestic geese | **Sample type** | type bred line |  |
 | [G_GE_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN26533451/) (SAMN26533451) | Chinese domestic geese | **Sample type** | type bred line |  |
 | [G_HY_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN26533461/) (SAMN26533461) | Chinese domestic geese | **Sample type** | type bred line |  |
@@ -259,8 +259,8 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [A_9_4](https://www.ncbi.nlm.nih.gov/biosample/SAMN28159899/) (SAMN28159899) | — | **QC failure** | non-WGS: RNA-seq, ATAC/chromatin |  |
 | [A_9_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN28159900/) (SAMN28159900) | — | **QC failure** | non-WGS: RNA-seq, ATAC/chromatin |  |
 | [A_9_6](https://www.ncbi.nlm.nih.gov/biosample/SAMN28159901/) (SAMN28159901) | — | **QC failure** | non-WGS: RNA-seq, ATAC/chromatin |  |
-| [CB01](https://www.ncbi.nlm.nih.gov/biosample/SAMN16538650/) (SAMN16538650) | — | **Sample type** | type bred line | [DEC3](decisions.md#dec3) |
-| [Goose assembly](https://www.ncbi.nlm.nih.gov/biosample/SAMN13281505/) (SAMN13281505) | — | **Sample type** | type bred line | [DEC3](decisions.md#dec3) |
+| [CB01](https://www.ncbi.nlm.nih.gov/biosample/SAMN16538650/) (SAMN16538650) | — | **Sample type** | type bred line | [DEC17](decisions.md#dec17) |
+| [Goose assembly](https://www.ncbi.nlm.nih.gov/biosample/SAMN13281505/) (SAMN13281505) | — | **Sample type** | type bred line | [DEC17](decisions.md#dec17) |
 | [HLTG_B0181](https://www.ncbi.nlm.nih.gov/biosample/SAMN12896863/) (SAMN12896863) | — | **QC failure** | other species: Anser anser |  |
 | [HLTG_B0244](https://www.ncbi.nlm.nih.gov/biosample/SAMN12896850/) (SAMN12896850) | — | **QC failure** | other species: Anser anser |  |
 | [HLTG_B0362](https://www.ncbi.nlm.nih.gov/biosample/SAMN12896860/) (SAMN12896860) | — | **QC failure** | other species: Anser anser |  |
@@ -400,6 +400,22 @@ The undomesticated swan geese carry more heterozygosity than the domestic breeds
 
 229 of 302 samples have filtered estimates.
 
+## Swan 36
+
+![Swan 36](figures/swan-36.png)
+
+## Swan cohort
+
+![Swan cohort](figures/swan-cohort.png)
+
+## Swan dna
+
+![Swan dna](figures/swan-dna.png)
+
+## Swan hybrids
+
+![Swan hybrids](figures/swan-hybrids.png)
+
 ## Populations
 
 ### Swan goose (undomesticated)
@@ -410,10 +426,12 @@ The undomesticated swan geese carry more heterozygosity than the domestic breeds
 
 211 samples. Domestic breeds derived from the swan goose ([P2:Results] "most Chinese domestic goose breeds originated from the swan goose"; [P1:Introduction] "Chinese geese (except for the Yili goose breed) descended from the swan goose"). One broad group for the bred animals, with strong internal breed structure: a north-south gradient on report PC1 (Zi and Huoyan geese against the Guangdong breeds) and separate Lion-head and Magang/Wuzong clusters on PC2 ([P3:Results] Huoyan and southern breeds separate at K = 2). Analyses of variation should treat breeds as strata. Duplicate copies, the two greylag hybrids, pools and non-WGS samples are unassigned; the Landes geese are another species.
 
+[Sample composition, ancestry and sex chromosomes in the swan goose](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

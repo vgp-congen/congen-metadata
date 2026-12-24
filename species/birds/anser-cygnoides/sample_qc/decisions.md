@@ -1,6 +1,6 @@
 # *Anser cygnoides* · Review decisions
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **16 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -11,17 +11,17 @@ Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README
 | [DEC9](#dec9) | Data type | Are the WugangTong and Taihu samples pools of several geese? | settled |
 | [DEC4](#dec4) | Sample type | What is the origin of the five geese recorded as "Wild swan goose" (PRJNA813978)? | settled |
 | [DEC7](#dec7) | Sample type | What is the sample type of the domestic-breed geese? | settled |
-| [DEC1](#dec1) | QC or identity | How are relationships calibrated in this cohort of 229 individual WGS geese? | settled |
 | [DEC2](#dec2) | QC or identity | Are the geese recorded as Landes another species? | settled |
 | [DEC15](#dec15) | QC or identity | What is the default cohort, pruned for close relatives? | settled |
 | [DEC16](#dec16) | QC or identity | Which populations can be assigned? | settled |
-| [DEC3](#dec3) | Other | Do the Tianfu genome goose and Sichuan White CB01 carry recent greylag ancestry? | settled |
+| [DEC19](#dec19) | QC or identity | How are relationships calibrated in this cohort of 229 individual WGS geese? | settled |
 | [DEC5](#dec5) | Other | What is the origin of the four swan geese of P2 (PRJNA767757)? | settled |
 | [DEC6](#dec6) | Other | What is the origin of the zoo-held swan goose of P10? | settled |
 | [DEC8](#dec8) | Other | Are the Sichuan White embryo and tissue runs whole-genome sequencing? | settled |
-| [DEC12](#dec12) | Other | Are the genotypes of Gang goose G_GE_3 usable? | settled |
 | [DEC13](#dec13) | Other | Are the genotypes of the Zhedong genome goose (BGI_Goose) usable? | settled |
 | [DEC14](#dec14) | Relatedness | How are the swan geese SG1, SG2 and SG3 related? | settled |
+| [DEC17](#dec17) | Other | Do the Tianfu genome goose and Sichuan White CB01 carry recent greylag ancestry? | settled |
+| [DEC18](#dec18) | Other | Are the genotypes of Gang goose G_GE_3 usable? | settled |
 
 ## DEC10
 
@@ -98,21 +98,6 @@ domestic breeds by record and paper
 P1; P2; P3; P4; P5; P6; P7; P8; P9; P11; P12; biosamples.tsv breed fields  
 Policy 19, 9
 
-## DEC1
-
-**How are relationships calibrated in this cohort of 229 individual WGS geese?**
-
-QC or identity · Settled by an agent · 2026-12-21 · Affects species
-
-Filtered KING on 38 autosomes: same genome at 0.50 with no opposite homozygotes; likely first degree at about 0.18-0.28 with IBS0 at or below 0.003-0.0045 (parent and offspring near 0); second degree or weaker at about 0.09-0.17 with IBS0 0.004-0.007; same-breed background up to about 0.06-0.09 with IBS0 0.008-0.014 in inbred breeds. No whole-row shifts apart from inbred LH04 and LH05 and the two greylag hybrids, which have very negative KING to everyone. Shallow pairs (under 30,000 joint sites) get lower confidence.
-
-**Rationale**  
-species calibration from the full matrix, documented same-data duplicates and the swan-goose family
-
-**Evidence**  
-kinship/kinship.html; kinship/pairs_stats.tsv; kinship/samples_stats.tsv; kinship/known_pairs.tsv; kinship/whole/  
-Policy 25, 34, 41
-
 ## DEC2
 
 **Are the geese recorded as Landes another species?**
@@ -158,20 +143,28 @@ major genetic structure and published origin of the domestic breeds
 populations.tsv; pca/; P1; P2; P3  
 Policy 42
 
-## DEC3
+## DEC19
 
-**Do the Tianfu genome goose and Sichuan White CB01 carry recent greylag ancestry?**
+**How are relationships calibrated in this cohort of 229 individual WGS geese?**
 
-Other · Settled by an agent · 2026-12-21 · Affects SAMN13281505; SAMN16538650
+QC or identity · Settled by an agent · 2026-12-23 · Affects species
 
-Yes for both: flag: hybrid between Anser anser and Anser cygnoides. Tianfu is a composite Landes x Sichuan White breed (P5) with Landes-type alleles across 30 of 32 chromosomes (share 0.56); CB01 has heterozygous Landes-type blocks on whole chromosomes (share 0.19, almost no Landes-type homozygotes), a recent backcross pattern, while its batch-mates show none. Mixed DNA excluded by ordinary allele balance. Independent reviewer agreed. Both bred lines; projected in the PCA.
+Filtered KING on 37 autosomes (chromosome 36 excluded): same genome at 0.50 with no opposite homozygotes; likely first degree at about 0.18-0.28 with IBS0 at or below 0.003-0.0045 (parent and offspring near 0); second degree or weaker at about 0.09-0.17 with IBS0 0.004-0.007; same-breed background up to about 0.06-0.09 with IBS0 0.008-0.014 in inbred breeds. No whole-row shifts apart from inbred LH04 and LH05 and the two greylag hybrids, which have very negative KING to everyone. Shallow pairs (under 30,000 joint sites) get lower confidence.
 
 **Rationale**  
-composite breed record and per-chromosome ancestry markers
+Panel count correction from the committed chromosome list. All thresholds and relationship calls are unchanged. Pair evidence now cites this correction.
 
 **Evidence**  
-P5; P11; investigations/ancestry_markers.py; kinship/samples_stats.tsv  
-Policy 28, 48
+kinship/kinship.html; kinship/pairs_stats.tsv; kinship/samples_stats.tsv; kinship/known_pairs.tsv; kinship/whole/; kinship/panel.json; pca/pca_meta.json  
+Policy 25, 34, 41
+
+<details>
+<summary>Earlier decisions · DEC1</summary>
+
+**DEC1** · 2026-12-21 · agent  
+Filtered KING on 38 autosomes: same genome at 0.50 with no opposite homozygotes; likely first degree at about 0.18-0.28 with IBS0 at or below 0.003-0.0045 (parent and offspring near 0); second degree or weaker at about 0.09-0.17 with IBS0 0.004-0.007; same-breed background up to about 0.06-0.09 with IBS0 0.008-0.014 in inbred breeds. No whole-row shifts apart from inbred LH04 and LH05 and the two greylag hybrids, which have very negative KING to everyone. Shallow pairs (under 30,000 joint sites) get lower confidence.
+
+</details>
 
 ## DEC5
 
@@ -218,21 +211,6 @@ library names, project text, ENA design and paper
 D2; bioprojects.tsv PRJNA835238 and PRJNA835242; P8; runs.tsv  
 Policy 24, 26
 
-## DEC12
-
-**Are the genotypes of Gang goose G_GE_3 usable?**
-
-Other · Settled by an agent · 2026-12-21 · Affects SAMN26533449
-
-No: fail by judgement. Widespread allele-balance distortion in both tails, other-allele reads at homozygotes rising with cohort allele frequency, a heterozygote excess and a raised directed shift to every partner, on 23 of 25 well-covered autosomes, against the other 62 animals above 20x: mixed DNA from another goose. Independent reviewer agreed (moderate to high).
-
-**Rationale**  
-compelling genome-wide distortion with a mixture signature
-
-**Evidence**  
-kinship/samples_stats.tsv; kinship/hom_bins.tsv; kinship/chromosome_stats.tsv; kinship/qc_comparisons.tsv  
-Policy 23, 47
-
 ## DEC13
 
 **Are the genotypes of the Zhedong genome goose (BGI_Goose) usable?**
@@ -262,3 +240,49 @@ opposite-homozygote and KING calibration within the swan geese
 **Evidence**  
 kinship/pairs_stats.tsv; kinship/kinship.html  
 Policy 41, 25
+
+## DEC17
+
+**Do the Tianfu genome goose and Sichuan White CB01 carry recent greylag ancestry?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMN13281505; SAMN16538650
+
+Keep both hybrid flags and PCA projections. The Tianfu maternal line shows a mosaic of both ancestries. CB01 has long heterozygous blocks and only nine Landes-type homozygotes at the diagnostic markers. The pattern fits recent greylag ancestry with possible backcrossing. The pedigree is undocumented. Normal allele balance and the block structure favour ancestry over a mixture.
+
+**Rationale**  
+Published breed history and the genomic distribution of ancestry markers. The exact crossing history remains uncertain.
+
+**Evidence**  
+P5; P11; investigations/ancestry_markers.py; kinship/samples_stats.tsv; publication/notes.md; publication/swan-hybrids.png  
+Policy 28, 48
+
+<details>
+<summary>Earlier decisions · DEC3</summary>
+
+**DEC3** · 2026-12-21 · agent  
+Yes for both: flag: hybrid between Anser anser and Anser cygnoides. Tianfu is a composite Landes x Sichuan White breed (P5) with Landes-type alleles across 30 of 32 chromosomes (share 0.56); CB01 has heterozygous Landes-type blocks on whole chromosomes (share 0.19, almost no Landes-type homozygotes), a recent backcross pattern, while its batch-mates show none. Mixed DNA excluded by ordinary allele balance. Independent reviewer agreed. Both bred lines; projected in the PCA.
+
+</details>
+
+## DEC18
+
+**Are the genotypes of Gang goose G_GE_3 usable?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMN26533449
+
+Keep the DNA quality failure. Widespread allele-balance distortion and frequency-dependent other-allele reads at homozygotes strongly suggest mixed DNA. G_GE_2 is related to G_GE_3 and the comparison within the breed does not identify a donor.
+
+**Rationale**  
+Multiple autosomal indicators support a failure for ordinary use. The cause remains inferential.
+
+**Evidence**  
+kinship/samples_stats.tsv; kinship/hom_bins.tsv; kinship/chromosome_stats.tsv; kinship/qc_comparisons.tsv; investigations/scores.py; publication/swan-dna.png  
+Policy 23, 47
+
+<details>
+<summary>Earlier decisions · DEC12</summary>
+
+**DEC12** · 2026-12-21 · agent  
+No: fail by judgement. Widespread allele-balance distortion in both tails, other-allele reads at homozygotes rising with cohort allele frequency, a heterozygote excess and a raised directed shift to every partner, on 23 of 25 well-covered autosomes, against the other 62 animals above 20x: mixed DNA from another goose. Independent reviewer agreed (moderate to high).
+
+</details>

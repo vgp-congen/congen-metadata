@@ -5,13 +5,13 @@
   "group": "birds",
   "assembly": "GCA_040182565.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-m56",
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
     "released_on": "2026-12-23",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "21b3ea92f726f64eac8da4f5a76bee059e582541",
     "note": null
   },
   "agents": [
@@ -564,10 +564,10 @@
       "label": "G_GE_3",
       "population": "Chinese domestic geese",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and other-allele reads at homozygous sites (mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and other-allele reads at homozygous sites (mixed DNA strongly suspected)",
       "retained": null,
       "decisions": [
-        "DEC12"
+        "DEC18"
       ]
     },
     {
@@ -2128,7 +2128,7 @@
       "reason": "type bred line",
       "retained": null,
       "decisions": [
-        "DEC3"
+        "DEC17"
       ]
     },
     {
@@ -2139,7 +2139,7 @@
       "reason": "type bred line",
       "retained": null,
       "decisions": [
-        "DEC3"
+        "DEC17"
       ]
     },
     {
@@ -3816,6 +3816,30 @@
       "options": "",
       "color_by": "type",
       "note": "229 of 302 samples have filtered estimates."
+    },
+    {
+      "name": "swan-36",
+      "file": "figures/swan-36.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "swan-cohort",
+      "file": "figures/swan-cohort.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "swan-dna",
+      "file": "figures/swan-dna.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "swan-hybrids",
+      "file": "figures/swan-hybrids.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

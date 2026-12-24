@@ -14,7 +14,7 @@ PRJNA656093 (a Lion-head genome). P13 (Zhang et al. 2025) reuses PRJNA722049, PR
 is used in Chinese goose studies. Per-sample yields match the sheet runs for P2, P3 and P5 (P2/P3 report clean
 data at 0.78-0.98 of the SRA bases; P5 clean reads equal the SRA bases exactly). P1 has no per-sample table.
 
-## Species identity and hybrid ancestry (DEC2, DEC3)
+## Species identity and hybrid ancestry (DEC2, DEC17)
 
 **Landes geese are Anser anser.** 36 BioSamples carry organism "Anser cygnoides" but breed "Landes" or "Landes
 geese": SAMN12896844; SAMN12896845; SAMN12896846; SAMN12896847; SAMN12896848; SAMN12896849; SAMN12896850;
@@ -45,15 +45,14 @@ SAMN12886251; SAMN12886252; SAMN12886253; SAMN12886254; SAMN12886255; SAMN128862
 - SAMN13281505 (Tianfu maternal line genome animal, P11). P5: "The Tianfu meat geese breed was a composite of
   87.5 % Landes (A. anser) and 12.5 % of Sichuan White geese". Markers: Landes-type allele share 0.56 (480
   swan-type homozygous, 985 heterozygous, 730 Landes-type homozygous), non-swan calls on 30 of 32 chromosomes in a
-  mosaic (chromosome 3 mostly Landes-type, chromosome 1 mostly heterozygous). Pipeline PC2 midway. Allele balance
-  ordinary, so not mixed DNA. The 87.5% figure is for the meat breed; this maternal-line animal is about half.
+  mosaic (chromosome 3 mostly Landes-type, chromosome 1 mostly heterozygous). Pipeline PC2 midway. Ordinary allele balance
+  and chromosomal blocks favour ancestry over a mixture. The 87.5% figure is for the meat breed; the marker share in this maternal-line animal is an approximate indicator of ancestry.
   `flag: hybrid between Anser anser and Anser cygnoides`.
 - SAMN16538650 (CB01, Sichuan White, PRJNA671609). No record of a cross; the same university farm keeps Landes,
   Sichuan White and Tianfu geese (P5 Methods). Markers: share 0.19 made almost entirely of heterozygous calls
   (1391 / 792 / 9), in whole-chromosome blocks (chromosomes 4, 5 and 16, CM079380.1, CM079381.1 and CM079392.1,
-  nearly all heterozygous; many chromosomes clean), the signature of a recent backcross; batch-mate CB02 scores 0.011. Highest heterozygosity in
-  its batch (filtered F -0.12 against about 0.17). Mixed DNA is excluded by ordinary allele balance and clean
-  chromosomes. The call rests on the marker analysis; PCA barely moves it. Same flag.
+  nearly all heterozygous; many chromosomes clean), consistent with recent hybrid ancestry and possible backcrossing. The pedigree is undocumented. Batch-mate CB02 scores 0.011. Highest heterozygosity in
+  its batch (filtered F -0.12 against about 0.17). Ordinary allele balance and the distribution across chromosomes favour ancestry over a DNA mixture. The call rests on the marker analysis; PCA barely moves it. Same flag.
 - Wild swan geese, SG geese and the zoo goose score 0.06-0.07, slightly above the domestic breeds (0.01-0.02), as
   scattered heterozygous calls with no blocks: shared ancestral variation in a more diverse lineage, not
   introgression. No note.
@@ -108,19 +107,26 @@ swan goose, unrelated to the others.
 Independent reviewer: wild (possible) for both groups (low and low-to-moderate confidence; `unknown` defensible
 for the G_SW geese), captive (possible) for the zoo bird. No disagreement.
 
-## Chromosome panel and kinship calibration (DEC1)
+## Chromosome panel and kinship calibration (DEC19)
 
 - Panel: 37 autosomes (CM079377.1-CM079414.1 without CM079412.1); Z (CM079416.1) and W (CM079415.1)
   sex-linked; no organellar sequence. Among the 63 animals above 20x, Z depth relative to the autosomes is about
   0.45 in 54 (46 recorded female, 8 unrecorded) and about 0.9 in 9 (6 recorded male), as ZW predicts.
   Heterozygosity on Z is about 0.025 in both groups, so part of the Z panel is diploid or cross-mapped in
   females; Z is out of the primary panel anyway.
-- Chromosome 36 (CM079412.1, 156 QC SNPs) has heterozygosity about 0.45-0.55 in recorded females and in animals
-  with single-dose Z, and about 0.01-0.04 in animals with double-dose Z, at ordinary depth: a sex-associated
-  pattern (W-gametolog or W-derived segment). It was removed from the primary panel before the final runs.
-- Recorded sex conflicts with these two indicators for a few animals, all bred lines: SAMN13281505 and
-  SAMN15770947 (recorded female, double-dose Z, low chromosome-36 heterozygosity) and the PRJNA662026 animals
-  (all recorded male, most with female-like chromosome 36). No sex label is changed (AGENTS).
+- DEC19 corrects the chromosome count in DEC1. Its thresholds and the pair assessments remain unchanged.
+  The final panel in kinship/panel.json contains 37, with chromosome 36 excluded. The PCA uses the same panel.
+- At the 156 QC SNPs on chromosome 36 (CM079412.1), the 176 birds with Z/autosome median depth below 0.7
+  have 37.0–54.7% heterozygous calls. The 53 above that threshold have 0–7.34%. Recorded sexes agree with
+  this grouping for all 90 birds with recorded sex in PRJNA989585 and PRJNA813978 combined.
+- Of 148 individual genomes with sex recorded, 41 disagree with the genomic pattern. Of the 39 recorded
+  males with a ZW-like pattern, 22 are from PRJNA722049, 16 from PRJNA662026 and one is SG3
+  (SAMN21928435, PRJNA767757). The two recorded females with a ZZ-like pattern are SAMN13281505 and
+  SAMN15770947. Keep submitted labels. No selected bird has a discrepancy.
+- A comparison with greylag goose GCA_964211835.1 found ordered matches to W (OZ124267.1, 10.95–13.69 Mb)
+  across most of chromosome 36. We checked G_GE_1, G_GE_5, G_WZ_5 and G_WZ_4 using indexed BAM intervals.
+  Most male reads sampled from the first 1.5 Mb matched Z when remapped against greylag Z and W alone.
+  W origin and Z cross-mapping are likely. The physical placement remains unresolved.
 - Calibration over 229 individual WGS animals (kinship.html, pairs_stats.tsv): same genome at filtered KING
   0.50 with no opposite homozygotes; likely first degree at about 0.18-0.28 with IBS0 at or below 0.003-0.0045
   (parent and offspring near zero); second degree or weaker at about 0.09-0.17 with IBS0 0.004-0.007; same-breed
@@ -158,14 +164,14 @@ sibling mating). Against SG4 each has 451-502 opposite homozygotes with KING nea
 relative`, `separate`, high confidence. The five G_SW geese, SG4 and the zoo bird are unrelated to everyone.
 Independent reviewer agreed.
 
-## DNA quality (DEC12, DEC13)
+## DNA quality (DEC18, DEC13)
 
 Every cohort member was screened against its batch group (comparison_groups.tsv) on filtered F, F_MISS, allele
 balance (ab_shift, ab_mid_def, both tails), homozygote other-allele reads, heterozygote ratio, private-site
 balance, the damage screen (C>T skew and private counts) and transversion sensitivity. Outliers:
 
 - **SAMN26533449** (G_GE_3, Gang goose, 28x): fail by judgement, "widespread allele-balance distortion and
-  other-allele reads at homozygous sites (mixed DNA)". Against the other 62 animals above 20x: heterozygotes below
+  other-allele reads at homozygous sites (mixed DNA strongly suspected)". Against the other 62 animals above 20x: heterozygotes below
   20% ALT 0.047 (median 0.0086; second only to SAMN01830643) and above 80% ALT 0.035 (median 0.0037, highest);
   mid-band deficit 0.107 (median 0.040); median directed shift 0.030 (median 0.006); other-allele read fraction at
   homozygotes rising steadily across all 20 cohort-frequency bins to 0.03, slope 0.019 (median 0.002, next
@@ -173,7 +179,7 @@ balance, the damage screen (C>T skew and private counts) and transversion sensit
   autosomes), a heterozygote excess (ratio 1.11, filtered F 0.027 against 0.088-0.110 in its four Gang
   batch-mates), and a strongest partner (G_GE_2, shift 0.061, gap 0.014). One NovaSeq run like its batch-mates,
   so depth and platform do not explain it; lower inbreeding alone would not raise both tails and the
-  frequency-dependent homozygote signal. The donor is not identified (G_GE_2 is also a second-degree relative).
+  frequency-dependent homozygote signal. G_GE_2 is also a probable second-degree relative. At sites where one of the four other Gang geese uniquely carries a different allele within the comparison group, reads from G_GE_3 support alleles characteristic of all four birds. No donor is identified (investigations/scores.py).
   Reviewer: fail, moderate to high; pass with concern only if "material" is read strictly, since the mixture
   fraction is a few percent.
 - **SAMN01830643** (BGI_Goose, the Zhedong genome animal of P9, 28x, four runs from two library sets of 2013 and
@@ -203,6 +209,7 @@ No animal has filtered F at or above 0.90; none lacks kinship information.
 Candidates: the nine passing `wild (possible)` geese. Selected: SAMN26533436; SAMN26533437; SAMN26533438;
 SAMN26533439; SAMN26533440; SAMN21928434; SAMN21928436. SAMN21928433 and SAMN21928435 leave as close relatives of
 SAMN21928434 (the family keeps one member, the deepest). The zoo bird is captive (possible) and not a candidate.
+Project, sex and coverage coincide. The five G_SW birds are ZW-like at 27–29× and SG2 and SG4 are ZZ-like at 9–10×.
 Limitations: every selected animal is `wild (possible)`; no sampling place is known, so geographic coverage of the
 wild swan goose range cannot be judged; the two studies' animals are unrelated across sets. The PCA fit keeps
 SG3 rather than SG2 from the family (pca.py breaks ties differently from derive.py; proposals.md).
@@ -243,3 +250,10 @@ Two independent reviews (Fable), each given the rules and evidence before any an
   PCA (PC1-2, PC1-4), relatedness, QC and heterozygosity figures, populations and the reanalysis notes; papers.md
   lists every BioProject with its source or search record.
 - Open decisions: none.
+
+## Human review
+
+Tim approved the seven-bird default cohort, population assignments and all existing QC outcomes on 2026-12-23.
+DEC17 and DEC18 qualify the proposed backcross history and mixture interpretation. The review corrects the
+sex discrepancy count and the historical chromosome count in DEC1 (DEC19). See publication/notes.md and its four
+figures. The assembly follow-up remains separate from this sample review.
