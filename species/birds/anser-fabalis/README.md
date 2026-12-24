@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_965250395.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_965250395.1/) · **bAnsFab1.1** · Chromosome level &nbsp; · &nbsp; ⚠️ [GenomeArk validation pass with notes](VALIDATION.md)
 
-**10 samples** · **7** in the default cohort · **24.6×** median cohort depth (20.9–28.3×)
+**10 samples** · **8** in the default cohort · **24.7×** median cohort depth (20.9–28.3×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -13,32 +13,33 @@
 > [Full report](VALIDATION.md)
 
 > [!WARNING]
-> Only 7 samples are in the default cohort.
+> Only 8 samples are in the default cohort.
 
 ## Sampling and population structure
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **6** have only a place name. **1** has no reported location. The PCA uses **9 fitted samples** and 66,185 SNPs. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **7** have only a place name. **1** has no reported location. The PCA uses **10 fitted samples** and 72,722 SNPs. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
 
-Report PCA of passing birds: no structure among the wild Taiga Bean Geese; each axis isolates a single bird, and the captive Tundra Bean Goose (AnSe01U01) and the inbred captive AnFa01U01 sit apart from the wild birds.
+PC1 separates the captive Tundra Bean Goose (AnSe01U01) and PC2 separates the inbred captive Taiga Bean Goose (AnFa01U01). The eight remaining birds form no clear subgroups.
 
 [Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
-| Taiga Bean Goose, Fennoscandian migrants | Finland, unknown | 8 | 7 | 0 |
+| Taiga Bean Goose, Fennoscandian migrants | Finland, unknown | 8 | 8 | 0 |
 | Unassigned | Unknown | 2 | 0 | 0 |
-| **Total** | | **10** | **7** | **0** |
+| **Total** | | **10** | **8** | **0** |
 
 [How populations were assigned](sample_qc/README.md#populations)
 
 <details>
-<summary>Samples without coordinates (7)</summary>
+<summary>Samples without coordinates (8)</summary>
 
 | Sample | Recorded origin | Location notes |
 |---|---|---|
 | [AnFa01U02](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505024/) | Unknown | Museum specimen NRM 20006268, collected December 1996; the museum record gives no locality or country and the study lists locality NA. Wild origin unknown. |
+| [AnFa01U03](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505025/) | Finland: Lokka Tekoallas | Hunted on migration; breeding origin unknown. |
 | [AnFa01U04](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505026/) | Finland: Liminka | Hunted on migration; breeding origin unknown. |
 | [AnFa01U05](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505027/) | Finland: Selänpää | Hunted on migration; breeding origin unknown. |
 | [AnFa01U06](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6505028/) | Finland: Kankaanpää | Hunted on migration; breeding origin unknown. |
@@ -50,15 +51,14 @@ Report PCA of passing birds: no structure among the wild Taiga Bean Geese; each 
 
 ## Sample quality and selection
 
-**9 of 10** pass sample QC. **7** enter the default cohort. 5 remain with the strict DNA filter.
+**10 of 10** pass sample QC. **8** enter the default cohort. 5 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-23. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
-| [AnFa01U03](sample_qc/decisions.md#dec8) | Taiga Bean Goose, Fennoscandian migrants | QC failure |
 | [AnFa01U01](sample_qc/decisions.md#dec3) | Unassigned | sample type |
 | [AnSe01U01](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
 
@@ -67,9 +67,16 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
+**Additional findings**
+
+- [Uneven sequencing coverage](sample_qc/notes.md#uneven-sequencing-coverage)
+- [Sex chromosome interpretation](sample_qc/notes.md#sex-chromosome-interpretation)
+- [Sample identity and the captive taiga bean goose](sample_qc/notes.md#sample-identity-and-the-captive-taiga-bean-goose)
+- [Population and sampling considerations](sample_qc/notes.md#population-and-sampling-considerations)
+
 ## Getting the data
 
-The VCFs contain **all 10 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **7 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 10 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **8 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
 
 > [!WARNING]
 > **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
@@ -96,7 +103,7 @@ Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
 awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
-wc -l default.txt   # expected 7
+wc -l default.txt   # expected 8
 ```
 
 </details>
@@ -127,7 +134,7 @@ GenomeArk validation · pass with notes on 2026-12-03. This checks consistency b
 | Reference | bAnsFab1.1 · `GCA_965250395.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 14 sheet rows · 10 samples · 879 contigs |
-| Depth | Median and range of mean mapped read depth across 7 samples in the default cohort |
+| Depth | Median and range of mean mapped read depth across 8 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
