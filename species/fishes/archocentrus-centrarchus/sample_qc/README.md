@@ -1,6 +1,6 @@
 # *Archocentrus centrarchus* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-22 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
 **20 of 24** samples in the default cohort across 2 populations. **21 of 24** pass QC.
 
@@ -130,4 +130,4 @@ The three quaddRAD pools fail on depth (0.4x) and missingness (about 0.9) as wel
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

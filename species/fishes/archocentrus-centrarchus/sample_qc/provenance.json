@@ -3,24 +3,24 @@
   "species": "archocentrus-centrarchus",
   "assembly": "GCA_007364275.2",
   "evidence_repository": "sample-evidence-v2",
-  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "evidence_commit": "ca568241f9c8627d8f08bbf88203cd79a09dbc19",
   "uncommitted_changes": false,
   "review": {
-    "state": "review",
-    "status": "unreviewed",
+    "state": "done",
+    "status": "accepted",
     "lead": "v2-b60",
     "released_on": "2026-12-22",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "6f71684177877628cd35523939c6f39fd365aaf8",
     "note": null
   },
   "agents": [
     "v2-b60"
   ],
   "exporter": {
-    "version": "0.1.0",
-    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+    "version": "0.2.0",
+    "commit": "ca568241f9c8627d8f08bbf88203cd79a09dbc19",
     "modified": false
   },
   "files": [
@@ -42,10 +42,5 @@
     "sample_qc/pca/pca_meta.json",
     "sample_qc/provenance.json",
     "sample_qc/publication.json"
-  ],
-  "table_migration": {
-    "from_schema": 1,
-    "to_schema": 2,
-    "commit": "42709da20aa41cc5459eab5778de926fcd38dbd3"
-  }
+  ]
 }
