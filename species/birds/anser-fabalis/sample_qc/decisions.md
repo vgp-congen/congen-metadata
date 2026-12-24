@@ -1,22 +1,22 @@
 # *Anser fabalis* · Review decisions
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **13 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
 | [DEC5](#dec5) | QC or identity | Should SAMEA104378310, identified as Tundra Bean Goose (Anser serrirostris), fail as another species? | settled |
-| [DEC9](#dec9) | QC or identity | Which passing birds need a DNA quality note and none a concern? | settled |
+| [DEC15](#dec15) | QC or identity | Which passing birds need a DNA quality note and none a concern? | settled |
 | [DEC3](#dec3) | Other | Which animal do the sheet runs of SAMEA104378308 come from, and what is its origin? | settled |
 | [DEC4](#dec4) | Other | What is the origin of SAMEA104378310 (Tundra Bean Goose)? | settled |
 | [DEC6](#dec6) | Other | What are the origin and provenance of SAMEA6505024 (museum specimen NRM 20006268)? | settled |
 | [DEC7](#dec7) | Other | What are the origin and provenance of the seven Finnish Taiga Bean Geese? | settled |
-| [DEC8](#dec8) | Other | Are the genotypes of SAMEA6505025 (AnFa01U03) usable for ordinary population genomics? | settled |
 | [DEC10](#dec10) | Relatedness | How do kinship statistics calibrate in this cohort, and are any birds related? | settled |
-| [DEC11](#dec11) | Relatedness | What is the default cohort, pruned for close relatives? | settled |
 | [DEC12](#dec12) | Other | Which biological populations are supported? | settled |
-| [DEC13](#dec13) | Other | Does the assembly Z label behave as a sex chromosome in this cohort? | settled |
+| [DEC14](#dec14) | Other | Are the genotypes of SAMEA6505025 (AnFa01U03) usable for ordinary population genomics? | settled |
+| [DEC16](#dec16) | Relatedness | What is the default cohort, pruned for close relatives? | settled |
+| [DEC17](#dec17) | Other | How does Z vary across birds and regions? | settled |
 | [DEC1](#dec1) | Metadata | Which paper generated the PRJEB20373 sheet runs? | settled |
 | [DEC2](#dec2) | Metadata | Which paper generated the PRJEB35788 sheet runs? | settled |
 
@@ -35,20 +35,28 @@ Independent identification exists (title, P2 Table 1 and S1) but the genetics do
 P2, P1, D6, kinship/pairs_stats.tsv, kinship/samples_stats.tsv, archive plink.eigenvec  
 Policy 27, 48
 
-## DEC9
+## DEC15
 
 **Which passing birds need a DNA quality note and none a concern?**
 
-QC or identity · Settled by an agent · 2026-12-22 · Affects SAMEA104378308; SAMEA6505026; SAMEA6505031
+QC or identity · Settled by Tim (human) · 2026-12-23 · Affects SAMEA104378308; SAMEA6505025; SAMEA6505026; SAMEA6505031
 
-DNA quality notes on SAMEA104378308 (inbred, reference-identical haplotypes), SAMEA6505026 and SAMEA6505031 (GC-skewed coverage, chromosomes 1-7 below 10×); no concern for any passing bird
+Keep the previous notes on AnFa01U01, U04 and U09. Add a DNA quality note on U03 for severe GC-dependent depth variation and heterozygote dropout ([DEC14](#dec14)). No passing bird has a DNA quality concern.
 
 **Rationale**  
-Filtered statistics of all three are ordinary at adequate depth; the findings affect how users filter, not whether the calls are usable
+Calls in well-covered regions can be informative. Mean depth overstates usable coverage, especially for U03.
 
 **Evidence**  
-kinship/samples_stats.tsv, kinship/chromosome_stats.tsv, investigations/ref_haplotype_scan.py  
+kinship/samples_stats.tsv, kinship/chromosome_stats.tsv, investigations/ref_haplotype_scan.py, [DEC14](#dec14), investigations/balance.tsv  
 Policy 23, 39, 47
+
+<details>
+<summary>Earlier decisions · DEC9</summary>
+
+**DEC9** · 2026-12-22 · agent  
+DNA quality notes on SAMEA104378308 (inbred, reference-identical haplotypes), SAMEA6505026 and SAMEA6505031 (GC-skewed coverage, chromosomes 1-7 below 10×); no concern for any passing bird
+
+</details>
 
 ## DEC3
 
@@ -110,21 +118,6 @@ P1: legally hunted geese on migration, 2010-2013, species by mtDNA; Table S1 giv
 P1, P4  
 Policy 19, 9
 
-## DEC8
-
-**Are the genotypes of SAMEA6505025 (AnFa01U03) usable for ordinary population genomics?**
-
-Other · Settled by an agent · 2026-12-22 · Affects SAMEA6505025
-
-Fail by judgement: low depth across most of the genome (chromosomes 1-7 at 3-5×, median genotype depth 6× despite mean 27.1×) with heterozygote dropout
-
-**Rationale**  
-GC-skewed library leaves 74% of the panel at 3-8×; 11% of panel genotypes pass standard filters; raw F 0.26 vs filtered -0.05; allele balance dispersed; spans every macrochromosome; independent review agreed (65%)
-
-**Evidence**  
-kinship/samples_stats.tsv, kinship/chromosome_stats.tsv, kinship/het_hist.tsv, kinship/substitutions.tsv, qc_report.tsv, D5, calls.md  
-Policy 23, 47
-
 ## DEC10
 
 **How do kinship statistics calibrate in this cohort, and are any birds related?**
@@ -139,21 +132,6 @@ Filtered KING, IBS0, k0 and DP sensitivity in kinship.html and pairs_stats.tsv; 
 **Evidence**  
 kinship/kinship.html, kinship/pairs_stats.tsv, kinship/samples_stats.tsv  
 Policy 25, 34, 41
-
-## DEC11
-
-**What is the default cohort, pruned for close relatives?**
-
-Relatedness · Settled by an agent · 2026-12-22 · Affects SAMEA6505024; SAMEA6505026-SAMEA6505031
-
-All seven passing wild or possibly wild birds (SAMEA6505024, SAMEA6505026-SAMEA6505031); no reviewed changes
-
-**Rationale**  
-No separate links; captive birds and the QC failure are not candidates
-
-**Evidence**  
-unrelated.tsv, pairs.tsv, samples.tsv  
-Policy 14, 41
 
 ## DEC12
 
@@ -170,20 +148,74 @@ No structure among the eight; P1 weak within-taxon structure; P5 no nuclear stru
 P1, P5, kinship/pairs_stats.tsv, pca/  
 Policy 42
 
-## DEC13
+## DEC14
 
-**Does the assembly Z label behave as a sex chromosome in this cohort?**
+**Are the genotypes of SAMEA6505025 (AnFa01U03) usable for ordinary population genomics?**
 
-Other · Settled by an agent · 2026-12-22 · Affects species
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMEA6505025
 
-Used as Z (sex-linked) and excluded from the primary panel; every bird looks ZZ (Z depth and heterozygosity like the macroautosomes), including SAMEA6505024 recorded male by its museum record, so the label cannot be tested against a female
+Pass AnFa01U03 with a DNA quality note. Keep it eligible for the default cohort. Account for severe GC-related coverage variation and heterozygote dropout when selecting genotypes.
 
 **Rationale**  
-No recorded females; Z behaves as expected for males
+Depth and genotype retention resemble greylags AnAn01U05 and AnAn01U09. Filtered F and kinship return to the cohort range. Among 2,091 called heterozygotes with GQ ≥20 and 61–120 allele reads, 95.4% have 30–70% alternate support. This supports retaining the bird with filtering guidance. It does not establish uniform callability.
 
 **Evidence**  
-D5, kinship/chromosome_stats.tsv, kinship/sex.tsv, D4  
+kinship/samples_stats.tsv, kinship/chromosome_stats.tsv, investigations/coverage_balance.py, investigations/balance.tsv, calls.md, D5  
+Policy 23, 39, 47
+
+<details>
+<summary>Earlier decisions · DEC8</summary>
+
+**DEC8** · 2026-12-22 · agent  
+Fail by judgement: low depth across most of the genome (chromosomes 1-7 at 3-5×, median genotype depth 6× despite mean 27.1×) with heterozygote dropout
+
+</details>
+
+## DEC16
+
+**What is the default cohort, pruned for close relatives?**
+
+Relatedness · Settled by Tim (human) · 2026-12-23 · Affects SAMEA6505024-SAMEA6505031
+
+Select all eight passing wild or possibly wild birds, including AnFa01U03 ([DEC14](#dec14)).
+
+**Rationale**  
+No first-degree or duplicate links. The two captive birds remain outside the default cohort.
+
+**Evidence**  
+unrelated.tsv, pairs.tsv, samples.tsv, [DEC14](#dec14)  
+Policy 14, 41
+
+<details>
+<summary>Earlier decisions · DEC11</summary>
+
+**DEC11** · 2026-12-22 · agent  
+All seven passing wild or possibly wild birds (SAMEA6505024, SAMEA6505026-SAMEA6505031); no reviewed changes
+
+</details>
+
+## DEC17
+
+**How does Z vary across birds and regions?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects species
+
+Retain Z as sex-linked and outside the primary panel. AnFa01U03, AnFa01U04 and AnFa01U06 likely have ZW genotypes. The other seven are consistent with ZZ. Keep inferred and recorded sex separate.
+
+**Rationale**  
+Beyond 15 Mb these three show reduced relative depth and 6–7% heterozygous calls. At 221 of 1,532 SNPs from 2.4 to 15 Mb all three are heterozygous and the other seven homozygous reference. W cross-mapping is plausible on this male assembly.
+
+**Evidence**  
+D5, D4, kinship/sex.tsv, investigations/z_regions.py, investigations/z_regions.tsv, publication/z.png  
 Policy 25, 44
+
+<details>
+<summary>Earlier decisions · DEC13</summary>
+
+**DEC13** · 2026-12-22 · agent  
+Used as Z (sex-linked) and excluded from the primary panel; every bird looks ZZ (Z depth and heterozygosity like the macroautosomes), including SAMEA6505024 recorded male by its museum record, so the label cannot be tested against a female
+
+</details>
 
 ## DEC1
 

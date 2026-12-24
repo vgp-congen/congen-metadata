@@ -76,7 +76,7 @@ a species (D6). POLICY 27 needs genetics that clearly separate it from the focal
 - private_sites 5397, the most (Taiga 2323-4320; AnFa01U02 4320 at a higher call rate); homozygous-ALT rate 0.122
   against 0.108-0.117.
 - Pipeline PCA PC1 isolates it, but eigenvalues are flat (1.28, 1.24, 1.18): each axis isolates one bird in a
-  cohort of ten. Report PCA the same (13.9% and 13.6% on PC1 and PC2).
+  cohort of ten. With U03 restored, the report PCA separates AnSe01U01 on PC1 (12.7%) and AnFa01U01 on PC2 (12.3%).
 - Confounds: it is the only normal bird of the 2016 library (100 bp reads, opposite GC bias), its batch-mate is the
   inbred AnFa01U01, and it is captive. P1 measured genome-wide FST 0.033 between the taxa and argues for subspecies.
 
@@ -90,12 +90,16 @@ Confidence moderate-high.
 P1 says its samples were "legally hunted geese during their migration" collected "in years 2010–2013", but its
 Table S1 gives AnFa01U02 as NRM 20006268, Museum Stockholm, Location "NA", Country Sweden, and GBIF (D4) dates the
 specimen to December 1996 with no country or locality. The methods statement therefore does not demonstrably cover
-this bird. For wild: a goose collected in the wintering month, no "Captive Bird" annotation (the same authors use
-one for NRM 996391 in P4), ordinary genotypes (filtered F -0.064, no runs of homozygosity) closest to the Finnish
-migrants (KING -0.002 with AnFa01U05). Against: museums accession captive birds and the record has no locality.
-`wild (possible)`, judgement. The Country column is filled for captive museum birds too, so "Sweden" may only
-reflect the museum: provenance left empty (POLICY 9), details in `location_notes`. Confidence moderate. The type
-change does not affect eligibility (`wild (possible)` is a candidate).
+this bird. The tissue collection dates could refer to retrieval of archived material. Both museum
+specimens in Table S1 predate that interval [D4]. The study's description of the nine Taiga Bean Geese
+as hunted migrants gives some support for wild origin, but no record ties this specimen to a hunt.
+Its December date and lack of a captive label carry little weight on their own. Its genotypes fit
+the Finnish migrant group (filtered F −0.064, KING −0.002 with AnFa01U05), which informs population
+assignment but cannot establish wild birth.
+
+Tim confirmed `wild (possible)` at review (DEC6). Keep locality and country empty. Sweden in the study
+table could refer to the museum. The catalogue gives no collection locality or country (POLICY 9).
+The specimen remains eligible for the default cohort.
 
 ## Finnish birds, SAMEA6505025-SAMEA6505031 (DEC7)
 
@@ -113,24 +117,27 @@ AnFa01U02 and +0.71 to +0.91 for the others). The 2016 libraries show the opposi
 measure, -0.93 on the reviewer's). The severity varies: chromosomes 1-7 (most of the genome; 1-9 are 74% of the
 panel) are at 22-24× in AnFa01U02, 15-21× in U05/U07, 10-15× in U06/U08, 7-10× in U04, 6-8× in U09 and 3-5× in U03.
 
-**AnFa01U03, SAMEA6505025: fail by judgement (DEC8).** It passes the fixed criteria (F_MISS 0.165, mean depth
-27.05) because the mean is carried by over-covered GC-rich microchromosomes (up to 84×).
-- Median genotype depth 6×; chromosomes 1-7 at 3-5×, 8-9 at 8×.
-- Only 10.9% of panel genotypes survive the standard filters (strict 4.1%); peers 31-97%.
-- Heterozygote dropout: raw F 0.258, filtered F -0.047; raw heterozygosity on chromosomes 1-4 0.16 against
-  0.25 in AnFa01U02; pipeline KING about -0.30 with every partner, -0.007 to -0.040 filtered.
-- At the few deep sites (486 heterozygotes at DP ≥ 15) allele balance is dispersed in all six substitution classes
-  (skew fraction 0.32-0.39, peers 0.17-0.31; ab_mid_def 0.190, batch median 0.059; shared_ab_out 0.083). Not
-  C>T-specific, so no sign of damage; consistent with over-amplified GC-rich fragments.
-- Regional check: the deficit covers every macrochromosome, not one region; the remaining microchromosome data are
-  themselves abnormal (extreme depth, dispersed balance). Mechanism (library GC bias) is clear and further
-  diagnosis would not change usability: ordinary genotype calling loses most of the genome to low depth or
-  filtering. Fail, `qc_problems` naming the low depth across most of the genome with heterozygote dropout.
-  Alternative considered: pass with a DNA quality note, because the surviving 11% of genotypes look ordinary
-  (filtered F, KING, het_ratio 1.045). Rejected: an ordinary user would get mostly 3-5× calls. Confidence moderate
-  (the reviewer also gave about 65%).
+**AnFa01U03, SAMEA6505025. Pass with notes (DEC14 supersedes DEC8).** The original review failed
+the bird because of heterozygote dropout across most of the genome. Tim restored it after comparing
+the evidence with two greylags that passed with similar coverage limitations.
 
-**Notes, no concerns (DEC9).**
+- Mean depth is 27.05× and the median called genotype has depth 6×. Chromosomes 1–7 have median depths
+  of 3–5×, while some GC-rich microchromosomes reach 84×. Raw F is 0.258 and filtered F is −0.047.
+  The standard kinship filters retain 10.9% of QC genotypes, compared with 8.0% and 10.1% in
+  AnAn01U05 and AnAn01U09. Kinship estimates after filtering fall within the Taiga background.
+- The original review conflated two balance summaries. The tail statistic uses 486 heterozygotes at
+  15–18× after site filtering (the upper cutoff is three times median depth). The central balance
+  deficit of 0.190 uses 1,909 heterozygotes at depth ≥15 after site filtering. Neither describes
+  the balance of calls across all deeply covered regions.
+- We stratified called autosomal heterozygotes with GQ ≥20 by total allele depth before the standard
+  site and allele-balance filters. At 61–120 allele reads, 95.4% of 2,091 U03 heterozygotes have
+  30–70% alternate support, compared with 91.5% and 89.5% for the two greylags. This is consistent
+  with useful calls in well-covered regions. It cannot assess missed heterozygotes or establish
+  accuracy in repetitive regions. See investigations/coverage_balance.py and investigations/balance.tsv.
+- Check regional callability and sensitivity to excluding U03. The aggregate depth is misleading.
+  The default cohort includes this bird. A stricter DNA quality subset can omit it.
+
+**Other notes, no concerns (DEC15).**
 - AnFa01U09 (SAMEA6505031): chromosomes 1-7 at 6-8×, median 9×, filtered call rate 0.31, raw F 0.12 vs filtered
   -0.026. Above the 5× line everywhere and ordinary once depth-filtered: pass with a DNA quality note. A concern
   was considered (reviewer: "arguable"), but no follow-up check could change use; the depth is what it is.
@@ -143,14 +150,25 @@ panel) are at 22-24× in AnFa01U02, 15-21× in U05/U07, 10-15× in U06/U08, 7-10
   among private or skewed heterozygotes beyond the general allele-balance dispersion of the GC-skewed libraries.
   Transversion-only heterozygosity changes by less than 0.01 for every bird.
 
-## Panel and sex chromosomes (DEC13)
+## Panel and sex chromosomes (DEC17 supersedes DEC13)
 
 Primary panel: chromosomes 1-37 (OZ252466.1-OZ252502.1) and the chromosome 5 unlocalized scaffold; Z (OZ252503.1
 and two unlocalized scaffolds) sex-linked; MT organellar (D5). The reference is male (ZZ), and no W is assembled.
-No BioSample records sex; the museum record gives AnFa01U02 as male (`kinship/sex.tsv`). On Z every bird has depth
-like its macroautosomes and heterozygosity 0.15-0.22 (AnFa01U01 0.09, its runs of homozygosity), so all ten look
-ZZ; no female is available to test the Z label, which matches its expected male behaviour. Ten males from hunted
-and captive birds is unexpected but not testable further; no decision depends on it.
+The museum records AnFa01U02 as male. This is the sole documented assignment in `kinship/sex.tsv`.
+The original whole-Z comparison missed a regional reversal in heterozygosity.
+
+AnFa01U03, AnFa01U04 and AnFa01U06 likely carry ZW. The other seven birds are consistent with ZZ.
+On Z beyond 15 Mb, heterozygosity among called sites is 6.1–6.8% in the three birds, compared with
+9.7–25.4% in the others. Their median called depth relative to chromosomes 1–7 is 0.75, 0.50 and
+0.55 respectively, compared with 0.86–1.00 in the other seven. GC bias and genotype dropout complicate
+depth comparisons, especially for U03.
+
+At 221 of 1,532 SNPs from 2.4 to 15 Mb the same three birds are heterozygous and all seven others
+are homozygous reference. This includes 113 SNPs with GQ ≥20 in every bird. The pattern occurs at
+0 of 325 SNPs before 2.4 Mb and 17 of 3,238 from 15 Mb onward. W reads mapping to homologous Z sequence
+could explain this excess on a male assembly. Neither the mechanism nor a recombination boundary can
+be inferred with confidence. These are provisional genomic assignments only. See
+`investigations/z_regions.py`, `investigations/z_regions.tsv` and `publication/z.png`.
 
 ## Kinship calibration (DEC10)
 
@@ -163,16 +181,18 @@ samples; the BioSample reuse of AnFa01U01 involves a run outside the sheet. All 
 distant`, `none`. The reference individual is not in the cohort; AnFa01U01's haplotype sharing with it is recorded
 above, not as a pair.
 
-## Default cohort (DEC11) and populations (DEC12)
+## Default cohort (DEC16) and populations (DEC12)
 
-Candidates are the seven passing wild or possibly wild birds (AnFa01U02, U04-U09); no `separate` links, so all
-seven are selected. Excluded: the two captive 2016 birds and the QC failure AnFa01U03. Population: one group of the
-eight PRJEB35788 birds (Taiga Bean Goose, Fennoscandian migrants), supported by the lack of structure among them,
-P1's weak within-taxon structure and P5's homogeneous nuclear markers across the Central flyway. Limitations: all
-birds were sampled on migration or in winter, so breeding populations are unknown; seven birds from Finland and one
-museum bird without locality.
+The eight passing wild or possibly wild birds (AnFa01U02–U09) have no close-relative exclusions.
+All eight are selected. The two captive 2016 birds remain outside the default cohort.
 
-## Independent review
+The Taiga Bean Goose, Fennoscandian migrants group takes its name from the seven birds sampled on
+migration in Finland (AnFa01U03–U09). AnFa01U02 groups with them genetically. Its collection locality
+and migratory status are unknown. Breeding origins are unknown for all eight. We see no clear genetic
+subdivision, consistent with P1's weak within-taxon structure and P5's homogeneous nuclear markers
+across the Central flyway.
+
+## Independent review before human adjudication
 
 A Fable reviewer, given the rules and evidence but not my answers, read the same files (read-only). Its readings:
 1. AnFa01U01: `captive`, paper basis, no provenance (about 80%): our runs are the 2016 captive bird; the NRM
@@ -187,7 +207,7 @@ A Fable reviewer, given the rules and evidence but not my answers, read the same
 Disagreement on a measurement only: its GC-depth correlations over all 37 autosomes are weaker than mine over
 chromosomes longer than 4 Mb (above). The direction agrees and no call depends on the exact value.
 
-## Sign-off
+## Original agent sign-off
 
 - 2026-12-22, v2-b92. Fresh review under SPEC 0.2 from baseline d429668 (POLICY rulings through 55).
 - Sources checked: P1 (data statement, methods, Tables S1-S2), P2 and P3 (methods, Table 1, Appendix A/Tables
@@ -208,3 +228,11 @@ chromosomes longer than 4 Mb (above). The direction agrees and no call depends o
   (AnFa01U01, AnFa01U04, AnFa01U09), one `recorded as Anser serrirostris`.
 - Report: `report.html` and `papers.md` regenerated and inspected (counts 10 → 9 → 7 → 7 → 7, collections, the
   QC failure, decisions, heterozygosity, PCA and relatedness figures, population, reanalysis notes).
+
+## Human review and sign-off
+
+Tim approved restoring AnFa01U03 with a DNA quality note (DEC14–DEC16), confirmed AnFa01U02 as
+wild (possible) with unknown collection locality (DEC6), and accepted the revised Z interpretation
+(DEC17). The original sign-off above records the earlier assessment. The current review has 10 QC passes,
+four DNA quality notes, eight candidates and eight selected. No decisions remain open.
+Publication notes include figures on coverage, regional Z patterns and AnFa01U01.

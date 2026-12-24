@@ -5,13 +5,13 @@
   "group": "birds",
   "assembly": "GCA_965250395.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b92",
-    "released_on": "2026-12-22",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-23",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "ffd381db89391fc21d158a673962d27611183abd",
     "note": null
   },
   "agents": [
@@ -20,24 +20,24 @@
   "counts": {
     "sequenced": 10,
     "individual_wgs": 10,
-    "pass_qc": 9,
-    "wild_pass": 7,
-    "eligible": 7,
-    "selected": 7,
+    "pass_qc": 10,
+    "wild_pass": 8,
+    "eligible": 8,
+    "selected": 8,
     "strict": 5,
     "dna_quality": {
       "pass": 6,
-      "pass with notes": 3
+      "pass with notes": 4
     }
   },
   "populations": [
     {
       "name": "Taiga Bean Goose, Fennoscandian migrants",
       "assigned": 8,
-      "evidence": "Wild A. f. fabalis sampled on migration or in winter in Finland and Sweden [P1:Table S1]; breeding origins unknown [P1:Results]. P1 saw only weak structure within the taxon (PC2) and nuclear microsatellites show no structure among Central flyway breeding regions (FST 0.002-0.005) [P5]. Our eight birds form one undifferentiated group (filtered KING -0.002 to -0.040 among all pairs, no pair or bird stands apart; kinship/pairs_stats.tsv). Membership includes the QC-failed SAMEA6505025. The captive birds SAMEA104378308 (unknown, inbred captive stock) and SAMEA104378310 (Tundra Bean Goose) are left unassigned (DEC12).",
-      "pass_qc": 7,
-      "wild_pass": 7,
-      "selected": 7,
+      "evidence": "Seven Taiga Bean Geese (AnFa01U03–U09) were sampled on migration in Finland [P1:Table S1]. The eighth (AnFa01U02, NRM 20006268) is a museum specimen of possible wild origin with no documented collection locality [D4:20006268] (DEC6). Its genetic similarity to the Finnish migrants supports grouping it with them. The group name describes the seven known migrants. Breeding origins are unknown [P1:Results]. P1 saw only weak structure within the taxon (PC2) and nuclear microsatellites show no structure among Central flyway breeding regions (FST 0.002-0.005) [P5]. Our eight birds form one undifferentiated group (filtered KING -0.002 to -0.040 among all pairs, no pair or bird stands apart; kinship/pairs_stats.tsv). SAMEA6505025 passes with a coverage note (DEC14). The captive birds SAMEA104378308 (unknown, inbred captive stock) and SAMEA104378310 (Tundra Bean Goose) are left unassigned (DEC12).",
+      "pass_qc": 8,
+      "wild_pass": 8,
+      "selected": 8,
       "strict": 5
     },
     {
@@ -51,17 +51,6 @@
     }
   ],
   "excluded": [
-    {
-      "sample_id": "SAMEA6505025",
-      "label": "AnFa01U03",
-      "population": "Taiga Bean Goose, Fennoscandian migrants",
-      "category": "QC failure",
-      "reason": "QC fail: low depth across most of the genome (chromosomes 1-7 at 3-5×, median genotype depth 6× despite mean 27.1×) with heterozygote dropout",
-      "retained": null,
-      "decisions": [
-        "DEC8"
-      ]
-    },
     {
       "sample_id": "SAMEA104378308",
       "label": "AnFa01U01",
@@ -161,10 +150,10 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "Report PCA of passing birds: no structure among the wild Taiga Bean Geese; each axis isolates a single bird, and the captive Tundra Bean Goose (AnSe01U01) and the inbred captive AnFa01U01 sit apart from the wild birds.",
+      "caption": "PC1 separates the captive Tundra Bean Goose (AnSe01U01) and PC2 separates the inbred captive Taiga Bean Goose (AnFa01U01). The eight remaining birds form no clear subgroups.",
       "options": "1-2 1-3",
       "color_by": "type",
-      "note": "9 fitted, 0 projected, 1 not in the PCA. 66,185 SNPs on the autosomal panel. Percentages show variance in the fit."
+      "note": "10 fitted, 0 projected, 0 not in the PCA. 72,722 SNPs on the autosomal panel. Percentages show variance in the fit."
     },
     {
       "name": "relatedness",
@@ -173,6 +162,24 @@
       "options": "",
       "color_by": "type",
       "note": "45 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 2 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "depth",
+      "file": "figures/depth.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "u01",
+      "file": "figures/u01.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "z",
+      "file": "figures/z.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {
