@@ -71,7 +71,7 @@ captivity.
 34.09x), and gives other PRJEB48921 accessions to Copadichromis rows at 31-42x. Against that row: the BioSample
 is fAstCal61, organism A. calliptera; all 86 runs of PRJEB48921 in ENA are A. calliptera; the project describes
 only A. calliptera; and the sheet run holds 16.7 Gb (about 15.8x), not 34x. Genetically it sits with its two
-project-mates in one tight PCA cluster (PC3 -0.32, PC4 -0.25) and its divergence from Lake Masoko (median KING
+project-mates in one tight PCA cluster (PC3 0.32, PC4 0.28) and its divergence from Lake Masoko (median KING
 -0.87) is like that of other non-Masoko A. calliptera populations (Kingiri, Malombe), not beyond it. Neither
 POLICY 27 route is met: the only "other species" source is a table row that contradicts the records. Read as an
 accession error in P4; `other_problem = none`, high confidence. The independent reviewer agreed and noted that
@@ -173,24 +173,55 @@ default cohort. Next check: a read-level contamination estimate from the BAM aga
 frequencies with clean low-F controls (for example SAMEA4828604, SAMEA4828638). Not run here: it would refine,
 not change, the concern. Confidence moderate (SAMEA4828455), low to moderate (SAMEA4828576).
 
-**SAMEA4828436 and SAMEA12814442: pass with a DNA quality note (DEC3).** SAMEA4828436 is third on c_hom (0.0089)
-and high on both allele-balance tails, but its c_hom is continuous with the next fish (0.0081, 0.0079), its
-heterozygosity is ordinary (F 0.367, het_ratio 0.93) and its kinship is not raised. SAMEA12814442 (26.5x) is
-above every sample of comparable or greater depth on ALT-skewed heterozygotes (0.042 vs 0.005-0.024) and highest
-of all 149 on vis_homref (0.012), with c_hom 0.0065 against 0.0014 in other non-Masoko wild fish; the signals
-remain without chromosome 3. But its other-allele fraction is flat (0.0015-0.0030) across frequency bins below
-0.8, and it has fewer filtered heterozygotes than its two project-mates (het_ratio 0.71 vs 0.76-0.77), the
-opposite of what a mixture would do. Its comparison group has three members, so calibration is weak. My initial
-leaning was a concern for both; after the independent reading, a note fits better: the findings are real but
-show no genotype consequence. Both stay eligible.
+**SAMEA4828436 passes with concern (DEC14, superseding DEC3).** The original review gave this fish
+a note because its c_hom (0.0089) was close to the next values (0.0081 and 0.0079), filtered F (0.367)
+and het_ratio (0.93) were ordinary and kinship was unremarkable. During human review we tested whether
+particular other Masoko fish carry the alleles observed in unexpected reads.
 
-## Default cohort (DEC12)
+Run `python3 species/astatotilapia-calliptera/investigations/masoko_matches.py` from the evidence root.
+For each focal fish compare the other 105 Masoko fish at sites with at least 80 standard filtered
+Masoko genotypes and 10–25 allele reads in the focal fish. Require standard site filters throughout.
 
-123 of 149 are selected: all 125 wild or possibly wild fish except the two DNA quality concerns. Left out: 24
-captive (23 laboratory fish and the Salima offspring) and SAMEA4828455 and SAMEA4828576. No wild relatives, no
+- At rare SNPs (Masoko minor allele frequency below 10%), compare the rate of minor-allele reads at
+  major-allele homozygotes where the comparison fish carries the minor allele. SAMEA4828435 ranks first
+  for SAMEA4828436 (34/7,340 reads, 4.63 per thousand versus a median of 0.77). It also ranks first in
+  both alternating sets of chromosomes. The reverse comparison ranks 21st.
+- At disjoint common SNPs outside chromosome 3, SAMEA4828435 again ranks first. The score relates
+  excess other-allele reads to the comparison fish's allele dosage, adjusting for Masoko allele frequency
+  and focal genotype. It does not estimate a mixture fraction.
+- Of rare heterozygotes in SAMEA4828436 with under 20% support for the minor allele, SAMEA4828435
+  carries that allele at 23/84 callable sites (27.4% versus a comparison median of 5.5%). The excess
+  disappears among balanced calls (15/225) and standard filtered heterozygotes (20/306).
+- Wells D7 and C7 on library plate DN536390J are adjacent [D1]. The submitted ENA filenames
+  [ERR3584751](https://www.ebi.ac.uk/ena/browser/view/ERR3584751) (`27056_4#4.cram`) and
+  [ERR3584750](https://www.ebi.ac.uk/ena/browser/view/ERR3584750) (`27056_4#3.cram`) suggest a shared
+  sequencing run and lane. Only the first CRAM header was independently verified.
+
+Tim upgraded SAMEA4828436 because the specific, asymmetric match concentrated among imbalanced calls
+makes cross-sample contamination credible even with normal aggregate heterozygosity. The source and
+mechanism remain uncertain. Ordinary filtered genotypes and the loss of excess matching after filtering
+argue against failure. Check BAM support and residual rare-allele sharing before reuse. SAMEA4828435
+retains its pass.
+
+**Other Masoko concerns (DEC2).** SAMEA4828455 similarly matches SAMEA4828410 in both SNP sets and
+at 31/98 imbalanced heterozygotes, with no enrichment after standard filtering. SAMEA4828576 has no
+comparable single match. Only 36 of 96 fish on DN536390J occur in this panel [D1]. Absence of a match
+does not resolve the concern. Neither decision changes.
+
+**SAMEA12814442 remains pass with notes (DEC14).** At 26.5x it exceeds comparable or deeper samples
+on ALT-skewed heterozygotes (0.042 versus 0.005–0.024) and has the highest vis_homref (0.012).
+The signal persists without chromosome 3. However, the other-allele fraction is flat (0.0015–0.0030)
+below frequency 0.8, and its filtered heterozygosity is lower than in the two project peers.
+This small comparison group limits calibration. The Masoko findings do not apply to this fish.
+
+## Default cohort (DEC15, superseding DEC12)
+
+122 of 149 are selected. Of 125 wild or possibly wild fish, SAMEA4828436, SAMEA4828455 and SAMEA4828576
+are withheld for DNA quality concerns. The 24 captive fish (23 laboratory fish and the Salima offspring)
+are also excluded. No wild first-degree relatives, no
 filtered F at or above 0.90 (maximum 0.61, a laboratory fish), no family over-sampled (largest wild KING 0.077),
 so no `selection.tsv`. The set is pruned for close relatives; within Lake Masoko, background kinship is that of a
-small crater-lake population. Coverage: Lake Masoko 104, Lake Malawi catchment 11 (Lake Malombe 4, five river or
+small crater-lake population. Coverage: Lake Masoko 103, Lake Malawi catchment 11 (Lake Malombe 4, five river or
 dam fish, two Itupi fish of possible wild origin), Lake Kingiri 5, PRJEB48921 3. Lake Masoko dominates; analyses
 across populations should account for that, and the catchment fish are mostly one per site.
 
@@ -198,13 +229,18 @@ across populations should account for that, and the catchment fish are mostly on
 
 Four assignments, documented in `populations.tsv`. Lake Masoko (106) is one tight cluster with internal ecomorph
 structure (benthic, littoral, admixed: P1), kept as one population because P1 describes ongoing admixture.
+The refit after DEC14 uses 139 fish at 24,184 SNPs and projects seven relatives. The three concerns
+are omitted. The main structure is stable (absolute correlations above 0.99 for each of the first four
+axes across the 146 fish shared with the original PCA). BioSample ecomorph labels describe recorded
+phenotypes. Of the 30 labelled Intermediate, 19 fall in the low PC1 group and 11 in the middle group
+of the study's own genetic PCA [P1:Methods, Table S1]. Do not infer ancestry classes from these labels.
 Lake Kingiri (5) and the PRJEB48921 group (3) are separate crater-lake or unrecorded-site clusters with their own
 PCA axes. The remaining wild fish (Lake Malombe, Luwawa, South Rukuru, Kyela, Songwe, Mbaka, Itupi) and the Salima
 offspring form a continuous north-south gradient on PC2 with no clear gap at one fish per site, so they are one
 broad Lake Malawi catchment group, as P3 treats them. The laboratory fish are not assigned: their ancestry is
 unrecorded and partly crossed.
 
-## Independent review
+## Original independent review (before DEC14)
 
 A Fable reviewer, given the evidence and rules before any conclusion, read SAMEA4828455 as pass with concern
 (moderate), SAMEA4828576 as pass with concern (low to moderate; a note defensible), SAMEA4828436 and
@@ -213,7 +249,7 @@ It judged the top-partner kinship counts and the shared plate weak corroboration
 project-mates of SAMEA12814437 fall in P4's Copadichromis accession range. I adopted its reading on all five; my
 initial leaning toward concern for SAMEA4828436 and SAMEA12814442 is recorded above.
 
-## Sign-off
+## Review status
 
 - Date: 2026-12-21. Reviewer: v2-b11. Baseline commit: d429668.
 - Sources checked: P1 (preprint and Supplementary Tables 1 and 5), P2 (accepted manuscript with supplement),
@@ -224,8 +260,8 @@ initial leaning toward concern for SAMEA4828436 and SAMEA12814442 is recorded ab
 - Remaining gaps: no paper for PRJEB48145, PRJEB48921 or three PRJEB1254 samples; PRJEB48921 sites unrecorded;
   Itupi fish's origin (wild or laboratory strain) unrecorded; laboratory stocks' wild origins unrecorded; the
   18 other PRJEB48145 specimen records were not fetched (ENA endpoint timed out; the five fetched add nothing).
-- Independent check: Fable reviewer on DNA quality and species identity (above). Outstanding review need: the
-  read-level contamination check named for SAMEA4828455 and SAMEA4828576.
-- Counts: sequenced 149; QC pass 149; passing wild (including wild (possible)) 125; candidates 123; selected 123.
+- Independent check: Fable reviewer on DNA quality and species identity (above). Follow-up before reuse includes read-level checks for all three Masoko concerns.
+- Counts: sequenced 149; QC pass 149; passing wild (including wild (possible)) 125; candidates 122; selected 122.
 - Open decisions: none.
-- Validation: 0 errors, 0 warnings (validate.py, 2026-12-21). Report built and inspected: usable count 123 of 149 traced through QC (149 pass), type (24 captive) and the two DNA quality concerns; source links, decisions, populations and all five figures render.
+- Human review, 2026-12-24. Tim revised SAMEA4828436 (DEC14) and the cohort (DEC15).
+  The three concerns and 24 captive fish account for all 27 omissions. Tim approved the species notes and three figures (publication/notes.md).

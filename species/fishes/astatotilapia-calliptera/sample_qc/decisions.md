@@ -1,6 +1,6 @@
 # *Astatotilapia calliptera* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-24 · **Reviewed by Tim on 2026-12-24** · [Summary](README.md)
 
 **13 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -10,13 +10,13 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC5](#dec5) | Sample type | Are the Upper and Lower Itupi fish wild-born? | settled |
 | [DEC7](#dec7) | Sample type | What is the sample type of the 23 PRJEB48145 laboratory fish? | settled |
 | [DEC8](#dec8) | Sample type | What is the sample type and provenance of the Salima "female offspring"? | settled |
-| [DEC3](#dec3) | QC or identity | Do the allele-balance anomalies of SAMEA4828436 and SAMEA12814442 warrant a DNA quality concern? | settled |
 | [DEC11](#dec11) | QC or identity | Do the accepted reviewer flags for negative pipeline F (qc:het_f&lt;-0.1) indicate a DNA quality problem? | settled |
+| [DEC14](#dec14) | QC or identity | Do the allele-balance anomalies of SAMEA4828436 and SAMEA12814442 warrant a DNA quality concern? | settled |
 | [DEC2](#dec2) | Other | Are the genotypes of SAMEA4828455 and SAMEA4828576 suitable for ordinary population-genomic use? | settled |
 | [DEC4](#dec4) | Other | Is SAMEA12814437 Astatotilapia calliptera, given that P4 Table S1 lists its accession as Copadichromis mloto? | settled |
 | [DEC10](#dec10) | Relatedness | Which chromosomes form the primary kinship panel? | settled |
-| [DEC12](#dec12) | Other | Does the default cohort need any reviewed inclusion or exclusion beyond the derived rules? | settled |
 | [DEC13](#dec13) | Other | Which biological populations can be assigned? | settled |
+| [DEC15](#dec15) | Other | Does the default cohort need any reviewed inclusion or exclusion beyond the derived rules? | settled |
 | [DEC6](#dec6) | Metadata | What provenance can be given for the three PRJEB48921 fish, which no paper describes? | settled |
 | [DEC9](#dec9) | Metadata | Can the Lake Masoko and Lake Kingiri fish take coordinates? | settled |
 
@@ -80,21 +80,6 @@ Record names a reared offspring; P2 lists Salima fish as lab stock; parents' ori
 R(SAMEA2661295); P2:Table S6; P3:Supplementary Table 4; calls.md (sample type)  
 Policy 19, 9
 
-## DEC3
-
-**Do the allele-balance anomalies of SAMEA4828436 and SAMEA12814442 warrant a DNA quality concern?**
-
-QC or identity · Settled by an agent · 2026-12-21 · Affects SAMEA4828436; SAMEA12814442
-
-No: pass with a DNA quality note for each. SAMEA4828436 has the same kind of signal as [DEC2](#dec2) but smaller and continuous with other fish, with ordinary heterozygosity; SAMEA12814442 has excess ALT-skewed heterozygotes and homozygote other-allele reads but fewer filtered heterozygotes than its project-mates. Both stay eligible
-
-**Rationale**  
-Signals without a genotype consequence; independent reviewer reached the same reading (initial agent leaning was concern)
-
-**Evidence**  
-kinship/samples_stats.tsv; kinship/hom_bins.tsv; region check without OZ206494.1 for SAMEA12814442; calls.md (DNA quality)  
-Policy 23, 39, 47
-
 ## DEC11
 
 **Do the accepted reviewer flags for negative pipeline F (qc:het_f&lt;-0.1) indicate a DNA quality problem?**
@@ -109,6 +94,29 @@ Non-Masoko wild fish all show negative or near-zero F; allele balance ordinary
 **Evidence**  
 reviews.json; kinship/samples_stats.tsv; kinship/qc_comparisons.tsv; calls.md (DNA quality)  
 Policy 23, 32
+
+## DEC14
+
+**Do the allele-balance anomalies of SAMEA4828436 and SAMEA12814442 warrant a DNA quality concern?**
+
+QC or identity · Settled by Tim (human) · 2026-12-24 · Affects SAMEA4828436; SAMEA12814442
+
+SAMEA4828436 passes with concern and leaves the default cohort. Check for contamination in the BAM and test rare-allele sharing after filtering. SAMEA12814442 remains pass with notes and eligible.
+
+**Rationale**  
+SAMEA4828436 has an excess of reads matching SAMEA4828435 in two disjoint SNP sets and strongly imbalanced calls. The excess disappears among filtered rare heterozygotes. This warrants follow-up without failing QC. The separate findings for SAMEA12814442 are unchanged.
+
+**Evidence**  
+kinship/samples_stats.tsv, kinship/hom_bins.tsv, calls.md (DNA quality), investigations/masoko_matches.py, D1, ERR3584750 and ERR3584751  
+Policy 23, 39, 47
+
+<details>
+<summary>Earlier decisions · DEC3</summary>
+
+**DEC3** · 2026-12-21 · agent  
+No: pass with a DNA quality note for each. SAMEA4828436 has the same kind of signal as DEC2 but smaller and continuous with other fish, with ordinary heterozygosity; SAMEA12814442 has excess ALT-skewed heterozygotes and homozygote other-allele reads but fewer filtered heterozygotes than its project-mates. Both stay eligible
+
+</details>
 
 ## DEC2
 
@@ -155,21 +163,6 @@ Sex is determined by small XY loci on recombining chromosomes 7 and 19 (P1); no 
 D4; P1:Abstract; kinship/panel.json; kinship/chromosome_stats.tsv; kinship/filters.md; calls.md (panel)  
 Policy 25, 44
 
-## DEC12
-
-**Does the default cohort need any reviewed inclusion or exclusion beyond the derived rules?**
-
-Other · Settled by an agent · 2026-12-21 · Affects species
-
-No: the 123 eligible wild or possibly wild fish are all selected. No wild pair is a likely first-degree relative, no fish has filtered F at or above 0.90 or insufficient kinship information, and no extended family is over-sampled (largest wild KING 0.077); the two DNA quality concerns and the 24 captive fish are left out by rule
-
-**Rationale**  
-Derived set checked against populations and pairs; no selection.tsv needed
-
-**Evidence**  
-unrelated.tsv; pairs.tsv; kinship/samples_stats.tsv; [DEC1](#dec1); [DEC2](#dec2)  
-Policy 14, 41, 43
-
 ## DEC13
 
 **Which biological populations can be assigned?**
@@ -184,6 +177,29 @@ Distinct PCA clusters and within-group KING for the crater lakes; a continuous n
 **Evidence**  
 populations.tsv; pca/pca.tsv; P1:Results; P2:Table S2; P3:Results; BP(PRJEB48921)  
 Policy 42
+
+## DEC15
+
+**Does the default cohort need any reviewed inclusion or exclusion beyond the derived rules?**
+
+Other · Settled by Tim (human) · 2026-12-24 · Affects species
+
+No manual cohort override. Select all 122 eligible fish, including 103 from Lake Masoko. Exclude the 24 captive fish and three DNA quality concerns.
+
+**Rationale**  
+The revised concern for SAMEA4828436 removes one Masoko fish. The original kinship conclusions stand.
+
+**Evidence**  
+unrelated.tsv, pairs.tsv, [DEC1](#dec1), [DEC2](#dec2), [DEC14](#dec14)  
+Policy 14, 41, 43
+
+<details>
+<summary>Earlier decisions · DEC12</summary>
+
+**DEC12** · 2026-12-21 · agent  
+No: the 123 eligible wild or possibly wild fish are all selected. No wild pair is a likely first-degree relative, no fish has filtered F at or above 0.90 or insufficient kinship information, and no extended family is over-sampled (largest wild KING 0.077); the two DNA quality concerns and the 24 captive fish are left out by rule
+
+</details>
 
 ## DEC6
 

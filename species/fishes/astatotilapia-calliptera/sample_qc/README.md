@@ -1,8 +1,8 @@
 # *Astatotilapia calliptera* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-24 · **Reviewed by Tim on 2026-12-24** · [Provenance (JSON)](provenance.json)
 
-**123 of 149** samples in the default cohort across 4 populations. **149 of 149** pass QC.
+**122 of 149** samples in the default cohort across 4 populations. **149 of 149** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
@@ -16,13 +16,13 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Individual WGS of this species | **149** |  |
 | Pass QC | **149** |  |
 | Wild or possibly wild | **125** | −24 captive, bred line or unknown |
-| Eligible for selection | **123** | −2 withheld (see below) |
-| Default cohort | **123** |  |
+| Eligible for selection | **122** | −3 withheld (see below) |
+| Default cohort | **122** |  |
 | Strict subset (also `dna_quality = pass`) | **121** |  |
 
 | Population | Assigned | Pass QC | Wild passing | Default cohort | Strict |
 | --- | --- | --- | --- | --- | --- |
-| Lake Masoko | 106 | 106 | 106 | 104 | 103 |
+| Lake Masoko | 106 | 106 | 106 | 103 | 103 |
 | Lake Kingiri | 5 | 5 | 5 | 5 | 5 |
 | PRJEB48921 Tanzanian group | 3 | 3 | 3 | 3 | 2 |
 | Lake Malawi catchment | 12 | 12 | 11 | 11 | 11 |
@@ -31,11 +31,12 @@ The **default cohort** is a suggested starting set for population genetic analys
 Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
-<summary>26 samples outside the default cohort</summary>
+<summary>27 samples outside the default cohort</summary>
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
 | [A__calliptera_Salima_female_offspring-sc-2016626](https://www.ncbi.nlm.nih.gov/biosample/SAMEA2661295/) (SAMEA2661295) | Lake Malawi catchment | **Sample type** | type captive | [DEC8](decisions.md#dec8) |
+| [de8cad5c-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828436/) (SAMEA4828436) | Lake Masoko | **DNA quality** | flag: DNA quality concern (unexpected reads and strongly imbalanced heterozygotes matching SAMEA4828435). Check the BAM for cross-sample contamination and assess rare-allele sharing after genotype filtering |  |
 | [df574fee-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828455/) (SAMEA4828455) | Lake Masoko | **DNA quality** | flag: DNA quality concern (excess other-allele reads at homozygotes rising with cohort allele frequency, with allele-balance tails). Check a read-level contamination estimate from the BAM against Lake Masoko allele frequencies, with clean low-F Masoko controls |  |
 | [eb42103c-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828576/) (SAMEA4828576) | Lake Masoko | **DNA quality** | flag: DNA quality concern (excess other-allele reads at homozygotes rising with cohort allele frequency, with allele-balance tails). Check a read-level contamination estimate from the BAM against Lake Masoko allele frequencies, with clean low-F Masoko controls |  |
 | [16179](https://www.ncbi.nlm.nih.gov/biosample/SAMEA11293697/) (SAMEA11293697) | — | **Sample type** | type captive |  |
@@ -65,7 +66,7 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 </details>
 
 <details>
-<summary>Samples in the default cohort (123)</summary>
+<summary>Samples in the default cohort (122)</summary>
 
 | Sample | Population | DNA quality |
 | --- | --- | --- |
@@ -135,7 +136,6 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [de3143ae-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828423/) (SAMEA4828423) | Lake Masoko | pass |
 | [de697fa8-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828432/) (SAMEA4828432) | Lake Masoko | pass |
 | [de812644-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828435/) (SAMEA4828435) | Lake Masoko | pass |
-| [de8cad5c-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828436/) (SAMEA4828436) | Lake Masoko | pass with notes |
 | [de9c6026-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828438/) (SAMEA4828438) | Lake Masoko | pass |
 | [dea456e6-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828439/) (SAMEA4828439) | Lake Masoko | pass |
 | [dee92244-89c6-11e8-a3e4-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4828445/) (SAMEA4828445) | Lake Masoko | pass |
@@ -200,12 +200,12 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-Among samples that pass QC: 145 pass · 2 pass with notes · 2 pass with concern.
+Among samples that pass QC: 145 pass · 1 pass with notes · 3 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **121 of 123** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **121 of 122** samples in the default cohort.
 
-**de8cad5c-89c6-11e8-a3e4-3c4a9275d6c8** (SAMEA4828436) · pass with notes · in the default cohort  
-recorded ecomorph: Benthic; DNA quality note: excess other-allele reads at homozygotes and allele-balance tails, without excess heterozygosity or kinship inflation
+**de8cad5c-89c6-11e8-a3e4-3c4a9275d6c8** (SAMEA4828436) · pass with concern · outside the cohort  
+recorded ecomorph: Benthic; flag: DNA quality concern (unexpected reads and strongly imbalanced heterozygotes matching SAMEA4828435). Check the BAM for cross-sample contamination and assess rare-allele sharing after genotype filtering
 
 **df574fee-89c6-11e8-a3e4-3c4a9275d6c8** (SAMEA4828455) · pass with concern · outside the cohort  
 recorded ecomorph: Intermediate; flag: DNA quality concern (excess other-allele reads at homozygotes rising with cohort allele frequency, with allele-balance tails). Check a read-level contamination estimate from the BAM against Lake Masoko allele frequencies, with clean low-F Masoko controls
@@ -226,11 +226,11 @@ Wild origins with coordinates: all 106 Lake Masoko fish share the lake's study-s
 
 ## Population structure
 
-![PC1 separates Lake Masoko from all other fish; PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates the Lake Kingiri and PRJEB48921 crater-lake groups. Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.](figures/pca.png)
+![PC1 separates the 103 plotted Lake Masoko fish from the other wild groups (three Masoko DNA quality concerns omitted); PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates Lake Kingiri and the Tanzanian group of unknown locality (PRJEB48921). Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.](figures/pca.png)
 
-PC1 separates Lake Masoko from all other fish; PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates the Lake Kingiri and PRJEB48921 crater-lake groups. Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.
+PC1 separates the 103 plotted Lake Masoko fish from the other wild groups (three Masoko DNA quality concerns omitted); PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates Lake Kingiri and the Tanzanian group of unknown locality (PRJEB48921). Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.
 
-140 fitted, 7 projected, 2 not in the PCA. 24,483 SNPs on the nuclear panel. Percentages show variance in the fit.
+139 fitted, 7 projected, 3 not in the PCA. 24,184 SNPs on the nuclear panel. Percentages show variance in the fit.
 
 [Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
@@ -260,11 +260,23 @@ All close and uncertain pairs are among the laboratory fish; no wild fish is lef
 
 [11026 of 11026 possible pairs (TSV)](kinship.tsv) among 149 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
+## Balance
+
+![Balance](figures/balance.png)
+
+## Masoko
+
+![Masoko](figures/masoko.png)
+
+## Matches
+
+![Matches](figures/matches.png)
+
 ## Populations
 
 ### Lake Masoko
 
-106 samples. The fish of crater Lake Masoko studied as one natural population with two incipient ecomorphs, benthic and littoral, and admixed fish between them [P1:Results] [P2:Table S6]; in our data all 106 form one tight cluster on PCA axes 1-4 apart from every other group, with KING near background within the lake ([DEC1](decisions.md#dec1)). Internal ecomorph structure exists (recorded ecomorph in notes) and should be considered in analyses; it is not split here because P1 finds ongoing admixture between the ecomorphs.
+106 samples. The fish of crater Lake Masoko studied as one natural population with two incipient ecomorphs, benthic and littoral, and admixed fish between them [P1:Results] [P2:Table S6]; the 103 plotted Masoko fish separate from other wild groups on PC1 (three DNA quality concerns omitted), with KING near background within the lake ([DEC1](decisions.md#dec1)). Internal ecomorph structure exists (recorded ecomorph in notes) and should be considered in analyses; it is not split here because P1 finds ongoing admixture between the ecomorphs.
 
 ### Lake Kingiri
 
@@ -278,10 +290,12 @@ All close and uncertain pairs are among the laboratory fish; no wild fish is lef
 
 12 samples. River, dam and lake-shore fish of the Lake Malawi catchment, which P3 treats as one group of A. calliptera that "cluster by geography" [P3:Results]. In our PCA they form a continuous north-south gradient on axis 2, from Lake Malombe, Luwawa and the Salima laboratory stock to South Rukuru, Kyela, Songwe, Mbaka and Itupi, with the northern rivers (Mbaka, Itupi) also displaced on axis 3; no gap separates them clearly enough to split with one fish per site. The four Lake Malombe fish cluster tightly within it. Residual isolation by distance matters for analyses.
 
+[Population structure and sample quality in *Astatotilapia calliptera*](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

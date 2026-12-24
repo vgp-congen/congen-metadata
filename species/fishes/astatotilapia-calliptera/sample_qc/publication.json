@@ -5,13 +5,13 @@
   "group": "fishes",
   "assembly": "GCA_964374335.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b11",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-24",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-24",
+    "accepted_commit": "0d571fe2b45ad0ad6ce929ad1eecc7bf46e6ee4e",
     "note": null
   },
   "agents": [
@@ -22,23 +22,23 @@
     "individual_wgs": 149,
     "pass_qc": 149,
     "wild_pass": 125,
-    "eligible": 123,
-    "selected": 123,
+    "eligible": 122,
+    "selected": 122,
     "strict": 121,
     "dna_quality": {
       "pass": 145,
-      "pass with concern": 2,
-      "pass with notes": 2
+      "pass with concern": 3,
+      "pass with notes": 1
     }
   },
   "populations": [
     {
       "name": "Lake Masoko",
       "assigned": 106,
-      "evidence": "The fish of crater Lake Masoko studied as one natural population with two incipient ecomorphs, benthic and littoral, and admixed fish between them [P1:Results] [P2:Table S6]; in our data all 106 form one tight cluster on PCA axes 1-4 apart from every other group, with KING near background within the lake (DEC1). Internal ecomorph structure exists (recorded ecomorph in notes) and should be considered in analyses; it is not split here because P1 finds ongoing admixture between the ecomorphs.",
+      "evidence": "The fish of crater Lake Masoko studied as one natural population with two incipient ecomorphs, benthic and littoral, and admixed fish between them [P1:Results] [P2:Table S6]; the 103 plotted Masoko fish separate from other wild groups on PC1 (three DNA quality concerns omitted), with KING near background within the lake (DEC1). Internal ecomorph structure exists (recorded ecomorph in notes) and should be considered in analyses; it is not split here because P1 finds ongoing admixture between the ecomorphs.",
       "pass_qc": 106,
       "wild_pass": 106,
-      "selected": 104,
+      "selected": 103,
       "strict": 103
     },
     {
@@ -89,6 +89,15 @@
       "decisions": [
         "DEC8"
       ]
+    },
+    {
+      "sample_id": "SAMEA4828436",
+      "label": "de8cad5c-89c6-11e8-a3e4-3c4a9275d6c8",
+      "population": "Lake Masoko",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (unexpected reads and strongly imbalanced heterozygotes matching SAMEA4828435). Check the BAM for cross-sample contamination and assess rare-allele sharing after genotype filtering",
+      "retained": null,
+      "decisions": []
     },
     {
       "sample_id": "SAMEA4828455",
@@ -739,10 +748,10 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "PC1 separates Lake Masoko from all other fish; PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates the Lake Kingiri and PRJEB48921 crater-lake groups. Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.",
+      "caption": "PC1 separates the 103 plotted Lake Masoko fish from the other wild groups (three Masoko DNA quality concerns omitted); PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates Lake Kingiri and the Tanzanian group of unknown locality (PRJEB48921). Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.",
       "options": "1-2 1-3",
       "color_by": "population",
-      "note": "140 fitted, 7 projected, 2 not in the PCA. 24,483 SNPs on the nuclear panel. Percentages show variance in the fit."
+      "note": "139 fitted, 7 projected, 3 not in the PCA. 24,184 SNPs on the nuclear panel. Percentages show variance in the fit."
     },
     {
       "name": "heterozygosity",
@@ -767,6 +776,24 @@
       "options": "",
       "color_by": "",
       "note": "11026 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 23 measured samples are assigned to no population; their pairs are shown separately. 9 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "balance",
+      "file": "figures/balance.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "masoko",
+      "file": "figures/masoko.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "matches",
+      "file": "figures/matches.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {
