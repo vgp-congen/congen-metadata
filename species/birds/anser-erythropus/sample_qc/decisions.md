@@ -1,13 +1,13 @@
 # *Anser erythropus* · Review decisions
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
-**15 current decisions** · 1 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
+**15 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
-| [DEC8](#dec8) | Sample type | Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird? | open |
 | [DEC9](#dec9) | Sample type | What is the origin of NRM 996391 (AnEr01U02), recorded as a captive bird in 1999? | settled |
+| [DEC16](#dec16) | Sample type | Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird? | settled |
 | [DEC1](#dec1) | Other | How do filtered KING, IBS0 and k0 behave in this cohort, and what separates first-degree from weaker pairs? | settled |
 | [DEC2](#dec2) | Other | Which P1 bird does each PRJEB40857 BioSample hold, given that sample aliases and submitted fastq file names disagree? | settled |
 | [DEC3](#dec3) | Other | Where do SAMEA7456495 and SAMEA7456500 come from, given that the identity correction changes their P1 row to another country? | settled |
@@ -21,21 +21,6 @@ Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README
 | [DEC13](#dec13) | Relatedness | Are SAMEA7456488 (SWE05) and SAMEA7456490 (SWE07) first-degree relatives? | settled |
 | [DEC14](#dec14) | Other | Is one extended family over-sampled among the Swedish birds, warranting thinning beyond first-degree pairs? | settled |
 | [DEC15](#dec15) | Other | Which biological populations are supported? | settled |
-
-## DEC8
-
-**Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird?**
-
-Sample type · Open by an agent · 2026-12-22 · Affects SAMEA112262532
-
-interim: unknown (type_basis paper), no location; out of the default cohort. Alternative: wild (possible), which would add one Swedish candidate. An enquiry to the Swedish Museum of Natural History about the specimen history could settle it
-
-**Rationale**  
-no record of origin; the same series labels a captive bird, but Swedish birds of the period include releases and captive birds; independent reviewer preferred wild (possible) at low confidence and found unknown defensible
-
-**Evidence**  
-P4:Additional file 1 Table S1; D4; P1:Introduction; calls.md (Sample type)  
-Policy 19, 54
 
 ## DEC9
 
@@ -51,6 +36,29 @@ held in captivity, birthplace not recorded (SPEC 6.1.1); independent reviewer pr
 **Evidence**  
 P4:Additional file 1 Table S1; D4; P1:Introduction; calls.md (Sample type)  
 Policy 19, 54
+
+## DEC16
+
+**Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird?**
+
+Sample type · Settled by Tim (human) · 2026-12-23 · Affects SAMEA112262532
+
+Keep NRM 20036732 as unknown. It passes QC, with no assigned population, published location or default cohort membership.
+
+**Rationale**  
+The record lacks collection date, locality and wild or captive history. Captive breeding and releases are plausible alternatives. Neither the absence of a captive label nor intermediate genetic affinities establish the bird’s origin.
+
+**Evidence**  
+P4:Additional file 1 Table S1; D4; P1:Introduction; calls.md (Sample type)  
+Policy 19, 54
+
+<details>
+<summary>Earlier decisions · DEC8</summary>
+
+**DEC8** · 2026-12-22 · agent  
+interim: unknown (type_basis paper), no location; out of the default cohort. Alternative: wild (possible), which would add one Swedish candidate. An enquiry to the Swedish Museum of Natural History about the specimen history could settle it
+
+</details>
 
 ## DEC1
 

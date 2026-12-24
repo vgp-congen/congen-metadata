@@ -5,13 +5,13 @@
   "group": "birds",
   "assembly": "GCA_965277985.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b59",
-    "released_on": "2026-12-22",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-23",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "7d3f50ccf88c49d40610e25e14aa7679b1388027",
     "note": null
   },
   "agents": [
@@ -102,7 +102,7 @@
       "reason": "type unknown",
       "retained": null,
       "decisions": [
-        "DEC8"
+        "DEC16"
       ]
     },
     {
@@ -128,14 +128,7 @@
       ]
     }
   ],
-  "open_decisions": [
-    {
-      "id": "DEC8",
-      "question": "Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird?",
-      "interim": "interim: unknown (type_basis paper), no location; out of the default cohort. Alternative: wild (possible), which would add one Swedish candidate. An enquiry to the Swedish Museum of Natural History about the specimen history could settle it",
-      "affected_samples": 1
-    }
-  ],
+  "open_decisions": [],
   "papers": [
     {
       "bioproject": "PRJEB40857",
@@ -266,6 +259,24 @@
       "options": "compare",
       "color_by": "population",
       "note": "24 of 24 samples have filtered estimates. Pipeline F is available for 24 of them."
+    },
+    {
+      "name": "identity",
+      "file": "figures/identity.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "read-groups",
+      "file": "figures/read-groups.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "sex",
+      "file": "figures/sex.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

@@ -20,7 +20,8 @@ paper (`bioprojects.tsv`, `papers_notes.md`). Only P1 needed a sample-level corr
 Question: which P1 bird does each BioSample hold? The BioSamples carry only a lab ID (name P7752_xxx), so every
 fact about these birds comes from P1 Table 1 through that ID.
 
-Evidence. ENA holds 21 runs for 20 BioSamples; there is no BioSample for P7752_122 and SAMEA7456493 (P7752_110) has
+The sample sheet reproduces the ENA run-to-BioSample links for all 21 runs. The discordance with
+the submitted filenames is already present in the archive metadata. ENA holds 21 runs for 20 BioSamples; there is no BioSample for P7752_122 and SAMEA7456493 (P7752_110) has
 two runs. The submitted fastq file names [D1] carry the NGI lab ID of each run: they equal the sample alias for
 ERR4691125-ERR4691134 and are one lab ID ahead from ERR4691135 onward (ERR4691135 = file P7752_111 under alias
 P7752_110; ERR4691136 = P7752_112 under P7752_111; ... ERR4691145 = P7752_122 under P7752_121). Predictions of the
@@ -33,11 +34,11 @@ two readings, tested:
   0.315, IBS0 0.0044); by alias it would be SAMEA7456496-SAMEA7456497 (KING -0.007).
 - Structure. SAMEA7456495 (alias SWE12, Swedish) lies with SAMEA7456496 at the Russian/Norwegian end of pipeline PC1
   (-0.36 against +0.14 to +0.28 for every Swedish bird); the report PCA agrees.
-- Sex. Calibrated by the three NRM specimens with recorded sexes (D4: two females with chromosome Z depth 0.52 of
-  autosomes and W calls present, one male with Z depth 0.95 and W mostly missing), P1's "inferred sex" is the
-  opposite of the genotype sex in 8 of the 9 undisputed rows (P7752_101-109; 108 is the exception), so the column
-  looks inverted. Allowing for that, the file-name reading fits all eleven shifted samples and the alias reading
-  fails for SAMEA7456497, SAMEA7456499 and SAMEA7456502. Taken without the inversion, neither reading fits.
+- Sex. The three NRM specimens with recorded sexes (D4) calibrate the pattern. The two females have
+  Z depth 0.52 of autosomal depth and the male 0.95. Using the submitted filenames, the genomic
+  assignments in P1 Supplementary Figure S2 agree with our Z-depth groups for all 19 individually
+  genotyped birds. Table 1 agrees only for SWE08. Figure S2 assigns both birds in the merged sample
+  to the male group, consistent with their combined Z depth. See publication/sex.png.
 - Inbreeding. The independent reviewer found filtered F correlates with P1's per-bird FROH (Table S4) at r 0.985
   by file name and 0.926 by alias.
 - The merged sample SAMEA7456493 shows a two-genome signature (DNA quality, below).
@@ -56,7 +57,7 @@ every affected sample; for the others the population and place are the same eith
 Remaining inconsistencies inside P1 (not resolved, none changes a call): the SI says "four Russian samples" while
 Table 1 and the Methods give five; the SI names Norwegian sample VA4 while the Methods list VA7, VA8, VA12 and VA14;
 the SI calls the 2015 bird an adult male and the 2016 bird an adult female, while SAMEA7456494 (the 2016 bird by
-file name) is genotypically male, as are both birds in SAMEA7456493. Table 1's "sequencing effort" (about 79 M reads
+file name) has male-like Z depth. P1 Figure S2 also assigns SWE12 to the male group. Table 1's "sequencing effort" (about 79 M reads
 for every bird) does not track the ENA read counts and was not used.
 
 ## DNA quality
@@ -79,8 +80,7 @@ merged by the pipeline into one genotype sample. What is it?
   sum, and inflated KING with many partners. All observed: pipeline F -0.456, filtered F -0.418, central allele
   balance (ab_mid) 0.364 against 0.71-0.82 in every other sample, ab_mid_def 0.516 against at most 0.042, low-tail
   share 0.132, ab_shift 0.175, peaks at 20-30% and 70-80% ALT in `het_hist.tsv`, depth 29.7x = about 16.0x + 13.8x,
-  and the top-KING or lowest-IBS0 partner of 17 samples. Chromosome Z depth equals the autosomes, so both birds are
-  male. The signal is genome-wide (whole panel filtered F -0.386), so no regional explanation applies.
+  and the top-KING or lowest-IBS0 partner of 17 samples. Chromosome Z depth equals the autosomes, consistent with the two male assignments in P1 Figure S2. The signal is genome-wide (whole panel filtered F -0.386), so no regional explanation applies.
 - Alternatives: `pool_seq = yes` (the sample's sheet runs do contain two genomes, SPEC 6.2) or a pass with concern.
   The study did not pool: P1 made one indexed library per bird, and the merge is a submission error, which POLICY 31
   sends to the DNA quality rule; there it is a documented material problem tied to these data, with a demonstrated
@@ -91,6 +91,16 @@ merged by the pipeline into one genotype sample. What is it?
   could be genotyped separately; the P1 first-degree pair SWE07-SWE10 (SAMEA7456490 and run ERR4691134) cannot be
   tested with these genotypes. REV2's accepted het_f proposal is the only counted reviewer call (one flag, below the
   rule bar).
+
+**Read-group check at human review.** ENA records ERR4691134 and ERR4691135 as separate runs of
+ERX4612345 and ERX4612346, both assigned to SAMEA7456493. Both runs remain available individually.
+The combined GenomeArk BAM has two read groups, SAMEA7456493.u1 and SAMEA7456493.u2. We examined
+the first 467 kb of chromosome 1 (OZ256059.1). A control split used a hash of each read name to
+keep mates together. We required at least four minor-allele reads overall and 8–32 reads per group
+under both splits. At 313 of 681 biallelic sites, one read group had a single allele and the other
+had both alleles at 30–70% balance. The control gave 12 such sites. This supports a computational
+merge of two genomes. We did not assign individual bird identities to the read groups or evaluate the
+runs separately across the genome. See investigations/merge_check.py, split_counts.tsv and figures.py.
 
 ### SAMEA7456488 and SAMEA7456487: pass with notes (DEC5)
 
@@ -136,16 +146,16 @@ the wild Swedish population; no captive history. `wild`, record, location `Swede
 the reinforced-population note. It is not a duplicate of any P1 bird (maximum filtered KING 0.136, with
 SAMEA7456490).
 
-### SAMEA112262532 (NRM 20036732): unknown, open (DEC8)
+### SAMEA112262532 (NRM 20036732): unknown (DEC16)
 
 Evidence: P4 Table S1 gives location "NA", country Sweden; GBIF gives an adult female, Sweden, no date or locality
 [D4]. For a wild origin: the same museum series labels a captive bird "Captive" (NRM 996391) and P4 marks it "Captive
 Bird", while this one has no such label. Against: Swedish Lesser White-fronted Geese of the period include released
 captive-bred birds and captive-programme birds [P1:Introduction], and a missing label is weak evidence; genetically it
 sits between the two populations, near the two captive birds, which neither supports nor excludes a wild origin. Call:
-`unknown` (interim), out of the default cohort. The independent reviewer preferred `wild (possible)` at low confidence
-and found `unknown` defensible; because the choice decides whether one Swedish bird enters the default cohort and an
-enquiry to the museum about the specimen history could settle it, DEC8 is left open for a human.
+`unknown`, out of the default cohort and unassigned to population. The independent reviewer preferred
+`wild (possible)` at low confidence. Tim confirmed `unknown` at review (DEC16 supersedes DEC8).
+The bird passes QC. A museum history documenting collection in the wild could change this assessment.
 
 ### SAMEA112262533 (NRM 996391) and SAMEA104378304 (Collection Müskens): captive (possible) (DEC9, DEC10)
 
@@ -234,7 +244,7 @@ name identities with high confidence and the same two provenance changes; SAMEA7
 `pool_seq = no`; pass with notes for SAMEA7456488 and SAMEA7456487; SAMEA7456484-SAMEA7456489 and
 SAMEA7456495-SAMEA7456496 close relatives; SAMEA7456488-SAMEA7456490 uncertain leaning weaker; SAMEA7456486-
 SAMEA7456487 more distant; P1 birds and SAMEA112262534 wild. Disagreements: SAMEA112262532 (reviewer: wild
-(possible), low confidence; kept unknown and left open, DEC8); SAMEA112262533 and SAMEA104378304 (reviewer: captive;
+(possible), low confidence; Tim confirmed unknown, DEC16); SAMEA112262533 and SAMEA104378304 (reviewer: captive;
 kept captive (possible) under SPEC 6.1.1, no effect on counts). The reviewer's additional points (the SWE12 field-sex
 conflict, the useless sequencing-effort column, the four-versus-five Russian count, the FROH correlation) are
 recorded above.
@@ -246,16 +256,17 @@ recorded above.
   text and Additional file 1), P5, P6 (genome note); D1 ENA run reports of PRJEB40857 including submitted file names;
   D2, D3 ENA reports and project XML; D4 GBIF records of the three NRM specimens; D5 NCBI sequence report. Every
   source was obtained; no paper is missing.
-- Remaining gaps: wild or captive origin of NRM 20036732 (SAMEA112262532, DEC8); birthplaces of the two captive
+- Remaining gaps: wild or captive origin of NRM 20036732 (SAMEA112262532, DEC16); birthplaces of the two captive
   birds; P1's internal inconsistencies (four vs five Russian birds, VA IDs, field sex of the 2016 bird, inverted sex
-  column), none of which changes a call. No targeted GenomeArk check was needed: the merged-sample failure rests on
-  the run records and genome-wide genotype evidence.
+  column), none of which changes a call. A subsequent read-group check supported the merged-sample failure.
 - Independent check: a Fable reviewer read the consequential calls (identity correction, the merged-sample failure,
   DNA quality of SAMEA7456488 and SAMEA7456487, four relationships, all sample types); agreement and disagreements
-  are recorded under Independent review. No further review need beyond the open DEC8.
+  are recorded under Independent review. Tim settled the remaining origin question in DEC16.
 - Counts: sequenced 24; individual WGS 24; QC pass 23 (SAMEA7456493 fails); passing wild 20; candidates 20;
   selected 18 (10 Swedish, 8 Russian-Norwegian).
-- Open decisions: DEC8.
+- Human review on 2026-12-23. Tim approved the sample decisions and publication notes, including
+  the archive crosswalk, BAM read-group check and comparison with P1 Figure S2.
+- Open decisions: none.
 - Validation: `python3 src/validate.py anser-erythropus` reports 0 errors, 0 warnings.
 - Report: `report.html` and `papers.md` rebuilt and inspected (text of every section read: usable-count funnel,
   collections, open and settled decisions, QC failure, PCA, relatedness and heterozygosity figure captions and

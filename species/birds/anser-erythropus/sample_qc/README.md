@@ -1,6 +1,6 @@
 # *Anser erythropus* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Provenance (JSON)](provenance.json)
 
 **18 of 24** samples in the default cohort across 2 populations. **23 of 24** pass QC.
 
@@ -33,7 +33,7 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [P7752_112](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456495/) (SAMEA7456495) | Russian and Norwegian (Western Main and Norwegian Fennoscandian) | **Relatedness** | Close relative of P7752_113 (high confidence). P7752_113 was kept | [DEC3](decisions.md#dec3), [DEC12](decisions.md#dec12) |
 | [P7752_106](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456489/) (SAMEA7456489) | Swedish (Fennoscandian, Swedish breeding population) | **Relatedness** | Close relative of P7752_101 (high confidence). P7752_101 was kept | [DEC11](decisions.md#dec11) |
 | [AnEr01U01](https://www.ncbi.nlm.nih.gov/biosample/SAMEA104378304/) (SAMEA104378304) | — | **Sample type** | type captive (possible) | [DEC10](decisions.md#dec10) |
-| [AnEr01U01b](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262532/) (SAMEA112262532) | — | **Sample type** | type unknown | [DEC8](decisions.md#dec8) |
+| [AnEr01U01b](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262532/) (SAMEA112262532) | — | **Sample type** | type unknown | [DEC16](decisions.md#dec16) |
 | [AnEr01U02](https://www.ncbi.nlm.nih.gov/biosample/SAMEA112262533/) (SAMEA112262533) | — | **Sample type** | type captive (possible) | [DEC9](decisions.md#dec9) |
 | [P7752_110](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456493/) (SAMEA7456493) | — | **QC failure** | QC fail: genotypes combine two birds (runs of lab IDs P7752_110 and P7752_111 merged) | [DEC4](decisions.md#dec4) |
 
@@ -62,14 +62,6 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [P7752_111](https://www.ncbi.nlm.nih.gov/biosample/SAMEA7456494/) (SAMEA7456494) | Swedish (Fennoscandian, Swedish breeding population) | pass |
 
 </details>
-
-## Open questions
-
-1 question is still open. The interim answers below are applied in these tables until a decision is made.
-
-| Decision | Question | Interim answer | Samples |
-| --- | --- | --- | --- |
-| [DEC8](decisions.md#dec8) | Is NRM 20036732 (AnEr01U01b), a Swedish museum specimen with no locality, date or captive label, a wild bird? | interim: unknown (type_basis paper), no location; out of the default cohort. Alternative: wild (possible), which would add one Swedish candidate. An enquiry to the Swedish Museum of Natural History about the specimen history could settle it | 1 |
 
 ## DNA quality
 
@@ -114,6 +106,18 @@ Swedish birds are more homozygous than Russian and Norwegian birds, matching the
 
 24 of 24 samples have filtered estimates. Pipeline F is available for 24 of them.
 
+## Identity
+
+![Identity](figures/identity.png)
+
+## Read groups
+
+![Read groups](figures/read-groups.png)
+
+## Sex
+
+![Sex](figures/sex.png)
+
 ## Populations
 
 ### Swedish (Fennoscandian, Swedish breeding population)
@@ -124,10 +128,12 @@ Swedish birds are more homozygous than Russian and Norwegian birds, matching the
 
 9 samples. P1: "the Norwegian and Russian LWfG birds are genetically indistinguishable (FST = 0, p = 0.471, Table S3)", explained by shared wintering and breeding grounds and male-mediated gene flow [P1:Discussion]; the nine birds here (Nenets Autonomous Okrug goslings and Finnmark birds, identities by file name, [DEC2](decisions.md#dec2)) form one tight cluster at the positive end of report PCA PC1 (0.18-0.25), with only the sibling pair SAMEA7456495-SAMEA7456496 slightly apart. The captive (SAMEA104378304, SAMEA112262533) and unknown-origin (SAMEA112262532) birds lie between the two populations on PC1 and are left unassigned
 
+[Sample identity, DNA quality and population structure in the lesser white-fronted goose](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.
