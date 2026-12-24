@@ -5,13 +5,13 @@
   "group": "birds",
   "assembly": "GCA_036417845.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-p56-8",
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
     "released_on": "2026-12-23",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-23",
+    "accepted_commit": "e4b918f8ce48045ee5e559256a2c9c099ed5dd7b",
     "note": null
   },
   "agents": [
@@ -23,19 +23,20 @@
     "individual_wgs": 19,
     "pass_qc": 16,
     "wild_pass": 16,
-    "eligible": 16,
-    "selected": 16,
+    "eligible": 15,
+    "selected": 15,
     "strict": 14,
     "dna_quality": {
       "pass": 14,
-      "pass with notes": 2
+      "pass with concern": 1,
+      "pass with notes": 1
     }
   },
   "populations": [
     {
       "name": "Northland",
       "assigned": 6,
-      "evidence": "P1 Northland lineage, one of the four A. mantelli lineages recovered by PCAngsd at K = 11 and separated on PC7 (FST 0.11-0.16 between A. mantelli lineages, separate demographic histories modelled per lineage) [P1:Results] [P1:ESM Table S1]. KW01, KW03, KW04 and KW05 are assigned directly by P1. The Le Duc animal (both BioSamples, one bird) is not in P1: it is added by extrapolation from its stated far-North origin [P2:Additional file 1, Supplementary Note] and its genotypes (filtered KING -0.020 with KW03, median -0.082 with passing Northland birds against -0.20 to -0.28 with other lineages; in the report PCA it sits with KW01 and KW03, PC3 0.48 against 0.44, while the four lineages separate on PC1-PC3). P1 found the Northland lineage not monophyletic and KW01 is distant from the other Northland birds in our data, so internal structure is likely. KW04 and KW05 fail QC.",
+      "evidence": "P1 Northland lineage, one of the four A. mantelli lineages recovered by PCAngsd at K = 11 and separated on PC7 (FST 0.11-0.16 between A. mantelli lineages, separate demographic histories modelled per lineage) [P1:Results] [P1:ESM Table S1]. KW01, KW03, KW04 and KW05 are assigned directly by P1. The Le Duc animal (both BioSamples, one bird) is not in P1: it is added by extrapolation from its stated far-North origin [P2:Additional file 1, Supplementary Note] and its genotypes (filtered KING -0.020 with KW03, median -0.082 with passing Northland birds against -0.20 to -0.28 with other lineages; in the report PCA it sits with KW01 and KW03, PC3 −0.48 against −0.45 and −0.44, while the four lineages separate on PC1-PC3). P1 found the Northland lineage not monophyletic and KW01 is distant from the other Northland birds in our data, so internal structure is likely. KW04 and KW05 fail QC.",
       "pass_qc": 3,
       "wild_pass": 3,
       "selected": 3,
@@ -65,7 +66,7 @@
       "evidence": "P1 Taranaki lineage [P1:ESM Table S1]; P1 describes it as heavily admixed. Within-lineage filtered KING -0.030 to 0.019, between-lineage -0.096 to -0.374 in our data.",
       "pass_qc": 5,
       "wild_pass": 5,
-      "selected": 5,
+      "selected": 4,
       "strict": 4
     }
   ],
@@ -79,7 +80,7 @@
       "retained": null,
       "decisions": [
         "DEC2",
-        "DEC5"
+        "DEC13"
       ]
     },
     {
@@ -99,6 +100,17 @@
       "reason": "QC fail: widespread excess of allele-imbalanced heterozygous calls",
       "retained": null,
       "decisions": []
+    },
+    {
+      "sample_id": "SAMN20169439",
+      "label": "KW16",
+      "population": "Taranaki",
+      "category": "DNA quality",
+      "reason": "flag: DNA quality concern (low-level divergent reads shared with KW04 and KW05, source unresolved). Check sensitivity to genotype allele-balance filtering and to excluding KW16 before using it",
+      "retained": null,
+      "decisions": [
+        "DEC12"
+      ]
     }
   ],
   "open_decisions": [],
@@ -190,15 +202,15 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "The four lineages form separate clusters: PC1 sets Eastern apart, PC2 Taranaki and PC3 Northland, and the Le Duc animal (240 bp) falls with the Northland birds. KW16 sits slightly toward the centre of the Taranaki cluster.",
+      "caption": "The four lineages form separate clusters: PC1 sets Eastern apart, PC2 Taranaki and PC3 Northland, and the Le Duc animal (240 bp) falls with the Northland birds. KW16 passes with concern and is excluded from the PCA.",
       "options": "1-2 1-3",
       "color_by": "population",
-      "note": "16 fitted, 0 projected, 3 not in the PCA. 30,981 SNPs on the autosomal panel. Percentages show variance in the fit."
+      "note": "15 fitted, 0 projected, 4 not in the PCA. 30,149 SNPs on the autosomal panel. Percentages show variance in the fit."
     },
     {
       "name": "heterozygosity",
       "file": "figures/heterozygosity.png",
-      "caption": "The two failed Northland birds (KW04, KW05) have strongly negative filtered F from excess, allele-imbalanced heterozygotes; KW16 is the lowest passing Taranaki bird (DNA quality note). Lineage differences in F come from the cohort-wide allele frequencies.",
+      "caption": "The two failed Northland birds (KW04, KW05) have strongly negative filtered F from excess, allele-imbalanced heterozygotes; KW16 has the lowest filtered F among passing Taranaki birds and passes with concern. Lineage differences in F come from the cohort-wide allele frequencies.",
       "options": "filtered",
       "color_by": "population",
       "note": "19 of 19 samples have filtered estimates."
@@ -210,6 +222,24 @@
       "options": "",
       "color_by": "",
       "note": "171 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 4 within-population pairs with KING below -0.5 are drawn at -0.5."
+    },
+    {
+      "name": "bam",
+      "file": "figures/bam.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "dna",
+      "file": "figures/dna.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "z",
+      "file": "figures/z.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

@@ -1,6 +1,6 @@
 # *Apteryx mantelli* · Review decisions
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-23 · **Reviewed by Tim on 2026-12-23** · [Summary](README.md)
 
 **11 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -10,13 +10,13 @@ Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README
 | [DEC7](#dec7) | Data type | Is the DNA of SAMEA2554516 (older Genome Analyzer II library) suitable for ordinary use? | settled |
 | [DEC3](#dec3) | Sample type | What is the sample type of the 16 PRJNA745563 birds sampled alive, given that P1 sampled both radio-tagged wild and live captive kiwi without saying which? | settled |
 | [DEC4](#dec4) | Sample type | What is the sample type of KW18, recorded as "kiwi carcass 1"? | settled |
-| [DEC5](#dec5) | Sample type | What is the sample type of the Le Duc et al. animal (kiwi code 73), an embryo said to be sampled in 1986 in Operation Nest Egg? | settled |
 | [DEC11](#dec11) | QC or identity | Are the current genotypes of KW04 (SAMN20169429) and KW05 (SAMN20169430), which pass both numerical QC rules and previously failed only on counted pipeline reviewer calls, usable for ordinary population genomics? | settled |
 | [DEC1](#dec1) | Relatedness | How should kinship be read in this cohort, and which relationships can be resolved? | settled |
-| [DEC6](#dec6) | Other | Is the DNA of KW16 suitable for ordinary use? | settled |
 | [DEC8](#dec8) | Relatedness | Are any of the three Coromandel birds likely first-degree relatives? | settled |
 | [DEC9](#dec9) | Other | Which populations should the samples be assigned to? | settled |
 | [DEC10](#dec10) | Relatedness | Which sequences form the primary kinship panel? | settled |
+| [DEC12](#dec12) | Other | Is the DNA of KW16 suitable for ordinary use? | settled |
+| [DEC13](#dec13) | Other | How should the conflicting records for kiwi 73 affect its origin and inclusion? | settled |
 
 ## DEC2
 
@@ -78,21 +78,6 @@ Field carcass with no sign of release or captivity (SPEC 6.1.1 field samples)
 P1 ESM Supplementary Methods and Table S1 row KW18; biosamples.tsv title and geo loc name; calls.md "Sample type"  
 Policy 19
 
-## DEC5
-
-**What is the sample type of the Le Duc et al. animal (kiwi code 73), an embryo said to be sampled in 1986 in Operation Nest Egg?**
-
-Sample type · Settled by an agent · 2026-12-22 · Affects SAMEA2554516; SAMEA2554517
-
-wild (possible), judgement: P2 says the bird originates from the far North and was an Operation Nest Egg sample (a wild-laid egg), but that programme began in 1994 and Rainbow Springs incubated only eggs of its captive breeding birds before 1995, so a captive-laid egg remains plausible.
-
-**Rationale**  
-Bird-specific account favours a wild egg; its date conflicts with the programme history
-
-**Evidence**  
-P2 Methods and Additional file 1 Supplementary Note; D6; D7; D8; Fable review in calls.md  
-Policy 19, 6
-
 ## DEC11
 
 **Are the current genotypes of KW04 (SAMN20169429) and KW05 (SAMN20169430), which pass both numerical QC rules and previously failed only on counted pipeline reviewer calls, usable for ordinary population genomics?**
@@ -122,21 +107,6 @@ Calibration on the primary autosomal panel with lineage groups; sensitivity runs
 **Evidence**  
 kinship/kinship.html; kinship/pairs_stats.tsv; kinship/samples_stats.tsv; kinship/comparison_groups.tsv; P1 ESM Table S1; calls.md "Kinship calibration"  
 Policy 25, 34, 41, 45
-
-## DEC6
-
-**Is the DNA of KW16 suitable for ordinary use?**
-
-Other · Settled by an agent · 2026-12-22 · Affects SAMN20169439
-
-Pass with a DNA quality note: allele-balance shift, low-fraction heterozygotes and heterozygosity modestly above Taranaki peers, but kinship rows, homozygote ALT-read measures and private-allele measures are ordinary and the signal is not regional.
-
-**Rationale**  
-Modest, broad departure without corroborating mixture evidence; admixture explains part
-
-**Evidence**  
-kinship/samples_stats.tsv; kinship/qc_comparisons.tsv; kinship/het_hist.tsv; kinship/substitutions.tsv; qc_report.tsv; region check without CM071209.1 in calls.md; Fable review in calls.md  
-Policy 23, 47
 
 ## DEC8
 
@@ -182,3 +152,49 @@ Assembly chromosome map and cohort check of the Z label
 **Evidence**  
 D5; reference_biosample.tsv; kinship/panel.json; kinship/chromosome_stats.tsv  
 Policy 25, 44
+
+## DEC12
+
+**Is the DNA of KW16 suitable for ordinary use?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMN20169439
+
+Pass with concern. Retain Taranaki assignment. Exclude from the default cohort and report PCA. KW04 and KW05 remain QC failures ([DEC11](#dec11)).
+
+**Rationale**  
+Targeted BAM and allele-depth checks corroborate low-level sharing of divergent sequence with KW04 and KW05. The cause remains unresolved. Filtering removes much of the KW16 signal and its ordinary kinship estimates argue against failure.
+
+**Evidence**  
+calls.md; investigations/shared_alleles.py; kinship/samples_stats.tsv; kinship/pairs_stats.tsv; [DEC11](#dec11)  
+Policy 23, 37, 47, 56
+
+<details>
+<summary>Earlier decisions · DEC6</summary>
+
+**DEC6** · 2026-12-22 · agent  
+Pass with a DNA quality note: allele-balance shift, low-fraction heterozygotes and heterozygosity modestly above Taranaki peers, but kinship rows, homozygote ALT-read measures and private-allele measures are ordinary and the signal is not regional.
+
+</details>
+
+## DEC13
+
+**How should the conflicting records for kiwi 73 affect its origin and inclusion?**
+
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMEA2554516; SAMEA2554517
+
+Retain wild (possible) for both libraries. Keep SAMEA2554516 in the Northland default cohort. SAMEA2554517 remains excluded as a duplicate. Document the possible captive origin so users can omit kiwi 73.
+
+**Rationale**  
+The study reports a far North origin and an Operation Nest Egg collection. Its 1986 date conflicts with the programme history. Northland ancestry and ordinary heterozygosity support inclusion for population analyses but cannot establish where the egg was laid.
+
+**Evidence**  
+P2 Methods and Additional file 1, Fig. S10 and Supplementary Note; D6; D7; D8; pca/pca.tsv; kinship/samples_stats.tsv; [DEC2](#dec2); calls.md  
+Policy 19, 6
+
+<details>
+<summary>Earlier decisions · DEC5</summary>
+
+**DEC5** · 2026-12-22 · agent  
+wild (possible), judgement: P2 says the bird originates from the far North and was an Operation Nest Egg sample (a wild-laid egg), but that programme began in 1994 and Rainbow Springs incubated only eggs of its captive breeding birds before 1995, so a captive-laid egg remains plausible.
+
+</details>

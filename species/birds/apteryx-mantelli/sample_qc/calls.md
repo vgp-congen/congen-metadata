@@ -34,7 +34,7 @@ not to the live captive birds. SPEC 6.1.1 treats animals found dead in the field
 something suggests release or escape, and nothing does. The independent reviewer would have kept it with the other P1
 birds as `wild (possible)` (disagreement recorded below); the difference does not change its candidacy.
 
-### The Le Duc animal, kiwi code 73 (DEC5)
+### The Le Duc animal, kiwi code 73 (DEC13 supersedes DEC5)
 
 SAMEA2554516 and SAMEA2554517 (one bird): `wild (possible)`, judgement. Moderate confidence.
 
@@ -46,12 +46,16 @@ SAMEA2554516 and SAMEA2554517 (one bird): `wild (possible)`, judgement. Moderate
   Rainbow Springs' own account says it joined in 1995 and "Up to that point all the eggs that were incubated at Rainbow
   Springs were from the captive breeding birds" (D7, corroborated by D8). So either P2's year or its programme name is
   wrong. If the year is right, the embryo could come from a captive pair, which would make it `captive`.
-- Preference: P2's bird-specific statement that the animal originates from the far North fits a wild egg (a captive
-  laying at Rotorua would more naturally be described by its facility). The other two P2 animals were sampled in 1997
-  in the programme, which fits its dates, so a wrong year for code 73 is plausible. The captive-laid alternative stays
-  open. `unknown` was considered and rejected because the only bird-specific account favours wild.
-- The location keeps P2's "far North of North Island" (basis paper, no coordinates); `location_notes` says the
-  incubating facility was Rotorua and that the egg's source is uncertain.
+- Tim retained `wild (possible)` on the strength of the study's account of kiwi 73. A date error
+  or a programme name applied to all three embryos could explain the conflict. The far North may
+  describe parental provenance if the egg was laid in captivity. Keep that broad origin without
+  coordinates. Rotorua identifies the facility.
+- Kiwi 73 clusters with KW01 and KW03 in Northland. Its filtered heterozygosity (0.105, compared
+  with 0.103 and 0.114) gives no clear reason to exclude it as unrepresentative of these wild
+  genomes. Genetics alone cannot establish whether the egg came from a wild nest.
+- For analyses sensitive to possible captive origin, omit **SAMEA2554516** from the default cohort.
+  The other library, SAMEA2554517, is already excluded as a duplicate. This leaves 14 individuals,
+  including two from Northland.
 - Next check that could change this: a DOC or Rainbow Springs record for kiwi 73, or the P2 authors.
 
 ## Identity: SAMEA2554516 and SAMEA2554517 (DEC2)
@@ -180,9 +184,9 @@ same calls and get no separate flag on a failed sample. P1 analysed both birds w
 no quality problem; that does not bear on these hard calls. Effect: none on the default cohort (both were already
 outside it); the sensitivity run without their private sites (DEC1) still applies.
 
-### KW16 (DEC6)
+### KW16 (DEC12 supersedes DEC6)
 
-SAMN20169439 passes with a DNA quality note. Against the four Taranaki peers (SAMN20169440-SAMN20169443): ab_shift 0.055
+SAMN20169439 passes with concern after human review. Against the four Taranaki peers (SAMN20169440-SAMN20169443): ab_shift 0.055
 (0.020-0.031), low tail 0.068 (0.034-0.058), shared heterozygotes outside 20-80% 0.084 (0.042-0.076), heterozygote
 ratio 1.07 (1.00-1.01), filtered F 0.081 (0.146-0.181), heterozygote rate at DP>=10 0.152 (0.122-0.135), mapping 98.35%
 (99.6-99.8%, except KW20 at 94.3% with ordinary genotypes). About two thirds of the extra heterozygotes are
@@ -191,18 +195,45 @@ allele-imbalanced.
 - Not regional: higher heterozygosity and skew on nearly every well-supported chromosome; omitting chromosome 1 left F
   0.074, ab_shift 0.054 and vis_homref 0.0056 (`kinship.py --check-region CM071209.1 --focus SAMN20169439`, 73,933 of
   84,674 SNPs kept).
-- Against mixture: homozygote ALT-read measures are ordinary (c_hom 0.0026 and vis_homref 0.0053, within peers 0.0018-
-  0.0040 and 0.0028-0.0056); private-allele measures are ordinary (private Ti/Tv, private_ab_out 0.027); directed shifts
-  are uniform across partners (no donor); within-Taranaki KING -0.016 to -0.030. A mixture large enough to explain the
-  heterozygote excess should raise the homozygote ALT-read slope, which it does not.
-- Admixture can explain part of the extra heterozygosity (P1 calls Taranaki heavily admixed; KW16 sits slightly toward
-  the centre of the Taranaki cluster on PC2 and has the highest Taranaki-Eastern KING), but not the allele-imbalanced
-  part.
-- Why not a concern: the departure is modest, broad and unexplained in part, but the genotypes behave normally for
-  kinship and structure, and filtered heterozygosity is only about 7% above peers. The note tells users it is a faint
-  version of the KW04/KW05 signature. What would raise it to a concern: a read-level test showing low-fraction alleles
-  concentrated at sites variable in another lineage or species, or a heterozygote excess that persists at DP>=15 in
-  every peer pair.
+- Homozygote ALT-read measures (c_hom 0.0026 and vis_homref 0.0053) and private-allele diagnostics
+  are within the peer range. No individual donor stands out. Within-Taranaki KING is −0.016 to −0.030.
+  Admixture could contribute to the excess heterozygosity but leaves the allele imbalance unexplained.
+
+#### Targeted check of KW16, KW04 and KW05
+
+The original review gave KW16 a note. We tested whether its imbalanced heterozygotes share a
+distinctive sequence with KW04 and KW05. Shared low-frequency reads inconsistent with ordinary
+diploid inheritance would support a concern. Ordinary balanced haplotypes would favour keeping the note.
+
+Run `gzip -dc archive/genomeark/GCA_036417845.1/plink_input.vcf.gz | python3 species/apteryx-mantelli/investigations/shared_alleles.py`
+from the evidence root for counts and indexed BAM target coordinates. At 1,507 autosomal sites KW04
+and KW05 were both heterozygous (GQ ≥20, alternate fraction >0 and ≤30%) while at least eight of nine
+background birds were called and all calls were homozygous reference. Seven birds were held out of site
+selection. Restricting each to 6–14 allele reads, KW16 had alternate support at 55/1,068 sites compared
+with 15/6,783 pooled observations in KW01, KW03 and KW17–20. Requiring two alternate reads gave 12 and
+four respectively. Only four KW16 heterozygotes among all 1,507 sites survive standard kinship filters.
+
+We queried GenomeArk GCA_036417845.1 indexed `bams/<BioSample>.bam` files for KW04 (SAMN20169429),
+KW05 (SAMN20169430) and KW16 (SAMN20169439). Targets were all 69 sites with KW16 alternate support
+at any depth plus 35 randomly chosen others (NumPy seed 31257). For KW03 (SAMN20169428) and KW17
+(SAMN20169440) we checked the first 15 and five of the respective shuffled lists. Counting primary,
+nonduplicate, QC-passing alignments with MQ and focal BQ ≥20 once per fragment (higher BQ for overlapping
+mates), alternate fragments in KW04, KW05 and KW16 had median 8, 7 and 7 additional mismatches at BQ ≥20
+versus zero in reference fragments. Of 480 alternate fragments, 130 had an unmapped mate, compared with
+zero of 2,397 reference fragments in those three birds. The two controls had no alternate fragments at
+the 20 targeted sites under these filters.
+
+At CM071220.1:22,817,451–22,817,484, outside the selected SNPs, proper fragments with MQ ≥50 and
+BQ ≥25 throughout the 34 bases show two ordinary haplotypes in KW16 (5 and 4 fragments) and KW04 (2 and 2).
+A third haplotype differing from the common one at four other positions recurs in KW04, KW05 and KW16
+(1, 3 and 1 fragments). A divergent DNA source or a misaligned duplication could explain this pattern.
+Target selection precludes estimating a genome-wide mixture fraction. The BAMs lack flow-cell IDs.
+No source species or batch is established.
+
+Tim confirmed both failures (DEC11) and elevated KW16 to a concern (DEC12). The shared evidence warrants
+checking sensitivity to allele-balance filters and to omitting KW16. Its much smaller residual signal
+and ordinary kinship support a QC pass. KW16 retains its Taranaki assignment outside the default cohort
+and report PCA.
 
 ### SAMEA2554516 (DEC7)
 
@@ -241,10 +272,10 @@ though P1 found admixture among them.
 
 ## Default cohort
 
-16 candidates, 16 selected: SAMEA2554516 and all passing P1 birds. Lost: SAMEA2554517 (duplicate), SAMN20169429 and
-SAMN20169430 (QC). No `separate` links among candidates; the Coromandel ties are `record`. No haploid-like bird
-(filtered F at most 0.30). Coverage: Northland 3, Coromandel 3, Eastern 5, Taranaki 5. Limitation: three Coromandel
-birds with mutual kinship near third degree, and P1's statement that some birds were captive (unidentified).
+15 candidates, all selected. The default includes SAMEA2554516 and 14 birds from P1. SAMEA2554517
+is a duplicate. KW04 and KW05 fail DNA quality. KW16 passes with concern and is omitted (DEC12).
+Coverage is Northland 3, Coromandel 3, Eastern 5 and Taranaki 4. The three Coromandel birds have elevated
+mutual kinship without evidence of a first-degree pair. P1 does not identify the captive birds.
 
 ## Independent review (Fable)
 
@@ -275,7 +306,7 @@ birds left out of the comparison, and the skew denominators were 33 autosomes, n
 above. It also pointed out the KW04-KW05 shared-site hint, now recorded as suggestive only. Its suggested published
 phrase added "cause unknown"; the table keeps the shorter phrase because the cause is stated in `qc_evidence`.
 
-## Sign-off
+## Original agent sign-off
 
 - Date: 2026-12-22. Reviewer: v2-b67. Baseline commit: d429668.
 - Sources checked: P1 (main text and ESM, Table S1), P2 (full text and Additional file 1), P3 Dataset S1, ENA run
@@ -294,3 +325,22 @@ phrase added "cause unknown"; the table keeps the shorter phrase because the cau
   linked to papers.md, 10 settled agent decisions and no open questions, KW16 and SAMEA2554516 shown as pass with
   notes, and the map, PCA, heterozygosity and relatedness figures with their captions.
 - Reassessed: POLICY 56 (judgement), 2026-12-23, v2-p56-8: SAMN20169429 (KW04) and SAMN20169430 (KW05), former reviewer-rule failures, now fail by judgement (DEC11; widespread excess of allele-imbalanced heterozygous calls, cause unknown; lineage, sex, depth and region checked); comparison group renamed "HiSeq X, passing QC"; independent Fable review agreed for both; counts unchanged (19 sequenced, 16 QC pass, 16 passing wild, 16 candidates, 16 selected; open decisions none; validation 0 errors, 0 warnings).
+
+
+## Human review and sign-off
+
+Tim confirmed KW04 and KW05 as failures and KW16 as pass with concern (DEC11–12). Current counts
+are 19 sequenced samples, 16 passing QC and 15 selected. The earlier counts document the original review.
+Tim retained kiwi 73 as wild (possible) with the uncertainty documented (DEC13). Tim approved the review on 2026-12-23.
+
+The regional Z comparison uses one library per individual (SAMEA2554516 for kiwi 73). Using the two
+whole-Z groups above, at 1,726 of 5,263 sites between 25 and 70 Mb on CM071251.1 all nine higher-
+heterozygosity birds are heterozygous and all nine others homozygous reference. Of these, 265 have
+GQ ≥20 in every bird. The corresponding counts for that genotype pattern are 12 of 1,398 before
+25 Mb and 0 of 1,427 beyond 70 Mb. The same chromosome defined the groups. Only kiwi 73 has a
+recorded sex. These intervals describe the plotted signal and do not establish recombination boundaries.
+
+The KW16 filter comparison uses the background in `investigations/shared_alleles.py`. Applying the
+skew criterion to KW05 alone with that background gives 8,606 sites. KW16 has 285 called heterozygotes
+there, of which 184 have GQ ≥20 and 66 pass the 20–80% rounded allele-balance filter alone.
+Publication notes and three figures cover the allele imbalance, BAM evidence and Z chromosome.
