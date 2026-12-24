@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_964374335.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_964374335.1/) · **fAstCal68.1** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**149 samples** · **123** in the default cohort · **14.5×** median cohort depth (10.7–26.5×)
+**149 samples** · **122** in the default cohort · **14.5×** median cohort depth (10.7–26.5×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -11,9 +11,9 @@
 
 [![Sampling locations and PCA](overview.png)](overview.png)
 
-The map shows **114 of 123** default samples. Larger symbols indicate more samples at a site. **9** have only a place name. The PCA uses **140 fitted samples** and 24,483 SNPs. The detailed report includes 7 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+The map shows **113 of 122** default samples. Larger symbols indicate more samples at a site. **9** have only a place name. The PCA uses **139 fitted samples** and 24,184 SNPs. The detailed report includes 7 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
 
-PC1 separates Lake Masoko from all other fish; PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates the Lake Kingiri and PRJEB48921 crater-lake groups. Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.
+PC1 separates the 103 plotted Lake Masoko fish from the other wild groups (three Masoko DNA quality concerns omitted); PC2 orders the Lake Malawi catchment fish from Lake Malombe and Luwawa in the south to Mbaka and Itupi in the north; PC3 separates Lake Kingiri and the Tanzanian group of unknown locality (PRJEB48921). Grey points are laboratory fish (Masoko-like founders and juveniles, a southern-like family and F1 siblings); hollow points are relatives projected after fitting.
 
 [Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
@@ -21,10 +21,10 @@ PC1 separates Lake Masoko from all other fish; PC2 orders the Lake Malawi catchm
 |---|---|---:|---:|---:|
 | Lake Kingiri | Tanzania | 5 | 5 | 5 |
 | Lake Malawi catchment | Malawi, Songwe River, site 81, Tanzania, unknown | 12 | 11 | 5 |
-| Lake Masoko | Tanzania | 106 | 104 | 104 |
+| Lake Masoko | Tanzania | 106 | 103 | 103 |
 | PRJEB48921 Tanzanian group | Tanzania | 3 | 3 | 0 |
 | Unassigned | Unknown | 23 | 0 | 0 |
-| **Total** | | **149** | **123** | **114** |
+| **Total** | | **149** | **122** | **113** |
 
 [How populations were assigned](sample_qc/README.md#populations)
 
@@ -47,18 +47,19 @@ PC1 separates Lake Masoko from all other fish; PC2 orders the Lake Malawi catchm
 
 ## Sample quality and selection
 
-**149 of 149** pass sample QC. **123** enter the default cohort. 121 remain with the strict DNA filter.
+**149 of 149** pass sample QC. **122** enter the default cohort. 121 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-24. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
-<summary>Other exclusions (26)</summary>
+<summary>Other exclusions (27)</summary>
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
 | [A__calliptera_Salima_female_offspring-sc-2016626](sample_qc/decisions.md#dec8) | Lake Malawi catchment | sample type |
+| [de8cad5c-89c6-11e8-a3e4-3c4a9275d6c8](sample_qc/README.md#choosing-samples) | Lake Masoko | DNA quality |
 | [df574fee-89c6-11e8-a3e4-3c4a9275d6c8](sample_qc/README.md#choosing-samples) | Lake Masoko | DNA quality |
 | [eb42103c-89c6-11e8-a3e4-3c4a9275d6c8](sample_qc/README.md#choosing-samples) | Lake Masoko | DNA quality |
 | [16179](sample_qc/README.md#choosing-samples) | Unassigned | sample type |
@@ -92,9 +93,16 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
+**Additional findings**
+
+- [Evidence of low-level cross-sample contamination](sample_qc/notes.md#evidence-of-low-level-cross-sample-contamination)
+- [Population structure within Lake Masoko](sample_qc/notes.md#population-structure-within-lake-masoko)
+- [Other population and provenance considerations](sample_qc/notes.md#other-population-and-provenance-considerations)
+- [Chromosome-specific considerations](sample_qc/notes.md#chromosome-specific-considerations)
+
 ## Getting the data
 
-The VCFs contain **all 149 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **123 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 149 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **122 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
 
 > [!WARNING]
 > **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
@@ -121,7 +129,7 @@ Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
 awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
-wc -l default.txt   # expected 123
+wc -l default.txt   # expected 122
 ```
 
 </details>
@@ -159,7 +167,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fAstCal68.1 · `GCA_964374335.1` · paired RefSeq `GCF_964374335.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 151 sheet rows · 149 samples · 31 contigs |
-| Depth | Median and range of mean mapped read depth across 123 samples in the default cohort |
+| Depth | Median and range of mean mapped read depth across 122 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
