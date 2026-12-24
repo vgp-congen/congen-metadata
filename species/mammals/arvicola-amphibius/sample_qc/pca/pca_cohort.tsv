@@ -1,7 +1,7 @@
 sample_id	used	why	called
 SAMEA117818188	yes	QC pass, eligible for fit	64755
 SAMEA117818189	yes	QC pass, eligible for fit	64641
-SAMEA117818190	no	flag: DNA quality concern (low-level reads carrying alleles otherwise seen only in the English animals). Check a contamination estimate from the BAM, or recompute heterozygosity and F without allele-imbalanced heterozygotes	
+SAMEA117818190	no	flag: DNA quality concern (low-level reads matching DG_IOG). Check for contamination in the BAM before reuse, especially for rare alleles or admixture	
 SAMEA117818191	projected	separate in fit from SAMEA117818195, SAMEA117818199	64322
 SAMEA117818192	yes	QC pass, eligible for fit	64845
 SAMEA117818193	yes	QC pass, eligible for fit	64668

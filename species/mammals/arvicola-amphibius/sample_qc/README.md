@@ -1,8 +1,8 @@
 # *Arvicola amphibius* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-24 · **Reviewed by Tim on 2026-12-24** · [Provenance (JSON)](provenance.json)
 
-**7 of 29** samples in the default cohort across 2 populations. **15 of 29** pass QC.
+**9 of 29** samples in the default cohort across 2 populations. **15 of 29** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
@@ -15,27 +15,25 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Sequenced | **29** |  |
 | Individual WGS of this species | **29** |  |
 | Pass QC | **15** | −14 failed QC |
-| Wild or possibly wild | **10** | −5 captive, bred line or unknown |
-| Eligible for selection | **9** | −1 withheld (see below) |
-| Default cohort | **7** | −2 relatives or reviewed exclusions |
-| Strict subset (also `dna_quality = pass`) | **7** |  |
+| Wild or possibly wild | **12** | −3 captive, bred line or unknown |
+| Eligible for selection | **11** | −1 withheld (see below) |
+| Default cohort | **9** | −2 relatives or reviewed exclusions |
+| Strict subset (also `dna_quality = pass`) | **9** |  |
 
 | Population | Assigned | Pass QC | Wild passing | Default cohort | Strict |
 | --- | --- | --- | --- | --- | --- |
 | Scotland (Aberdeen) | 10 | 10 | 10 | 7 | 7 |
-| England (south-east captive stocks) | 5 | 5 | 0 | 0 | 0 |
+| England (south-east) | 5 | 5 | 2 | 2 | 2 |
 | *Unassigned* | 14 | 0 | 0 | 0 | 0 |
 
 Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
-| [Sample_1-WW_M](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818188/) (SAMEA117818188) | England (south-east captive stocks) | **Sample type** | type captive (possible) |  |
-| [Sample_10-WW_F](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818197/) (SAMEA117818197) | England (south-east captive stocks) | **Sample type** | type captive (possible) | [DEC9](decisions.md#dec9) |
-| [Sample_11-DG_IOG](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818198/) (SAMEA117818198) | England (south-east captive stocks) | **Sample type** | type captive (possible) |  |
-| [Sample_14-DG_Ash](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818201/) (SAMEA117818201) | England (south-east captive stocks) | **Sample type** | type captive (possible) |  |
-| [mArvAmp1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA994740/) (SAMEA994740) | England (south-east captive stocks) | **Sample type** | type captive (possible) | [DEC3](decisions.md#dec3), [DEC9](decisions.md#dec9), [DEC10](decisions.md#dec10) |
-| [Sample_3-AV1853](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818190/) (SAMEA117818190) | Scotland (Aberdeen) | **DNA quality** | flag: DNA quality concern (low-level reads carrying alleles otherwise seen only in the English animals). Check a contamination estimate from the BAM, or recompute heterozygosity and F without allele-imbalanced heterozygotes | [DEC14](decisions.md#dec14) |
+| [Sample_1-WW_M](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818188/) (SAMEA117818188) | England (south-east) | **Sample type** | type captive (possible) |  |
+| [Sample_10-WW_F](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818197/) (SAMEA117818197) | England (south-east) | **Sample type** | type captive (possible) | [DEC9](decisions.md#dec9) |
+| [mArvAmp1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA994740/) (SAMEA994740) | England (south-east) | **Sample type** | type captive (possible) | [DEC3](decisions.md#dec3), [DEC9](decisions.md#dec9), [DEC10](decisions.md#dec10) |
+| [Sample_3-AV1853](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818190/) (SAMEA117818190) | Scotland (Aberdeen) | **DNA quality** | flag: DNA quality concern (low-level reads matching DG_IOG). Check for contamination in the BAM before reuse, especially for rare alleles or admixture | [DEC19](decisions.md#dec19) |
 | [Sample_4-AV1846](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818191/) (SAMEA117818191) | Scotland (Aberdeen) | **Relatedness** | Close relative of Sample_12-AV1848 (moderate confidence). Sample_12-AV1848 was kept | [DEC7](decisions.md#dec7) |
 | [Sample_8-AV1845](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818195/) (SAMEA117818195) | Scotland (Aberdeen) | **Relatedness** | Close relative of Sample_12-AV1848 (high confidence). Sample_12-AV1848 was kept | [DEC7](decisions.md#dec7) |
 | [PRJEB94947-AV1822](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840308/) (SAMEA118840308) | — | **QC failure** | duplicate of SAMEA117818196 |  |
@@ -47,17 +45,19 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [PRJEB94947-AV1848](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840319/) (SAMEA118840319) | — | **QC failure** | duplicate of SAMEA117818199 |  |
 | [PRJEB94947-AV1849](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840307/) (SAMEA118840307) | — | **QC failure** | duplicate of SAMEA117818189 |  |
 | [PRJEB94947-AV1852](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840317/) (SAMEA118840317) | — | **QC failure** | duplicate of SAMEA117818192 |  |
-| [PRJEB94947-AV1853](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840312/) (SAMEA118840312) | — | **QC failure** | duplicate of SAMEA117818190 | [DEC14](decisions.md#dec14) |
+| [PRJEB94947-AV1853](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840312/) (SAMEA118840312) | — | **QC failure** | duplicate of SAMEA117818190 | [DEC19](decisions.md#dec19) |
 | [PRJEB94947-DG_Ash](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840310/) (SAMEA118840310) | — | **QC failure** | duplicate of SAMEA117818201 |  |
 | [PRJEB94947-DG_IOG](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840318/) (SAMEA118840318) | — | **QC failure** | duplicate of SAMEA117818198 |  |
 | [PRJEB94947-WW_F](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840311/) (SAMEA118840311) | — | **QC failure** | duplicate of SAMEA117818197 | [DEC9](decisions.md#dec9) |
 | [PRJEB94947-WW_M](https://www.ncbi.nlm.nih.gov/biosample/SAMEA118840313/) (SAMEA118840313) | — | **QC failure** | duplicate of SAMEA117818188 |  |
 
 <details>
-<summary>Samples in the default cohort (7)</summary>
+<summary>Samples in the default cohort (9)</summary>
 
 | Sample | Population | DNA quality |
 | --- | --- | --- |
+| [Sample_11-DG_IOG](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818198/) (SAMEA117818198) | England (south-east) | pass |
+| [Sample_14-DG_Ash](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818201/) (SAMEA117818201) | England (south-east) | pass |
 | [Sample_12-AV1848](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818199/) (SAMEA117818199) | Scotland (Aberdeen) | pass |
 | [Sample_13-AV1844](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818200/) (SAMEA117818200) | Scotland (Aberdeen) | pass |
 | [Sample_2-AV1849](https://www.ncbi.nlm.nih.gov/biosample/SAMEA117818189/) (SAMEA117818189) | Scotland (Aberdeen) | pass |
@@ -68,14 +68,6 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 </details>
 
-## Open questions
-
-1 question is still open. The interim answers below are applied in these tables until a decision is made.
-
-| Decision | Question | Interim answer | Samples |
-| --- | --- | --- | --- |
-| [DEC6](decisions.md#dec6) | Were DG_Ash and DG_IOG wild-born (caught at Ashford and Isle of Grain, Kent) or bred at Coombeshead from stock of those places? | interim: captive (possible), type_basis judgement, notes captive facility and origin unknown: may be wild-born or captive-bred; location United Kingdom: England, Kent, Ashford and United Kingdom: England, Kent, Isle of Grain (record: wild origin of the animal or of its line); not default-cohort candidates. If the submitters confirm wild capture, both become wild with the same places and enter the candidate pool as the only English wild-origin animals (with a possible relationship check against each other: filtered KING -0.60) | 4 |
-
 ## DNA quality
 
 > [!CAUTION]
@@ -83,19 +75,19 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 Among samples that pass QC: 13 pass · 1 pass with notes · 1 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **7 of 7** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **9 of 9** samples in the default cohort.
 
 **Sample_3-AV1853** (SAMEA117818190) · pass with concern · outside the cohort  
-flag: DNA quality concern (low-level reads carrying alleles otherwise seen only in the English animals). Check a contamination estimate from the BAM, or recompute heterozygosity and F without allele-imbalanced heterozygotes
+flag: DNA quality concern (low-level reads matching DG_IOG). Check for contamination in the BAM before reuse, especially for rare alleles or admixture
 
 **mArvAmp1** (SAMEA994740) · pass with notes · outside the cohort  
 10x; genome sample; captive breeding programme; origin unknown: may be wild-born or captive-bred; DNA quality note: 10x linked-read library whose missing calls (missingness 0.16) fall mostly at homozygous sites, so its heterozygosity rate is inflated (filtered F -0.41) while its heterozygote count matches the other Wildwood animals, so compare heterozygosity within protocol; flag: anomalous pattern in QC review (missingness high for depth)
 
 ## Population structure
 
-![PC1 (46%) separates the Aberdeen wild voles from the English captive stocks, matching the Scottish and English lineages; PC2 separates the Ashford-origin Coombeshead vole from the other English animals. Two Aberdeen siblings are projected (hollow); the PRJEB94947 duplicate copies are not plotted.](figures/pca.png)
+![PC1 (46%) separates Aberdeen from the English animals. PC2 distinguishes DG_Ash from the Wildwood animals. Two Aberdeen siblings are projected (hollow). AV1853 and the PRJEB94947 duplicates are omitted.](figures/pca.png)
 
-PC1 (46%) separates the Aberdeen wild voles from the English captive stocks, matching the Scottish and English lineages; PC2 separates the Ashford-origin Coombeshead vole from the other English animals. Two Aberdeen siblings are projected (hollow); the PRJEB94947 duplicate copies are not plotted.
+PC1 (46%) separates Aberdeen from the English animals. PC2 distinguishes DG_Ash from the Wildwood animals. Two Aberdeen siblings are projected (hollow). AV1853 and the PRJEB94947 duplicates are omitted.
 
 12 fitted, 2 projected, 15 not in the PCA. 64,978 SNPs on the autosomal panel. Percentages show variance in the fit.
 
@@ -113,11 +105,27 @@ Each PRJEB94947 copy is the same genome as its PRJEB86998 copy (KING near 0.5); 
 
 ## Heterozygosity
 
-![The Aberdeen animals look homozygous (filtered F about 0.43-0.56) only because F is measured against allele frequencies pooled with the divergent English animals; the genome individual's negative F comes from missing homozygous calls in its 10x library, not from extra heterozygotes.](figures/heterozygosity.png)
+![High filtered F in Aberdeen reflects the pooled English and Scottish allele frequencies as well as individual homozygosity. The reference has a low call rate and a high fraction of heterozygotes among called sites. Interpret its 10x library separately.](figures/heterozygosity.png)
 
-The Aberdeen animals look homozygous (filtered F about 0.43-0.56) only because F is measured against allele frequencies pooled with the divergent English animals; the genome individual's negative F comes from missing homozygous calls in its 10x library, not from extra heterozygotes.
+High filtered F in Aberdeen reflects the pooled English and Scottish allele frequencies as well as individual homozygosity. The reference has a low call rate and a high fraction of heterozygotes among called sites. Interpret its 10x library separately.
 
 29 of 29 samples have filtered estimates. Pipeline F is available for 29 of them.
+
+## Coombeshead
+
+![Coombeshead](figures/coombeshead.png)
+
+## Family
+
+![Family](figures/family.png)
+
+## Filtered hets
+
+![Filtered hets](figures/filtered-hets.png)
+
+## Matching reads
+
+![Matching reads](figures/matching-reads.png)
 
 ## Populations
 
@@ -125,9 +133,11 @@ The Aberdeen animals look homozygous (filtered F about 0.43-0.56) only because F
 
 10 samples. The ten Aberdeen animals form one genetic cluster: filtered KING among them -0.20 to 0.21 (median -0.03 with Aberdeen frequencies) against -1.5 to -2.0 to every English animal (kinship/pairs_stats.tsv), and they separate from the English animals on PC1 of the report PCA. British water voles fall into a Scottish and an English/Welsh mtDNA clade from two colonisations [P2:Introduction]. Internal structure: AV1822 is the most differentiated Aberdeen animal, and six animals form an extended family ([DEC7](decisions.md#dec7), [DEC15](decisions.md#dec15)). Retained copies only; the PRJEB94947 copies are the same animals
 
-### England (south-east captive stocks)
+### England (south-east)
 
-5 samples. The five English genomes (Wildwood Trust WW_M, WW_F and the genome individual; Coombeshead stock of Ashford and Isle of Grain, Kent, origin) are all far from Aberdeen (filtered KING -1.5 to -2.0) and nearer each other, the English and Welsh lineage to which all Wildwood captive voles belong [P2:Discussion]. Strong substructure: DG_Ash (Ashford) is distant from the rest (KING -0.5 to -0.65) and less heterozygous (filtered F 0.30), likely a small, separately founded line; captive origins limit how far this group stands for wild English water voles. Retained copies only
+5 samples. PC1 separates the five English genomes from Aberdeen, consistent with the broader Scottish versus English/Welsh split [P2:Introduction]. Wildwood animals and the two from Coombeshead are closer to each other than to Aberdeen. DG_Ash separates on PC2 and has long homozygous intervals. This broad ancestry group includes distinct sources and only two default representatives, both of uncertain birth history. Retained copies only ([DEC17](decisions.md#dec17), [DEC18](decisions.md#dec18)).
+
+[Sample provenance, relatedness and DNA quality in European water voles](notes.md)
 
 ## Evidence and history
 
@@ -135,4 +145,4 @@ The Aberdeen animals look homozygous (filtered F about 0.43-0.56) only because F
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

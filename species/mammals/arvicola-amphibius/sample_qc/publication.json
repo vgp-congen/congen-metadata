@@ -5,13 +5,13 @@
   "group": "mammals",
   "assembly": "GCA_903992535.2",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b51",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-24",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-24",
+    "accepted_commit": "13b17144c3fad4570a444616c15b20132b6c97e7",
     "note": null
   },
   "agents": [
@@ -21,10 +21,10 @@
     "sequenced": 29,
     "individual_wgs": 29,
     "pass_qc": 15,
-    "wild_pass": 10,
-    "eligible": 9,
-    "selected": 7,
-    "strict": 7,
+    "wild_pass": 12,
+    "eligible": 11,
+    "selected": 9,
+    "strict": 9,
     "dna_quality": {
       "pass": 13,
       "pass with concern": 1,
@@ -42,13 +42,13 @@
       "strict": 7
     },
     {
-      "name": "England (south-east captive stocks)",
+      "name": "England (south-east)",
       "assigned": 5,
-      "evidence": "The five English genomes (Wildwood Trust WW_M, WW_F and the genome individual; Coombeshead stock of Ashford and Isle of Grain, Kent, origin) are all far from Aberdeen (filtered KING -1.5 to -2.0) and nearer each other, the English and Welsh lineage to which all Wildwood captive voles belong [P2:Discussion]. Strong substructure: DG_Ash (Ashford) is distant from the rest (KING -0.5 to -0.65) and less heterozygous (filtered F 0.30), likely a small, separately founded line; captive origins limit how far this group stands for wild English water voles. Retained copies only",
+      "evidence": "PC1 separates the five English genomes from Aberdeen, consistent with the broader Scottish versus English/Welsh split [P2:Introduction]. Wildwood animals and the two from Coombeshead are closer to each other than to Aberdeen. DG_Ash separates on PC2 and has long homozygous intervals. This broad ancestry group includes distinct sources and only two default representatives, both of uncertain birth history. Retained copies only (DEC17, DEC18).",
       "pass_qc": 5,
-      "wild_pass": 0,
-      "selected": 0,
-      "strict": 0
+      "wild_pass": 2,
+      "selected": 2,
+      "strict": 2
     },
     {
       "name": null,
@@ -64,7 +64,7 @@
     {
       "sample_id": "SAMEA117818188",
       "label": "Sample_1-WW_M",
-      "population": "England (south-east captive stocks)",
+      "population": "England (south-east)",
       "category": "sample type",
       "reason": "type captive (possible)",
       "retained": null,
@@ -73,7 +73,7 @@
     {
       "sample_id": "SAMEA117818197",
       "label": "Sample_10-WW_F",
-      "population": "England (south-east captive stocks)",
+      "population": "England (south-east)",
       "category": "sample type",
       "reason": "type captive (possible)",
       "retained": null,
@@ -82,27 +82,9 @@
       ]
     },
     {
-      "sample_id": "SAMEA117818198",
-      "label": "Sample_11-DG_IOG",
-      "population": "England (south-east captive stocks)",
-      "category": "sample type",
-      "reason": "type captive (possible)",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMEA117818201",
-      "label": "Sample_14-DG_Ash",
-      "population": "England (south-east captive stocks)",
-      "category": "sample type",
-      "reason": "type captive (possible)",
-      "retained": null,
-      "decisions": []
-    },
-    {
       "sample_id": "SAMEA994740",
       "label": "mArvAmp1",
-      "population": "England (south-east captive stocks)",
+      "population": "England (south-east)",
       "category": "sample type",
       "reason": "type captive (possible)",
       "retained": null,
@@ -117,10 +99,10 @@
       "label": "Sample_3-AV1853",
       "population": "Scotland (Aberdeen)",
       "category": "DNA quality",
-      "reason": "flag: DNA quality concern (low-level reads carrying alleles otherwise seen only in the English animals). Check a contamination estimate from the BAM, or recompute heterozygosity and F without allele-imbalanced heterozygotes",
+      "reason": "flag: DNA quality concern (low-level reads matching DG_IOG). Check for contamination in the BAM before reuse, especially for rare alleles or admixture",
       "retained": null,
       "decisions": [
-        "DEC14"
+        "DEC19"
       ]
     },
     {
@@ -234,7 +216,7 @@
       "reason": "duplicate of SAMEA117818190",
       "retained": null,
       "decisions": [
-        "DEC14"
+        "DEC19"
       ]
     },
     {
@@ -276,14 +258,7 @@
       "decisions": []
     }
   ],
-  "open_decisions": [
-    {
-      "id": "DEC6",
-      "question": "Were DG_Ash and DG_IOG wild-born (caught at Ashford and Isle of Grain, Kent) or bred at Coombeshead from stock of those places?",
-      "interim": "interim: captive (possible), type_basis judgement, notes captive facility and origin unknown: may be wild-born or captive-bred; location United Kingdom: England, Kent, Ashford and United Kingdom: England, Kent, Isle of Grain (record: wild origin of the animal or of its line); not default-cohort candidates. If the submitters confirm wild capture, both become wild with the same places and enter the candidate pool as the only English wild-origin animals (with a possible relationship check against each other: filtered KING -0.60)",
-      "affected_samples": 4
-    }
-  ],
+  "open_decisions": [],
   "papers": [
     {
       "bioproject": "PRJEB22206",
@@ -404,7 +379,7 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "PC1 (46%) separates the Aberdeen wild voles from the English captive stocks, matching the Scottish and English lineages; PC2 separates the Ashford-origin Coombeshead vole from the other English animals. Two Aberdeen siblings are projected (hollow); the PRJEB94947 duplicate copies are not plotted.",
+      "caption": "PC1 (46%) separates Aberdeen from the English animals. PC2 distinguishes DG_Ash from the Wildwood animals. Two Aberdeen siblings are projected (hollow). AV1853 and the PRJEB94947 duplicates are omitted.",
       "options": "1-2",
       "color_by": "population",
       "note": "12 fitted, 2 projected, 15 not in the PCA. 64,978 SNPs on the autosomal panel. Percentages show variance in the fit."
@@ -420,10 +395,34 @@
     {
       "name": "heterozygosity",
       "file": "figures/heterozygosity.png",
-      "caption": "The Aberdeen animals look homozygous (filtered F about 0.43-0.56) only because F is measured against allele frequencies pooled with the divergent English animals; the genome individual's negative F comes from missing homozygous calls in its 10x library, not from extra heterozygotes.",
+      "caption": "High filtered F in Aberdeen reflects the pooled English and Scottish allele frequencies as well as individual homozygosity. The reference has a low call rate and a high fraction of heterozygotes among called sites. Interpret its 10x library separately.",
       "options": "compare",
       "color_by": "population",
       "note": "29 of 29 samples have filtered estimates. Pipeline F is available for 29 of them."
+    },
+    {
+      "name": "coombeshead",
+      "file": "figures/coombeshead.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "family",
+      "file": "figures/family.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "filtered-hets",
+      "file": "figures/filtered-hets.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "matching-reads",
+      "file": "figures/matching-reads.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

@@ -1,40 +1,25 @@
 # *Arvicola amphibius* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-24 · **Reviewed by Tim on 2026-12-24** · [Summary](README.md)
 
-**14 current decisions** · 1 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
+**14 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
-| [DEC6](#dec6) | Sample type | Were DG_Ash and DG_IOG wild-born (caught at Ashford and Isle of Grain, Kent) or bred at Coombeshead from stock of those places? | open |
 | [DEC1](#dec1) | Duplicates | How do filtered KING, IBS0 and k0 behave here, and what separates duplicates, first-degree, weaker and unrelated pairs? | settled |
 | [DEC16](#dec16) | Duplicates | Are the 14 same-label BioSamples of PRJEB86998 and PRJEB94947 the same animals, and which copy is kept? | settled |
 | [DEC3](#dec3) | Data type | What library type are the three sheet runs of the genome individual, and does it fail QC by rule? | settled |
 | [DEC4](#dec4) | Sample type | What are the origin and provenance of the ten Aberdeen animals? | settled |
 | [DEC5](#dec5) | Sample type | What is the origin of the Wildwood Trust animals WW_M, WW_F and the genome individual mArvAmp1? | settled |
 | [DEC15](#dec15) | Sample type | Do the weaker Aberdeen ties around AV1838, AV1844 and AV1849 require pruning or thinning of an extended family? | settled |
+| [DEC17](#dec17) | Sample type | Were DG_Ash and DG_IOG wild-born (caught at Ashford and Isle of Grain, Kent) or bred at Coombeshead from stock of those places? | settled |
 | [DEC7](#dec7) | Relatedness | How are AV1845, AV1846 and AV1848 related? | settled |
 | [DEC9](#dec9) | Relatedness | How are WW_F and the genome individual related? | settled |
 | [DEC10](#dec10) | Other | Are the genome individual's current genotypes usable given filtered F -0.41, missingness 0.16 and low median genotype depth? | settled |
 | [DEC11](#dec11) | Other | Which panel and reference sex apply, given the genome note calls mArvAmp1 male and its BioSample says female? | settled |
-| [DEC13](#dec13) | Other | Which biological populations do the animals form? | settled |
-| [DEC14](#dec14) | Other | Are AV1853's current genotypes usable given excess other-allele reads at its homozygous calls? | settled |
+| [DEC18](#dec18) | Other | Which biological populations do the animals form? | settled |
+| [DEC19](#dec19) | Other | Are AV1853's current genotypes usable given excess other-allele reads at its homozygous calls? | settled |
 | [DEC12](#dec12) | Metadata | Which papers generated the sheet runs? | settled |
-
-## DEC6
-
-**Were DG_Ash and DG_IOG wild-born (caught at Ashford and Isle of Grain, Kent) or bred at Coombeshead from stock of those places?**
-
-Sample type · Open by an agent · 2026-12-21 · Affects Coombeshead captive voles of Kent origin (CRAM copies); Coombeshead captive voles of Kent origin (FASTQ copies)
-
-interim: captive (possible), type_basis judgement, notes captive facility and origin unknown: may be wild-born or captive-bred; location United Kingdom: England, Kent, Ashford and United Kingdom: England, Kent, Isle of Grain (record: wild origin of the animal or of its line); not default-cohort candidates. If the submitters confirm wild capture, both become wild with the same places and enter the candidate pool as the only English wild-origin animals (with a possible relationship check against each other: filtered KING -0.60)
-
-**Rationale**  
-the record "Captive ... originally from &lt;place&gt;" fits both histories; only the submitters or Coombeshead can say which; independent reviewer agreed with the interim
-
-**Evidence**  
-biosamples.tsv collection site; calls.md (Sample type)  
-Policy 19, 49, 54, 9
 
 ## DEC1
 
@@ -142,6 +127,29 @@ No. AV1849-AV1844 and the four AV1838 pairs are more distant relatives (record);
 
 </details>
 
+## DEC17
+
+**Were DG_Ash and DG_IOG wild-born (caught at Ashford and Isle of Grain, Kent) or bred at Coombeshead from stock of those places?**
+
+Sample type · Settled by Tim (human) · 2026-12-23 · Affects Coombeshead captive voles of Kent origin (CRAM copies); Coombeshead captive voles of Kent origin (FASTQ copies)
+
+Classify both DG_Ash and DG_IOG as wild (possible) across both projects. Include the two retained copies. Keep the reported Kent localities and record the Coombeshead holding and possible captive birth.
+
+**Rationale**  
+Specific animal origins and the documented transfer of wild voles for mitigation support possible direct capture. The localities could also identify parental stock. Homozygous stretches occur in wild animals too.
+
+**Evidence**  
+[R(SAMEA118840310):collection site] and [R(SAMEA118840318):collection site], calls.md (Coombeshead), publication/notes.md, investigations/review_checks.py  
+Policy 19, 49, 54, 9
+
+<details>
+<summary>Earlier decisions · DEC6</summary>
+
+**DEC6** · 2026-12-21 · agent  
+interim: captive (possible), type_basis judgement, notes captive facility and origin unknown: may be wild-born or captive-bred; location United Kingdom: England, Kent, Ashford and United Kingdom: England, Kent, Isle of Grain (record: wild origin of the animal or of its line); not default-cohort candidates. If the submitters confirm wild capture, both become wild with the same places and enter the candidate pool as the only English wild-origin animals (with a possible relationship check against each other: filtered KING -0.60)
+
+</details>
+
 ## DEC7
 
 **How are AV1845, AV1846 and AV1848 related?**
@@ -202,35 +210,51 @@ cohort X dosage agrees with the BioSample and contradicts the paper
 P1 Table 2; reference_biosample.tsv; kinship/chromosome_stats.tsv; calls.md (Panel and sex)  
 Policy 25, 44
 
-## DEC13
+## DEC18
 
 **Which biological populations do the animals form?**
 
-Other · Settled by an agent · 2026-12-21 · Affects SAMEA117818188-SAMEA117818201; SAMEA994740
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMEA117818188-SAMEA117818201; SAMEA994740
 
-Two: Scotland (Aberdeen) for the ten Aberdeen animals and England (south-east captive stocks) for the five English genomes, matching the published Scottish and English/Welsh lineages; strong substructure within England (DG_Ash) noted. Retained copies listed
+Scotland (Aberdeen) and England (south-east). Preserve membership. Seven Scottish and two English animals in the default cohort.
 
 **Rationale**  
-major genetic split agrees with the published lineages
+The PCA split is robust. Facility holdings do not establish captive birth. Internal structure and uncertain sampling limit inference about England.
 
 **Evidence**  
-P2 Introduction; kinship/pairs_stats.tsv; pca/; calls.md (Populations)  
+pca/pca.tsv, kinship/pairs_stats.tsv, [DEC17](#dec17), calls.md (Populations)  
 Policy 42
 
-## DEC14
+<details>
+<summary>Earlier decisions · DEC13</summary>
+
+**DEC13** · 2026-12-21 · agent  
+Two: Scotland (Aberdeen) for the ten Aberdeen animals and England (south-east captive stocks) for the five English genomes, matching the published Scottish and English/Welsh lineages; strong substructure within England (DG_Ash) noted. Retained copies listed
+
+</details>
+
+## DEC19
 
 **Are AV1853's current genotypes usable given excess other-allele reads at its homozygous calls?**
 
-Other · Settled by an agent · 2026-12-21 · Affects SAMEA117818190; SAMEA118840312
+Other · Settled by Tim (human) · 2026-12-23 · Affects SAMEA117818190; SAMEA118840312
 
-pass with concern (flag: DNA quality concern): genome-wide stray reads at homozygous calls, about three times the Aberdeen peers and directional (alleles otherwise seen only in the English animals; Aberdeen-only alleles ordinary), with an excess of allele-imbalanced heterozygotes at those sites, the highest Aberdeen heterozygosity and ab_shift; not English ancestry (central-balance heterozygotes ordinary), not a lane effect (only this library), not regional. Not a failure: small effect, standard allele-balance filters remove most of it, kinship row ordinary. Left out of the default cohort; next check a BAM contamination estimate or heterozygosity without imbalanced heterozygotes
+Retain pass with concern for AV1853. Withhold it from the default cohort. The resubmission still fails as a duplicate.
 
 **Rationale**  
-substantial departure within the comparison group plus a directional, independent corroboration; independent reviewer agreed
+Excess reads at DG_IOG markers on 16 of 17 autosomes and matching flow cell and lane support a possible mixture. Filtering removes the most skewed calls but heterozygosity remains elevated. Mechanism and fraction unresolved.
 
 **Evidence**  
-kinship/qc_comparisons.tsv; kinship/hom_bins.tsv; kinship/samples_stats.tsv; investigations/av1853_english_alleles.py; calls.md (DNA quality, AV1853)  
+investigations/review_checks.py, investigations/headers.tsv, kinship/samples_stats.tsv, calls.md (AV1853)  
 Policy 23, 39
+
+<details>
+<summary>Earlier decisions · DEC14</summary>
+
+**DEC14** · 2026-12-21 · agent  
+pass with concern (flag: DNA quality concern): genome-wide stray reads at homozygous calls, about three times the Aberdeen peers and directional (alleles otherwise seen only in the English animals; Aberdeen-only alleles ordinary), with an excess of allele-imbalanced heterozygotes at those sites, the highest Aberdeen heterozygosity and ab_shift; not English ancestry (central-balance heterozygotes ordinary), not a lane effect (only this library), not regional. Not a failure: small effect, standard allele-balance filters remove most of it, kinship row ordinary. Left out of the default cohort; next check a BAM contamination estimate or heterozygosity without imbalanced heterozygotes
+
+</details>
 
 ## DEC12
 

@@ -128,7 +128,7 @@ individual. No reviewer QC call counts.
 Comparison groups (`kinship/comparison_groups.tsv`):
 
 - Aberdeen wild-caught (20 copies);
-- England captive stocks (9);
+- England (held in captivity) (9);
 - Wildwood captive breeding (WW_M, WW_F and the genome individual).
 
 Two cohort-wide caveats:
@@ -142,7 +142,7 @@ Two cohort-wide caveats:
 Within Aberdeen, heterozygosity, allele balance, homozygote purity and substitution spectra are tight, with the one
 exception below.
 
-### AV1853 (SAMEA117818190; same reads as SAMEA118840312): pass with concern (DEC14)
+### AV1853 (SAMEA117818190; same reads as SAMEA118840312): pass with concern (DEC19, superseding DEC14)
 
 Observation: within the Aberdeen group, AV1853 departs on several measures (`qc_comparisons.py --sample`):
 
@@ -171,35 +171,36 @@ Predictions and checks:
 3. **Real English ancestry?** Ancestry would add balanced heterozygotes at English-only alleles. Those are ordinary
    (about 326, against 307-412 in non-family peers). The excess lies in allele-imbalanced heterozygotes: 34.8% of
    686, about 240, against about 65-95 in peers.
-4. **Index hopping on the shared lane?** Hopping would shift all 14 libraries on L003, which carry unique dual
-   indexes. Only AV1853 is shifted.
-5. **Corroboration from the duplicate?** None is possible. The PRJEB94947 copy is the same reads.
+4. **Candidate contributor (Tim, DEC19).** Use each PRJEB86998 animal once, on the autosomal panel, omitting
+   the reference. Require the same homozygous call in all ten Aberdeen animals, standard site filters,
+   depth ≥8 and allele depths in each, plus standard filtered genotypes in all four English animals.
+   Among 3,606 sites with the other allele in DG_IOG alone, AV1853 has 76 matching reads of 77,732
+   versus 76 of 696,578 across the other nine, above background on 16 of 17 autosomes. Its rates per
+   1,000 reads for WW_M, WW_F, DG_Ash and DG_IOG markers are 0.148, 0.209, 0.195 and 0.978.
+   Requiring standard filtered calls for all animals still gives 43/69,950 versus 60/626,304.
+5. **Sequencing context.** We checked the first submitted R1 FASTQ header for ERR15380944 and ERR15380942
+   via small ENA range reads (D4, investigations/headers.tsv). Both show instrument A00892, run 320,
+   flow cell HKCYHDSX5, lane 3 and different dual indexes. This makes cross-sample contamination plausible.
+   The asymmetry cannot rule out index hopping. Neither the contributor, direction nor mechanism is proven.
+   The second submission contains the same reads, so it cannot replicate the finding independently.
+6. **Effect of filtering.** In the separate English-only heterozygote screen above, standard filtering
+   removes all 239 calls outside 20–80% allele balance and retains 441/686. Overall filtered heterozygosity
+   remains highest at 14.3% versus 11.1–13.4% in peers. These marker-specific rates cannot estimate a mixture fraction.
 
-Call: pass with concern. The flag reads: "flag: DNA quality concern (low-level reads carrying alleles otherwise seen
-only in the English animals). Check a contamination estimate from the BAM, or recompute heterozygosity and F without
-allele-imbalanced heterozygotes".
-
-- **Why not a note?** The stray alleles come from the other population in this dataset. The bias therefore falls on
-  structure, admixture and rare-allele sharing, and AV1853's heterozygosity is at the top of its group. A
-  read-level contamination estimate (SPEC 3.1) could settle use. If heterozygosity and F return to the peer range
-  without imbalanced heterozygotes, the concern should become a note.
-- **Why not a failure?** The identifiable excess is small, roughly 1-2% of heterozygotes. Standard allele-balance
-  filters remove most of it. Median KING (-0.054), depth (23.3x) and F_MISS (0.041) are ordinary.
-- **Wording.** I do not write "mixed DNA". The evidence shows foreign reads, not whether DNA or reads were mixed.
-
-The independent reviewer reached the same call, confidence and wording. It also gave the strongest contrary point: a
-note with the sample kept would be defensible, because the 0.2-0.8 balance filter already removes most of the
-excess. The effect is to leave AV1853 out of the default cohort and the PCA fit.
+Tim retained **pass with concern**, excluding AV1853 from the default cohort and PCA fit. The direction of
+possible bias matters for rare alleles, ancestry and diversity. Filtering removes the most skewed calls and
+depth and missingness are ordinary, so a failure would be too strong. Assess contamination from the BAM before
+reuse. The original independent review also favoured concern. Reproduce these checks and all four figures with
+`investigations/review_checks.py` from the repository root, supplying a new output directory.
 
 ### SAMEA994740 (genome individual): pass with notes (DEC10)
 
 Observation: filtered F is -0.41 (Wildwood peers -0.06 to 0.00) and F_MISS 0.16. Median genotype depth is 14 at a
 21.5x mean, and the filtered call rate is 0.65.
 
-Test: if the low F came from spurious heterozygotes, its heterozygote count would exceed its colony mates'. It does
-not. It has about 24,850 raw heterozygous calls of 79,466, against 23,380 of 93,648 for WW_M and 24,610 of 93,613 for
-WW_F (`filters.md`). The roughly 14,000 missing calls are homozygous sites. Their absence inflates the
-heterozygosity *rate*.
+The reference has about 24,850 raw heterozygous calls of 79,466, against 23,380 of 93,648 for WW_M
+and 24,610 of 93,613 for WW_F (`filters.md`). The high fraction partly reflects the smaller denominator.
+Preferential loss of homozygous calls is plausible, but these counts cannot determine the missing genotypes.
 
 Other measures are ordinary:
 
@@ -253,7 +254,7 @@ wild intake to these individuals. I keep `(possible)` because the sources docume
 which makes the alternative concrete rather than hypothetical. Either way, none of these animals is a default-cohort
 candidate, so the type cannot change the counts.
 
-### Coombeshead animals DG_Ash and DG_IOG: captive (possible), open (DEC6)
+### Coombeshead animals DG_Ash and DG_IOG: wild (possible) (DEC17, superseding DEC6)
 
 Samples: SAMEA117818201 and SAMEA118840310 (DG_Ash), SAMEA117818198 and SAMEA118840318 (DG_IOG).
 
@@ -270,18 +271,24 @@ Two readings fit, and nothing found documents either:
 1. The animal was rescued from the wild at that place and held at Coombeshead.
 2. It was bred at Coombeshead from stock taken from that place.
 
-Genetics cannot set type, but they do not contradict a separately founded line. DG_Ash is distant from all other
-English animals (filtered KING -0.60 to -0.65) and less heterozygous (filtered F 0.30), as a small founded line would
-be.
+Tim resolved DEC6 in DEC17. The locality wording refers to each animal separately, and mitigation projects
+move wild animals from their original locality into temporary care. In particular, a
+[2018 Isle of Grain project](https://www.agg-net.com/news/aggregate-industries-move-water-voles-to-safe-place)
+transferred captured animals to Devon. We have no specimen or date linking DG_IOG to that project.
+[Dartford Parks](https://dgc.eco/dartford-parks-fpcr/) illustrates how site-specific founders could also
+produce captive-born offspring destined for release. There is no corresponding individual history for DG_Ash.
 
-Call: `captive (possible)`, judgement, with notes `captive facility` and `origin unknown: may be wild-born or
-captive-bred`, low-moderate confidence. Provenance is the same under both readings: `United Kingdom: England, Kent,
-Ashford` and `United Kingdom: England, Kent, Isle of Grain`, basis record, no coordinates. `location_notes` explains
-the Coombeshead holding.
+We favour the direct reading of the reported geographic origins, with both animals **wild (possible)**.
+A conservation programme may maintain local stock through breeding. We cannot tell the generation or birthplace,
+so we keep a captive facility note and document both interpretations. Ashford and Isle of Grain in Kent are
+biological provenance under either interpretation. Coombeshead in Devon is the holding site. No coordinates inferred.
+Wildwood animals lack individually recorded source localities and retain their earlier classification.
 
-This stays open because the submitters (Liverpool / NEOF) or Coombeshead could say which history is true, and the
-answer matters. If wild-caught, DG_Ash and DG_IOG would be the only wild-origin English animals and would enter the
-candidate pool. They are not close relatives of each other. The independent reviewer agreed with the interim call.
+DG_Ash and DG_IOG are distinct from each other and the Wildwood animals. At ≥80 filtered sites per 5 Mb,
+97/424 windows in DG_Ash and 9/424 in DG_IOG have ≤2% heterozygotes. The first 90 Mb of chromosome 3 in DG_Ash
+contain 11 heterozygotes in 3,259 calls at median depth 23. AV1846, recorded wild-caught, has 85/421 low
+windows and a 70 Mb consecutive stretch like DG_Ash. Related parents are plausible in either setting.
+The thinned panel cannot establish captive birth. See `investigations/review_checks.py`.
 
 ## Kinship calibration (DEC1)
 
@@ -384,17 +391,14 @@ Neither animal is a cohort candidate.
 
 ## Default cohort
 
-There are no wild candidates outside Aberdeen, and nine of the ten Aberdeen animals (kept copies) are candidates.
-AV1853 is left out for its DNA quality concern (DEC14). The sibship AV1845/AV1846/AV1848 is pruned to AV1848, the
-deepest, so AV1845 and AV1846 drop out as close relatives.
+The eleven candidates comprise nine animals from Aberdeen and two of Kent origin (DEC17). AV1853 is withheld
+for DNA quality (DEC19). Of the probable siblings AV1845, AV1846 and AV1848, retain the deepest, AV1848.
 
-Selected (7): AV1822, AV1830, AV1838, AV1844, AV1848, AV1849, AV1852.
+Selected (9): AV1822, AV1830, AV1838, AV1844, AV1848, AV1849, AV1852, DG_Ash and DG_IOG.
 
-Limitations:
-
-- The set is pruned for close relatives only. AV1848, AV1838, AV1844 and AV1849 remain linked by second-degree ties.
-- All selected animals come from one sampled population near Aberdeen.
-- No wild English water vole is represented. DEC6 could add two.
+- Four Aberdeen animals remain linked by probable second-degree ties (DEC15).
+- Removing both wild (possible) animals leaves seven wild-caught Aberdeen animals. Avoid treating these two
+  sampling groups as one homogeneous population.
 
 ## PCA
 
@@ -409,17 +413,17 @@ AV1852 at -2.0. With AV1853 out of the fit this disappears. AV1852's depth, call
 balance were ordinary, and it is not an outlier in the GenomeArk PCA of all 29 samples, so I read that as an
 instability of a small fit. The report shows PC1-PC2.
 
-## Populations (DEC13)
+## Populations (DEC18, superseding DEC13)
 
 There are two populations, each listing the retained copies:
 
 - **Scotland (Aberdeen):** the ten Aberdeen animals.
-- **England (south-east captive stocks):** the five English genomes. They belong to the published English/Welsh
-  lineage (P2), but they are captive stocks with internal substructure (DG_Ash), and how well they represent wild
-  English populations is unknown.
+- **England (south-east):** the five English genomes. PC1 separates these from Aberdeen, a pattern consistent
+  with P2. DG_Ash is differentiated within this group. Only two Kent animals enter the default cohort,
+  both with uncertain birth histories. They offer limited coverage of English diversity.
 
-The split is the major genetic structure: PC1, and KING about -1.5 to -2.3 between the groups. It is not a batch,
-since all 14 resequenced animals share one lane, and not one region, since it holds on every chromosome.
+The split holds across chromosomes. The same sequencing lane includes both groups. The change in DEC18
+updates the label while preserving membership.
 
 ## Independent review
 
@@ -456,8 +460,7 @@ individual's low F are reflected above.
 
 - No paper, preprint or thesis was found for PRJEB86998 or PRJEB94947. Everything about those 28 copies rests on the
   records.
-- The birth histories of the Wildwood and Coombeshead animals are undocumented. DEC6 is open on the Coombeshead
-  pair.
+- The birth histories of the Wildwood and Coombeshead animals are undocumented. DEC17 records Tim’s disposition.
 - The read-level contamination check for AV1853 was not run. It is the next check named in its concern note.
 - The Wildwood Trust web page was read by the helper but not archived.
 
@@ -471,7 +474,7 @@ differed on two points:
   `(possible)`; this does not change the counts.
 - It read WW_F with the genome individual as `record` rather than `separate`. I adopted its reading.
 
-Outstanding need: a human or the submitters for DEC6.
+Tim resolved the Coombeshead decision in DEC17. Birthplace remains uncertain.
 
 ### Counts
 
@@ -479,16 +482,16 @@ Outstanding need: a human or the submitters for DEC6.
 |---|---|
 | Sequenced | 29 |
 | QC pass | 15 (14 PRJEB94947 duplicate copies fail) |
-| Passing wild | 10 (all Aberdeen) |
-| Candidates | 9 (AV1853 withheld for a DNA quality concern) |
-| Selected | 7 (AV1822, AV1830, AV1838, AV1844, AV1848, AV1849, AV1852) |
+| Passing wild or wild (possible) | 12 (ten Aberdeen and two Kent) |
+| Candidates | 11 (AV1853 withheld for a DNA quality concern) |
+| Selected | 9 (DG_Ash, DG_IOG, AV1822, AV1830, AV1838, AV1844, AV1848, AV1849, AV1852) |
 
 ### Status
 
-- Open decisions: DEC6.
+- Open decisions: none.
 - Validation: `validate.py`, 0 errors and 0 warnings.
 - Material notes:
   - the genome individual's sex conflict (P1 male against BioSample and genotypes female);
-  - all selected animals come from one population, with second-degree ties among four of them.
+  - two Kent animals have uncertain birth histories and four Aberdeen animals retain weaker kinship ties.
 - Report: `report.html` and `papers.md` generated and inspected (counts, collections, decisions, QC, figures and
   calls).
