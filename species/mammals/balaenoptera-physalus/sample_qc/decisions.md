@@ -1,21 +1,19 @@
 # *Balaenoptera physalus* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Summary](README.md)
 
-**26 current decisions** · 1 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
+**26 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
-| [DEC17](#dec17) | Metadata | Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)? | open |
 | [DEC16](#dec16) | Duplicates | Are F8901 and F8902 one animal, and what happens to them? | settled |
-| [DEC18](#dec18) | Duplicates | Are F89018 and F8918 one animal, and which represents it? | settled |
+| [DEC29](#dec29) | Duplicates | Are F89018 and F8918 one animal, and which represents it? | settled |
 | [DEC1](#dec1) | QC or identity | Which sequences form the primary kinship and DNA-quality panel? | settled |
 | [DEC11](#dec11) | QC or identity | Is the fin whale cell culture a long-term cell line? | settled |
 | [DEC15](#dec15) | QC or identity | Do F09026 and ENPOR12 need a DNA quality note? | settled |
 | [DEC2](#dec2) | Other | How should filtered KING and IBS0 be read in this cohort? | settled |
 | [DEC9](#dec9) | Other | What is the origin of the whaling catches, biopsied, stranded and accidentally killed whales? | settled |
 | [DEC10](#dec10) | Other | What is the origin of the animal behind cell culture 4966? | settled |
-| [DEC12](#dec12) | Other | Are the 1989 high-volume runs usable for ordinary population genomics? | settled |
 | [DEC13](#dec13) | Other | Is F8908 usable for ordinary population genomics? | settled |
 | [DEC14](#dec14) | Other | Is F89035, the tenth high-volume 1989 run, usable? | settled |
 | [DEC19](#dec19) | Relatedness | How are GOC006 and GOC080 related? | settled |
@@ -25,6 +23,7 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC24](#dec24) | Other | What to do with genetic sex that conflicts with the records? | settled |
 | [DEC25](#dec25) | Other | Which biological populations can be assigned? | settled |
 | [DEC26](#dec26) | Other | Does the default cohort need thinning for family structure? | settled |
+| [DEC28](#dec28) | Other | Are the 1989 high-volume runs usable for ordinary population genomics? | settled |
 | [DEC3](#dec3) | Metadata | Which paper generated the PRJNA740292 runs on the sheet? | settled |
 | [DEC4](#dec4) | Metadata | Which paper generated the PRJNA938516 runs? | settled |
 | [DEC5](#dec5) | Metadata | Which paper generated the PRJNA1268741 runs? | settled |
@@ -32,21 +31,7 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC7](#dec7) | Metadata | Which paper generated the PRJNA389516 fin whale run, and which P6 genome is it? | settled |
 | [DEC8](#dec8) | Metadata | Which paper generated the DNA Zoo fin whale WGS run? | settled |
 | [DEC22](#dec22) | Metadata | Should GOC063's P2 coordinates be used? | settled |
-
-## DEC17
-
-**Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)?**
-
-Metadata · Open by an agent · 2026-12-21 · Affects SAMN20133646; SAMN20193013
-
-interim: no; both stay dropped under SPEC 7.4 until a human decides that the shared facts are enough
-
-**Rationale**  
-The genome is real and both records agree on year, area and sex, but neither record can be tied to it
-
-**Evidence**  
-[DEC16](#dec16); P1 Table S1; calls.md (Identity)  
-Policy 22, 51
+| [DEC27](#dec27) | Metadata | Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)? | settled |
 
 ## DEC16
 
@@ -63,20 +48,28 @@ KING 0.494, 0 opposite homozygotes in 24,669 sites, discordance 0.015; one anima
 kinship/pairs_stats.tsv; P1 Table S1; R; calls.md (Identity); independent reviewer  
 Policy 13, 22, 51
 
-## DEC18
+## DEC29
 
 **Are F89018 and F8918 one animal, and which represents it?**
 
-Duplicates · Settled by an agent · 2026-12-21 · Affects SAMN20133633; SAMN27398039
+Duplicates · Settled by Tim (human) · 2026-12-26 · Affects SAMN20133633; SAMN27398039
 
-Same animal by records (P1 specimen F89018, same library name, date, position, sex); the SAMN20133633 run also carries other DNA and fails ([DEC12](#dec12)); SAMN27398039 represents the animal
+Same animal by records. SAMN20133633 fails under [DEC28](#dec28). SAMN27398039 represents the animal.
 
 **Rationale**  
-Records match; 1 opposite homozygote in 11,091 sites; directed shift 0.656 toward SAMN27398039
+Catch records match and the runs share one opposite homozygote in 11,091 joint calls. The excess heterozygous calls in SAMN20133633 largely occur in repeats. The directed allele shift supports identity and does not establish a second donor.
 
 **Evidence**  
-kinship/pairs_stats.tsv; R; RUN; P1 Table S1; calls.md (Identity); independent reviewer  
+R; RUN; P1 Table S1; kinship/pairs_stats.tsv; calls.md (Identity and DNA quality)  
 Policy 13, 22, 23
+
+<details>
+<summary>Earlier decisions · DEC18</summary>
+
+**DEC18** · 2026-12-21 · agent  
+Same animal by records (P1 specimen F89018, same library name, date, position, sex); the SAMN20133633 run also carries other DNA and fails (DEC12); SAMN27398039 represents the animal
+
+</details>
 
 ## DEC1
 
@@ -167,21 +160,6 @@ Undocumented donor; no plausible captive alternative but no record either
 **Evidence**  
 R; P6  
 Policy 19, 29
-
-## DEC12
-
-**Are the 1989 high-volume runs usable for ordinary population genomics?**
-
-Other · Settled by an agent · 2026-12-21 · Affects SAMN20133632; SAMN20133633; SAMN20192972; SAMN20193070; SAMN20193124; SAMN20322173; SAMN20322261; SAMN20325795; SAMN20516725
-
-Fail by judgement: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) in all nine
-
-**Rationale**  
-About a third of heterozygotes below 20% ALT (standard group 2-3%), visible minority alleles at homozygous sites, F shifted to -0.13-0.11, on all 21 autosomes; male X heterozygosity like females; F89018 carries F8918's genome plus other DNA
-
-**Evidence**  
-kinship/samples_stats.tsv; kinship/qc_comparisons.tsv; kinship/chromosome_stats.tsv; kinship/pairs_stats.tsv; calls.md (DNA quality); independent reviewer  
-Policy 23, 47
 
 ## DEC13
 
@@ -318,6 +296,29 @@ POLICY 41: weaker links cost no samples; one small extended family is not heavy 
 pairs.tsv; unrelated.tsv; calls.md (Default cohort)  
 Policy 41, 14
 
+## DEC28
+
+**Are the 1989 high-volume runs usable for ordinary population genomics?**
+
+Other · Settled by Tim (human) · 2026-12-26 · Affects SAMN20133632; SAMN20133633; SAMN20192972; SAMN20193070; SAMN20193124; SAMN20322173; SAMN20322261; SAMN20325795; SAMN20516725
+
+All nine still fail by judgement for widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence.
+
+**Rationale**  
+The heterozygous call rate is 1.81–2.23 times the control median in soft-masked sequence and 0.99–1.08 times elsewhere. Read evidence favours misalignment of repeat-derived reads as the main cause.
+
+**Evidence**  
+kinship/qc_comparisons.tsv; kinship/chromosome_stats.tsv; calls.md (DNA quality, T6 and BAM follow-up)  
+Policy 23, 47
+
+<details>
+<summary>Earlier decisions · DEC12</summary>
+
+**DEC12** · 2026-12-21 · agent  
+Fail by judgement: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) in all nine
+
+</details>
+
 ## DEC3
 
 **Which paper generated the PRJNA740292 runs on the sheet?**
@@ -422,3 +423,26 @@ No single correction makes the point fit
 **Evidence**  
 P2 Reporting Summary; P2 Table S1; R; calls.md (Provenance)  
 Policy 9
+
+## DEC27
+
+**Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)?**
+
+Metadata · Settled by Tim (human) · 2026-12-26 · Affects SAMN20133646; SAMN20193013
+
+Drop both records. Do not retain a copy with reduced metadata.
+
+**Rationale**  
+The dates and positions describe different catches. Neither record can be assigned reliably to the shared genome.
+
+**Evidence**  
+[DEC16](#dec16); P1 Table S1; kinship/pairs_stats.tsv; calls.md (Identity)  
+Policy 22, 51
+
+<details>
+<summary>Earlier decisions · DEC17</summary>
+
+**DEC17** · 2026-12-21 · agent  
+interim: no; both stay dropped under SPEC 7.4 until a human decides that the shared facts are enough
+
+</details>

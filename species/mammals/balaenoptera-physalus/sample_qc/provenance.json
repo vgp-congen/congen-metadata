@@ -3,24 +3,24 @@
   "species": "balaenoptera-physalus",
   "assembly": "GCA_965194825.1",
   "evidence_repository": "sample-evidence-v2",
-  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "evidence_commit": "9e7b7a234536f494018786dcd8bf40c94da2f442",
   "uncommitted_changes": false,
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b21",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "7465ba1f1245720b911bc9c7c8eb8f1b19f2aa0d",
     "note": null
   },
   "agents": [
     "v2-b21"
   ],
   "exporter": {
-    "version": "0.1.0",
-    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+    "version": "0.2.0",
+    "commit": "9e7b7a234536f494018786dcd8bf40c94da2f442",
     "modified": false
   },
   "files": [
@@ -31,9 +31,13 @@
     "sample_qc/decisions.tsv",
     "sample_qc/figures/heterozygosity.png",
     "sample_qc/figures/map.png",
+    "sample_qc/figures/pacific.png",
     "sample_qc/figures/pca.png",
     "sample_qc/figures/relatedness.png",
+    "sample_qc/figures/repeats.png",
+    "sample_qc/figures/sex.png",
     "sample_qc/kinship.tsv",
+    "sample_qc/notes.md",
     "sample_qc/pairs.tsv",
     "sample_qc/papers.md",
     "sample_qc/pca/pca.tsv",
@@ -42,10 +46,5 @@
     "sample_qc/pca/pca_meta.json",
     "sample_qc/provenance.json",
     "sample_qc/publication.json"
-  ],
-  "table_migration": {
-    "from_schema": 1,
-    "to_schema": 2,
-    "commit": "42709da20aa41cc5459eab5778de926fcd38dbd3"
-  }
+  ]
 }

@@ -1,6 +1,6 @@
 # *Balaenoptera physalus* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Provenance (JSON)](provenance.json)
 
 **84 of 99** samples in the default cohort across 4 populations. **86 of 99** pass QC.
 
@@ -33,18 +33,18 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
 | [SC950095 Bp](https://www.ncbi.nlm.nih.gov/biosample/SAMN33439379/) (SAMN33439379) | Gulf of California | **Relatedness** | Close relative of BGC070605-08 Bp (high confidence). BGC070605-08 Bp was kept | [DEC19](decisions.md#dec19) |
-| [F8901](https://www.ncbi.nlm.nih.gov/biosample/SAMN20133646/) (SAMN20133646) | Iceland (North Atlantic) | **QC failure** | duplicate with conflicting metadata: SAMN20193013 | [DEC16](decisions.md#dec16), [DEC17](decisions.md#dec17) |
-| [F89018](https://www.ncbi.nlm.nih.gov/biosample/SAMN20133633/) (SAMN20133633) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) | [DEC18](decisions.md#dec18) |
-| [F89019](https://www.ncbi.nlm.nih.gov/biosample/SAMN20133632/) (SAMN20133632) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
-| [F8902](https://www.ncbi.nlm.nih.gov/biosample/SAMN20193013/) (SAMN20193013) | Iceland (North Atlantic) | **QC failure** | duplicate with conflicting metadata: SAMN20133646 | [DEC16](decisions.md#dec16), [DEC17](decisions.md#dec17) |
-| [F89020](https://www.ncbi.nlm.nih.gov/biosample/SAMN20192972/) (SAMN20192972) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
-| [F89030](https://www.ncbi.nlm.nih.gov/biosample/SAMN20193070/) (SAMN20193070) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
-| [F89031](https://www.ncbi.nlm.nih.gov/biosample/SAMN20193124/) (SAMN20193124) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
-| [F89032](https://www.ncbi.nlm.nih.gov/biosample/SAMN20322173/) (SAMN20322173) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
-| [F89033](https://www.ncbi.nlm.nih.gov/biosample/SAMN20322261/) (SAMN20322261) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
+| [F8901](https://www.ncbi.nlm.nih.gov/biosample/SAMN20133646/) (SAMN20133646) | Iceland (North Atlantic) | **QC failure** | duplicate with conflicting metadata: SAMN20193013 | [DEC16](decisions.md#dec16), [DEC27](decisions.md#dec27) |
+| [F89018](https://www.ncbi.nlm.nih.gov/biosample/SAMN20133633/) (SAMN20133633) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) | [DEC29](decisions.md#dec29) |
+| [F89019](https://www.ncbi.nlm.nih.gov/biosample/SAMN20133632/) (SAMN20133632) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
+| [F8902](https://www.ncbi.nlm.nih.gov/biosample/SAMN20193013/) (SAMN20193013) | Iceland (North Atlantic) | **QC failure** | duplicate with conflicting metadata: SAMN20133646 | [DEC16](decisions.md#dec16), [DEC27](decisions.md#dec27) |
+| [F89020](https://www.ncbi.nlm.nih.gov/biosample/SAMN20192972/) (SAMN20192972) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
+| [F89030](https://www.ncbi.nlm.nih.gov/biosample/SAMN20193070/) (SAMN20193070) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
+| [F89031](https://www.ncbi.nlm.nih.gov/biosample/SAMN20193124/) (SAMN20193124) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
+| [F89032](https://www.ncbi.nlm.nih.gov/biosample/SAMN20322173/) (SAMN20322173) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
+| [F89033](https://www.ncbi.nlm.nih.gov/biosample/SAMN20322261/) (SAMN20322261) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
 | [F89035](https://www.ncbi.nlm.nih.gov/biosample/SAMN20322297/) (SAMN20322297) | Iceland (North Atlantic) | **DNA quality** | flag: DNA quality concern (excess low-fraction heterozygotes and minority-allele reads at homozygous sites, as in its failed high-volume batch). Check a read-level contamination estimate before use | [DEC14](decisions.md#dec14) |
-| [F89036](https://www.ncbi.nlm.nih.gov/biosample/SAMN20325795/) (SAMN20325795) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
-| [F89038](https://www.ncbi.nlm.nih.gov/biosample/SAMN20516725/) (SAMN20516725) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) |  |
+| [F89036](https://www.ncbi.nlm.nih.gov/biosample/SAMN20325795/) (SAMN20325795) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
+| [F89038](https://www.ncbi.nlm.nih.gov/biosample/SAMN20516725/) (SAMN20516725) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts) |  |
 | [F8908](https://www.ncbi.nlm.nih.gov/biosample/SAMN20858611/) (SAMN20858611) | Iceland (North Atlantic) | **QC failure** | QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA) | [DEC13](decisions.md#dec13) |
 | [Bph_4966_PE300_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN07201755/) (SAMN07201755) | — | **QC failure** | long-term cell line | [DEC10](decisions.md#dec10), [DEC11](decisions.md#dec11) |
 
@@ -140,14 +140,6 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 </details>
 
-## Open questions
-
-1 question is still open. The interim answers below are applied in these tables until a decision is made.
-
-| Decision | Question | Interim answer | Samples |
-| --- | --- | --- | --- |
-| [DEC17](decisions.md#dec17) | Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)? | interim: no; both stay dropped under SPEC 7.4 until a human decides that the shared facts are enough | 2 |
-
 ## DNA quality
 
 > [!CAUTION]
@@ -202,6 +194,18 @@ Filtered F against genotype depth: the Gulf of California whales are far more ho
 
 99 of 99 samples have filtered estimates. Pipeline F is available for 99 of them.
 
+## Pacific
+
+![Pacific](figures/pacific.png)
+
+## Repeats
+
+![Repeats](figures/repeats.png)
+
+## Sex
+
+![Sex](figures/sex.png)
+
 ## Populations
 
 ### North Pacific (outside the Gulf of California)
@@ -220,10 +224,12 @@ Filtered F against genotype depth: the Gulf of California whales are far more ho
 
 6 samples. P3: "Mediterranean fin whales form a distinct genetic cluster, they are not completely isolated from North Atlantic populations" [BP(PRJNA1268741)], with a resident subpopulation and a separate demographic history [P3:Population Structure]. Here the Mediterranean and Icelandic whales are close (between-group KING median -0.013 against 0.000 within Iceland), so the split rests on P3's larger sample. MED11 is one of P3's three admixed MED animals.
 
+[Sample notes for *Balaenoptera physalus*](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

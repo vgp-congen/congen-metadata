@@ -5,13 +5,13 @@
   "group": "mammals",
   "assembly": "GCA_965194825.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b21",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "7465ba1f1245720b911bc9c7c8eb8f1b19f2aa0d",
     "note": null
   },
   "agents": [
@@ -99,7 +99,7 @@
       "retained": null,
       "decisions": [
         "DEC16",
-        "DEC17"
+        "DEC27"
       ]
     },
     {
@@ -107,10 +107,10 @@
       "label": "F89018",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": [
-        "DEC18"
+        "DEC29"
       ]
     },
     {
@@ -118,7 +118,7 @@
       "label": "F89019",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -131,7 +131,7 @@
       "retained": null,
       "decisions": [
         "DEC16",
-        "DEC17"
+        "DEC27"
       ]
     },
     {
@@ -139,7 +139,7 @@
       "label": "F89020",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -148,7 +148,7 @@
       "label": "F89030",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -157,7 +157,7 @@
       "label": "F89031",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -166,7 +166,7 @@
       "label": "F89032",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -175,7 +175,7 @@
       "label": "F89033",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -195,7 +195,7 @@
       "label": "F89036",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -204,7 +204,7 @@
       "label": "F89038",
       "population": "Iceland (North Atlantic)",
       "category": "QC failure",
-      "reason": "QC fail: widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)",
+      "reason": "QC fail: widespread allele-balance distortion and excess heterozygous calls concentrated in repetitive sequence (likely mapping artefacts)",
       "retained": null,
       "decisions": []
     },
@@ -232,14 +232,7 @@
       ]
     }
   ],
-  "open_decisions": [
-    {
-      "id": "DEC17",
-      "question": "Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)?",
-      "interim": "interim: no; both stay dropped under SPEC 7.4 until a human decides that the shared facts are enough",
-      "affected_samples": 2
-    }
-  ],
+  "open_decisions": [],
   "papers": [
     {
       "bioproject": "PRJNA740292",
@@ -598,6 +591,24 @@
       "options": "compare",
       "color_by": "population",
       "note": "99 of 99 samples have filtered estimates. Pipeline F is available for 99 of them."
+    },
+    {
+      "name": "pacific",
+      "file": "figures/pacific.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "repeats",
+      "file": "figures/repeats.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "sex",
+      "file": "figures/sex.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

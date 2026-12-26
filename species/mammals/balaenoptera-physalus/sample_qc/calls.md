@@ -1,7 +1,7 @@
 # Balaenoptera physalus: judgement calls
 
 Fresh review under SPEC 0.2 by v2-b21, 2026-12-21, from baseline `d429668`. Decisions are in `decisions.tsv`
-(DEC1-DEC26), sources in `sources.tsv`, reading notes in `papers_notes.md`.
+(DEC1-DEC29), sources in `sources.tsv`, reading notes in `papers_notes.md`.
 
 The sheet has 99 fin whales from six BioProjects:
 - 38 Icelandic whaling catches of 1989, 2009 and 2018 (Wolf et al. 2022 [P1], PRJNA740292);
@@ -108,7 +108,7 @@ sample, failing ones included. Private C>T counts are 0-2: the AF >= 0.01 QC set
 carry little information here. Tv-only heterozygosity changes by -0.0003 to -0.010, the same in failing and ordinary
 samples.
 
-### 1989 high-volume runs: fail by judgement (DEC12)
+### 1989 high-volume runs: fail by judgement (DEC28, revising DEC12)
 
 Affected samples:
 - SAMN20133632 (F89019)
@@ -135,30 +135,46 @@ Against the standard 1989 group (medians in brackets):
 Only 17,000-60,000 genotypes pass filters, because the median genotype depth is 6-12 despite mean depth 14-19. The
 pipeline duplicate rate is 22-27% and proper pairs are 93-96%.
 
-**Prediction 1: the effect is sample-wide.** If it were, every chromosome would show it. It does: the per-autosome
-heterozygosity ratio and skewed-het ratio to the standard group are above 1 on all 21 autosomes for each of the nine
-(for example F89031: 1.17-1.50 and 1.30-1.63). No region explains it.
+**Why the nine still fail (DEC28).** All 21 autosomes show excess heterozygosity and skew in every run.
+Repetitive sequence occurs on every chromosome, so this pattern alone cannot distinguish mapping errors from
+a mixture. The follow-up estimates that excess calls account for 22–41% of filtered heterozygotes in these runs.
+That is enough to compromise ordinary analyses of the current genotypes.
 
-**Prediction 2: a second animal's DNA is present.** If so, recorded males should show heterozygous X calls. The five
-recorded males (F89019, F89030, F89031, F89032, F89038) have X heterozygosity 0.13-0.15, like females, against
-0.005-0.02 in every other recorded male.
+**T6 and BAM follow-up.** At 93,640 primary-autosome QC SNPs, 43% soft-masked in the reference, we compared
+heterozygous calls per called site to the median among control whales from PRJNA740292, separately in each
+sequence class. Soft masking is a proxy for repeats. T6 required GQ ≥20 and depth from 8 to three times the
+sample's median positive depth.
 
-**Prediction 3: one run carries a known genome plus other DNA.** F89018 shares its P1 specimen and library name with
-F8918. Its heterozygotes have 0.656 higher ALT fraction where F8918 is homozygous ALT than where it is homozygous REF
-(147 and 1,751 sites). F8918's genome is therefore the main component of the F89018 run, plus DNA of at least one
-other animal. The independent reviewer also noted that the low:high tail ratio of about 12:1 matches the hom-REF:hom-ALT
-site ratio.
+| Run | Soft-masked / control | Unmasked / control |
+|---|---:|---:|
+| F89019 | 2.21 | 1.07 |
+| F89018 | 2.21 | 1.02 |
+| F89020 | 1.94 | 1.05 |
+| F89030 | 1.98 | 1.06 |
+| F89031 | 2.03 | 1.08 |
+| F89032 | 2.02 | 1.02 |
+| F89033 | 1.81 | 0.99 |
+| F89036 | 2.23 | 1.03 |
+| F89038 | 1.92 | 1.02 |
 
-**Alternatives considered.**
-- Library protocol: the standard-volume runs from the same EDSW1000074xx library series are ordinary, including F8918
-  from library 7416 itself.
-- Depth: depth is ample.
-- Population: all are Icelandic catches.
+The soft-masked sites account for 87–100% of the excess. For comparison, F8908 shows elevated rates in both
+classes (1.51 and 1.53 times control). In the nine runs, the same unusual bases recur at the same repeat
+positions, and reads carrying them also occur at low levels in controls under relaxed mapping. The best
+explanation is that these libraries overrepresent repeat-derived reads that align to the wrong copy.
+A small contribution from another whale remains possible.
 
-The genotypes are clearly unsuitable for ordinary work, so these nine fail by judgement. The published wording is
-"widespread allele-balance distortion and excess heterozygosity (likely mixed DNA)". "Likely" is kept because three of
-the nine are female and have no X test. Their runs are larger than P1 describes and may combine reads from several
-libraries, but the mechanism is not needed for the decision.
+The initial mixture hypothesis also drew on two observations that have other explanations.
+
+- Five recorded males (F89019, F89030, F89031, F89032 and F89038) show X heterozygosity of 0.13–0.15.
+  The excess is concentrated at positions monomorphic in controls. At the stricter panel of polymorphic X
+  sites even F89038 has a minor-read fraction within the male control range (0.46% against 0.36–1.4%, only
+  20 sites for F89038).
+- At F89018 heterozygotes, the ALT fraction is 0.656 higher where F8918 is homozygous ALT than where it is
+  homozygous REF (147 and 1,751 sites). That supports the shared specimen ID. Misaligned reads can introduce
+  the minor allele in either direction, so the shift alone cannot identify a second donor.
+
+Follow-up evidence from the mixed-dna project (24 December 2026) is in `notes/FINWHALE.md` (T2–T6 and the
+X addendum), `scripts/whale/t6_qcvcf.py` and `results/whale/t6_qcvcf.tsv`.
 
 ### F8908 (SAMN20858611): fail by judgement (DEC13)
 
@@ -182,7 +198,7 @@ F8908 is a standard-volume EDSW library (EDSW100007409-1A, 41.6 Gb, depth 10.7, 
   fit.
 - It is female, so there is no X test.
 
-Fail by judgement, same wording. Pass with concern was considered and rejected, because no further check could make
+Fail by judgement for widespread allele-balance distortion and excess heterozygosity (likely mixed DNA). Pass with concern was considered and rejected, because no further check could make
 the present genotypes usable.
 
 ### F89035 (SAMN20322297): pass with concern (DEC14)
@@ -249,7 +265,7 @@ population.
 
 ## Identity
 
-### F8901 (SAMN20133646) and F8902 (SAMN20193013): same genome, records conflict, drop both (DEC16; open DEC17)
+### F8901 (SAMN20133646) and F8902 (SAMN20193013): same genome, records conflict, drop both (DEC16, DEC27)
 
 **Genetics.** Filtered KING 0.4941, 0 opposite homozygotes in 24,669 sites, heterozygote concordance 0.992,
 discordance 0.015. The values are stable at dp6 (0.4937), dp10 (0.4977) and Tv-only (0.491). Both are shallow (7.6x
@@ -265,19 +281,18 @@ that keeps one record (a tube or library swap in the UKDSW05338-05340 series) is
 UKDSW05340 (F8903, recorded and published male), is genetically female, which fits a shifted series but does not show
 which record is right. SPEC 7.4 therefore gives `records = conflict` and `drop both`.
 
-**Open question for Tim (DEC17).** Whether one copy of this genome should be kept with only the facts both records
-share: a 1989 Icelandic whaling catch, female, no coordinates. Interim: no.
+**Human review (DEC27, settling DEC17).** Tim confirmed both exclusions. Keeping one copy with only the
+shared year, area and sex would still leave its catch identity unresolved.
 
-The independent reviewer reached the same outcome and also suggested putting this to Tim.
-
-### F89018 (SAMN20133633) and F8918 (SAMN27398039): same animal by records (DEC18)
+### F89018 (SAMN20133633) and F8918 (SAMN27398039): same animal by records (DEC29, revising DEC18)
 
 **Records.** Both records are P1 specimen F89018, with the same date, position, sex and library name
 (EDSW100007416-1A).
 
 **Genetics.** On genetics alone the pair falls short of the identity bar: KING 0.347, discordance 0.30, heterozygote
-concordance 0.91. The shortfall is explained by the F89018 run's extra DNA (DEC12). The directed shift shows F8918's
-genome is its main component, and 1 opposite homozygote in 11,091 sites fits that.
+concordance 0.91. The excess heterozygous calls in F89018 concentrate in repeats (DEC28).
+The directed allele shift and one opposite homozygote in 11,091 sites support the record match. The runs
+share a submitted library name, but the read comparison found no evidence of shared library molecules.
 
 **Outcome.** `same genome`, `same_animal = yes`, `records = match`. The outcome is `not needed`, because SAMN20133633
 already fails. SAMN27398039 represents the animal.
@@ -431,10 +446,10 @@ recomputed the figures from the kinship tables and agreed on every call:
 
 | question | reviewer's answer |
 |---|---|
-| Q1 | Nine high-volume runs fail by judgement; "mixed DNA" supported at moderate-high confidence. F89035 pass with concern at low-moderate confidence (alternative: pass with note) |
+| Q1 | Nine high-volume runs fail by judgement. The reviewer initially favoured mixed DNA. The follow-up revised the explanation (DEC28). F89035 pass with concern at low-moderate confidence (alternative: pass with note) |
 | Q2 | F8908 fail by judgement |
 | Q3 | Cell culture is a long-term cell line |
-| Q4 | Same genome, conflict, drop both; suggested putting it to Tim (done as DEC17) |
+| Q4 | Same genome, conflict, drop both; confirmed by Tim (DEC27) |
 | Q5 | Same animal by records, F8918 represents it; `match` preferred over `compatible` |
 | Q6 | GOC006-GOC080 close relative, separate; GOC025-GOC111, GOC053-GOC071 and GOC025-GOC080 more distant relative, record |
 
@@ -461,7 +476,7 @@ None changes a call.
   - P3's ngsRelate pairs involve animals not on the sheet.
 - **Independent check:** a Fable reviewer given evidence and rules, not this review's answers, agreed on all six
   consequential questions (DNA quality failures, F89035 concern, cell line, both identity pairs, GOC relationships).
-  No outstanding review need beyond the open question.
+  Tim confirmed the exclusions on 26 December 2026. DEC28 and DEC29 update the explanations above.
 - **Counts:**
 
   | stage | count |
@@ -472,7 +487,7 @@ None changes a call.
   | candidates | 85 |
   | selected | 84 |
 
-- **Open decisions:** DEC17 (keep one copy of the F8901/F8902 genome with shared facts only?; interim no).
+- **Open decisions:** none.
 - **Validation:** `python3 src/validate.py balaenoptera-physalus` gives 0 errors, 0 warnings.
 - **Report:** I inspected the generated `report.html` (counts, collections, decisions, QC, figures, populations,
   notes) and `papers.md`.
