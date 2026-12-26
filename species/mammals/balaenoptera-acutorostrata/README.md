@@ -10,11 +10,6 @@
 > [!WARNING]
 > Only 8 samples are in the default cohort.
 
-> [!WARNING]
-> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
->
-> - [DEC5](sample_qc/decisions.md#dec5) · With no record, collection entry or paper giving its origin, is the minke whale genome Z 30011 wild (possible) or unknown? *interim: wild (possible), type_basis judgement. Nothing documents how the tissue was obtained, but a minke whale tissue held for a five-species mysticete comparative study is expected to come from a stranded, bycaught, biopsied or harvested wild animal, and no captive origin is credible. A literal reading of POLICY 54 (a provider with no documented context gives unknown) would make it unknown and remove it from the default subset (selected 8 would become 7).* (1 sample)
-
 ## Sampling and population structure
 
 [![PCA](overview.png)](overview.png)
@@ -55,7 +50,7 @@ All eight individual genomes are North Pacific minke whales; PC axes separate th
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-26. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
@@ -66,6 +61,10 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Population structure and the origin of Z 30011](sample_qc/notes.md#population-structure-and-the-origin-of-z-30011)
 
 ## Getting the data
 
