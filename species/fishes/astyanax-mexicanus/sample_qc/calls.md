@@ -14,14 +14,21 @@ root; they read only `kinship/` tables).
   (Sabinos_T3076_S26), whose generation P2 describes by name although P3 lists it too; and the eight laboratory F0/F1
   fish, for which no source paper was found (DEC22): P4 lists the F0 WGS by SRA sample accession and attributes it to
   "Moran et al. 2023", but P3 does not list these fish, and no paper mentions the F1 WGS.
-- **PRJNA899818 (sample_match, DEC23).** P5's data statement names PRJNA899818 for its RADseq; the WGS BioProjects
+- **PRJNA899818 (data_availability, DEC27 superseding DEC23).** Update 2026-12-23: P5's supplement Table S2 (the
+  per-sample table its data statement calls Data Table S1) lists the five Chica WGS libraries (Chica-1-POG to
+  Chica-5-POG) as "This study" under PRJNA899818, so the link is now stated, not inferred. Its sequencing-service
+  entry for them (UMGC) conflicts with the BGI run design and methods and is read as a slip. The earlier inference,
+  kept for the record: P5's data statement names PRJNA899818 for its RADseq; the WGS BioProjects
   are in Data Table S1, which could not be obtained. The project holds RADseq runs and these five WGS runs, whose
   experiment design repeats P5's BGI sentence ("fin clips fixed in ethanol ... BGI Americas ... X-ten"); the submitter
   is UNAM with CONACYT/PAPIIT grants, P5's senior author is Ornelas-García and the library names end "POG". Two of the
   five genomes are P2's wild-caught Chica fish (DEC9, DEC10), consistent with P5's reuse of the same collections.
   Confident that P5 generated them; Data Table S1 would confirm.
-- Not obtained (listed for a person): P1 Supp_info.docx (Tables S1-S3), P5 Table S1 and Data Table S1, P2 Dryad
-  read-count table. None would change a QC call; P1 Table S1 and P5 Table S1 could add collection years and coordinates.
+- Obtained 2026-12-23 and filed: P1 supporting information (Tables S1-S3), P5 supporting information (Tables S1-S8)
+  and the P2 Dryad read-count table. None changes a QC, type or location call: P1's tables give coverage and BioSample
+  names but no per-fish years or localities, P5 Table S1 has localities without coordinates, and the Dryad table
+  confirms read counts (R1 = SRA spots) and library preps (Sabinos1 10X). P5 Table S2 also marks the PRJNA558458
+  samples "This study"; P3 stays their source (data statement; bioprojects.tsv rejected column).
 
 ## Run files under another BioSample (DEC8; SAMN13339115, SAMN13339116, SAMN13339122, SAMN13339123)
 
@@ -149,6 +156,9 @@ kinship information`. Independent reviewer agreed.
   0.029-0.045 for Tinaja peers; PCA displaced towards Rascón-Gallinas.
 - Call: fail by judgement, `mixed DNA`: the library holds 1Boro's genome plus a minor, more surface-like component
   (allele fraction roughly 20%), which also explains P1's hybrid signal. High confidence. Independent reviewer agreed.
+- Update 2026-12-23 (P1 supplement): the Figure S2 legend gives Tinaja_E's ADMIXTURE split; its text says 22% Tinaja /
+  78% Rascón, but its own formula and divergences imply about 78% Tinaja / 22% Rascón, the proportion the mixed-library
+  reading predicts. The P1 tables add only coverage (Tinaja_E 9.7x, duplicate rate 0.050, like its peers). DEC4 stands.
 
 ### Texas_Surface SAMN03734634 fails (DEC5)
 
@@ -238,18 +248,48 @@ surface-like fish.
   duplicate (Escon_3 with the failing Escondido2) is resolved; kinship inference there rests on few heterozygotes.
   Jineo_2 is excluded in `kinship/selection.tsv` (DEC20) so that its first-degree partner Jineo_5 (deeper) is kept.
 - Pruning: Pachon_1Gross is dropped for its two first-degree ties. No extended family dominates any population;
-  background kinship in small inbred caves is not a reason to thin (DEC25). Result: 107 of 108 candidates, from 21
-  populations; pruned for close relatives, some members may still be related (DEC21 ties).
+  background kinship in small inbred caves is not a reason to thin (DEC25). Result: 107 of 108 candidates, from 12
+  population groups; pruned for close relatives, some members may still be related (DEC21 ties).
 - Not in the cohort: 26 QC failures, 10 captive fish, Texas (fails), 3 aquarium fish, Rascon_15 (concern).
 
-## Populations (DEC26)
+## Populations (DEC31, superseding DEC30)
 
-Ten groups from P3's genetic groupings and the pipeline PCA: El Abra caves (incl. cave-like Arroyo), Japonés-Yerbaniz,
-Pachón, Chica-Toro, Guatemala-region caves (Molino, Escondido, Jineo), Vasquez, Lineage 1 surface (Río Choy, Mante,
-surface-like Arroyo and two laboratory surface fish), Rascón-Gallinas, Los Peroles, Subterráneo. Unassigned: F1
-crosses, Texas, Japlin1 (unknown population, intermediate PCA position), aquarium fish, pools, Tinaja_E (mixed).
-P3 groups Lineage 1 caves and surface fish together by history, but cave and surface clusters are strongly
-differentiated, so they are kept apart.
+The twelve assignments in `populations.tsv` describe major contemporary ancestry groups. The default cohort
+has 107 fish. F1 crosses, Texas, Japlin1, aquarium fish, pools and Tinaja_E remain unassigned. The local
+comparisons below inform study-specific sampling. DEC31 restores the Chica and Toro split from DEC28.
+The four cave-like Arroyo fish remain in Central El Abra (DEC30). See `publication/notes.md`.
+
+### Local comparisons
+
+PCAs used the default fish in each comparison, centred genotypes and mean imputation at variable sites
+passing the kinship filters in at least 80% of fish. See `investigations/population_splits.py`.
+
+- **Central El Abra caves (27).** Regional ancestry and the Los Sabinos system [P3:Supplementary Note 1,
+  P5:Table S1 and Discussion] support a broad grouping. Four cave-like Arroyo fish separate on local PC1
+  and the two Tigre fish on PC2. Tinaja and Palma Seca show finer structure. Jos and Montecillos overlap.
+  Including Arroyo raises mean squared dosage correlation between chromosomes above the random-pairing
+  baseline from 0.00444 to 0.00752 on 1,870 shared SNPs. The corresponding estimates without Tigre are
+  0.00425 and 0.00819. This sensitivity check cannot establish demographic isolation or effective population size.
+- **Lineage 1 surface (11).** P5 assigns Arroyo A2POG and B2POG to clade 2C and C4POG, D4POG and E4POG to
+  clade 1B. ARROYO3_S13 and Arroyo_1Boro group with A2POG and B2POG in Central El Abra. The three surface-like
+  fish group together within Lineage 1 surface, alongside Mante and Río Choy. Location and ancestry both matter.
+- **Chica (14) and Toro (3).** The local PCA separates the two caves on PC1 (18.4%, 22,943 SNPs),
+  including on the 8,389 fully called SNPs (18.7%). Between-cave divergence exceeds mean within-cave
+  diversity on all 25 chromosomes in this panel. The corresponding whole-genome difference in the source
+  study is about 20% [P3:Supplementary Data 9]. Both P3 and P5 recognize shared southern El Abra ancestry.
+  Across all 107 fish, each Toro fish has the other two as its closest neighbours by root mean squared
+  genotype difference, standardized by expected genotype variance at each SNP (at least 80% called,
+  minor allele frequency at least 5%, pairwise complete calls). No Toro pair has filtered KING above 0.038
+  and each has at least 890 opposing homozygotes. Chica spans two projects. All three Toro fish come
+  from one project, so sequencing effects remain possible. Separate the caves while retaining the
+  variation within Toro, especially TORO1's greater affinity to central El Abra (DEC31).
+- **Escondido (7) and Molino-Jineo (9).** The Escondido split (DEC28) persists on complete calls from the
+  BGI subset. PC1 explains 54% of variation across all 16 fish (2,440 SNPs). Mean sequence divergence between
+  Escondido and either neighbour is about 50% above mean within-cave diversity, compared with about 1% for Molino
+  and Jineo [P3:Supplementary Data 9]. This supports retaining the split despite shared Lineage 1 ancestry.
+- Japonés-Yerbaniz and Rascón-Gallinas show little differentiation between localities [P3:Supplementary Data 9].
+  Small samples limit resolution. Pachón, Vasquez, Los Peroles and Subterráneo each represent one collection
+  locality in the default cohort.
 
 ## Report PCA
 
@@ -285,3 +325,4 @@ four high-heterozygosity chromosomes, both recorded above.
 - Validation: `python3 src/validate.py astyanax-mexicanus` 0 errors, 0 warnings.
 - Report: `report.html` and `papers.md` built and inspected (usable-count waterfall, collections by source paper,
   26 decisions, QC failures by reason, flags, PCA, relatedness and heterozygosity figures).
+- Updated: new papers (P1, P2, P5), 2026-12-23, f-14: filed the P1 supporting information (Tables S1-S3), the P2 Dryad sequencing table and the P5 supporting information (Tables S1-S8); P5 Table S2 states that P5 generated the five Chica WGS runs, so PRJNA899818 is now `data_availability` (DEC27 supersedes DEC23, same paper); no change to QC, type, location or relationship calls; no consequential change, so no independent reviewer was needed; counts unchanged (sequenced 149, QC pass 123, passing wild 110, candidates 108, selected 107); open decisions none.

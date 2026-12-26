@@ -5,17 +5,18 @@
   "group": "fishes",
   "assembly": "GCA_023375975.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b12",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "a163b0d8b19280be4c7e72f1b6d90d51242fd668",
     "note": null
   },
   "agents": [
-    "v2-b12"
+    "v2-b12",
+    "f-14"
   ],
   "counts": {
     "sequenced": 149,
@@ -33,9 +34,9 @@
   },
   "populations": [
     {
-      "name": "El Abra caves",
+      "name": "Central El Abra caves",
       "assigned": 36,
-      "evidence": "P3 groups \"the majority of the other El Abra cave populations (i.e., Jos, Montecillos, Palma Seca, Sabinos, Tigre, and Tinaja)\" as one genetic group [P3:Supplementary Note 1], and the cave-like Arroyo fish group \"with old lineage cave populations\" [P3:Supplementary Note 1]; the pipeline PCA shows one cluster for these fish [D6]. Tigre membership follows the fish in the data (DEC8). Internal structure by cave is small next to the split from Pachón and Japonés-Yerbaniz",
+      "evidence": "Jos, Montecillos, Palma Seca, Sabinos, Tinaja, Tigre and the four cave-like Arroyo fish share broad ancestry [P3:Supplementary Note 1, P5:clade 2C and Table S1]. Tigre membership follows the run corrections (DEC8). Jos and Montecillos overlap. Arroyo and Tigre separate most clearly in the local PCA, with finer structure in Tinaja and Palma Seca. The inclusion of Arroyo increases correlation among SNPs on different chromosomes. For demographic analyses check sensitivity to individual caves (DEC30).",
       "pass_qc": 27,
       "wild_pass": 27,
       "selected": 27,
@@ -60,22 +61,31 @@
       "strict": 9
     },
     {
-      "name": "Chica-Toro caves",
-      "assigned": 19,
-      "evidence": "\"Chica and Toro, the two southernmost El Abra caves that are geographically very close to one another, were also grouped\" [P3:Supplementary Note 1]; both carry surface ancestry (Chica a hybrid population [P2:Results], admixed ancestry in Toro [P3:Supplementary Note 1]); TORO1 sits between this cluster and the main El Abra cluster",
-      "pass_qc": 17,
-      "wild_pass": 17,
-      "selected": 17,
-      "strict": 17
+      "name": "Chica cave",
+      "assigned": 16,
+      "evidence": "Chica and Toro share southern El Abra ancestry [P3:Supplementary Note 1, P5:clade 2D]. The 14 default Chica fish from two projects group together and separate from Toro in a local PCA, including on fully called sites. Between-cave divergence exceeds average within-cave diversity [P3:Supplementary Data 9]. See DEC31.",
+      "pass_qc": 14,
+      "wild_pass": 14,
+      "selected": 14,
+      "strict": 14
     },
     {
-      "name": "Guatemala-region caves",
-      "assigned": 22,
-      "evidence": "Lineage 1 caves of the Guatemala region (\"Jineo and Molino caves (both Lineage 1 and in the Guatemala region)\" [P3:Supplementary Note 1]; Escondido a \"Lineage 1/Guatemala region cavefish population\" [P3:Methods]); one tight pipeline PCA cluster with very low diversity (filtered F about 0.92) [D6]. Includes the laboratory Molino F0 male",
-      "pass_qc": 18,
-      "wild_pass": 17,
-      "selected": 16,
-      "strict": 16
+      "name": "Escondido cave",
+      "assigned": 8,
+      "evidence": "All seven default Escondido fish separate from Molino and Jineo on PC1 within the Sierra de Guatemala group, including when restricted to comparable BGI libraries. P3 reports mean divergence of about 0.00065 from each of those caves versus within-cave diversity of 0.00041–0.00046 [P3:Supplementary Data 9]. The three caves share broader Lineage 1 ancestry (DEC28).",
+      "pass_qc": 7,
+      "wild_pass": 7,
+      "selected": 7,
+      "strict": 7
+    },
+    {
+      "name": "Molino-Jineo caves",
+      "assigned": 14,
+      "evidence": "Molino and Jineo overlap in the Sierra de Guatemala PCA. P3 reports mean divergence of 0.000455, close to within-cave diversity of 0.00044 in Molino and 0.00046 in Jineo [P3:Supplementary Data 9]. Both separate from Escondido (DEC28). Includes the laboratory Molino F0 male by ancestry.",
+      "pass_qc": 11,
+      "wild_pass": 10,
+      "selected": 9,
+      "strict": 9
     },
     {
       "name": "Vasquez cave",
@@ -89,7 +99,7 @@
     {
       "name": "Lineage 1 surface",
       "assigned": 13,
-      "evidence": "P3 Lineage 1 surface fish include \"Río Choy, and Mante surface populations\" [P3:Introduction]; the surface-like Arroyo fish cluster \"with Lineage 1 surface populations\" [P3:Supplementary Note 1]; one pipeline PCA cluster (PC3) with the laboratory Río Choy female and the Río Sabinas x Río Valles cross [D6]",
+      "evidence": "Río Choy and Mante share Lineage 1 surface ancestry with three Arroyo fish (C4POG, D4POG and E4POG) [P3:Supplementary Note 1, P5:clade 1B]. The three group together in a local PCA. Río Choy and Mante also show modest differentiation [P3:Supplementary Data 9]. Includes the laboratory Río Choy female and Río Sabinas × Río Valles cross by ancestry [D6].",
       "pass_qc": 13,
       "wild_pass": 11,
       "selected": 11,
@@ -123,6 +133,15 @@
       "strict": 5
     },
     {
+      "name": "Toro cave",
+      "assigned": 3,
+      "evidence": "Each Toro fish has the other two as its closest neighbours by standardized genotype distance in the default cohort. The local PCA separates Toro from Chica and divergence exceeds mean within-cave diversity on all 25 chromosomes [D6]. TORO1 has greater affinity to central El Abra. Only three fish from one project, so sequencing effects may contribute (DEC31).",
+      "pass_qc": 3,
+      "wild_pass": 3,
+      "selected": 3,
+      "strict": 3
+    },
+    {
       "name": null,
       "assigned": 13,
       "evidence": "",
@@ -134,31 +153,9 @@
   ],
   "excluded": [
     {
-      "sample_id": "SAMN32912814",
-      "label": "Chica 1",
-      "population": "Chica-Toro caves",
-      "category": "QC failure",
-      "reason": "duplicate of SAMN05589762",
-      "retained": null,
-      "decisions": [
-        "DEC9"
-      ]
-    },
-    {
-      "sample_id": "SAMN32912817",
-      "label": "Chica 4",
-      "population": "Chica-Toro caves",
-      "category": "QC failure",
-      "reason": "duplicate of SAMN05589766",
-      "retained": null,
-      "decisions": [
-        "DEC10"
-      ]
-    },
-    {
       "sample_id": "SAMN12478792",
       "label": "T5879_Tigre",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: genotype depth too low for reliable calls (median 2× at QC SNPs; mean depth 11.5×)",
       "retained": null,
@@ -167,7 +164,7 @@
     {
       "sample_id": "SAMN12478793",
       "label": "T5882_Tigre",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: genotype depth too low for reliable calls (median 4× at QC SNPs; mean depth 12.1×)",
       "retained": null,
@@ -176,7 +173,7 @@
     {
       "sample_id": "SAMN13339118",
       "label": "T5885_Tigre_S28",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.0×)",
       "retained": null,
@@ -185,7 +182,7 @@
     {
       "sample_id": "SAMN13339119",
       "label": "T5890_Tigre_S14",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.9×)",
       "retained": null,
@@ -194,7 +191,7 @@
     {
       "sample_id": "SAMN13911687",
       "label": "Tigre2",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
       "retained": null,
@@ -203,7 +200,7 @@
     {
       "sample_id": "SAMN13339120",
       "label": "Tigre_T5891_S1",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.2×)",
       "retained": null,
@@ -212,7 +209,7 @@
     {
       "sample_id": "SAMN13339121",
       "label": "Tigre_T5893_S2",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.1×)",
       "retained": null,
@@ -223,7 +220,7 @@
     {
       "sample_id": "SAMN13911689",
       "label": "Tinaja2B",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
       "retained": null,
@@ -232,69 +229,44 @@
     {
       "sample_id": "SAMN13911691",
       "label": "Tinaja3",
-      "population": "El Abra caves",
+      "population": "Central El Abra caves",
       "category": "QC failure",
       "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
       "retained": null,
       "decisions": []
     },
     {
+      "sample_id": "SAMN32912814",
+      "label": "Chica 1",
+      "population": "Chica cave",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN05589762",
+      "retained": null,
+      "decisions": [
+        "DEC9"
+      ]
+    },
+    {
+      "sample_id": "SAMN32912817",
+      "label": "Chica 4",
+      "population": "Chica cave",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN05589766",
+      "retained": null,
+      "decisions": [
+        "DEC10"
+      ]
+    },
+    {
       "sample_id": "SAMN13911671",
       "label": "Escondido2",
-      "population": "Guatemala-region caves",
+      "population": "Escondido cave",
       "category": "QC failure",
       "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
       "retained": null,
       "decisions": [
         "DEC12"
       ]
-    },
-    {
-      "sample_id": "SAMN30594046",
-      "label": "Jineo_2",
-      "population": "Guatemala-region caves",
-      "category": "relatedness",
-      "reason": "Close relative of Jineo_5 (moderate confidence). Jineo_5 was kept. Excluded by review",
-      "retained": "SAMN30594049",
-      "decisions": [
-        "DEC20"
-      ]
-    },
-    {
-      "sample_id": "SAMN13911674",
-      "label": "Molino1B",
-      "population": "Guatemala-region caves",
-      "category": "QC failure",
-      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMN13911675",
-      "label": "Molino2B",
-      "population": "Guatemala-region caves",
-      "category": "QC failure",
-      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMN13911677",
-      "label": "Molino4B",
-      "population": "Guatemala-region caves",
-      "category": "QC failure",
-      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMN13339077",
-      "label": "Molino_F0_male_S8",
-      "population": "Guatemala-region caves",
-      "category": "sample type",
-      "reason": "type captive",
-      "retained": null,
-      "decisions": []
     },
     {
       "sample_id": "SAMN13911673",
@@ -318,6 +290,53 @@
       "sample_id": "SAMN13339079",
       "label": "Surface_F0_female_S10",
       "population": "Lineage 1 surface",
+      "category": "sample type",
+      "reason": "type captive",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN30594046",
+      "label": "Jineo_2",
+      "population": "Molino-Jineo caves",
+      "category": "relatedness",
+      "reason": "Close relative of Jineo_5 (moderate confidence). Jineo_5 was kept. Excluded by review",
+      "retained": "SAMN30594049",
+      "decisions": [
+        "DEC20"
+      ]
+    },
+    {
+      "sample_id": "SAMN13911674",
+      "label": "Molino1B",
+      "population": "Molino-Jineo caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911675",
+      "label": "Molino2B",
+      "population": "Molino-Jineo caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13911677",
+      "label": "Molino4B",
+      "population": "Molino-Jineo caves",
+      "category": "QC failure",
+      "reason": "QC fail: excess heterozygous calls with widespread allele-balance distortion",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMN13339077",
+      "label": "Molino_F0_male_S8",
+      "population": "Molino-Jineo caves",
       "category": "sample type",
       "reason": "type captive",
       "retained": null,
@@ -920,7 +939,7 @@
       "citation": "Garduño-Sánchez M, Hernández-Lozano J, Moran RL, Miranda-Gamboa R, Gross JB, Rohner N, Elliott WR, Miller J, Lozano-Vilano L, McGaugh SE, Ornelas-García CP (2023). Phylogeographic relationships and morphological evolution between cave and surface Astyanax mexicanus populations (De Filippi 1853) (Actinopterygii, Characidae). Molecular Ecology 32(20):5626-5644",
       "doi": "10.1111/mec.17128",
       "url": "https://doi.org/10.1111/mec.17128",
-      "link": "sample_match",
+      "link": "data_availability",
       "scope": "project",
       "samples": [
         "SAMN32912814",
@@ -1051,7 +1070,7 @@
       "caption": "Filtered KING against IBS0: the Chica, Pachón and Escondido duplicates sit at top left; inbred Guatemala-region caves raise background KING for every pair.",
       "options": "",
       "color_by": "",
-      "note": "10585 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11 measured samples are assigned to no population; their pairs are shown separately. 168 within-population pairs with KING below -0.5 are drawn at -0.5."
+      "note": "10585 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11 measured samples are assigned to no population; their pairs are shown separately. 43 within-population pairs with KING below -0.5 are drawn at -0.5."
     },
     {
       "name": "heterozygosity",
@@ -1068,6 +1087,42 @@
       "options": "",
       "color_by": "bioproject",
       "note": "149 of 149 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "arroyo-markers",
+      "file": "figures/arroyo-markers.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "caves",
+      "file": "figures/caves.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "depth",
+      "file": "figures/depth.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "tenx",
+      "file": "figures/tenx.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "tinaja",
+      "file": "figures/tinaja.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "within",
+      "file": "figures/within.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

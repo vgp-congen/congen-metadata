@@ -1,6 +1,6 @@
 # *Astyanax mexicanus* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Summary](README.md)
 
 **26 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -29,9 +29,9 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC17](#dec17) | Other | What origin have the aquarium-shop fish? | settled |
 | [DEC20](#dec20) | Relatedness | Which pairs are likely first-degree relatives? | settled |
 | [DEC21](#dec21) | Other | Which weaker ties are recorded without cost? | settled |
-| [DEC26](#dec26) | Other | Which broad populations are supported? | settled |
-| [DEC23](#dec23) | Metadata | Which paper generated the Chica WGS runs of PRJNA899818? | settled |
+| [DEC31](#dec31) | Other | Which broad populations are supported? | settled |
 | [DEC25](#dec25) | Metadata | Does any family or source dominate the default cohort so that it needs thinning? | settled |
+| [DEC27](#dec27) | Metadata | Which paper generated the Chica WGS runs of PRJNA899818? | settled |
 
 ## DEC9
 
@@ -378,35 +378,37 @@ IBS0 0.34-0.66 of the population median with KING excess about 0.1; thin or dist
 pairs.tsv; [DEC1](#dec1); investigations/within_population_ibs0.py  
 Policy 41
 
-## DEC26
+## DEC31
 
 **Which broad populations are supported?**
 
-Other · Settled by an agent · 2026-12-21 · Affects species
+Other · Settled by Tim (human) · 2026-12-26 · Affects species
 
-Ten groups from P3 genetic structure and the pipeline PCA (populations.tsv); lab F1 hybrids, the Texas fish, Japlin1 and the aquarium fish unassigned
+Twelve groups. Separate Chica cave and Toro cave. Retain all other [DEC30](#dec30) assignments, including the four cave-like Arroyo fish in Central El Abra caves. No cohort change.
 
 **Rationale**  
-P3 Supplementary Note 1 and Introduction; P2; pipeline PCA
+Each Toro fish has both other Toro fish as its nearest neighbours by standardized genotype distance. A local PCA and chromosome comparisons support the split despite shared regional ancestry. The three Toro fish come from a single project.
 
 **Evidence**  
-P3; P2; D6; populations.tsv  
+P3 Supplementary Note 1 and Data 9, P5 clade 2D, D6, investigations/population_splits.py, populations.tsv  
 Policy 42
 
-## DEC23
+<details>
+<summary>Earlier decisions · DEC30, DEC29, DEC28, DEC26</summary>
 
-**Which paper generated the Chica WGS runs of PRJNA899818?**
+**DEC30** · 2026-12-26 · Tim  
+Eleven groups. Include four cave-like Arroyo fish in Central El Abra caves and reunite Chica and Toro. Retain the three surface-like Arroyo fish in Lineage 1 surface. Keep Escondido separate from Molino-Jineo and all other DEC29 assignments unchanged.
 
-Metadata · Settled by an agent · 2026-12-21 · Affects PRJNA899818
+**DEC29** · 2026-12-26 · Tim  
+Thirteen groups. Separate the four cave-like Arroyo fish from Central El Abra caves. Keep Tigre with the other central caves and retain the three surface-like Arroyo fish in Lineage 1 surface. Other DEC28 assignments and unassigned samples remain unchanged.
 
-P5 (Garduño-Sánchez et al. 2023) by sample match
+**DEC28** · 2026-12-26 · Tim  
+Twelve groups. Separate Escondido from Molino-Jineo and Chica from Toro. Keep other DEC26 assignments and unassigned samples unchanged.
 
-**Rationale**  
-P5 names PRJNA899818 in its data statement (for RADseq) and its methods describe these BGI ethanol fin-clip WGS runs in the words of their experiment design; UNAM submitter and Ornelas-García library names
+**DEC26** · 2026-12-21 · agent  
+Ten groups from P3 genetic structure and the pipeline PCA (populations.tsv); lab F1 hybrids, the Texas fish, Japlin1 and the aquarium fish unassigned
 
-**Evidence**  
-P5; D3; D4  
-Policy 2
+</details>
 
 ## DEC25
 
@@ -422,3 +424,26 @@ pairs.tsv; within-population calibration
 **Evidence**  
 unrelated.tsv; [DEC1](#dec1); [DEC20](#dec20); [DEC21](#dec21)  
 Policy 41
+
+## DEC27
+
+**Which paper generated the Chica WGS runs of PRJNA899818?**
+
+Metadata · Settled by an agent · 2026-12-23 · Affects PRJNA899818
+
+P5 (Garduño-Sánchez et al. 2023), now by its data statement and per-sample table
+
+**Rationale**  
+P5 data statement: "for the WGS the corresponding NCBI BioProjects numbers are in Data Table S1"; the supplement table that answers it (Table S2) lists "Chica1 Chica-1-POG_L1_1.bcf cave WGS This study ... PRJNA899818" and Chica2-Chica5 alike, the library names of the five sheet runs; its sequencing-service entry (UMGC) conflicts with the run design and P5 methods (BGI) and is taken as a slip
+
+**Evidence**  
+P5 Table S2 (supp/mec17128-sup-0002-TableS1-S8.xlsx); P5; D3; D4  
+Policy 2
+
+<details>
+<summary>Earlier decisions · DEC23</summary>
+
+**DEC23** · 2026-12-21 · agent  
+P5 (Garduño-Sánchez et al. 2023) by sample match
+
+</details>

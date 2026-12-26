@@ -1,8 +1,8 @@
 # *Astyanax mexicanus* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Provenance (JSON)](provenance.json)
 
-**107 of 149** samples in the default cohort across 10 populations. **123 of 149** pass QC.
+**107 of 149** samples in the default cohort across 12 populations. **123 of 149** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
@@ -22,16 +22,18 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 | Population | Assigned | Pass QC | Wild passing | Default cohort | Strict |
 | --- | --- | --- | --- | --- | --- |
-| El Abra caves | 36 | 27 | 27 | 27 | 25 |
+| Central El Abra caves | 36 | 27 | 27 | 27 | 25 |
 | Japonés-Yerbaniz caves | 10 | 9 | 9 | 9 | 9 |
 | Pachón cave | 14 | 12 | 10 | 9 | 9 |
-| Chica-Toro caves | 19 | 17 | 17 | 17 | 17 |
-| Guatemala-region caves | 22 | 18 | 17 | 16 | 16 |
+| Chica cave | 16 | 14 | 14 | 14 | 14 |
+| Escondido cave | 8 | 7 | 7 | 7 | 7 |
+| Molino-Jineo caves | 14 | 11 | 10 | 9 | 9 |
 | Vasquez cave | 3 | 2 | 2 | 2 | 2 |
 | Lineage 1 surface | 13 | 13 | 11 | 11 | 11 |
 | Rascón-Gallinas surface | 7 | 5 | 5 | 4 | 4 |
 | Los Peroles surface | 7 | 7 | 7 | 7 | 7 |
 | Subterráneo cave | 5 | 5 | 5 | 5 | 5 |
+| Toro cave | 3 | 3 | 3 | 3 | 3 |
 | *Unassigned* | 13 | 8 | 0 | 0 | 0 |
 
 Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
@@ -41,26 +43,26 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
-| [Chica 1](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912814/) (SAMN32912814) | Chica-Toro caves | **QC failure** | duplicate of SAMN05589762 | [DEC9](decisions.md#dec9) |
-| [Chica 4](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912817/) (SAMN32912817) | Chica-Toro caves | **QC failure** | duplicate of SAMN05589766 | [DEC10](decisions.md#dec10) |
-| [T5879_Tigre](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478792/) (SAMN12478792) | El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 2× at QC SNPs; mean depth 11.5×) |  |
-| [T5882_Tigre](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478793/) (SAMN12478793) | El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 4× at QC SNPs; mean depth 12.1×) |  |
-| [T5885_Tigre_S28](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339118/) (SAMN13339118) | El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.0×) |  |
-| [T5890_Tigre_S14](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339119/) (SAMN13339119) | El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.9×) |  |
-| [Tigre2](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911687/) (SAMN13911687) | El Abra caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
-| [Tigre_T5891_S1](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339120/) (SAMN13339120) | El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.2×) |  |
-| [Tigre_T5893_S2](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339121/) (SAMN13339121) | El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.1×) | [DEC14](decisions.md#dec14) |
-| [Tinaja2B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911689/) (SAMN13911689) | El Abra caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
-| [Tinaja3](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911691/) (SAMN13911691) | El Abra caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
-| [Escondido2](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911671/) (SAMN13911671) | Guatemala-region caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion | [DEC12](decisions.md#dec12) |
-| [Jineo_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594046/) (SAMN30594046) | Guatemala-region caves | **Relatedness** | Close relative of Jineo_5 (moderate confidence). Jineo_5 was kept. Excluded by review | [DEC20](decisions.md#dec20) |
-| [Molino1B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911674/) (SAMN13911674) | Guatemala-region caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
-| [Molino2B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911675/) (SAMN13911675) | Guatemala-region caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
-| [Molino4B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911677/) (SAMN13911677) | Guatemala-region caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
-| [Molino_F0_male_S8](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339077/) (SAMN13339077) | Guatemala-region caves | **Sample type** | type captive |  |
+| [T5879_Tigre](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478792/) (SAMN12478792) | Central El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 2× at QC SNPs; mean depth 11.5×) |  |
+| [T5882_Tigre](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478793/) (SAMN12478793) | Central El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 4× at QC SNPs; mean depth 12.1×) |  |
+| [T5885_Tigre_S28](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339118/) (SAMN13339118) | Central El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.0×) |  |
+| [T5890_Tigre_S14](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339119/) (SAMN13339119) | Central El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.9×) |  |
+| [Tigre2](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911687/) (SAMN13911687) | Central El Abra caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
+| [Tigre_T5891_S1](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339120/) (SAMN13339120) | Central El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 11.2×) |  |
+| [Tigre_T5893_S2](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339121/) (SAMN13339121) | Central El Abra caves | **QC failure** | QC fail: genotype depth too low for reliable calls (median 3× at QC SNPs; mean depth 15.1×) | [DEC14](decisions.md#dec14) |
+| [Tinaja2B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911689/) (SAMN13911689) | Central El Abra caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
+| [Tinaja3](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911691/) (SAMN13911691) | Central El Abra caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
+| [Chica 1](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912814/) (SAMN32912814) | Chica cave | **QC failure** | duplicate of SAMN05589762 | [DEC9](decisions.md#dec9) |
+| [Chica 4](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912817/) (SAMN32912817) | Chica cave | **QC failure** | duplicate of SAMN05589766 | [DEC10](decisions.md#dec10) |
+| [Escondido2](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911671/) (SAMN13911671) | Escondido cave | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion | [DEC12](decisions.md#dec12) |
 | [Japones3B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911673/) (SAMN13911673) | Japonés-Yerbaniz caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
 | [900027](https://www.ncbi.nlm.nih.gov/biosample/SAMN08200084/) (SAMN08200084) | Lineage 1 surface | **Sample type** | type captive |  |
 | [Surface_F0_female_S10](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339079/) (SAMN13339079) | Lineage 1 surface | **Sample type** | type captive |  |
+| [Jineo_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594046/) (SAMN30594046) | Molino-Jineo caves | **Relatedness** | Close relative of Jineo_5 (moderate confidence). Jineo_5 was kept. Excluded by review | [DEC20](decisions.md#dec20) |
+| [Molino1B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911674/) (SAMN13911674) | Molino-Jineo caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
+| [Molino2B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911675/) (SAMN13911675) | Molino-Jineo caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
+| [Molino4B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911677/) (SAMN13911677) | Molino-Jineo caves | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
+| [Molino_F0_male_S8](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339077/) (SAMN13339077) | Molino-Jineo caves | **Sample type** | type captive |  |
 | [146567](https://www.ncbi.nlm.nih.gov/biosample/SAMN01780250/) (SAMN01780250) | Pachón cave | **QC failure** | duplicate of SAMN01780245 | [DEC11](decisions.md#dec11) |
 | [146603](https://www.ncbi.nlm.nih.gov/biosample/SAMN01780245/) (SAMN01780245) | Pachón cave | **Sample type** | type captive | [DEC11](decisions.md#dec11) |
 | [Pachon2B](https://www.ncbi.nlm.nih.gov/biosample/SAMN13911679/) (SAMN13911679) | Pachón cave | **QC failure** | QC fail: excess heterozygous calls with widespread allele-balance distortion |  |
@@ -91,66 +93,54 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 | Sample | Population | DNA quality |
 | --- | --- | --- |
-| [Chica 2](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912815/) (SAMN32912815) | Chica-Toro caves | pass |
-| [Chica 3](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912816/) (SAMN32912816) | Chica-Toro caves | pass |
-| [Chica 5](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912818/) (SAMN32912818) | Chica-Toro caves | pass |
-| [Chica1_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589758/) (SAMN05589758) | Chica-Toro caves | pass |
-| [Chica1_10](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589753/) (SAMN05589753) | Chica-Toro caves | pass |
-| [Chica1_13](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589756/) (SAMN05589756) | Chica-Toro caves | pass |
-| [Chica1_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589760/) (SAMN05589760) | Chica-Toro caves | pass |
-| [Chica1_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589762/) (SAMN05589762) | Chica-Toro caves | pass |
-| [Chica1_6](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589763/) (SAMN05589763) | Chica-Toro caves | pass |
-| [Chica1_8](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589765/) (SAMN05589765) | Chica-Toro caves | pass |
-| [Chica1_9](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589766/) (SAMN05589766) | Chica-Toro caves | pass |
-| [Chica5_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589767/) (SAMN05589767) | Chica-Toro caves | pass |
-| [Chica5_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589768/) (SAMN05589768) | Chica-Toro caves | pass |
-| [Chica5_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589771/) (SAMN05589771) | Chica-Toro caves | pass |
-| [TORO1_S19](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339096/) (SAMN13339096) | Chica-Toro caves | pass |
-| [TORO2_S20](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339097/) (SAMN13339097) | Chica-Toro caves | pass |
-| [TORO3_S21](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339098/) (SAMN13339098) | Chica-Toro caves | pass |
-| [ARROYO3_S13](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339073/) (SAMN13339073) | El Abra caves | pass |
-| [Arroyo_1Boro](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594026/) (SAMN30594026) | El Abra caves | pass with notes |
-| [Arroyo_A2POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594027/) (SAMN30594027) | El Abra caves | pass |
-| [Arroyo_B2POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594028/) (SAMN30594028) | El Abra caves | pass |
-| [Jos1_S14](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339076/) (SAMN13339076) | El Abra caves | pass |
-| [Palmaseca_T5518_S10](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339101/) (SAMN13339101) | El Abra caves | pass |
-| [T3076_S26](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339086/) (SAMN13339086) | El Abra caves | pass |
-| [T4550_S16](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339088/) (SAMN13339088) | El Abra caves | pass |
-| [T4555_S18](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339089/) (SAMN13339089) | El Abra caves | pass |
-| [T4587_S17](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339090/) (SAMN13339090) | El Abra caves | pass |
-| [T4588_S15](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339091/) (SAMN13339091) | El Abra caves | pass |
-| [T5515_Palma_Seca_S17](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339104/) (SAMN13339104) | El Abra caves | pass |
-| [T5523_Palma_Seca_S11](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339092/) (SAMN13339092) | El Abra caves | pass |
-| [T5775_Montecillos_S24](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339106/) (SAMN13339106) | El Abra caves | pass |
-| [T5779_Montecillos_S12](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339109/) (SAMN13339109) | El Abra caves | pass |
-| [T5780_Montecillos_S15](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339110/) (SAMN13339110) | El Abra caves | pass |
-| [T5781_Montecillos_S18](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339111/) (SAMN13339111) | El Abra caves | pass |
-| [T5782_Montecillos_S21](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339112/) (SAMN13339112) | El Abra caves | pass |
-| [T5785_Montecillos_S22](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339113/) (SAMN13339113) | El Abra caves | pass |
-| [Tinaja_11](https://www.ncbi.nlm.nih.gov/biosample/SAMN03421314/) (SAMN03421314) | El Abra caves | pass with notes |
-| [Tinaja_1Boro](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594069/) (SAMN30594069) | El Abra caves | pass |
-| [Tinaja_2Gross](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594071/) (SAMN30594071) | El Abra caves | pass |
-| [Tinaja_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN03421322/) (SAMN03421322) | El Abra caves | pass |
-| [Tinaja_C](https://www.ncbi.nlm.nih.gov/biosample/SAMN03421319/) (SAMN03421319) | El Abra caves | pass |
-| [Yerbaniz_T5800_S7](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339122/) (SAMN13339122) | El Abra caves | pass |
-| [Yerbaniz_T5804_S3](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339123/) (SAMN13339123) | El Abra caves | pass |
-| [t5522_Palma_Seca_S30](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339105/) (SAMN13339105) | El Abra caves | pass |
-| [Escon_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594034/) (SAMN30594034) | Guatemala-region caves | pass |
-| [Escon_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594035/) (SAMN30594035) | Guatemala-region caves | pass |
-| [Escon_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594036/) (SAMN30594036) | Guatemala-region caves | pass |
-| [Escon_4](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594037/) (SAMN30594037) | Guatemala-region caves | pass |
-| [Escon_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594038/) (SAMN30594038) | Guatemala-region caves | pass |
-| [Escon_6](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594039/) (SAMN30594039) | Guatemala-region caves | pass |
-| [Escon_8](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594041/) (SAMN30594041) | Guatemala-region caves | pass |
-| [Jineo_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594045/) (SAMN30594045) | Guatemala-region caves | pass |
-| [Jineo_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594047/) (SAMN30594047) | Guatemala-region caves | pass |
-| [Jineo_4](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594048/) (SAMN30594048) | Guatemala-region caves | pass |
-| [Jineo_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594049/) (SAMN30594049) | Guatemala-region caves | pass |
-| [Molino_10b](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024496/) (SAMN03024496) | Guatemala-region caves | pass |
-| [Molino_13b](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024499/) (SAMN03024499) | Guatemala-region caves | pass |
-| [Molino_7a](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024494/) (SAMN03024494) | Guatemala-region caves | pass |
-| [Molinos_2Boro](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594051/) (SAMN30594051) | Guatemala-region caves | pass |
-| [Molinos_D3POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594052/) (SAMN30594052) | Guatemala-region caves | pass |
+| [ARROYO3_S13](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339073/) (SAMN13339073) | Central El Abra caves | pass |
+| [Arroyo_1Boro](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594026/) (SAMN30594026) | Central El Abra caves | pass with notes |
+| [Arroyo_A2POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594027/) (SAMN30594027) | Central El Abra caves | pass |
+| [Arroyo_B2POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594028/) (SAMN30594028) | Central El Abra caves | pass |
+| [Jos1_S14](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339076/) (SAMN13339076) | Central El Abra caves | pass |
+| [Palmaseca_T5518_S10](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339101/) (SAMN13339101) | Central El Abra caves | pass |
+| [T3076_S26](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339086/) (SAMN13339086) | Central El Abra caves | pass |
+| [T4550_S16](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339088/) (SAMN13339088) | Central El Abra caves | pass |
+| [T4555_S18](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339089/) (SAMN13339089) | Central El Abra caves | pass |
+| [T4587_S17](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339090/) (SAMN13339090) | Central El Abra caves | pass |
+| [T4588_S15](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339091/) (SAMN13339091) | Central El Abra caves | pass |
+| [T5515_Palma_Seca_S17](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339104/) (SAMN13339104) | Central El Abra caves | pass |
+| [T5523_Palma_Seca_S11](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339092/) (SAMN13339092) | Central El Abra caves | pass |
+| [T5775_Montecillos_S24](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339106/) (SAMN13339106) | Central El Abra caves | pass |
+| [T5779_Montecillos_S12](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339109/) (SAMN13339109) | Central El Abra caves | pass |
+| [T5780_Montecillos_S15](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339110/) (SAMN13339110) | Central El Abra caves | pass |
+| [T5781_Montecillos_S18](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339111/) (SAMN13339111) | Central El Abra caves | pass |
+| [T5782_Montecillos_S21](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339112/) (SAMN13339112) | Central El Abra caves | pass |
+| [T5785_Montecillos_S22](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339113/) (SAMN13339113) | Central El Abra caves | pass |
+| [Tinaja_11](https://www.ncbi.nlm.nih.gov/biosample/SAMN03421314/) (SAMN03421314) | Central El Abra caves | pass with notes |
+| [Tinaja_1Boro](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594069/) (SAMN30594069) | Central El Abra caves | pass |
+| [Tinaja_2Gross](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594071/) (SAMN30594071) | Central El Abra caves | pass |
+| [Tinaja_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN03421322/) (SAMN03421322) | Central El Abra caves | pass |
+| [Tinaja_C](https://www.ncbi.nlm.nih.gov/biosample/SAMN03421319/) (SAMN03421319) | Central El Abra caves | pass |
+| [Yerbaniz_T5800_S7](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339122/) (SAMN13339122) | Central El Abra caves | pass |
+| [Yerbaniz_T5804_S3](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339123/) (SAMN13339123) | Central El Abra caves | pass |
+| [t5522_Palma_Seca_S30](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339105/) (SAMN13339105) | Central El Abra caves | pass |
+| [Chica 2](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912815/) (SAMN32912815) | Chica cave | pass |
+| [Chica 3](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912816/) (SAMN32912816) | Chica cave | pass |
+| [Chica 5](https://www.ncbi.nlm.nih.gov/biosample/SAMN32912818/) (SAMN32912818) | Chica cave | pass |
+| [Chica1_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589758/) (SAMN05589758) | Chica cave | pass |
+| [Chica1_10](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589753/) (SAMN05589753) | Chica cave | pass |
+| [Chica1_13](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589756/) (SAMN05589756) | Chica cave | pass |
+| [Chica1_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589760/) (SAMN05589760) | Chica cave | pass |
+| [Chica1_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589762/) (SAMN05589762) | Chica cave | pass |
+| [Chica1_6](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589763/) (SAMN05589763) | Chica cave | pass |
+| [Chica1_8](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589765/) (SAMN05589765) | Chica cave | pass |
+| [Chica1_9](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589766/) (SAMN05589766) | Chica cave | pass |
+| [Chica5_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589767/) (SAMN05589767) | Chica cave | pass |
+| [Chica5_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589768/) (SAMN05589768) | Chica cave | pass |
+| [Chica5_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN05589771/) (SAMN05589771) | Chica cave | pass |
+| [Escon_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594034/) (SAMN30594034) | Escondido cave | pass |
+| [Escon_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594035/) (SAMN30594035) | Escondido cave | pass |
+| [Escon_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594036/) (SAMN30594036) | Escondido cave | pass |
+| [Escon_4](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594037/) (SAMN30594037) | Escondido cave | pass |
+| [Escon_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594038/) (SAMN30594038) | Escondido cave | pass |
+| [Escon_6](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594039/) (SAMN30594039) | Escondido cave | pass |
+| [Escon_8](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594041/) (SAMN30594041) | Escondido cave | pass |
 | [T5769_S24](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339093/) (SAMN13339093) | Japonés-Yerbaniz caves | pass |
 | [T5770_S25](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339094/) (SAMN13339094) | Japonés-Yerbaniz caves | pass |
 | [T5802_Yerbaniz_S16](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339127/) (SAMN13339127) | Japonés-Yerbaniz caves | pass |
@@ -178,6 +168,15 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [Peroles_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478784/) (SAMN12478784) | Los Peroles surface | pass |
 | [Peroles_6_T5643](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478786/) (SAMN12478786) | Los Peroles surface | pass |
 | [Peroles_7_T5645](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478787/) (SAMN12478787) | Los Peroles surface | pass |
+| [Jineo_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594045/) (SAMN30594045) | Molino-Jineo caves | pass |
+| [Jineo_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594047/) (SAMN30594047) | Molino-Jineo caves | pass |
+| [Jineo_4](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594048/) (SAMN30594048) | Molino-Jineo caves | pass |
+| [Jineo_5](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594049/) (SAMN30594049) | Molino-Jineo caves | pass |
+| [Molino_10b](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024496/) (SAMN03024496) | Molino-Jineo caves | pass |
+| [Molino_13b](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024499/) (SAMN03024499) | Molino-Jineo caves | pass |
+| [Molino_7a](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024494/) (SAMN03024494) | Molino-Jineo caves | pass |
+| [Molinos_2Boro](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594051/) (SAMN30594051) | Molino-Jineo caves | pass |
+| [Molinos_D3POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594052/) (SAMN30594052) | Molino-Jineo caves | pass |
 | [Pach_12](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024489/) (SAMN03024489) | Pachón cave | pass |
 | [Pach_3](https://www.ncbi.nlm.nih.gov/biosample/SAMN03024484/) (SAMN03024484) | Pachón cave | pass |
 | [Pachon_2Gross](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594054/) (SAMN30594054) | Pachón cave | pass |
@@ -196,6 +195,9 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [Subter_3POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594063/) (SAMN30594063) | Subterráneo cave | pass |
 | [Subter_7POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594067/) (SAMN30594067) | Subterráneo cave | pass |
 | [Subter_8POG](https://www.ncbi.nlm.nih.gov/biosample/SAMN30594068/) (SAMN30594068) | Subterráneo cave | pass |
+| [TORO1_S19](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339096/) (SAMN13339096) | Toro cave | pass |
+| [TORO2_S20](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339097/) (SAMN13339097) | Toro cave | pass |
+| [TORO3_S21](https://www.ncbi.nlm.nih.gov/biosample/SAMN13339098/) (SAMN13339098) | Toro cave | pass |
 | [Vasquez_V5](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478796/) (SAMN12478796) | Vasquez cave | pass |
 | [Vasquez_V7](https://www.ncbi.nlm.nih.gov/biosample/SAMN12478798/) (SAMN12478798) | Vasquez cave | pass |
 
@@ -235,7 +237,7 @@ Genetic structure of passing fish: cave and surface groups separate clearly; hol
 
 Filtered KING against IBS0: the Chica, Pachón and Escondido duplicates sit at top left; inbred Guatemala-region caves raise background KING for every pair.
 
-10585 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11 measured samples are assigned to no population; their pairs are shown separately. 168 within-population pairs with KING below -0.5 are drawn at -0.5.
+10585 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 11 measured samples are assigned to no population; their pairs are shown separately. 43 within-population pairs with KING below -0.5 are drawn at -0.5.
 
 [10585 of 10731 possible pairs (TSV)](kinship.tsv) among 147 samples were measured. 146 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
@@ -255,11 +257,35 @@ Depth against missingness: no fish breaks the fixed criteria; the judgement fail
 
 149 of 149 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria.
 
+## Arroyo markers
+
+![Arroyo markers](figures/arroyo-markers.png)
+
+## Caves
+
+![Caves](figures/caves.png)
+
+## Depth
+
+![Depth](figures/depth.png)
+
+## Tenx
+
+![Tenx](figures/tenx.png)
+
+## Tinaja
+
+![Tinaja](figures/tinaja.png)
+
+## Within
+
+![Within](figures/within.png)
+
 ## Populations
 
-### El Abra caves
+### Central El Abra caves
 
-36 samples. P3 groups "the majority of the other El Abra cave populations (i.e., Jos, Montecillos, Palma Seca, Sabinos, Tigre, and Tinaja)" as one genetic group [P3:Supplementary Note 1], and the cave-like Arroyo fish group "with old lineage cave populations" [P3:Supplementary Note 1]; the pipeline PCA shows one cluster for these fish [D6]. Tigre membership follows the fish in the data ([DEC8](decisions.md#dec8)). Internal structure by cave is small next to the split from Pachón and Japonés-Yerbaniz
+36 samples. Jos, Montecillos, Palma Seca, Sabinos, Tinaja, Tigre and the four cave-like Arroyo fish share broad ancestry [P3:Supplementary Note 1, P5:clade 2C and Table S1]. Tigre membership follows the run corrections ([DEC8](decisions.md#dec8)). Jos and Montecillos overlap. Arroyo and Tigre separate most clearly in the local PCA, with finer structure in Tinaja and Palma Seca. The inclusion of Arroyo increases correlation among SNPs on different chromosomes. For demographic analyses check sensitivity to individual caves ([DEC30](decisions.md#dec30)).
 
 ### Japonés-Yerbaniz caves
 
@@ -269,13 +295,17 @@ Depth against missingness: no fish breaks the fixed criteria; the judgement fail
 
 14 samples. "Pachón was also categorized as a distinct genetic group from the other El Abra caves" [P3:Supplementary Note 1]; distinct on pipeline PC4 [D6]. Includes laboratory fish of Pachón origin; membership is genetic and independent of sample type
 
-### Chica-Toro caves
+### Chica cave
 
-19 samples. "Chica and Toro, the two southernmost El Abra caves that are geographically very close to one another, were also grouped" [P3:Supplementary Note 1]; both carry surface ancestry (Chica a hybrid population [P2:Results], admixed ancestry in Toro [P3:Supplementary Note 1]); TORO1 sits between this cluster and the main El Abra cluster
+16 samples. Chica and Toro share southern El Abra ancestry [P3:Supplementary Note 1, P5:clade 2D]. The 14 default Chica fish from two projects group together and separate from Toro in a local PCA, including on fully called sites. Between-cave divergence exceeds average within-cave diversity [P3:Supplementary Data 9]. See [DEC31](decisions.md#dec31).
 
-### Guatemala-region caves
+### Escondido cave
 
-22 samples. Lineage 1 caves of the Guatemala region ("Jineo and Molino caves (both Lineage 1 and in the Guatemala region)" [P3:Supplementary Note 1]; Escondido a "Lineage 1/Guatemala region cavefish population" [P3:Methods]); one tight pipeline PCA cluster with very low diversity (filtered F about 0.92) [D6]. Includes the laboratory Molino F0 male
+8 samples. All seven default Escondido fish separate from Molino and Jineo on PC1 within the Sierra de Guatemala group, including when restricted to comparable BGI libraries. P3 reports mean divergence of about 0.00065 from each of those caves versus within-cave diversity of 0.00041–0.00046 [P3:Supplementary Data 9]. The three caves share broader Lineage 1 ancestry ([DEC28](decisions.md#dec28)).
+
+### Molino-Jineo caves
+
+14 samples. Molino and Jineo overlap in the Sierra de Guatemala PCA. P3 reports mean divergence of 0.000455, close to within-cave diversity of 0.00044 in Molino and 0.00046 in Jineo [P3:Supplementary Data 9]. Both separate from Escondido ([DEC28](decisions.md#dec28)). Includes the laboratory Molino F0 male by ancestry.
 
 ### Vasquez cave
 
@@ -283,7 +313,7 @@ Depth against missingness: no fish breaks the fixed criteria; the judgement fail
 
 ### Lineage 1 surface
 
-13 samples. P3 Lineage 1 surface fish include "Río Choy, and Mante surface populations" [P3:Introduction]; the surface-like Arroyo fish cluster "with Lineage 1 surface populations" [P3:Supplementary Note 1]; one pipeline PCA cluster (PC3) with the laboratory Río Choy female and the Río Sabinas x Río Valles cross [D6]
+13 samples. Río Choy and Mante share Lineage 1 surface ancestry with three Arroyo fish (C4POG, D4POG and E4POG) [P3:Supplementary Note 1, P5:clade 1B]. The three group together in a local PCA. Río Choy and Mante also show modest differentiation [P3:Supplementary Data 9]. Includes the laboratory Río Choy female and Río Sabinas × Río Valles cross by ancestry [D6].
 
 ### Rascón-Gallinas surface
 
@@ -297,10 +327,16 @@ Depth against missingness: no fish breaks the fixed criteria; the judgement fail
 
 5 samples. "the Micos region Subterráneo cave population", of Lineage 2 origin with heavy Lineage 1 surface gene flow [P3:Introduction]; its own pipeline PCA cluster (PC5-6) [D6]
 
+### Toro cave
+
+3 samples. Each Toro fish has the other two as its closest neighbours by standardized genotype distance in the default cohort. The local PCA separates Toro from Chica and divergence exceeds mean within-cave diversity on all 25 chromosomes [D6]. TORO1 has greater affinity to central El Abra. Only three fish from one project, so sequencing effects may contribute ([DEC31](decisions.md#dec31)).
+
+[Sample notes for *Astyanax mexicanus*](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

@@ -3,24 +3,25 @@
   "species": "astyanax-mexicanus",
   "assembly": "GCA_023375975.1",
   "evidence_repository": "sample-evidence-v2",
-  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "evidence_commit": "1a72da177c53c4058abbc1e1ba31b411672ad090",
   "uncommitted_changes": false,
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b12",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "a163b0d8b19280be4c7e72f1b6d90d51242fd668",
     "note": null
   },
   "agents": [
-    "v2-b12"
+    "v2-b12",
+    "f-14"
   ],
   "exporter": {
-    "version": "0.1.0",
-    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+    "version": "0.2.0",
+    "commit": "1a72da177c53c4058abbc1e1ba31b411672ad090",
     "modified": false
   },
   "files": [
@@ -29,11 +30,18 @@
     "sample_qc/calls.md",
     "sample_qc/decisions.md",
     "sample_qc/decisions.tsv",
+    "sample_qc/figures/arroyo-markers.png",
+    "sample_qc/figures/caves.png",
+    "sample_qc/figures/depth.png",
     "sample_qc/figures/heterozygosity.png",
     "sample_qc/figures/pca.png",
     "sample_qc/figures/qc.png",
     "sample_qc/figures/relatedness.png",
+    "sample_qc/figures/tenx.png",
+    "sample_qc/figures/tinaja.png",
+    "sample_qc/figures/within.png",
     "sample_qc/kinship.tsv",
+    "sample_qc/notes.md",
     "sample_qc/pairs.tsv",
     "sample_qc/papers.md",
     "sample_qc/pca/pca.tsv",
@@ -42,10 +50,5 @@
     "sample_qc/pca/pca_meta.json",
     "sample_qc/provenance.json",
     "sample_qc/publication.json"
-  ],
-  "table_migration": {
-    "from_schema": 1,
-    "to_schema": 2,
-    "commit": "42709da20aa41cc5459eab5778de926fcd38dbd3"
-  }
+  ]
 }

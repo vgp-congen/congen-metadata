@@ -1,6 +1,6 @@
 # *Astyanax mexicanus* · Source papers
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Summary](README.md)
 
 Which study generated the reads in each BioProject, as established in the species review. Credit these studies when using the data. Papers that only reuse the data are listed under each project.
 
@@ -76,7 +76,7 @@ The BioProject links PMID 35146393 (P2) [BP(PRJNA558458)]; P2 describes generati
 <details>
 <summary>Other candidates considered</summary>
 
-P3 lists the sample among its 184 newly sequenced samples, which conflicts with P2; P2 is kept as the first report of generation
+P3 lists the sample among its 184 newly sequenced samples, which conflicts with P2; P2 is kept as the first report of generation; P5 Table S2 marks Sabinos1 (T3076_S26) "This study" too; P2 kept as the first report. P2 Dryad Sequencing_stats lists Sabinos_T3076_S26 (Nano, 76,921,721 reads)
 
 </details>
 
@@ -97,7 +97,7 @@ P3 data statement: "All sequencing data generated for this project is available 
 <details>
 <summary>Other candidates considered</summary>
 
-P10 (Guerra et al. 2026) reuses PRJNA558458 ("This paper analyzes existing, publicly available data"); P4 reuses part; P2 is the BioProject's linked paper but generated only Los Sabinos data in this project; 10.1016/j.cub.2026.05.003 = P10
+P10 (Guerra et al. 2026) reuses PRJNA558458 ("This paper analyzes existing, publicly available data"); P4 reuses part; P2 is the BioProject's linked paper but generated only Los Sabinos data in this project; 10.1016/j.cub.2026.05.003 = P10; P5 Table S2 also marks the 78 PRJNA558458 WGS samples it analysed "This study", but P5 (overlapping authors) gives no data statement for PRJNA558458 and P3 states generation and lists every sample, so P3 is kept
 
 </details>
 
@@ -126,12 +126,12 @@ P4 describes and reuses the F0 WGS, attributing it to P3; P3 does not describe t
 [PRJNA899818](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA899818/) · Evolutionary history of Astyanax · 5 samples
 
 **P5** · [Garduño-Sánchez M, Hernández-Lozano J, Moran RL, Miranda-Gamboa R, Gross JB, Rohner N, Elliott WR, Miller J, Lozano-Vilano L, McGaugh SE, Ornelas-García CP (2023). Phylogeographic relationships and morphological evolution between cave and surface Astyanax mexicanus populations (De Filippi 1853) (Actinopterygii, Characidae). Molecular Ecology 32(20):5626-5644](https://doi.org/10.1111/mec.17128)  
-Link: `sample_match`
+Link: `data_availability`
 
 <details>
 <summary>Evidence linking these samples to the source</summary>
 
-P5 data statement names this BioProject: "Radseq sequences are available on the sequence read archive at NCBI under BioProject PRJNA899818 and for the WGS the corresponding NCBI BioProjects numbers are in Data Table S1" [P5:Data availability statement]; the project also holds these five WGS runs, whose experiment design repeats P5's methods ("Fish fin-clips fixed in ethanol 96%, WGS resequencing was performed through BGI Americas") [D3:SRX19172071 DESIGN_DESCRIPTION] and P5 "For 15 fin clips fixed in ethanol, WGS resequencing was performed through BGI Americas" [P5:2.1 Sampling and sequencing]; submitter UNAM with CONACYT/PAPIIT grants [D4:PRJNA899818], P5 senior author Ornelas-García and library names ending "POG" [RUN(SAMN32912814):LibraryName="Chica 1 POG"]. Data Table S1 not obtained (DEC23)
+P5 data statement names this BioProject: "Radseq sequences are available on the sequence read archive at NCBI under BioProject PRJNA899818 and for the WGS the corresponding NCBI BioProjects numbers are in Data Table S1" [P5:Data availability statement]; the project also holds these five WGS runs, whose experiment design repeats P5's methods ("Fish fin-clips fixed in ethanol 96%, WGS resequencing was performed through BGI Americas") [D3:SRX19172071 DESIGN_DESCRIPTION] and P5 "For 15 fin clips fixed in ethanol, WGS resequencing was performed through BGI Americas" [P5:2.1 Sampling and sequencing]; submitter UNAM with CONACYT/PAPIIT grants [D4:PRJNA899818], P5 senior author Ornelas-García and library names ending "POG" [RUN(SAMN32912814):LibraryName="Chica 1 POG"]. The supplement table the statement refers to (Table S2; the supplement has no table named "Data Table S1") lists "Chica1 Chica-1-POG_L1_1.bcf cave WGS This study Chica cave Sierra de el Abra Minnesota Genomics Center PRJNA899818" and Chica2-Chica5 alike [P5:Table S2], matching the sheet library names; its sequencing-service entry conflicts with the BGI run design and methods and is taken as a slip (DEC27, superseding the sample match of DEC23)
 
 </details>
 
