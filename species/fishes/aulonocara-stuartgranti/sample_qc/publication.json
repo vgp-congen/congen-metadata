@@ -5,13 +5,13 @@
   "group": "fishes",
   "assembly": "GCA_965226115.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b44",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "cf9406028e435032a2eca69b4fc7bb95c540fc29",
     "note": null
   },
   "agents": [
@@ -570,6 +570,12 @@
       "options": "",
       "color_by": "population",
       "note": "32 of 35 samples have no coordinates and are not shown (Cambridge lab stock 24, Usisya lab strain 6, Cape Maclear (Thumbi West) 1, unassigned 1). Marker size shows the number of samples at a site."
+    },
+    {
+      "name": "tree",
+      "file": "figures/tree.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

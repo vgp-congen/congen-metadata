@@ -3,24 +3,24 @@
   "species": "aulonocara-stuartgranti",
   "assembly": "GCA_965226115.1",
   "evidence_repository": "sample-evidence-v2",
-  "evidence_commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+  "evidence_commit": "ba5addcbd744033e0e82e7d5edd528f23c4d8ce1",
   "uncommitted_changes": false,
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b44",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "cf9406028e435032a2eca69b4fc7bb95c540fc29",
     "note": null
   },
   "agents": [
     "v2-b44"
   ],
   "exporter": {
-    "version": "0.1.0",
-    "commit": "5fc8fc53bd1fdc65086a7650532516ee42265211",
+    "version": "0.2.0",
+    "commit": "ba5addcbd744033e0e82e7d5edd528f23c4d8ce1",
     "modified": false
   },
   "files": [
@@ -33,7 +33,9 @@
     "sample_qc/figures/map.png",
     "sample_qc/figures/pca.png",
     "sample_qc/figures/relatedness.png",
+    "sample_qc/figures/tree.png",
     "sample_qc/kinship.tsv",
+    "sample_qc/notes.md",
     "sample_qc/pairs.tsv",
     "sample_qc/papers.md",
     "sample_qc/pca/pca.tsv",
@@ -42,10 +44,5 @@
     "sample_qc/pca/pca_meta.json",
     "sample_qc/provenance.json",
     "sample_qc/publication.json"
-  ],
-  "table_migration": {
-    "from_schema": 1,
-    "to_schema": 2,
-    "commit": "42709da20aa41cc5459eab5778de926fcd38dbd3"
-  }
+  ]
 }

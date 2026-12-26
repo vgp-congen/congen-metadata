@@ -1,6 +1,6 @@
 # *Aulonocara stuartgranti* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Provenance (JSON)](provenance.json)
 
 **4 of 35** samples in the default cohort across 4 populations. **34 of 35** pass QC.
 
@@ -132,6 +132,10 @@ Only the three Nkhata Bay fish have coordinates; the Thumbi West fish and the Us
 
 32 of 35 samples have no coordinates and are not shown (Cambridge lab stock 24, Usisya lab strain 6, Cape Maclear (Thumbi West) 1, unassigned 1). Marker size shows the number of samples at a site.
 
+## Tree
+
+![Tree](figures/tree.png)
+
 ## Populations
 
 ### Nkhata Bay
@@ -150,10 +154,12 @@ Only the three Nkhata Bay fish have coordinates; the Thumbi West fish and the Us
 
 6 samples. Lab-held fish recorded from or assigned to the Usisya region ([R(SAMEA1920096):sample description="Usisya region"] [P3:Table S1]): the mutation-rate trio, two further offspring of the same pair and a Bangor aquaria fish that is a second-degree relative of the trio father ([DEC10](decisions.md#dec10)); they cluster together on GenomeArk PC2. Includes captive-bred offspring; one family dominates.
 
+[Sample notes for *Aulonocara stuartgranti*](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.
