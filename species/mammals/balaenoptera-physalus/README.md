@@ -7,11 +7,6 @@
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
-> [!WARNING]
-> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
->
-> - [DEC17](sample_qc/decisions.md#dec17) · Should one copy of the F8901/F8902 genome be kept with only the facts both records share (1989 Icelandic whaling catch, female, no coordinates)? *interim: no; both stay dropped under SPEC 7.4 until a human decides that the shared facts are enough.* (2 samples)
-
 ## Sampling and population structure
 
 [![Sampling locations and PCA](overview.png)](overview.png)
@@ -60,7 +55,7 @@ PC1 (21% of variance) separates the North Atlantic (Iceland, Mediterranean) from
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-26. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (15)</summary>
@@ -69,7 +64,7 @@ The **default cohort** is a suggested starting set for population genetic analys
 |---|---|---|
 | [SC950095 Bp](sample_qc/decisions.md#dec19) | Gulf of California | relatedness |
 | [F8901](sample_qc/README.md#choosing-samples) | Iceland (North Atlantic) | QC failure |
-| [F89018](sample_qc/decisions.md#dec18) | Iceland (North Atlantic) | QC failure |
+| [F89018](sample_qc/decisions.md#dec29) | Iceland (North Atlantic) | QC failure |
 | [F89019](sample_qc/README.md#choosing-samples) | Iceland (North Atlantic) | QC failure |
 | [F8902](sample_qc/README.md#choosing-samples) | Iceland (North Atlantic) | QC failure |
 | [F89020](sample_qc/README.md#choosing-samples) | Iceland (North Atlantic) | QC failure |
@@ -89,6 +84,12 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Excess heterozygosity in Icelandic samples](sample_qc/notes.md#excess-heterozygosity-in-icelandic-samples)
+- [Sex chromosome anomalies](sample_qc/notes.md#sex-chromosome-anomalies)
+- [Population structure and admixture in the North Pacific](sample_qc/notes.md#population-structure-and-admixture-in-the-north-pacific)
 
 ## Getting the data
 
