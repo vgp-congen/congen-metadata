@@ -3,43 +3,37 @@
 
 **Reference assembly**  [GCA_900634795.4](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_900634795.4/) · **fBetSpl5.4** · Chromosome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**150 samples** · **19** in the default cohort · **24.9×** median cohort depth (22.1–75.5×)
+**150 samples** · **18** in the default cohort · **24.8×** median cohort depth (22.1–63.1×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
-
-> [!WARNING]
-> **1 open decision.** It must be resolved before this species can be accepted; until then the interim decision applies.
->
-> - [DEC20](sample_qc/decisions.md#dec20) · Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)? *interim: include. POLICY 38 names the genome individual and its parents only; SAMEA5858261 carries one reference haplotype (filtered hom-ALT rate 0.0093, about a third of its peers), which is the oddity POLICY 38 avoids. A human should decide whether the ruling extends to offspring (proposals.md).* (1 sample)
 
 ## Sampling and population structure
 
 [![PCA](overview.png)](overview.png)
 
-No default samples have coordinates. **19** have only a place name. The PCA uses **107 fitted samples** and 9,206 SNPs. The detailed report includes 29 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+No default samples have coordinates. **18** have only a place name. The PCA uses **107 fitted samples** and 9,206 SNPs. The detailed report includes 29 additional projections. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
 
-PC1 separates the Kanchanaburi wild fish (16 of the 19 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.
+PC1 separates the Kanchanaburi wild fish (16 of the 18 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.
 
 [Full PCA and interpretation](sample_qc/README.md#population-structure) · [PCA scores (TSV)](sample_qc/pca/pca.tsv)
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
-| Bang Phlat wild | Thailand | 2 | 1 | 0 |
+| Bang Phlat wild | Thailand | 2 | 0 | 0 |
 | Bangkok farm wild-type stock | Unknown | 10 | 0 | 0 |
 | Chiang Mai and Phetchaburi wild | Thailand | 4 | 2 | 0 |
 | Kanchanaburi wild | Thailand | 16 | 16 | 0 |
 | Unassigned | Thailand, unknown | 9 | 0 | 0 |
 | domesticated ornamental betta | Unknown | 109 | 0 | 0 |
-| **Total** | | **150** | **19** | **0** |
+| **Total** | | **150** | **18** | **0** |
 
 [How populations were assigned](sample_qc/README.md#populations)
 
 <details>
-<summary>Samples without coordinates (19)</summary>
+<summary>Samples without coordinates (18)</summary>
 
 | Sample | Recorded origin | Location notes |
 |---|---|---|
-| [44e2aa60-b9b0-11e9-aebd-68b599768938](https://www.ncbi.nlm.nih.gov/biosample/SAMEA5858261/) | Thailand: Bangkok, Bang Phlat | Collected from the wild as a juvenile in 2017 (P1). |
 | [45338980-b9b0-11e9-aebd-68b599768938](https://www.ncbi.nlm.nih.gov/biosample/SAMEA5858264/) | Thailand: Chiang Mai | Collected from the wild as a juvenile in 2017 (P1). |
 | [82bf7246-1ad8-11e8-9200-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6526510/) | Thailand: Kanchanaburi | Wild-caught and imported by the aquarium wholesaler Aquarium Glaser in 2017 (P1). No finer locality or coordinates are published. |
 | [82d172ac-1ad8-11e8-9200-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6526511/) | Thailand: Kanchanaburi | Wild-caught and imported by the aquarium wholesaler Aquarium Glaser in 2017 (P1). No finer locality or coordinates are published. |
@@ -63,17 +57,18 @@ PC1 separates the Kanchanaburi wild fish (16 of the 19 selected) from domesticat
 
 ## Sample quality and selection
 
-**137 of 150** pass sample QC. **19** enter the default cohort. 18 remain with the strict DNA filter.
+**137 of 150** pass sample QC. **18** enter the default cohort. 17 remain with the strict DNA filter.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-26. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
-<summary>Other exclusions (130)</summary>
+<summary>Other exclusions (131)</summary>
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
+| [44e2aa60-b9b0-11e9-aebd-68b599768938](sample_qc/README.md#choosing-samples) | Bang Phlat wild | reviewed exclusion |
 | [BSP1](sample_qc/README.md#choosing-samples) | Bangkok farm wild-type stock | sample type |
 | [BSP10](sample_qc/README.md#choosing-samples) | Bangkok farm wild-type stock | sample type |
 | [BSP2](sample_qc/README.md#choosing-samples) | Bangkok farm wild-type stock | sample type |
@@ -214,9 +209,15 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
+**Additional findings**
+
+- [Wild sampling and the Bang Phlat reference family](sample_qc/notes.md#wild-sampling-and-the-bang-phlat-reference-family)
+- [Divergent lineages and a possible first-generation hybrid](sample_qc/notes.md#divergent-lineages-and-a-possible-first-generation-hybrid)
+- [Excess imbalanced A/T calls in ornamental fish](sample_qc/notes.md#excess-imbalanced-at-calls-in-ornamental-fish)
+
 ## Getting the data
 
-The VCFs contain **all 150 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **19 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 150 samples**. Select `default_cohort = yes` in the [sample table (TSV)](sample_metadata.tsv) to get the **18 default samples**. The `sample_id` column matches the VCF. The file inventory lists no filtered whole-genome VCF.
 
 > [!WARNING]
 > **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
@@ -243,7 +244,7 @@ Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
 awk -F '\t' 'NR > 1 && $4 == "yes" {print $1}' sample_metadata.tsv > default.txt
-wc -l default.txt   # expected 19
+wc -l default.txt   # expected 18
 ```
 
 </details>
@@ -310,7 +311,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | fBetSpl5.4 · `GCA_900634795.4` · paired RefSeq `GCF_900634795.4` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 151 sheet rows · 150 samples · 35 contigs |
-| Depth | Median and range of mean mapped read depth across 19 samples in the default cohort |
+| Depth | Median and range of mean mapped read depth across 18 samples in the default cohort |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
