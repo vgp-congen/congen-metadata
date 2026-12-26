@@ -1,6 +1,6 @@
 # *Balaenoptera acutorostrata* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Provenance (JSON)](provenance.json)
 
 **8 of 10** samples in the default cohort across 1 population. **8 of 10** pass QC.
 
@@ -48,14 +48,6 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 </details>
 
-## Open questions
-
-1 question is still open. The interim answers below are applied in these tables until a decision is made.
-
-| Decision | Question | Interim answer | Samples |
-| --- | --- | --- | --- |
-| [DEC5](decisions.md#dec5) | With no record, collection entry or paper giving its origin, is the minke whale genome Z 30011 wild (possible) or unknown? | interim: wild (possible), type_basis judgement. Nothing documents how the tissue was obtained, but a minke whale tissue held for a five-species mysticete comparative study is expected to come from a stranded, bycaught, biopsied or harvested wild animal, and no captive origin is credible. A literal reading of POLICY 54 (a provider with no documented context gives unknown) would make it unknown and remove it from the default subset (selected 8 would become 7). | 1 |
-
 ## DNA quality
 
 > [!CAUTION]
@@ -93,11 +85,17 @@ No pair approaches first-degree kinship; the highest filtered KING (0.012, two s
 
 [28 of 28 possible pairs (TSV)](kinship.tsv) among 8 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
+## Affinity
+
+![Affinity](figures/affinity.png)
+
 ## Populations
 
 ### North Pacific
 
 8 samples. North Pacific common minke whale (B. a. scammoni), the subspecies level of the complex's major structure: the common minke comprises three allopatric subspecies, North Atlantic, North Pacific and dwarf [P3:Background]. Direct assignment: Yim et al. identified their four Korean whales, including SAMN02192642, SAMN02192644 and SAMN02192670, as North Pacific minke whales by mitochondrial reads [P1:main text]. Extrapolation: the four Park et al. whales were bycaught on the same east coast of Korea [P2:Methods] and are genetically cohesive with the Yim whales (filtered KING -0.12 to 0.01 among all seven). SAMN37420689 (origin undocumented) is assigned on genetics alone: in investigations/pool_affinity.py its genotypes fit the documented western North Pacific pool of [P3:Table 2] far better than the North Atlantic pool, and better than any Korean whale does (calls.md, Pool affinity). Residual structure matters for analysis: SAMN37420689 is clearly differentiated from the seven Korean whales (PC1 of the report PCA, 23% of variance; filtered KING -0.13 to -0.27), so it likely comes from another part of the North Pacific; among the Korean whales, SAMN02192642 and SAMN02192644 separate weakly from SAMN02192670 and SAMN03339797 on PC2 (14%, near the noise level of an 8-sample fit). The two PRJNA335553 pools (North Atlantic and western North Pacific) are left unassigned: each is 36 animals in one sample.
+
+[Sample notes for *Balaenoptera acutorostrata*](notes.md)
 
 ## Evidence and history
 
@@ -105,4 +103,4 @@ No pair approaches first-degree kinship; the highest filtered KING (0.012, two s
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

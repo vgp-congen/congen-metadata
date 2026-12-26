@@ -1,35 +1,20 @@
 # *Balaenoptera acutorostrata* · Review decisions
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Summary](README.md)
 
-**9 current decisions** · 1 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
+**9 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
-| [DEC5](#dec5) | Sample type | With no record, collection entry or paper giving its origin, is the minke whale genome Z 30011 wild (possible) or unknown? | open |
 | [DEC2](#dec2) | Data type | Are SAMN05447714 (AT) and SAMN05447716 (PA) pools of distinct animals? | settled |
-| [DEC8](#dec8) | Sample type | Which passing wild individuals form the default cohort, pruned for close relatives? | settled |
+| [DEC10](#dec10) | Sample type | With no record, collection entry or paper giving its origin, is the minke whale genome Z 30011 wild (possible) or unknown? | settled |
+| [DEC11](#dec11) | Sample type | Which passing wild individuals form the default cohort, pruned for close relatives? | settled |
 | [DEC6](#dec6) | QC or identity | Does the genetic distinctness and negative F of SAMN37420689 indicate another taxon, a divergent individual, hybrid ancestry or a DNA quality problem? | settled |
 | [DEC1](#dec1) | Relatedness | How do relationships calibrate in this 8-genome cohort, and are any likely first-degree or same-genome pairs present? | settled |
 | [DEC7](#dec7) | Relatedness | Does POLICY 38 keep MinkeWhale-00, the animal behind the earlier assembly BalAcu1.0, out of the default subset? | settled |
 | [DEC9](#dec9) | Other | Which biological populations do the individual genomes form? | settled |
 | [DEC3](#dec3) | Metadata | Which paper generated the four PRJNA274879 genomes? | settled |
 | [DEC4](#dec4) | Metadata | Which paper generated SAMN37420689 (isolate Z 30011)? | settled |
-
-## DEC5
-
-**With no record, collection entry or paper giving its origin, is the minke whale genome Z 30011 wild (possible) or unknown?**
-
-Sample type · Open by an agent · 2026-12-22 · Affects SAMN37420689
-
-interim: wild (possible), type_basis judgement. Nothing documents how the tissue was obtained, but a minke whale tissue held for a five-species mysticete comparative study is expected to come from a stranded, bycaught, biopsied or harvested wild animal, and no captive origin is credible. A literal reading of POLICY 54 (a provider with no documented context gives unknown) would make it unknown and remove it from the default subset (selected 8 would become 7).
-
-**Rationale**  
-Biology and project context favour wild; acquisition undocumented; POLICY 54 wording leaves the label for a human
-
-**Evidence**  
-samples.tsv type_evidence; D4; D8; BP(PRJNA1018098); calls.md Z 30011 sample type; independent review agreed on wild (possible) and flagged the POLICY 54 reading  
-Policy 19, 54
 
 ## DEC2
 
@@ -46,20 +31,51 @@ Paper methods and Table 2 give 18 animals per pool; run library names identify t
 P3:Sample preparation; P3:Table 2; runs.tsv LibraryName; BP(PRJNA335553); independent review agreed (calls.md)  
 Policy 31, 24, 26
 
-## DEC8
+## DEC10
+
+**With no record, collection entry or paper giving its origin, is the minke whale genome Z 30011 wild (possible) or unknown?**
+
+Sample type · Settled by Tim (human) · 2026-12-26 · Affects SAMN37420689
+
+Retain wild (possible) by judgement for Z 30011. Leave its location blank and retain it in the default cohort.
+
+**Rationale**  
+Species biology and the comparative sampling design favour wild origin. Acquisition is undocumented. Genetic affinity cannot establish a collection locality.
+
+**Evidence**  
+samples.tsv type_evidence, BP(PRJNA1018098), D4, calls.md Z 30011 sample type  
+Policy 19, 54
+
+<details>
+<summary>Earlier decisions · DEC5</summary>
+
+**DEC5** · 2026-12-22 · agent  
+interim: wild (possible), type_basis judgement. Nothing documents how the tissue was obtained, but a minke whale tissue held for a five-species mysticete comparative study is expected to come from a stranded, bycaught, biopsied or harvested wild animal, and no captive origin is credible. A literal reading of POLICY 54 (a provider with no documented context gives unknown) would make it unknown and remove it from the default subset (selected 8 would become 7).
+
+</details>
+
+## DEC11
 
 **Which passing wild individuals form the default cohort, pruned for close relatives?**
 
-Sample type · Settled by an agent · 2026-12-22 · Affects SAMN02192642; SAMN02192644; SAMN02192670; SAMN03339797; SAMN03339798; SAMN03339799; SAMN03339800; SAMN37420689
+Sample type · Settled by an agent · 2026-12-26 · Affects SAMN02192642; SAMN02192644; SAMN02192670; SAMN03339797; SAMN03339798; SAMN03339799; SAMN03339800; SAMN37420689
 
-All eight passing individual genomes (seven Korean bycatch whales, wild; SAMN37420689, wild (possible) under open [DEC5](#dec5)). No close relatives, duplicates, concerns or withheld animals; no extended family. Coverage is the North Pacific only: no individual North Atlantic genome passes (the Atlantic data are a pool).
+Retain all eight passing individuals in the North Pacific cohort, including Z 30011 under [DEC10](#dec10). The other seven are Korean bycatch whales.
 
 **Rationale**  
-No separate links ([DEC1](#dec1)); all pass QC and DNA quality review
+The origin decision is settled without a change to eligibility. No close relatives, duplicates or DNA quality concerns.
 
 **Evidence**  
-unrelated.tsv; sample_qc.tsv; [DEC1](#dec1); [DEC5](#dec5); [DEC6](#dec6)  
+unrelated.tsv, sample_qc.tsv, [DEC1](#dec1), [DEC6](#dec6), [DEC10](#dec10)  
 Policy 14, 41
+
+<details>
+<summary>Earlier decisions · DEC8</summary>
+
+**DEC8** · 2026-12-22 · agent  
+All eight passing individual genomes (seven Korean bycatch whales, wild; SAMN37420689, wild (possible) under open DEC5). No close relatives, duplicates, concerns or withheld animals; no extended family. Coverage is the North Pacific only: no individual North Atlantic genome passes (the Atlantic data are a pool).
+
+</details>
 
 ## DEC6
 

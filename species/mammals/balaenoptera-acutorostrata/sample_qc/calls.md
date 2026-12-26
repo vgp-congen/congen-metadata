@@ -36,7 +36,7 @@ excluded from kinship. Their pipeline F (0.04 and -0.73) and the accepted REV1 h
 SAMN05447716 (REV2 rejected it) describe pooled DNA called as one diploid genotype. The animals in the pools are
 wild (Norwegian commercial catch; JARPN II research catch), recorded as such with the papers' regions.
 
-## Z 30011 sample type: SAMN37420689 (DEC5, open)
+## Z 30011 sample type: SAMN37420689 (DEC10, superseding DEC5)
 
 Question: wild (possible) or unknown? Nothing documents this animal's origin. The BioSample has species, name
 ("Common minke") and isolate ("Z 30011"); locality, date, sex and tissue are "missing". No paper was found. The
@@ -54,11 +54,11 @@ Against: POLICY 54 says a collection accession gives no origin by itself, and th
 (a pet or breed series, a country with no wild population) the type is `unknown`. The context here is the species'
 biology and the project's design, not a collection record.
 
-Call: `wild (possible)`, `type_basis = judgement`. Not unqualified `wild`, because no record or paper describes this
-individual. Left **open** for Tim because it turns on how POLICY 54's "otherwise unknown" applies to a species with no
-captive population, and it changes the default subset (8 → 7 if unknown). Interim answer: wild (possible). The
-independent reviewer reached the same label (moderate confidence on the label, high that a captive origin is not
-credible) and flagged the same POLICY 54 reading. Proposal 1 in `proposals.md`.
+Tim retained `wild (possible)` by judgement on 2026-12-26 (DEC10). The species and the comparative
+sampling design favour wild origin. No source documents how this animal was obtained, so we leave its
+collection locality blank. Its genetic affinity to the North Pacific pool supports the population
+assignment only. The independent reviewer also recommended `wild (possible)`. The broader policy
+question remains in proposal 1 in `proposals.md`.
 
 ## Z 30011 genetic placement: SAMN37420689 (DEC6)
 
@@ -155,10 +155,10 @@ ab_shift (0.018-0.020) and ab_low_tail (0.018-0.036 on few heterozygotes), as ex
 het_ratio against project peers is 0.96-1.01 and filtered heterozygosity matches SAMN02192670. Nothing reaches a
 concern. All pass with no DNA quality note.
 
-## Default cohort (DEC8)
+## Default cohort (DEC11, superseding DEC8)
 
 Eight passing individuals, all selected: SAMN02192642, SAMN02192644, SAMN02192670, SAMN03339797-SAMN03339800 (wild)
-and SAMN37420689 (wild (possible), open DEC5). No `separate` links, no concerns, no filtered F ≥ 0.90, no
+and SAMN37420689 (`wild (possible)`, DEC10). No `separate` links, no concerns, no filtered F ≥ 0.90, no
 insufficient-kinship flags, no extended family. Coverage: North Pacific only; the Korean east coast dominates (7 of
 8). No individual North Atlantic or Southern Hemisphere genome passes; the Atlantic data are a pool. Users wanting a
 single-region set can drop SAMN37420689.
@@ -199,10 +199,10 @@ Park whales' shallow depth limits kinship resolution. No disagreement with the c
   GenBank SWFSC minke vouchers. Gaps: no paper or collection record for PRJNA1018098 / SAMN37420689 (origin unknown);
   no per-whale locality in P2; no individual catch positions for the pools.
 - Independent check: one read-only reviewer (fable) on pooling, Z 30011 type and genetics, POLICY 38, kinship; it
-  agreed with every call (see "Independent review"). Outstanding review need: DEC5 for Tim (POLICY 54 reading).
+  agreed with every call (see "Independent review"). Tim settled DEC5 in DEC10.
 - Counts: sequenced 10; QC pass 8 (2 pools fail); passing wild 8 (7 wild, 1 wild (possible)); candidates 8;
   selected 8.
-- Open decisions: DEC5.
+- Open decisions: none.
 - Validation: `python3 src/validate.py balaenoptera-acutorostrata` 0 errors, 0 warnings. Material warnings: none.
-- Report: `report.html` and `papers.md` rebuilt and inspected (counts 10 → 8 → 8 → 8, pool failures, open DEC5 first,
+- Report: `report.html` and `papers.md` rebuilt and inspected (counts 10 → 8 → 8 → 8, pool failures,
   PCA, heterozygosity and relatedness figures, notes for reanalysis).
