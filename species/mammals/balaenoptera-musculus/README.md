@@ -39,7 +39,7 @@ Three populations: Western Australian pygmy blue whales split on PC1, the single
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-26. [Review history](sample_qc/README.md#evidence-and-history)
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
@@ -51,6 +51,11 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Unusual heterozygosity in four individuals](sample_qc/notes.md#unusual-heterozygosity-in-four-individuals)
+- [Population structure in the eastern Pacific](sample_qc/notes.md#population-structure-in-the-eastern-pacific)
 
 ## Getting the data
 
