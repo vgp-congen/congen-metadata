@@ -19,15 +19,17 @@ Genetic structure of passing fish: cave and surface groups separate clearly; hol
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
-| Chica-Toro caves | Mexico | 19 | 17 | 0 |
-| El Abra caves | Mexico | 36 | 27 | 0 |
-| Guatemala-region caves | Mexico | 22 | 16 | 0 |
+| Central El Abra caves | Mexico | 36 | 27 | 0 |
+| Chica cave | Mexico | 16 | 14 | 0 |
+| Escondido cave | Mexico | 8 | 7 | 0 |
 | Japonés-Yerbaniz caves | Mexico | 10 | 9 | 0 |
 | Lineage 1 surface | Mexico, unknown | 13 | 11 | 0 |
 | Los Peroles surface | Mexico | 7 | 7 | 0 |
+| Molino-Jineo caves | Mexico | 14 | 9 | 0 |
 | Pachón cave | Mexico | 14 | 9 | 0 |
 | Rascón-Gallinas surface | Mexico | 7 | 4 | 0 |
 | Subterráneo cave | Mexico | 5 | 5 | 0 |
+| Toro cave | Mexico | 3 | 3 | 0 |
 | Unassigned | Mexico, USA, unknown | 13 | 0 | 0 |
 | Vasquez cave | Mexico | 3 | 2 | 0 |
 | **Total** | | **149** | **107** | **0** |
@@ -155,33 +157,33 @@ Genetic structure of passing fish: cave and surface groups separate clearly; hol
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-26. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (42)</summary>
 
 | Sample | Population | Reason for exclusion |
 |---|---|---|
-| [Chica 1](sample_qc/decisions.md#dec9) | Chica-Toro caves | QC failure |
-| [Chica 4](sample_qc/decisions.md#dec10) | Chica-Toro caves | QC failure |
-| [T5879_Tigre](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [T5882_Tigre](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [T5885_Tigre_S28](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [T5890_Tigre_S14](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [Tigre2](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [Tigre_T5891_S1](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [Tigre_T5893_S2](sample_qc/decisions.md#dec14) | El Abra caves | QC failure |
-| [Tinaja2B](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [Tinaja3](sample_qc/README.md#choosing-samples) | El Abra caves | QC failure |
-| [Escondido2](sample_qc/decisions.md#dec12) | Guatemala-region caves | QC failure |
-| [Jineo_2](sample_qc/decisions.md#dec20) | Guatemala-region caves | relatedness |
-| [Molino1B](sample_qc/README.md#choosing-samples) | Guatemala-region caves | QC failure |
-| [Molino2B](sample_qc/README.md#choosing-samples) | Guatemala-region caves | QC failure |
-| [Molino4B](sample_qc/README.md#choosing-samples) | Guatemala-region caves | QC failure |
-| [Molino_F0_male_S8](sample_qc/README.md#choosing-samples) | Guatemala-region caves | sample type |
+| [T5879_Tigre](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [T5882_Tigre](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [T5885_Tigre_S28](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [T5890_Tigre_S14](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [Tigre2](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [Tigre_T5891_S1](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [Tigre_T5893_S2](sample_qc/decisions.md#dec14) | Central El Abra caves | QC failure |
+| [Tinaja2B](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [Tinaja3](sample_qc/README.md#choosing-samples) | Central El Abra caves | QC failure |
+| [Chica 1](sample_qc/decisions.md#dec9) | Chica cave | QC failure |
+| [Chica 4](sample_qc/decisions.md#dec10) | Chica cave | QC failure |
+| [Escondido2](sample_qc/decisions.md#dec12) | Escondido cave | QC failure |
 | [Japones3B](sample_qc/README.md#choosing-samples) | Japonés-Yerbaniz caves | QC failure |
 | [900027](sample_qc/README.md#choosing-samples) | Lineage 1 surface | sample type |
 | [Surface_F0_female_S10](sample_qc/README.md#choosing-samples) | Lineage 1 surface | sample type |
+| [Jineo_2](sample_qc/decisions.md#dec20) | Molino-Jineo caves | relatedness |
+| [Molino1B](sample_qc/README.md#choosing-samples) | Molino-Jineo caves | QC failure |
+| [Molino2B](sample_qc/README.md#choosing-samples) | Molino-Jineo caves | QC failure |
+| [Molino4B](sample_qc/README.md#choosing-samples) | Molino-Jineo caves | QC failure |
+| [Molino_F0_male_S8](sample_qc/README.md#choosing-samples) | Molino-Jineo caves | sample type |
 | [146567](sample_qc/decisions.md#dec11) | Pachón cave | QC failure |
 | [146603](sample_qc/decisions.md#dec11) | Pachón cave | sample type |
 | [Pachon2B](sample_qc/README.md#choosing-samples) | Pachón cave | QC failure |
@@ -211,6 +213,13 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Population structure and sampling](sample_qc/notes.md#population-structure-and-sampling)
+- [Which fish do the Tigre and Yerbaniz runs represent?](sample_qc/notes.md#which-fish-do-the-tigre-and-yerbaniz-runs-represent)
+- [DNA quality and sequencing library effects](sample_qc/notes.md#dna-quality-and-sequencing-library-effects)
+- [Tinaja_E and apparent admixture](sample_qc/notes.md#tinaja_e-and-apparent-admixture)
 
 ## Getting the data
 
