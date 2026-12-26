@@ -1,8 +1,8 @@
 # *Betta splendens* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Provenance (JSON)](provenance.json)
 
-**19 of 150** samples in the default cohort across 5 populations. **137 of 150** pass QC.
+**18 of 150** samples in the default cohort across 5 populations. **137 of 150** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
@@ -17,14 +17,14 @@ The **default cohort** is a suggested starting set for population genetic analys
 | Pass QC | **137** | −12 failed QC |
 | Wild or possibly wild | **28** | −109 captive, bred line or unknown |
 | Eligible for selection | **21** | −7 withheld (see below) |
-| Default cohort | **19** | −2 relatives or reviewed exclusions |
-| Strict subset (also `dna_quality = pass`) | **18** |  |
+| Default cohort | **18** | −3 relatives or reviewed exclusions |
+| Strict subset (also `dna_quality = pass`) | **17** |  |
 
 | Population | Assigned | Pass QC | Wild passing | Default cohort | Strict |
 | --- | --- | --- | --- | --- | --- |
 | Kanchanaburi wild | 16 | 16 | 16 | 16 | 16 |
 | Chiang Mai and Phetchaburi wild | 4 | 4 | 4 | 2 | 1 |
-| Bang Phlat wild | 2 | 2 | 2 | 1 | 1 |
+| Bang Phlat wild | 2 | 2 | 2 | 0 | 0 |
 | Bangkok farm wild-type stock | 10 | 10 | 0 | 0 | 0 |
 | domesticated ornamental betta | 109 | 96 | 0 | 0 | 0 |
 | *Unassigned* | 9 | 9 | 6 | 0 | 0 |
@@ -32,10 +32,11 @@ The **default cohort** is a suggested starting set for population genetic analys
 Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.tsv). The `sample_id` column matches the VCF. A blank `population` means unassigned.
 
 <details>
-<summary>131 samples outside the default cohort</summary>
+<summary>132 samples outside the default cohort</summary>
 
 | Outside the cohort | Population | Category | Reason | Decisions |
 | --- | --- | --- | --- | --- |
+| [44e2aa60-b9b0-11e9-aebd-68b599768938](https://www.ncbi.nlm.nih.gov/biosample/SAMEA5858261/) (SAMEA5858261) | Bang Phlat wild | **Reviewed exclusion** | Excluded by review | [DEC19](decisions.md#dec19), [DEC29](decisions.md#dec29) |
 | [7633d270-7ba3-11e8-bf2a-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4843593/) (SAMEA4843593) | Bang Phlat wild | **Reference animal** | genome individual (mapped assembly animal) | [DEC5](decisions.md#dec5), [DEC19](decisions.md#dec19) |
 | [BSP1](https://www.ncbi.nlm.nih.gov/biosample/SAMN26203209/) (SAMN26203209) | Bangkok farm wild-type stock | **Sample type** | type bred line |  |
 | [BSP10](https://www.ncbi.nlm.nih.gov/biosample/SAMN26203210/) (SAMN26203210) | Bangkok farm wild-type stock | **Sample type** | type bred line |  |
@@ -171,11 +172,10 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 </details>
 
 <details>
-<summary>Samples in the default cohort (19)</summary>
+<summary>Samples in the default cohort (18)</summary>
 
 | Sample | Population | DNA quality |
 | --- | --- | --- |
-| [44e2aa60-b9b0-11e9-aebd-68b599768938](https://www.ncbi.nlm.nih.gov/biosample/SAMEA5858261/) (SAMEA5858261) | Bang Phlat wild | pass |
 | [45338980-b9b0-11e9-aebd-68b599768938](https://www.ncbi.nlm.nih.gov/biosample/SAMEA5858264/) (SAMEA5858264) | Chiang Mai and Phetchaburi wild | pass |
 | [fBetSpl1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA104381745/) (SAMEA104381745) | Chiang Mai and Phetchaburi wild | pass with notes |
 | [82bf7246-1ad8-11e8-9200-3c4a9275d6c8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6526510/) (SAMEA6526510) | Kanchanaburi wild | pass |
@@ -197,14 +197,6 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 </details>
 
-## Open questions
-
-1 question is still open. The interim answers below are applied in these tables until a decision is made.
-
-| Decision | Question | Interim answer | Samples |
-| --- | --- | --- | --- |
-| [DEC20](decisions.md#dec20) | Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)? | interim: include. POLICY 38 names the genome individual and its parents only; SAMEA5858261 carries one reference haplotype (filtered hom-ALT rate 0.0093, about a third of its peers), which is the oddity POLICY 38 avoids. A human should decide whether the ruling extends to offspring (proposals.md). | 1 |
-
 ## DNA quality
 
 > [!CAUTION]
@@ -212,7 +204,7 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 
 Among samples that pass QC: 129 pass · 7 pass with notes · 1 pass with concern.
 
-For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **18 of 19** samples in the default cohort.
+For a stricter subset, also require `dna_quality = pass` in [sample metadata (TSV)](../sample_metadata.tsv). That keeps **17 of 18** samples in the default cohort.
 
 **BSP8** (SAMN26203218) · pass with concern · outside the cohort  
 flag: DNA quality concern (allele-balance distortion in both tails with frequency-dependent other-allele reads at homozygous sites, a pattern of mixed DNA). Check read-level allele fractions for a second genome before use
@@ -240,9 +232,9 @@ flag: anomalous pattern in QC review (missingness high for depth); flag: genetic
 
 ## Population structure
 
-![PC1 separates the Kanchanaburi wild fish (16 of the 19 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.](figures/pca.png)
+![PC1 separates the Kanchanaburi wild fish (16 of the 18 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.](figures/pca.png)
 
-PC1 separates the Kanchanaburi wild fish (16 of the 19 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.
+PC1 separates the Kanchanaburi wild fish (16 of the 18 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.
 
 107 fitted, 29 projected, 14 not in the PCA. 9,206 SNPs on the autosomal panel. Percentages show variance in the fit.
 
@@ -274,6 +266,18 @@ Every sample passes the depth and missingness thresholds; SAMD00177062, a diverg
 
 150 of 150 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria.
 
+## At balance
+
+![At balance](figures/at-balance.png)
+
+## Lineages
+
+![Lineages](figures/lineages.png)
+
+## Populations
+
+![Populations](figures/populations.png)
+
 ## Populations
 
 ### Kanchanaburi wild
@@ -296,10 +300,12 @@ Every sample passes the depth and missingness thresholds; SAMD00177062, a diverg
 
 109 samples. Ornamental betta of every source (US, Guangzhou, Singapore and Hong Kong) descend from one domestication (P1, P2); breeds are weakly differentiated and often interbred ("these are not breeds in the traditional sense of inbred lines, since these morphotypes are often interbred" [P2:Text S2]; P3 PCA shows no clear differentiation among traits except elephant ear [P3:Fig. 1D]). In our PCA they form one broad cluster at the negative end of PC1 with spread on PC2-PC4 by source. Residual structure (breeds, inbred lines, many sibling groups and variable introgression from other Betta species) should be modelled in analyses.
 
+[Sample notes for *Betta splendens*](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

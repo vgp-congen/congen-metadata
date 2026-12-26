@@ -296,11 +296,14 @@ rest on few joint sites. Decision DEC2 cites `kinship/kinship.html`.
   (discordance 0.31-0.37). Close relatives; SAMEA5858264 (highest depth) is kept. Fable agreed.
 - SAMEA104381745-SAMEA5858260 (DEC18): 21 opposite homozygotes, k0 0.055: parent-offspring; fBetSpl1 is probably the
   father of the captive F1. Close relative; only SAMEA104381745 is a candidate.
-- SAMEA4843593-SAMEA5858261 (DEC19): 5 opposite homozygotes in 72,999 sites: parent-offspring, the juvenile being the
-  genome individual's offspring. The genome individual is never a candidate, so SAMEA5858261 is selected. It carries one
-  reference haplotype (filtered hom-ALT 0.0093, about a third of its peers), the oddity POLICY 38 avoids for the
-  genome individual and its parents; whether the ruling should extend to offspring is left open (DEC20, interim
-  include; proposals.md).
+- SAMEA4843593 and SAMEA5858261 (DEC19, DEC29) have five opposite homozygotes in 72,999 joint calls.
+  Both were caught in Bang Phlat. The adult male is the mapped reference fish and the juvenile is its
+  probable offspring. Of 683 filtered homozygous alternate calls in the juvenile (0.93% of 73,268 calls),
+  674 have a filtered genotype in the reference fish. The reference fish is heterozygous at 669 of these
+  sites and homozygous reference at five. For comparison, the Kanchanaburi fish have 2.37–3.24% homozygous
+  alternate calls. For this pair, Tim applied the rationale for excluding reference parents (POLICY 38)
+  to the juvenile. The close relationship to the reference affects allele counts relative to the assembly.
+  Both fish retain their QC passes and population assignments.
 - SAMD00177048-SAMD00177068 (DEC21): KING 0.074, IBS0 0.0029, k0 0.41: between first degree and their background
   (IBS0 0.008 or more with everyone else); part may be shared population background. `more distant relative`,
   `record`, judgement, low confidence (Fable: more distant or uncertain leaning weaker). Neither is a candidate.
@@ -320,13 +323,13 @@ rest on few joint sites. Decision DEC2 cites `kinship/kinship.html`.
 
 ## Default cohort
 
-`derive.py`: 21 candidates (16 Kanchanaburi, SAMEA104381745, SAMEA5858261, three Chiang Mai), 19 selected
-(SAMEA5858262 and SAMEA5858263 left out as close relatives of SAMEA5858264). Not candidates: the genome individual,
-the captive F1, all bred lines, the two `unknown` Wild betta fish, the five divergent fish and the
-F1 hybrid. Kanchanaburi fish have no relatives among themselves (maximum KING 0.068). Population coverage is
-dominated by Kanchanaburi (16 of 19), with one fish each from Phetchaburi, Bang Phlat and Chiang Mai; no extended
-family needed thinning and no selection.tsv change was made (DEC25). Limitation: SAMEA5858261 is the genome
-individual's offspring (DEC20).
+The default cohort contains 18 of 21 candidates (DEC30). The 16 Kanchanaburi fish have no close relatives
+among themselves (maximum KING 0.068). Phetchaburi and Chiang Mai contribute one individual each.
+SAMEA5858264 represents the Chiang Mai family, with SAMEA5858262 and SAMEA5858263 excluded as close relatives.
+The reviewed exclusion of SAMEA5858261 in `kinship/selection.tsv` (DEC29) leaves Bang Phlat unrepresented.
+
+The genome individual, captive F1, bred lines, two Wild betta fish of unknown origin, five divergent fish
+and possible hybrid are ineligible.
 
 ## Populations
 
@@ -341,7 +344,7 @@ origin), the five divergent fish and the F1 hybrid.
 ## Report PCA
 
 107 fitted samples, 9,206 sites; PC1 13.1% separates Kanchanaburi from ornamentals with the other wild and farm fish
-between; PC2 6.8%. Projected: the five divergent and one hybrid fish and 22 relatives set aside under SPEC 11.1
+between; PC2 6.8%. Projected: the five divergent and one hybrid fish and 23 relatives set aside under SPEC 11.1
 (SAMEA104381745 is projected because the tie with its offspring SAMEA5858260 breaks to the lower accession). The
 projected divergent fish sit at PC2 0.20-0.33 (lineage B highest), the hybrid between them and the B. splendens fish.
 SAMD00177062 (lineage C), projected since its POLICY 56 pass (DEC28; PCA refitted 2026-12-23 with the fit unchanged at
@@ -375,9 +378,9 @@ SAMD00177062 (lineage C), projected since its POLICY 56 pass (DEC28; PCA refitte
 - Independent check: Fable reviewed the consequential calls (Wild betta types, species identity, hybrid, farm-fish type,
   DNA quality outcomes, relationships, genome sample, Hi-C data type) from the evidence and rules; its readings and the
   one change it prompted (T>A failures) are recorded above. No outstanding disagreement.
-- Counts: sequenced 150; QC pass 136 (14 fail: 12 T>A judgement failures, SAMD00177062 by rule, SAMN14986802 non-WGS);
+- Original review counts (2026-12-21): sequenced 150; QC pass 136 (14 fail: 12 T>A judgement failures, SAMD00177062 by rule, SAMN14986802 non-WGS);
   passing wild or possibly wild 27 (22 wild, 5 wild (possible)); candidates 21; selected 19.
-- Open decisions: DEC20 (whether the genome individual's offspring SAMEA5858261 should be withheld like trio parents;
-  interim include).
-- Validation: `python3 src/validate.py betta-splendens` gives 0 errors and 0 warnings. Material notes: 12 judgement failures rest on a batch artefact (DEC12); the default cohort is 84% Kanchanaburi. Report built and inspected (report.html text, decisions, QC, figure captions and counts; papers.md).
-- Reassessed: POLICY 56 (judgement), 2026-12-23, v2-p56-11: SAMD00177062 (Wild betta 4, lineage C), a former reviewer-dependent rule failure (REV1 fail "high missingness for depth"), is pass with notes (DEC28; no decision superseded, DEC10 divergence flag unchanged): its 40% no-calls exceed the other divergent fish mainly through zero-confidence reference calls at ordinary depth on every chromosome, while called genotypes show no foreign reads, no dropout and genuine near-complete homozygosity (investigations/lineage_c_check.py); its two pairs `not needed` -> `keep both`; PCA refitted (fit unchanged, 107 samples, 9,206 sites; SAMD00177062 now projected); QC figure caption updated; independent Fable review agreed (pass with notes, alternative concern rejected); validation 0 errors, 0 warnings; report rebuilt and inspected; counts sequenced 150, QC pass 136 -> 137, passing wild or possibly wild 27 -> 28, candidates 21 and selected 19 unchanged (default membership unchanged); DNA quality 6 -> 7 pass with notes, 1 concern, 14 -> 13 fail; open decisions DEC20.
+- Originally open: DEC20 (settled by DEC29) on whether the genome individual's offspring SAMEA5858261 should be withheld like trio parents.
+- Validation: `python3 src/validate.py betta-splendens` gives 0 errors and 0 warnings. Material notes: 12 judgement failures rest on a batch artefact (DEC12); the initial cohort was 84% Kanchanaburi. Report built and inspected (report.html text, decisions, QC, figure captions and counts; papers.md).
+- Reassessed: POLICY 56 (judgement), 2026-12-23, v2-p56-11: SAMD00177062 (Wild betta 4, lineage C), a former reviewer-dependent rule failure (REV1 fail "high missingness for depth"), is pass with notes (DEC28; no decision superseded, DEC10 divergence flag unchanged): its 40% no-calls exceed the other divergent fish mainly through zero-confidence reference calls at ordinary depth on every chromosome, while called genotypes show no foreign reads, no dropout and genuine near-complete homozygosity (investigations/lineage_c_check.py); its two pairs `not needed` -> `keep both`; PCA refitted (fit unchanged, 107 samples, 9,206 sites; SAMD00177062 now projected); QC figure caption updated; independent Fable review agreed (pass with notes, alternative concern rejected); validation 0 errors, 0 warnings; report rebuilt and inspected; counts sequenced 150, QC pass 136 -> 137, passing wild or possibly wild 27 -> 28, candidates 21 and selected 19 unchanged (default membership unchanged); DNA quality 6 -> 7 pass with notes, 1 concern, 14 -> 13 fail; DEC20 was still open at reassessment.
+- Human review, 2026-12-26 (DEC29, DEC30). Tim excluded the Bang Phlat juvenile. QC remains 137 pass and 13 fail. The default cohort has 18 fish, including 16 from Kanchanaburi. No open decisions remain.

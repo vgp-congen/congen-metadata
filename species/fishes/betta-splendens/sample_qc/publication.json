@@ -5,13 +5,13 @@
   "group": "fishes",
   "assembly": "GCA_900634795.4",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-p56-11",
-    "released_on": "2026-12-23",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "96d85af532a7343a89c0092da477e3c8dcd979b6",
     "note": null
   },
   "agents": [
@@ -24,8 +24,8 @@
     "pass_qc": 137,
     "wild_pass": 28,
     "eligible": 21,
-    "selected": 19,
-    "strict": 18,
+    "selected": 18,
+    "strict": 17,
     "dna_quality": {
       "pass": 129,
       "pass with concern": 1,
@@ -57,8 +57,8 @@
       "evidence": "P1 treats Bang Phlat (Bangkok) as a separate wild population, an outgroup to the other wild populations and carrying ornamental introgression [P1:Note S5]. Two fish only, a parent and its offspring, one of them the genome individual; kept separate from Chiang Mai and Phetchaburi because P1 places it outside that pair.",
       "pass_qc": 2,
       "wild_pass": 2,
-      "selected": 1,
-      "strict": 1
+      "selected": 0,
+      "strict": 0
     },
     {
       "name": "Bangkok farm wild-type stock",
@@ -89,6 +89,18 @@
     }
   ],
   "excluded": [
+    {
+      "sample_id": "SAMEA5858261",
+      "label": "44e2aa60-b9b0-11e9-aebd-68b599768938",
+      "population": "Bang Phlat wild",
+      "category": "reviewed exclusion",
+      "reason": "Excluded by review",
+      "retained": null,
+      "decisions": [
+        "DEC19",
+        "DEC29"
+      ]
+    },
     {
       "sample_id": "SAMEA4843593",
       "label": "7633d270-7ba3-11e8-bf2a-3c4a9275d6c8",
@@ -1293,14 +1305,7 @@
       "decisions": []
     }
   ],
-  "open_decisions": [
-    {
-      "id": "DEC20",
-      "question": "Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)?",
-      "interim": "interim: include. POLICY 38 names the genome individual and its parents only; SAMEA5858261 carries one reference haplotype (filtered hom-ALT rate 0.0093, about a third of its peers), which is the oddity POLICY 38 avoids. A human should decide whether the ruling extends to offspring (proposals.md).",
-      "affected_samples": 1
-    }
-  ],
+  "open_decisions": [],
   "papers": [
     {
       "bioproject": "PRJDB7253",
@@ -1770,7 +1775,7 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "PC1 separates the Kanchanaburi wild fish (16 of the 19 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.",
+      "caption": "PC1 separates the Kanchanaburi wild fish (16 of the 18 selected) from domesticated ornamental betta; Chiang Mai, Phetchaburi and Bang Phlat wild fish and the Bangkok farm stock lie between, and the projected Wild betta fish of divergent lineages sit high on PC2.",
       "options": "1-2 1-3",
       "color_by": "population",
       "note": "107 fitted, 29 projected, 14 not in the PCA. 9,206 SNPs on the autosomal panel. Percentages show variance in the fit."
@@ -1798,6 +1803,24 @@
       "options": "",
       "color_by": "group",
       "note": "150 of 150 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
+    },
+    {
+      "name": "at-balance",
+      "file": "figures/at-balance.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "lineages",
+      "file": "figures/lineages.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "populations",
+      "file": "figures/populations.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

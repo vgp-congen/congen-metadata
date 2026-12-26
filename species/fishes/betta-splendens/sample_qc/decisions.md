@@ -1,12 +1,11 @@
 # *Betta splendens* · Review decisions
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Summary](README.md)
 
-**28 current decisions** · 1 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
+**28 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
-| [DEC20](#dec20) | Other | Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)? | open |
 | [DEC15](#dec15) | Data type | Are the 10x genotypes of SAMEA104381745 (fBetSpl1) usable? | settled |
 | [DEC16](#dec16) | Data type | What data type is the sheet run of SAMN14986802? | settled |
 | [DEC3](#dec3) | Sample type | What are the origin and provenance of the PRJEB25124 fish? | settled |
@@ -16,8 +15,8 @@ Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README
 | [DEC9](#dec9) | Sample type | What type are SAMD00177048 and SAMD00177068 (Wild betta 14 and 15)? | settled |
 | [DEC10](#dec10) | Sample type | Are SAMD00177038, SAMD00177039, SAMD00177042, SAMD00177062 and SAMD00177070 B. splendens? | settled |
 | [DEC21](#dec21) | Sample type | How are Wild betta 14 and 15 related? | settled |
-| [DEC25](#dec25) | Sample type | Which wild fish form the default cohort, pruned for close relatives? | settled |
 | [DEC28](#dec28) | Sample type | Now that the reviewer-dependent criterion no longer applies (POLICY 56), are the genotypes of SAMD00177062 (Wild betta 4, lineage C) usable for ordinary population genomics? | settled |
+| [DEC30](#dec30) | Sample type | Which wild fish form the default cohort, pruned for close relatives? | settled |
 | [DEC2](#dec2) | QC or identity | How are relationship classes separated in this cohort, and which pairs are actionable? | settled |
 | [DEC11](#dec11) | QC or identity | Is SAMD00177066 a hybrid? | settled |
 | [DEC1](#dec1) | Relatedness | Which sequences form the primary kinship panel for GCA_900634795.4? | settled |
@@ -33,22 +32,8 @@ Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README
 | [DEC23](#dec23) | Relatedness | Which ornamental and farm pairs are close relatives? | settled |
 | [DEC24](#dec24) | Other | Which bred-line fish carry a cross flag? | settled |
 | [DEC26](#dec26) | Other | Which biological populations are supported? | settled |
+| [DEC29](#dec29) | Other | Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)? | settled |
 | [DEC27](#dec27) | Metadata | Which papers generated the PRJDB7253 sheet runs? | settled |
-
-## DEC20
-
-**Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)?**
-
-Other · Open by an agent · 2026-12-21 · Affects SAMEA5858261
-
-interim: include. POLICY 38 names the genome individual and its parents only; SAMEA5858261 carries one reference haplotype (filtered hom-ALT rate 0.0093, about a third of its peers), which is the oddity POLICY 38 avoids. A human should decide whether the ruling extends to offspring (proposals.md).
-
-**Rationale**  
-POLICY 38 wording; kinship
-
-**Evidence**  
-kinship/samples_stats.tsv; [DEC19](#dec19); proposals.md  
-Policy 38, 14
 
 ## DEC15
 
@@ -185,21 +170,6 @@ pair statistics; independent review agreed
 kinship/pairs_stats.tsv; calls.md Relatives  
 Policy 41
 
-## DEC25
-
-**Which wild fish form the default cohort, pruned for close relatives?**
-
-Sample type · Settled by an agent · 2026-12-21 · Affects PRJEB25124; PRJEB19273
-
-19 of 21 candidates: the 16 Kanchanaburi fish, SAMEA104381745 (Phetchaburi), SAMEA5858261 (Bang Phlat; interim, [DEC20](#dec20)) and SAMEA5858264 for the Chiang Mai trio (highest depth). SAMEA5858262 and SAMEA5858263 are left out as close relatives. Coverage is dominated by Kanchanaburi; no extended-family thinning was needed. No selection.tsv changes.
-
-**Rationale**  
-derive.py output reviewed
-
-**Evidence**  
-unrelated.tsv; pairs.tsv; calls.md Default cohort  
-Policy 14, 41, 43
-
 ## DEC28
 
 **Now that the reviewer-dependent criterion no longer applies (POLICY 56), are the genotypes of SAMD00177062 (Wild betta 4, lineage C) usable for ordinary population genomics?**
@@ -214,6 +184,29 @@ missingness decomposed against the other divergent fish; called genotypes ordina
 **Evidence**  
 kinship/samples_stats.tsv; kinship/chromosome_stats.tsv; kinship/het_hist.tsv; kinship/substitutions.tsv; kinship/pairs_stats.tsv; investigations/lineage_c_check.py; qc_report.tsv; reviews.json; calls.md (SAMD00177062: POLICY 56 reassessment)  
 Policy 23, 56
+
+## DEC30
+
+**Which wild fish form the default cohort, pruned for close relatives?**
+
+Sample type · Settled by an agent · 2026-12-26 · Affects PRJEB25124; PRJEB19273
+
+18 of 21 candidates selected. Retain 16 Kanchanaburi fish, SAMEA104381745 (Phetchaburi) and SAMEA5858264 (Chiang Mai). Neither Bang Phlat fish is selected.
+
+**Rationale**  
+Tim excluded the Bang Phlat juvenile ([DEC29](#dec29)). SAMEA5858262 and SAMEA5858263 remain excluded as close relatives of SAMEA5858264.
+
+**Evidence**  
+[DEC29](#dec29); kinship/selection.tsv; unrelated.tsv; pairs.tsv; calls.md (Default cohort)  
+Policy 14, 41, 43
+
+<details>
+<summary>Earlier decisions · DEC25</summary>
+
+**DEC25** · 2026-12-21 · agent  
+19 of 21 candidates: the 16 Kanchanaburi fish, SAMEA104381745 (Phetchaburi), SAMEA5858261 (Bang Phlat; interim, DEC20) and SAMEA5858264 for the Chiang Mai trio (highest depth). SAMEA5858262 and SAMEA5858263 are left out as close relatives. Coverage is dominated by Kanchanaburi; no extended-family thinning was needed. No selection.tsv changes.
+
+</details>
 
 ## DEC2
 
@@ -439,6 +432,29 @@ P1 population structure and demography, P2 Text S2, report PCA
 **Evidence**  
 P1; P2; pca/pca.tsv; populations.tsv  
 Policy 42
+
+## DEC29
+
+**Should the offspring of the genome individual stay out of the default cohort like its parents (POLICY 38)?**
+
+Other · Settled by Tim (human) · 2026-12-26 · Affects SAMEA5858261
+
+Exclude the probable offspring of the mapped reference fish from the default cohort for the same reason as reference parents. Keep its QC pass and Bang Phlat assignment.
+
+**Rationale**  
+The reference and juvenile have five opposite homozygotes among 72,999 joint calls. The juvenile has only 0.93% homozygous alternate calls. Sharing with the mapped animal makes this statistic unusually low for comparative analyses.
+
+**Evidence**  
+[DEC19](#dec19); P1 Table S1; kinship/pairs_stats.tsv; kinship/samples_stats.tsv; calls.md (Relatives)  
+Policy 38, 14
+
+<details>
+<summary>Earlier decisions · DEC20</summary>
+
+**DEC20** · 2026-12-21 · agent  
+interim: include. POLICY 38 names the genome individual and its parents only; SAMEA5858261 carries one reference haplotype (filtered hom-ALT rate 0.0093, about a third of its peers), which is the oddity POLICY 38 avoids. A human should decide whether the ruling extends to offspring (proposals.md).
+
+</details>
 
 ## DEC27
 
