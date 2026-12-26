@@ -5,13 +5,13 @@
   "group": "mammals",
   "assembly": "GCA_009873245.3",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b62",
-    "released_on": "2026-12-22",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-26",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-26",
+    "accepted_commit": "89b5a49cb096f1c4bf6d76c3293c446e68b68c19",
     "note": null
   },
   "agents": [
@@ -227,6 +227,18 @@
       "options": "",
       "color_by": "population",
       "note": "231 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species."
+    },
+    {
+      "name": "damage",
+      "file": "figures/damage.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "pacific",
+      "file": "figures/pacific.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

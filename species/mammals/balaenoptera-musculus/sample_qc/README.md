@@ -1,6 +1,6 @@
 # *Balaenoptera musculus* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Provenance (JSON)](provenance.json)
 
 **20 of 22** samples in the default cohort across 3 populations. **22 of 22** pass QC.
 
@@ -129,6 +129,14 @@ Filtered KING against IBS0: no close relatives; two Pacific pairs above backgrou
 
 [231 of 231 possible pairs (TSV)](kinship.tsv) among 22 samples were measured. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
+## Damage
+
+![Damage](figures/damage.png)
+
+## Pacific
+
+![Pacific](figures/pacific.png)
+
 ## Populations
 
 ### Eastern Pacific
@@ -143,10 +151,12 @@ Filtered KING against IBS0: no close relatives; two Pacific pairs above backgrou
 
 1 samples. The P2 cell-culture whale is treated as North Atlantic by two reanalyses: P3 "Atlantic blue whale reads" [P3:Results] and P4, whose phylogeny places it with North Atlantic blue whales, "all the NA blue whales were allied" [P4:Results]. P1 shows North Atlantic whales form a population distinct from the Pacific [P1:Results]. In our PCA it alone defines PC2 (0.77). Only one animal of this population is in the sheet.
 
+[Sample notes for *Balaenoptera musculus*](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

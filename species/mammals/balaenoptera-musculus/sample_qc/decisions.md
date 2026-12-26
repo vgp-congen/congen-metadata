@@ -1,6 +1,6 @@
 # *Balaenoptera musculus* · Review decisions
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-26 · **Reviewed by Tim on 2026-12-26** · [Summary](README.md)
 
 **14 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
