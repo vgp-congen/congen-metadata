@@ -1,12 +1,11 @@
 # *Camelus dromedarius* · Review decisions
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Summary](README.md)
 
-**19 current decisions** · 1 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
+**19 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
-| [DEC9](#dec9) | Other | Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression? | open |
 | [DEC11](#dec11) | Duplicates | Are Varis and Drom800 one animal? | settled |
 | [DEC3](#dec3) | Data type | What data type is the Targui genome on the sheet? | settled |
 | [DEC4](#dec4) | Data type | Does the PRJNA510735 run (LibrarySelection PCR) make Drom820 non-WGS? | settled |
@@ -24,22 +23,8 @@ Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README
 | [DEC16](#dec16) | Other | Can the 30 PRJEB67314 BioSamples be matched to the 29 animals of P1? | settled |
 | [DEC17](#dec17) | Relatedness | Which samples form the default cohort pruned for close relatives? | settled |
 | [DEC18](#dec18) | Other | Do the raised other-allele read slopes of TrD and Racing_8 affect use? | settled |
-| [DEC19](#dec19) | Other | Which biological populations can be assigned? | settled |
-
-## DEC9
-
-**Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression?**
-
-Other · Open by an agent · 2026-12-21 · Affects SAMN06759213; SAMN25390691
-
-interim: introgression note only, no hybrid flag.
-
-**Rationale**  
-Tract total about 12% of the autosomes, heterozygous, consistent with a backcross three or more generations back; POLICY 48 sets no generation cutoff; independent reviewer suggested a human decide; no effect on QC or the (empty) default cohort, only on PCA projection
-
-**Evidence**  
-investigations/bactrian_markers.py; calls.md "Hybrid ancestry"  
-Policy 48
+| [DEC20](#dec20) | Other | Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression? | settled |
+| [DEC21](#dec21) | Other | Which biological populations can be assigned? | settled |
 
 ## DEC11
 
@@ -296,17 +281,48 @@ Other-allele reads at homozygotes rise smoothly with cohort frequency to about 1
 kinship/samples_stats.tsv; kinship/hom_bins.tsv; calls.md "DNA quality"  
 Policy 23, 39, 47
 
-## DEC19
+## DEC20
+
+**Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression?**
+
+Other · Settled by Tim (human) · 2026-12-27 · Affects SAMN06759213; SAMN25390691
+
+Keep the introgression note for Sample_199 and its duplicate ID2. Do not assign a recent hybrid flag.
+
+**Rationale**  
+The pattern resembles the other introgressed Iranian genomes. Apparent tract lengths depend on gaps between markers. The QC panel cannot reliably date a backcross.
+
+**Evidence**  
+[DEC8](#dec8); [DEC13](#dec13); investigations/bactrian_markers.py; calls.md (Hybrid ancestry)  
+Policy 48
+
+<details>
+<summary>Earlier decisions · DEC9</summary>
+
+**DEC9** · 2026-12-21 · agent  
+interim: introgression note only, no hybrid flag.
+
+</details>
+
+## DEC21
 
 **Which biological populations can be assigned?**
 
-Other · Settled by an agent · 2026-12-21 · Affects species
+Other · Settled by Tim (human) · 2026-12-27 · Affects species
 
-One population, Arabian Peninsula (90 samples), with internal Awarik and Omani substructure noted; all other samples unassigned.
+Separate the seven Awarik camels from the remaining 83 Arabian Peninsula samples. Leave 19 samples unassigned.
 
 **Rationale**  
-Published ADMIXTURE optimum K = 1 across Arabian Peninsula populations and the report PCA show one weakly structured pool; too few samples and no published grouping elsewhere
+All seven Awarik camels separate on PC1 in this panel and in P2. The broader gradient among the remaining Arabian animals does not justify further subdivision.
 
 **Evidence**  
-P1; P2; P4; P5; pca/pca.tsv; populations.tsv  
+P2:Results and Supplementary Table S1; P4; pca/pca.tsv; populations.tsv  
 Policy 42
+
+<details>
+<summary>Earlier decisions · DEC19</summary>
+
+**DEC19** · 2026-12-21 · agent  
+One population, Arabian Peninsula (90 samples), with internal Awarik and Omani substructure noted; all other samples unassigned.
+
+</details>

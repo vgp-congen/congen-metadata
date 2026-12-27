@@ -5,17 +5,18 @@
   "group": "mammals",
   "assembly": "GCA_036321535.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b19",
-    "released_on": "2026-12-21",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-27",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-27",
+    "accepted_commit": "95c576247950df6bcdcf3c4c41921f8cf58f1e2c",
     "note": null
   },
   "agents": [
-    "v2-b19"
+    "v2-b19",
+    "f-13"
   ],
   "counts": {
     "sequenced": 109,
@@ -33,9 +34,18 @@
   "populations": [
     {
       "name": "Arabian Peninsula",
-      "assigned": 90,
-      "evidence": "Domestic dromedaries sampled on the Arabian Peninsula (Oman, Kuwait, Saudi Arabia, Qatar, UAE, Qatar-Jordan border). The studies that sampled most of them find one weakly structured gene pool: ADMIXTURE cross-validation is lowest at K = 1 across Saudi, Kuwaiti and Omani populations [P2:Results] [P5:Results] and within Oman [P1:Results], with \"substantial\" admixture; P4 finds only a Saudi-Oman gradient on PC1 (3%) with Kuwait intermediate and no racing/non-racing split [P4:Results]. The report PCA (pca/) agrees: these samples form one cloud with internal structure: the seven Awarik camels of southwest Saudi Arabia separate on PC1 (4.0%), as in P2, and are more homozygous (filtered F 0.24-0.39), and four Omani camels of PRJEB66318 separate on PC3 (1.6%). These are kept inside the broad group (POLICY 42); analysts should allow for them. Qatar, UAE and Saudi animals of P6, P7, P10 and the VGP trio parents are extrapolated from their sampling places and their PCA positions within the cloud, not from a study assignment. Samples from the USA, Austria (North African and Canary Islands parentage), Kenya, Sudan, Pakistan, Algeria and Iran are left unassigned: too few per region and no published grouping in the sources read; the Iranian camels also carry Bactrian introgression (DEC8). Membership ignores QC and duplicates (DEC19).",
-      "pass_qc": 86,
+      "assigned": 83,
+      "evidence": "Domestic dromedaries sampled on the Arabian Peninsula (Oman, Kuwait, Saudi Arabia, Qatar, UAE, Qatar-Jordan border). The studies that sampled most of them find one weakly structured gene pool: ADMIXTURE cross-validation is lowest at K = 1 across Saudi, Kuwaiti and Omani populations [P2:Results] [P5:Results] and within Oman [P1:Results], with \"substantial\" admixture; P4 finds only a Saudi-Oman gradient on PC1 (3%) with Kuwait intermediate and no racing/non-racing split [P4:Results]. The seven Awarik camels are assigned separately. Four Omani camels of PRJEB66318 separate on PC3 (1.6%), so some internal structure remains. Qatar, UAE and Saudi animals of P6, P7, P10 and the VGP trio parents are extrapolated from their sampling places and their PCA positions within the cloud, not from a study assignment. Samples from the USA, Austria (North African and Canary Islands parentage), Kenya, Sudan, Pakistan, Algeria and Iran are left unassigned: too few per region and no published grouping in the sources read; the Iranian camels also carry Bactrian introgression (DEC8). Membership ignores QC and duplicates (DEC21).",
+      "pass_qc": 79,
+      "wild_pass": 0,
+      "selected": 0,
+      "strict": 0
+    },
+    {
+      "name": "Awarik",
+      "assigned": 7,
+      "evidence": "Seven Awarik camels from southwest Saudi Arabia (PRJEB66318, labels 1a, 2a, 5a, 6a, 7a, 8a and 10a) [P2:Supplementary Table S1]. They separate on PC1 in the original analysis [P2:Results] and in the report PCA (PC1 0.306–0.368 versus at most 0.020 for other camels, pca/pca.tsv). This separation supports a distinct analysis group despite the broader study favouring K = 1 by cross-validation (DEC21).",
+      "pass_qc": 7,
       "wild_pass": 0,
       "selected": 0,
       "strict": 0
@@ -63,15 +73,6 @@
     {
       "sample_id": "SAMEA114604928",
       "label": "10",
-      "population": "Arabian Peninsula",
-      "category": "sample type",
-      "reason": "type bred line",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMEA114626148",
-      "label": "10a",
       "population": "Arabian Peninsula",
       "category": "sample type",
       "reason": "type bred line",
@@ -162,15 +163,6 @@
     {
       "sample_id": "SAMEA114604937",
       "label": "19",
-      "population": "Arabian Peninsula",
-      "category": "sample type",
-      "reason": "type bred line",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMEA114626142",
-      "label": "1a",
       "population": "Arabian Peninsula",
       "category": "sample type",
       "reason": "type bred line",
@@ -279,15 +271,6 @@
       "decisions": []
     },
     {
-      "sample_id": "SAMEA114626143",
-      "label": "2a",
-      "population": "Arabian Peninsula",
-      "category": "sample type",
-      "reason": "type bred line",
-      "retained": null,
-      "decisions": []
-    },
-    {
       "sample_id": "SAMEA114604921",
       "label": "3",
       "population": "Arabian Peninsula",
@@ -360,26 +343,8 @@
       "decisions": []
     },
     {
-      "sample_id": "SAMEA114626144",
-      "label": "5a",
-      "population": "Arabian Peninsula",
-      "category": "sample type",
-      "reason": "type bred line",
-      "retained": null,
-      "decisions": []
-    },
-    {
       "sample_id": "SAMEA114604924",
       "label": "6",
-      "population": "Arabian Peninsula",
-      "category": "sample type",
-      "reason": "type bred line",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMEA114626145",
-      "label": "6a",
       "population": "Arabian Peninsula",
       "category": "sample type",
       "reason": "type bred line",
@@ -396,26 +361,8 @@
       "decisions": []
     },
     {
-      "sample_id": "SAMEA114626146",
-      "label": "7a",
-      "population": "Arabian Peninsula",
-      "category": "sample type",
-      "reason": "type bred line",
-      "retained": null,
-      "decisions": []
-    },
-    {
       "sample_id": "SAMEA114604926",
       "label": "8",
-      "population": "Arabian Peninsula",
-      "category": "sample type",
-      "reason": "type bred line",
-      "retained": null,
-      "decisions": []
-    },
-    {
-      "sample_id": "SAMEA114626147",
-      "label": "8a",
       "population": "Arabian Peninsula",
       "category": "sample type",
       "reason": "type bred line",
@@ -870,6 +817,69 @@
       "decisions": []
     },
     {
+      "sample_id": "SAMEA114626148",
+      "label": "10a",
+      "population": "Awarik",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626142",
+      "label": "1a",
+      "population": "Awarik",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626143",
+      "label": "2a",
+      "population": "Awarik",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626144",
+      "label": "5a",
+      "population": "Awarik",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626145",
+      "label": "6a",
+      "population": "Awarik",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626146",
+      "label": "7a",
+      "population": "Awarik",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
+      "sample_id": "SAMEA114626147",
+      "label": "8a",
+      "population": "Awarik",
+      "category": "sample type",
+      "reason": "type bred line",
+      "retained": null,
+      "decisions": []
+    },
+    {
       "sample_id": "SAMN04455907",
       "label": "Camelus dromedarius (Targui breed)",
       "population": null,
@@ -946,8 +956,8 @@
       "reason": "duplicate of SAMN06759213",
       "retained": null,
       "decisions": [
-        "DEC9",
-        "DEC13"
+        "DEC13",
+        "DEC20"
       ]
     },
     {
@@ -980,8 +990,8 @@
       "reason": "type bred line",
       "retained": null,
       "decisions": [
-        "DEC9",
-        "DEC13"
+        "DEC13",
+        "DEC20"
       ]
     },
     {
@@ -1063,14 +1073,7 @@
       "decisions": []
     }
   ],
-  "open_decisions": [
-    {
-      "id": "DEC9",
-      "question": "Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression?",
-      "interim": "interim: introgression note only, no hybrid flag.",
-      "affected_samples": 2
-    }
-  ],
+  "open_decisions": [],
   "papers": [
     {
       "bioproject": "PRJEB15365",
@@ -1645,9 +1648,9 @@
     {
       "name": "pca",
       "file": "figures/pca.png",
-      "caption": "Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels separate on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.",
+      "caption": "Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels form a separate population on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.",
       "options": "1-2 1-3",
-      "color_by": "group",
+      "color_by": "population",
       "note": "98 fitted, 3 projected, 8 not in the PCA. 33,585 SNPs on the autosomal panel. Percentages show variance in the fit."
     },
     {
@@ -1657,6 +1660,24 @@
       "options": "",
       "color_by": "",
       "note": "5778 pairs plotted. Each panel has its own scales. Dotted lines in the within-population panel mark first- to fourth-degree KING values calibrated in humans; interpret them within each species. 18 measured samples are assigned to no population; their pairs are shown separately."
+    },
+    {
+      "name": "arabian",
+      "file": "figures/arabian.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "parents",
+      "file": "figures/parents.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "tracts",
+      "file": "figures/tracts.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

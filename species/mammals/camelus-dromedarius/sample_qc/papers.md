@@ -1,6 +1,6 @@
 # *Camelus dromedarius* · Source papers
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Summary](README.md)
 
 Which study generated the reads in each BioProject, as established in the species review. Credit these studies when using the data. Papers that only reuse the data are listed under each project.
 
@@ -118,7 +118,7 @@ Link: `data_availability`
 <details>
 <summary>Evidence linking these samples to the source</summary>
 
-Data statement: "The datasets generated and/or analysed during the current study are available in the European Nucleotide Archive with the Bioproject accession number (PRJEB82798)" [P4:Data and model availability statement]; P4 sequenced "3 mL blood samples of 11 racing camels from Oman" [P4:Methods], matching the 11 sheet BioSamples by count. P4 Table S1 (per-sample IDs) is a Google Sheets link and was not obtained.
+Data statement: "The datasets generated and/or analysed during the current study are available in the European Nucleotide Archive with the Bioproject accession number (PRJEB82798)" [P4:Data and model availability statement]; P4 sequenced "3 mL blood samples of 11 racing camels from Oman" [P4:Methods], and [P4:Table S1] lists them as Racing_1-Racing_3 and Racing_5-Racing_12 ("race", "Oman", "current study"), the 11 sheet BioSample names exactly.
 
 </details>
 

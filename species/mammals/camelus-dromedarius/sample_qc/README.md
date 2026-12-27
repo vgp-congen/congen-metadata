@@ -1,6 +1,6 @@
 # *Camelus dromedarius* · Sample QC
 
-Prepared by AI review agents on 2026-12-21 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Provenance (JSON)](provenance.json)
 
 **No default cohort.** None of the 109 samples is a wild or possibly wild sample that passes QC. **101 of 109** pass QC.
 
@@ -22,7 +22,8 @@ The **default cohort** is a suggested starting set for population genetic analys
 
 | Population | Assigned | Pass QC | Wild passing | Default cohort | Strict |
 | --- | --- | --- | --- | --- | --- |
-| Arabian Peninsula | 90 | 86 | 0 | 0 | 0 |
+| Arabian Peninsula | 83 | 79 | 0 | 0 | 0 |
+| Awarik | 7 | 7 | 0 | 0 | 0 |
 | *Unassigned* | 19 | 15 | 0 | 0 | 0 |
 
 No samples are in the default cohort. The [sample metadata (TSV)](../sample_metadata.tsv) records why.
@@ -34,7 +35,6 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | --- | --- | --- | --- | --- |
 | [1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604919/) (SAMEA114604919) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [10](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604928/) (SAMEA114604928) | Arabian Peninsula | **Sample type** | type bred line |  |
-| [10a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626148/) (SAMEA114626148) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [11](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604929/) (SAMEA114604929) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [12](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604930/) (SAMEA114604930) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [13](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604931/) (SAMEA114604931) | Arabian Peninsula | **Sample type** | type bred line |  |
@@ -45,7 +45,6 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | [18](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604936/) (SAMEA114604936) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [18](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577327/) (SAMEA115577327) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [19](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604937/) (SAMEA114604937) | Arabian Peninsula | **Sample type** | type bred line |  |
-| [1a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626142/) (SAMEA114626142) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604920/) (SAMEA114604920) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [20](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604938/) (SAMEA114604938) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [21](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604939/) (SAMEA114604939) | Arabian Peninsula | **Sample type** | type bred line |  |
@@ -57,7 +56,6 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | [27](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604945/) (SAMEA114604945) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [28](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604946/) (SAMEA114604946) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [29](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604947/) (SAMEA114604947) | Arabian Peninsula | **Sample type** | type bred line |  |
-| [2a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626143/) (SAMEA114626143) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [3](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604921/) (SAMEA114604921) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [30](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604948/) (SAMEA114604948) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [37](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577328/) (SAMEA115577328) | Arabian Peninsula | **Sample type** | type bred line |  |
@@ -66,13 +64,9 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | [41](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577330/) (SAMEA115577330) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [42](https://www.ncbi.nlm.nih.gov/biosample/SAMEA115577331/) (SAMEA115577331) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [5](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604923/) (SAMEA114604923) | Arabian Peninsula | **Sample type** | type bred line |  |
-| [5a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626144/) (SAMEA114626144) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [6](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604924/) (SAMEA114604924) | Arabian Peninsula | **Sample type** | type bred line |  |
-| [6a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626145/) (SAMEA114626145) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [7](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604925/) (SAMEA114604925) | Arabian Peninsula | **Sample type** | type bred line |  |
-| [7a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626146/) (SAMEA114626146) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [8](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604926/) (SAMEA114604926) | Arabian Peninsula | **Sample type** | type bred line |  |
-| [8a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626147/) (SAMEA114626147) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [9](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114604927/) (SAMEA114604927) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [Animal sample from father of Camelus dromedarius (Arabian camel) for VGP reference genome, mCamDro2](https://www.ncbi.nlm.nih.gov/biosample/SAMN39296381/) (SAMN39296381) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [Animal sample from mother of Camelus dromedarius (Arabian camel) for VGP reference genome, mCamDro3](https://www.ncbi.nlm.nih.gov/biosample/SAMN39296382/) (SAMN39296382) | Arabian Peninsula | **Sample type** | type bred line |  |
@@ -122,6 +116,13 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | [SFR_2](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626132/) (SAMEA114626132) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [SWFR](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626134/) (SAMEA114626134) | Arabian Peninsula | **Sample type** | type bred line |  |
 | [WED_1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626128/) (SAMEA114626128) | Arabian Peninsula | **Sample type** | type bred line |  |
+| [10a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626148/) (SAMEA114626148) | Awarik | **Sample type** | type bred line |  |
+| [1a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626142/) (SAMEA114626142) | Awarik | **Sample type** | type bred line |  |
+| [2a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626143/) (SAMEA114626143) | Awarik | **Sample type** | type bred line |  |
+| [5a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626144/) (SAMEA114626144) | Awarik | **Sample type** | type bred line |  |
+| [6a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626145/) (SAMEA114626145) | Awarik | **Sample type** | type bred line |  |
+| [7a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626146/) (SAMEA114626146) | Awarik | **Sample type** | type bred line |  |
+| [8a](https://www.ncbi.nlm.nih.gov/biosample/SAMEA114626147/) (SAMEA114626147) | Awarik | **Sample type** | type bred line |  |
 | [Camelus dromedarius (Targui breed)](https://www.ncbi.nlm.nih.gov/biosample/SAMN04455907/) (SAMN04455907) | — | **QC failure** | QC fail: missingness above 0.50 (f_miss 0.57); depth below 5× (3.2×) | [DEC3](decisions.md#dec3) |
 | [Drom800](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365959/) (SAMN03365959) | — | **QC failure** | duplicate of SAMN03252735 | [DEC11](decisions.md#dec11) |
 | [Drom806](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365961/) (SAMN03365961) | — | **Sample type** | type bred line |  |
@@ -129,10 +130,10 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | [Drom820](https://www.ncbi.nlm.nih.gov/biosample/SAMN03365963/) (SAMN03365963) | — | **Sample type** | type bred line | [DEC4](decisions.md#dec4) |
 | [Hybrid3](https://www.ncbi.nlm.nih.gov/biosample/SAMN26082892/) (SAMN26082892) | — | **Sample type** | type bred line |  |
 | [Hybrid4](https://www.ncbi.nlm.nih.gov/biosample/SAMN26082893/) (SAMN26082893) | — | **Sample type** | type bred line |  |
-| [ID2](https://www.ncbi.nlm.nih.gov/biosample/SAMN25390691/) (SAMN25390691) | — | **QC failure** | duplicate of SAMN06759213 | [DEC9](decisions.md#dec9), [DEC13](decisions.md#dec13) |
+| [ID2](https://www.ncbi.nlm.nih.gov/biosample/SAMN25390691/) (SAMN25390691) | — | **QC failure** | duplicate of SAMN06759213 | [DEC13](decisions.md#dec13), [DEC20](decisions.md#dec20) |
 | [Sample_192](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759211/) (SAMN06759211) | — | **Sample type** | type bred line | [DEC7](decisions.md#dec7) |
 | [Sample_194](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759212/) (SAMN06759212) | — | **Sample type** | type bred line | [DEC12](decisions.md#dec12) |
-| [Sample_199](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759213/) (SAMN06759213) | — | **Sample type** | type bred line | [DEC9](decisions.md#dec9), [DEC13](decisions.md#dec13) |
+| [Sample_199](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759213/) (SAMN06759213) | — | **Sample type** | type bred line | [DEC13](decisions.md#dec13), [DEC20](decisions.md#dec20) |
 | [Sample_200](https://www.ncbi.nlm.nih.gov/biosample/SAMN06759214/) (SAMN06759214) | — | **QC failure** | duplicate of SAMN06759212 | [DEC12](decisions.md#dec12) |
 | [TrD](https://www.ncbi.nlm.nih.gov/biosample/SAMN07962211/) (SAMN07962211) | — | **Sample type** | type bred line | [DEC18](decisions.md#dec18) |
 | [US1](https://www.ncbi.nlm.nih.gov/biosample/SAMEA4516826/) (SAMEA4516826) | — | **Sample type** | type bred line |  |
@@ -143,14 +144,6 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | [YaD](https://www.ncbi.nlm.nih.gov/biosample/SAMN07962184/) (SAMN07962184) | — | **Sample type** | type bred line |  |
 
 </details>
-
-## Open questions
-
-1 question is still open. The interim answers below are applied in these tables until a decision is made.
-
-| Decision | Question | Interim answer | Samples |
-| --- | --- | --- | --- |
-| [DEC9](decisions.md#dec9) | Should the Sample_199 genome (also SAMN25390691), whose Bactrian-marker tracts cover about 228 Mb with a 55 Mb tract, be flagged as a recent backcross rather than noted as introgression? | interim: introgression note only, no hybrid flag. | 2 |
 
 ## DNA quality
 
@@ -183,9 +176,9 @@ Filtered F against median genotype depth: the declared hybrids and Sample_192 st
 
 ## Population structure
 
-![Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels separate on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.](figures/pca.png)
+![Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels form a separate population on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.](figures/pca.png)
 
-Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels separate on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.
+Genetic structure of the passing camels (all bred line): fitted samples are solid; flagged hybrids are projected (hollow). The seven Awarik camels form a separate population on PC1 and four Omani camels of PRJEB66318 on PC3; all other samples, Iranian and African ones included, form one cloud.
 
 98 fitted, 3 projected, 8 not in the PCA. 33,585 SNPs on the autosomal panel. Percentages show variance in the fit.
 
@@ -201,11 +194,29 @@ Filtered KING against IBS0: the six same-genome pairs sit at KING 0.5 with no op
 
 [5778 of 5886 possible pairs (TSV)](kinship.tsv) among 109 samples were measured. 108 pairs have no usable measurement; a missing pair is not evidence that two samples are unrelated. [Reviewed pairs (TSV)](pairs.tsv) records the decisions.
 
+## Arabian
+
+![Arabian](figures/arabian.png)
+
+## Parents
+
+![Parents](figures/parents.png)
+
+## Tracts
+
+![Tracts](figures/tracts.png)
+
 ## Populations
 
 ### Arabian Peninsula
 
-90 samples. Domestic dromedaries sampled on the Arabian Peninsula (Oman, Kuwait, Saudi Arabia, Qatar, UAE, Qatar-Jordan border). The studies that sampled most of them find one weakly structured gene pool: ADMIXTURE cross-validation is lowest at K = 1 across Saudi, Kuwaiti and Omani populations [P2:Results] [P5:Results] and within Oman [P1:Results], with "substantial" admixture; P4 finds only a Saudi-Oman gradient on PC1 (3%) with Kuwait intermediate and no racing/non-racing split [P4:Results]. The report PCA (pca/) agrees: these samples form one cloud with internal structure: the seven Awarik camels of southwest Saudi Arabia separate on PC1 (4.0%), as in P2, and are more homozygous (filtered F 0.24-0.39), and four Omani camels of PRJEB66318 separate on PC3 (1.6%). These are kept inside the broad group (POLICY 42); analysts should allow for them. Qatar, UAE and Saudi animals of P6, P7, P10 and the VGP trio parents are extrapolated from their sampling places and their PCA positions within the cloud, not from a study assignment. Samples from the USA, Austria (North African and Canary Islands parentage), Kenya, Sudan, Pakistan, Algeria and Iran are left unassigned: too few per region and no published grouping in the sources read; the Iranian camels also carry Bactrian introgression ([DEC8](decisions.md#dec8)). Membership ignores QC and duplicates ([DEC19](decisions.md#dec19)).
+83 samples. Domestic dromedaries sampled on the Arabian Peninsula (Oman, Kuwait, Saudi Arabia, Qatar, UAE, Qatar-Jordan border). The studies that sampled most of them find one weakly structured gene pool: ADMIXTURE cross-validation is lowest at K = 1 across Saudi, Kuwaiti and Omani populations [P2:Results] [P5:Results] and within Oman [P1:Results], with "substantial" admixture; P4 finds only a Saudi-Oman gradient on PC1 (3%) with Kuwait intermediate and no racing/non-racing split [P4:Results]. The seven Awarik camels are assigned separately. Four Omani camels of PRJEB66318 separate on PC3 (1.6%), so some internal structure remains. Qatar, UAE and Saudi animals of P6, P7, P10 and the VGP trio parents are extrapolated from their sampling places and their PCA positions within the cloud, not from a study assignment. Samples from the USA, Austria (North African and Canary Islands parentage), Kenya, Sudan, Pakistan, Algeria and Iran are left unassigned: too few per region and no published grouping in the sources read; the Iranian camels also carry Bactrian introgression ([DEC8](decisions.md#dec8)). Membership ignores QC and duplicates ([DEC21](decisions.md#dec21)).
+
+### Awarik
+
+7 samples. Seven Awarik camels from southwest Saudi Arabia (PRJEB66318, labels 1a, 2a, 5a, 6a, 7a, 8a and 10a) [P2:Supplementary Table S1]. They separate on PC1 in the original analysis [P2:Results] and in the report PCA (PC1 0.306–0.368 versus at most 0.020 for other camels, pca/pca.tsv). This separation supports a distinct analysis group despite the broader study favouring K = 1 by cross-validation ([DEC21](decisions.md#dec21)).
+
+[Sample notes for *Camelus dromedarius*](notes.md)
 
 ## Evidence and history
 
@@ -213,4 +224,4 @@ Filtered KING against IBS0: the six same-genome pairs sit at KING 0.5 with no op
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

@@ -38,7 +38,8 @@ Islands, North Africa), which would also leave the fields empty. No map is shown
 - **PRJEB66318 (P2, P3).** Exact or prefix matches for 18 names; Camel-DNA-1, -3, -4 (SAMEA114626139-41) are named only
   in P3 Table S10 and are probably P2's Hadana camels (same count and depth order). The Hadana label appears only in
   `location_notes` as inferred.
-- **PRJEB82798 (P4).** Matched by count (11 new Omani racing camels); P4 Table S1 not obtained.
+- **PRJEB82798 (P4).** P4 Table S1 (obtained 2026-12-23) lists the 11 new Omani racing camels as Racing_1-3 and
+  Racing_5-12, the sheet names exactly; matched by name.
 - **PRJEB15365 (P6).** US names match exactly; the five Qatar records (QA45, QA48, QA49, QA69, QC70) match P6's QA1-QA5
   by country and count only.
 
@@ -75,8 +76,8 @@ homozygotes rise with cohort frequency (`c_hom` 0.0050 against a project median 
 (0.042 against 0.072-0.089); median KING +0.059, the species maximum, so it is the highest-KING partner of about 90
 animals from every collection. Prediction checked: a regional cause would concentrate the excess; instead the
 heterozygote rate is 1.19-1.55x the project median on all 36 autosomes and the imbalanced share is raised on each
-(`chromosome_stats.tsv`). Alternatives: depth (peers at 8.1-8.7x are ordinary), hybrid ancestry (no marker allele at
-the Bactrian-marker sites), population structure or admixture (would give balanced heterozygotes and would not raise
+(`chromosome_stats.tsv`). Alternatives: depth (peers at 8.1-8.7x are ordinary), hybrid ancestry (one heterozygote among
+8,281 callable Bactrian-associated markers), population structure or admixture (would give balanced heterozygotes and would not raise
 sharing with every population), DNA damage (private sites ordinary; the excess sits at shared sites; the C>T skew
 fraction rises with every class). The pattern fits DNA from more than one camel (plausible for pooled hair bulbs) but
 no mixture is documented and no donor is identified, so `qc_problems` names only the observed abnormality:
@@ -116,7 +117,9 @@ carry no ALT allele among at least 40 calls: 15,530 sites. Controls: 27,119 site
 | non-Iranian controls (4 tested) | 14,400-15,507 | 0 | 0 | 100% | none |
 
 (Tracts: windows of 20 consecutive called markers with at least 80% marker alleles, merged.) On markers defined by
-one hybrid, the other is heterozygous at about 91%.
+one hybrid, the other is heterozygous at about 91%. The same marker definition applied to the Omani hair
+sample SAMEA114604943, excluded from marker selection, gives 8,280 homozygous reference calls and one
+heterozygote. The four non-Iranian controls in the table helped define the markers.
 
 - **SAMN26082892, SAMN26082893 (DEC6).** Direct identification by record ("the offspring of dromedary and Bactrian
   camels"), corroborated by genetics: heterozygous at every marker on every autosome, filtered F -2.33 and -2.45 with
@@ -126,9 +129,9 @@ one hybrid, the other is heterozygous at about 91%.
 - **SAMN06759211, Sample_192 (DEC7), inferred.** P12 reports Bactrian introgression "at least in one dromedary" of its
   four Iranian dromedaries without naming it. Prediction: that animal should carry the hybrids' non-dromedary alleles
   in long tracts and stand apart from the other three. Result: about half its marker-site alleles are non-dromedary,
-  in tracts on all 36 autosomes covering 1,479 Mb, with whole chromosomes homozygous for the marker allele
-  (CM070328.1, 304 of 353; CM070336.1, 340 of 454) and others free of it (CM070330.1 half hom-ref): a multi-generation
-  cross (an F2-like mosaic), not old introgression. The other three P12 animals carry markers at 7.5-9.8% only.
+  in tracts on all 36 autosomes covering 1,479 Mb, with high proportions of homozygous marker calls
+  (CM070328.1, 304 of 353; CM070336.1, 340 of 454) and fewer elsewhere (CM070330.1, 193 hom-ref and 188 heterozygous): a multi-generation
+  cross (an F2-like mosaic), not old introgression. The other three P12 animals carry markers at 7.5-9.9% only.
   Alternatives: kinship to the hybrids cannot place markers absent from 98 dromedaries on every chromosome; mixed DNA
   is excluded by balanced allele ratios (`ab_shift` 0.005, normal `c_hom`); batch is excluded because the three
   batch-mates lack the pattern; mapping artefacts would affect every sample. The identification route is comparison
@@ -138,16 +141,20 @@ one hybrid, the other is heterozygous at about 91%.
   `possible hybrid`, because the donor's species is not unresolved. Confidence moderate-high. Independent reviewer: same
   flag, moderate-high.
 - **Other Iranian dromedaries (DEC8).** SAMN06759212/06759214, SAMN06759213/SAMN25390691, SAMN07962184 and SAMN07962211
-  carry marker alleles at 5.7-9.8% of sites, almost all heterozygous, 72-87% of them in dense tracts (93-229 Mb on
+  carry marker alleles at 5.7-9.9% of sites, almost all heterozygous, 72-87% of them in dense tracts (93-229 Mb on
   12-22 autosomes). Within a tract they carry the non-dromedary haplotype at most markers, which Iranian-private
   dromedary variation would not produce at sites where both hybrids are heterozygous; so these are introgressed
-  tracts, consistent with hybridisation being "commonplace" in Iran (P7). The scale (heterozygous, a minority of
-  chromosomes) fits introgression several generations back. Note `introgression: ...`; no flag, no exclusion, no
-  projection (POLICY 48). Confidence low-moderate on the boundary.
-- **Open question DEC9.** The Sample_199 genome (SAMN06759213, and its copy SAMN25390691) has the most (228 Mb, about
-  12% of the autosomes, longest tract 55 Mb), roughly what a backcross three generations after an F1 would carry.
-  POLICY 48 sets no cutoff; the independent reviewer suggested Tim decide whether this is a "recent backcross" to flag.
-  Interim: note only. It changes no count (all samples are bred line); only the PCA would project it if flagged.
+  tracts, consistent with hybridisation being "commonplace" in Iran (P7). These genomes carry the marker allele at a minority of sites, almost
+  always in heterozygous calls. We record introgression under POLICY 48. Timing remains uncertain.
+- **Sample_199 and ID2 (DEC20, settling DEC9).** Tim retained the introgression note for both records of this
+  genome (DEC13). Sample_199 carries the marker allele at 1,495 of 15,104 callable sites (9.9%), ID2 at
+  1,441 of 14,646 (9.8%). Only 13 calls in each are homozygous for that allele. The pattern resembles the
+  other introgressed Iranian genomes and falls well short of Sample_192.
+- **Sensitivity to gaps.** The apparent 55 Mb run on chromosome 14 includes a gap of about 10 Mb between
+  called markers. After merging the dense windows described above, split each span wherever consecutive
+  called markers are more than 2 Mb apart. The longest remaining span anywhere in Sample_199 is 11.1 Mb
+  (13.5 Mb in ID2), compared with 14.9 Mb in Sample_194. This check illustrates uncertainty about tract
+  continuity on the thinned panel. It does not establish a tract boundary or date a cross.
 
 ## Kinship calibration (DEC10)
 
@@ -191,7 +198,9 @@ non-duplicate pairs share 45-46%). Twins are rare in camels and none is document
   `compatible`. P4 excluded two racing samples for IBS > 95% and one for low call rate, which fits these duplicates and
   Racing_3's lower depth (11.2x). Path: SAMEA117485871-SAMEA117485877 keeps SAMEA117485877, then
   SAMEA117485876-SAMEA117485877 and SAMEA117485871-SAMEA117485876 keep SAMEA117485876; the final representative is
-  SAMEA117485876 (21.4x).
+  SAMEA117485876 (21.4x). Update 2026-12-23: P4 Table S3 (per-sample FROH of the analysed set) omits exactly
+  Racing_3, Racing_10 and Racing_11, so P4's three exclusions are the three copies failed here (DEC14, DEC15
+  confirmed; no new decision).
 - **SAMEA117485872 (Racing_5) and SAMEA117485878 (Racing_11), DEC15.** Identical; `compatible`; keep
   SAMEA117485872 (21.0x over 20.9x).
 
@@ -205,7 +214,7 @@ non-duplicate pairs share 45-46%). Twins are rare in camels and none is document
 - **SAMN06759211 with SAMN26082892 (0.241) and with SAMN26082893 (0.260).** Same inflation from shared non-dromedary
   tracts; over 1,000 opposite homozygotes each. `uncertain`, low, `none`.
 
-## Default cohort, PCA and populations (DEC17, DEC19)
+## Default cohort, PCA and populations (DEC17, DEC21)
 
 No sample is wild or possibly wild, so `unrelated.tsv` has no candidates and the default cohort is empty by
 derivation, not by exclusion. Sequenced 109; individual WGS of the species 109; QC pass 101 (fails: one mate-pair-only
@@ -213,9 +222,10 @@ sample, one judgement failure, six duplicate copies); passing wild 0; selected 0
 
 The report PCA fits the 98 passing non-hybrid samples (33,585 sites) and projects the three flagged hybrids. PC1
 (4.0%) separates the seven Awarik camels; PC2 (2.5%) runs from Kuwaiti and Saudi to Omani camels; PC3 (1.6%) separates
-four Omani camels of PRJEB66318 (S26, S42, S43, S45). This matches P2 and P4. One broad `Arabian Peninsula` population
-(90 samples) is assigned with that internal structure noted; non-Arabian and Iranian samples stay unassigned
-(DEC19).
+four Omani camels of PRJEB66318 (S26, S42, S43, S45). This matches P2 and P4. Tim separated the seven Awarik camels
+(PRJEB66318) as their own population (DEC21). They occupy PC1 scores of 0.306–0.368, while the next highest
+score is 0.020. P2 also distinguishes them on PC1. The other 83 Arabian Peninsula samples remain together
+and 19 samples remain unassigned. Membership counts include all records before QC and duplicate removal.
 
 ## Independent review
 
@@ -225,24 +235,24 @@ hybrids and Sample_192 (agreed; it re-ran the marker test and a contiguity analy
 notes for the other Iranian samples (agreed, low-moderate, and suggested Tim decide the Sample_199 case: DEC9); the four
 same-genome sets with the same representatives (agreed, high); all samples bred line (agreed, high); data types for
 SAMN04455907, SAMN03365963 and the PRJNA276064 double runs (agreed); the Hybrid3-Hybrid4 relationship uncertain
-(agreed). No disagreement remains apart from the open DEC9.
+(agreed). Tim resolved DEC9 in DEC20.
 
 ## Sign-off
 
 - Date 2026-12-21; reviewer v2-b19; baseline commit d429668 (POLICY rulings up to 55 applied).
 - Sources checked: all 17 BioProjects traced; source papers read for 14 (P1-P4, P6-P8, P10-P15) with supplements where
   archived; P5, P9 and P16 read and rejected as reuse; ENA run reports and experiment XML, NCBI BioProject records and
-  the assembly sequence report. P2 and P4 were supplied by a person on 2026-12-20. Gaps: P4 Supplementary Table S1
-  (Google Sheets; per-sample racing IDs) not obtained; no paper found for PRJNA808262 (hybrids) or the VGP trio-parent
+  the assembly sequence report. P2 and P4 were supplied by a person on 2026-12-20. P4 Supplementary Table S1
+  was obtained on 2026-12-23 (see update below). Gaps: no paper found for PRJNA808262 (hybrids) or the VGP trio-parent
   projects PRJNA1141624/PRJNA1141699; P1 gives no per-sample link between its S-IDs and the 30 BioSamples.
 - Independent check: a Fable reviewer read the evidence and rules for the six consequential questions and agreed with
   every call; it suggested a human decide DEC9.
 - Counts: sequenced 109; individual WGS of the species 109; QC pass 101; passing wild 0; candidates 0; selected 0.
   The default cohort is empty because the species is domestic (wild form extinct).
-- Open decisions: DEC9 (whether the Sample_199/ID2 genome's Bactrian tracts make it a recent backcross; interim note
-  only; no count changes).
+- Open decisions: none. DEC20 and DEC21 record human review of ancestry and populations.
 - Validation: `python3 src/validate.py camelus-dromedarius` reports 0 errors and 0 warnings.
 - Material warnings and caveats: the Targui genome fails only because the sheet omits its PCR-free runs; the PRJNA276064
   sheet entries double-count reads (proposals.md).
 - Report: `report.html` and `papers.md` regenerated and inspected (usable-sample summary, collections, decisions,
   QC failures and flags, QC, heterozygosity, PCA and relatedness figures, populations, notes for reanalysis).
+- Updated: new papers (P4), 2026-12-23, f-13: P4 Supplementary Tables S1-S11 filed; Table S1 matches the 11 PRJEB82798 BioSamples by name (was by count) and Table S3 shows P4's three excluded racing samples are Racing_3, Racing_10 and Racing_11, the copies failed under DEC14/DEC15 (confirmed); racing status added to PRJEB75021 notes and Dhofar mountains to six PRJEB66318 notes; no change to calls; counts unchanged.
