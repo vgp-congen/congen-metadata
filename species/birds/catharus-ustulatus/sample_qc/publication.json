@@ -5,18 +5,19 @@
   "group": "birds",
   "assembly": "GCA_009819885.2",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-m56",
-    "released_on": "2026-12-23",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-27",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-27",
+    "accepted_commit": "06c9e6bee264ac1e3ade0130cec9590a1c8f0c59",
     "note": null
   },
   "agents": [
     "v2-b41",
-    "v2-m56"
+    "v2-m56",
+    "f-30"
   ],
   "counts": {
     "sequenced": 50,
@@ -36,7 +37,7 @@
     {
       "name": "coastal subspecies group",
       "assigned": 9,
-      "evidence": "Allopatric coastal parental birds named by P1 (Vancouver and Sunshine Coast pools, the Vancouver genome bird) and P3 (Porpoise Bay and Pacific Spirit Park parental adults); they form the negative end of PC1 in the report PCA (PC1 9% of variance), where the Costa Rica wintering bird SAMN21302709 falls with them (its breeding population is not recorded, so its membership rests on genetics alone). SAMN03353681 and SAMN35616344 are the same bird. P1 found the coastal and inland groups differentiated, with the hybrid zone between them.",
+      "evidence": "Allopatric coastal parental birds named by P1 (Vancouver and Sunshine Coast pools, the Vancouver genome bird) and P3 (Porpoise Bay and Pacific Spirit Park parental adults); the fitted coastal birds form the positive end of PC1 in the report PCA (PC1 9% of variance), where the Costa Rica wintering bird SAMN21302709 falls with them (its breeding population is not recorded, so its membership rests on genetics alone). SAMN03353681 and SAMN35616344 are the same bird. P1 found the coastal and inland groups differentiated, with the hybrid zone between them.",
       "pass_qc": 5,
       "wild_pass": 5,
       "selected": 5,
@@ -45,7 +46,7 @@
     {
       "name": "inland subspecies group",
       "assigned": 9,
-      "evidence": "Allopatric inland birds named by P1 (Kelowna and Kamloops pools) and P3 (Kamloops parental adults), the Kamloops VGP reference bird, and the boreal museum birds from Minnesota and Maine; all lie at the positive end of PC1. Membership of the Minnesota and Maine birds rests on their PCA position and breeding-season boreal origin; the group spans a wide area from British Columbia to Maine, and finer structure is not resolved here.",
+      "evidence": "Allopatric inland birds named by P1 (Kelowna and Kamloops pools) and P3 (Kamloops parental adults), the Kamloops VGP reference bird, and the boreal museum birds from Minnesota and Maine; the fitted inland birds lie at the negative end of PC1. Membership of the Minnesota and Maine birds rests on their PCA position and breeding-season boreal origin; the group spans a wide area from British Columbia to Maine, and finer structure is not resolved here.",
       "pass_qc": 7,
       "wild_pass": 7,
       "selected": 4,
@@ -126,6 +127,17 @@
       "decisions": []
     },
     {
+      "sample_id": "SAMN35616344",
+      "label": "KF01K01",
+      "population": "coastal subspecies group",
+      "category": "QC failure",
+      "reason": "duplicate of SAMN03353681",
+      "retained": null,
+      "decisions": [
+        "DEC19"
+      ]
+    },
+    {
       "sample_id": "SAMN35616346",
       "label": "KF08K03",
       "population": "coastal subspecies group",
@@ -156,18 +168,6 @@
       "retained": null,
       "decisions": [
         "DEC1"
-      ]
-    },
-    {
-      "sample_id": "SAMN03353681",
-      "label": "genome_reads",
-      "population": "coastal subspecies group",
-      "category": "QC failure",
-      "reason": "duplicate of SAMN35616344",
-      "retained": null,
-      "decisions": [
-        "DEC3",
-        "DEC6"
       ]
     },
     {
@@ -462,40 +462,21 @@
     },
     {
       "bioproject": "PRJNA1130443",
-      "heading": "PRJNA1130443 1",
-      "anchor": "prjna1130443-1",
+      "heading": "PRJNA1130443",
+      "anchor": "prjna1130443",
       "title": "Comparative phylogeography of North American migratory birds",
       "status": "matched",
       "source": "P10",
       "citation": "Pegan TM, Kimmitt AA, Benz BW, Weeks BC, Aubry Y, Burg TM, Hudon J, Jones AW, Kirchman JJ, Ruegg KC, Winger BM (2025). Long-distance seasonal migration to the tropics promotes genetic diversity but not gene flow in boreal birds. Nature Ecology & Evolution",
       "doi": "10.1038/s41559-025-02699-3",
       "url": "https://doi.org/10.1038/s41559-025-02699-3",
-      "link": "bioproject_link",
-      "scope": "runs",
+      "link": "data_availability",
+      "scope": "project",
       "samples": [
         "SAMN42203754"
       ],
       "runs": [
-        "SRR29663737"
-      ],
-      "n_samples": 1
-    },
-    {
-      "bioproject": "PRJNA1130443",
-      "heading": "PRJNA1130443 2",
-      "anchor": "prjna1130443-2",
-      "title": "Comparative phylogeography of North American migratory birds",
-      "status": "none found",
-      "source": null,
-      "citation": null,
-      "doi": null,
-      "url": null,
-      "link": "none",
-      "scope": "runs",
-      "samples": [
-        "SAMN42203754"
-      ],
-      "runs": [
+        "SRR29663737",
         "SRR32479977"
       ],
       "n_samples": 1
@@ -508,7 +489,7 @@
       "caption": "Breeding-season sites in British Columbia, Alaska, Washington, Minnesota and Maine, plus one wintering bird from Costa Rica; parental coastal and inland birds lie either side of the Coast Mountains hybrid zone.",
       "options": "",
       "color_by": "group",
-      "note": "17 of 50 samples have no coordinates and are not shown (Hybrid-zone juveniles with radio tags 10, Coastal and inland pools (migratory divide study) 4, Hybrid-zone GBS lanes 2, Hybrid-zone adults with archival tags 1). Marker size shows the number of samples at a site."
+      "note": "6 of 50 samples have no coordinates and are not shown (Coastal and inland pools (migratory divide study) 4, Hybrid-zone GBS lanes 2). Marker size shows the number of samples at a site."
     },
     {
       "name": "pca",
@@ -516,12 +497,12 @@
       "caption": "PC1 separates coastal from inland ancestry, with hybrid-zone birds spread between the parental samples.",
       "options": "1-2 1-3",
       "color_by": "group",
-      "note": "34 fitted, 0 projected, 16 not in the PCA. 14,947 SNPs on the autosomal panel. Percentages show variance in the fit."
+      "note": "34 fitted, 0 projected, 16 not in the PCA. 15,201 SNPs on the autosomal panel. Percentages show variance in the fit."
     },
     {
       "name": "qc",
       "file": "figures/qc.png",
-      "caption": "Most Texas A&M libraries leave 24-43% of QC sites uncalled even at 18-29x; six low-coverage birds fall below 5x.",
+      "caption": "Missingness varies widely among the 11 high-depth PRJNA979932 libraries. Six individual birds fall below 5×.",
       "options": "",
       "color_by": "bioproject",
       "note": "50 of 50 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
@@ -533,6 +514,18 @@
       "options": "compare",
       "color_by": "group",
       "note": "44 of 50 samples have filtered estimates. Pipeline F is available for 44 of them."
+    },
+    {
+      "name": "coverage",
+      "file": "figures/coverage.png",
+      "caption": "",
+      "added_by": "human"
+    },
+    {
+      "name": "populations",
+      "file": "figures/populations.png",
+      "caption": "",
+      "added_by": "human"
     }
   ],
   "kinship": {

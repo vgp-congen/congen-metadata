@@ -1,12 +1,12 @@
 # *Catharus ustulatus* · Review decisions
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Summary](README.md)
 
 **15 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
 | Decision | Topic | Question | Status |
 | --- | --- | --- | --- |
-| [DEC6](#dec6) | Duplicates | Are the 2015 genome bird and PRJNA979932 KF01K01 the same animal, and which sample is kept? | settled |
+| [DEC19](#dec19) | Duplicates | Are the 2015 genome bird and PRJNA979932 KF01K01 the same animal, and which sample is kept? | settled |
 | [DEC1](#dec1) | Data type | Are the four PRJNA275819 population samples pools of several birds? | settled |
 | [DEC3](#dec3) | Data type | Which library type do the sheet runs of the 2015 genome bird use? | settled |
 | [DEC4](#dec4) | Data type | Are the reference bird's sheet runs 10x linked reads? | settled |
@@ -17,25 +17,33 @@ Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README
 | [DEC8](#dec8) | Other | Are the current genotypes of KF16K01 and KF14K01 usable without further checks? | settled |
 | [DEC9](#dec9) | Other | Do the weaker homozygote-read signals in KF09K01 and LF09K01 affect use? | settled |
 | [DEC10](#dec10) | Other | Where did the birds recorded as "Canada: Washington" or "Canada: Alaska" come from? | settled |
-| [DEC11](#dec11) | Other | What provenance can be given for PRJNA979932 birds without record localities? | settled |
 | [DEC15](#dec15) | Other | Which biological populations can be assigned? | settled |
-| [DEC12](#dec12) | Metadata | Which paper generated the PRJNA1024534 sheet runs? | settled |
-| [DEC13](#dec13) | Metadata | Which papers generated the two runs of SAMN42203754? | settled |
+| [DEC17](#dec17) | Other | What provenance can be given for PRJNA979932 birds without record localities? | settled |
+| [DEC16](#dec16) | Metadata | Which paper generated the PRJNA1024534 sheet runs? | settled |
+| [DEC18](#dec18) | Metadata | Which papers generated the two runs of SAMN42203754? | settled |
 
-## DEC6
+## DEC19
 
 **Are the 2015 genome bird and PRJNA979932 KF01K01 the same animal, and which sample is kept?**
 
-Duplicates · Settled by an agent · 2026-12-21 · Affects SAMN03353681; SAMN35616344
+Duplicates · Settled by Tim (human) · 2026-12-27 · Affects SAMN03353681; SAMN35616344
 
-Same genome, records match (band ID KF01K01, male, Vancouver): keep SAMN35616344 (higher depth); SAMN03353681 fails as its duplicate.
+Same genome, records match. Keep SAMN03353681 (mate-pair libraries) for broader usable coverage. SAMN35616344 fails as its duplicate.
 
 **Rationale**  
-genetics at high confidence plus matching ID
+Matching band ID and high-confidence genetic identity. SPEC 7.4 depth exception after comparing shared calls, chromosome coverage and retention among peers.
 
 **Evidence**  
-pairs.tsv; kinship/pairs_stats.tsv; P1 (Methods, Table S1); P3 sd03; P6 SWTH_trait_data; P14 Appendix 1  
+pairs.tsv and calls.md, KF01K01 comparison. kinship/samples_stats.tsv, kinship/pairs_stats.tsv and kinship/chromosome_stats.tsv. P1 Methods and Table S1, P6 SWTH_trait_data.  
 Policy 13, 22, 34
+
+<details>
+<summary>Earlier decisions · DEC6</summary>
+
+**DEC6** · 2026-12-21 · agent  
+Same genome, records match (band ID KF01K01, male, Vancouver): keep SAMN35616344 (higher depth); SAMN03353681 fails as its duplicate.
+
+</details>
 
 ## DEC1
 
@@ -187,21 +195,6 @@ record country is an entry error; paper rows agree with coordinates
 BioSamples geo_loc_name and lat_lon; P6 Table S1 and SWTH_trait_data; P3 Methods  
 Policy 9
 
-## DEC11
-
-**What provenance can be given for PRJNA979932 birds without record localities?**
-
-Other · Settled by an agent · 2026-12-21 · Affects PRJNA979932
-
-Juveniles: Canada: British Columbia (P3 tagged juveniles only at Pemberton, Tatlayoko and Bella Coola), no coordinates. Parental adults and LF11K02: P6 release sites and coordinates. LF09K01: no place (tagging sites span three jurisdictions).
-
-**Rationale**  
-shared precision across plausible sites
-
-**Evidence**  
-P3 Methods and sd03; P6 SWTH_trait_data and Table S1  
-Policy 9
-
 ## DEC15
 
 **Which biological populations can be assigned?**
@@ -217,32 +210,71 @@ published subspecies groups and PC1 structure
 P1; P3; P6; P7; pca/pca.tsv; populations.tsv  
 Policy 42
 
-## DEC12
+## DEC17
+
+**What provenance can be given for PRJNA979932 birds without record localities?**
+
+Other · Settled by an agent · 2026-12-23 · Affects SAMN35616070; SAMN35616229; SAMN35616267; SAMN35616268; SAMN35616269; SAMN35616303; SAMN35616306; SAMN35616311; SAMN35616313; SAMN35616316; SAMN35616355
+
+Juveniles: Canada: British Columbia, Pemberton, with P4 Table S1 release coordinates (tagging site; natal site unknown). LF09K01: Canada: British Columbia, Hope, with P4 Table S1 coordinates. Parental adults and LF11K02 keep P6 release sites and coordinates (unchanged).
+
+**Rationale**  
+per-bird release site in the paper table
+
+**Evidence**  
+P4 Table S1 and Methods; P3 Methods and sd03; P6 SWTH_trait_data and Table S1  
+Policy 9
+
+<details>
+<summary>Earlier decisions · DEC11</summary>
+
+**DEC11** · 2026-12-21 · agent  
+Juveniles: Canada: British Columbia (P3 tagged juveniles only at Pemberton, Tatlayoko and Bella Coola), no coordinates. Parental adults and LF11K02: P6 release sites and coordinates. LF09K01: no place (tagging sites span three jurisdictions).
+
+</details>
+
+## DEC16
 
 **Which paper generated the PRJNA1024534 sheet runs?**
 
-Metadata · Settled by an agent · 2026-12-21 · Affects PRJNA1024534
+Metadata · Settled by an agent · 2026-12-23 · Affects PRJNA1024534
 
-P4 (Blain et al. 2024), by its data statement and the BioProject description (the P4 abstract); P4 Table S1 not obtained, so per-bird membership is unchecked and some Washington birds may have been added for P6.
+P4 (Blain et al. 2024): its data statement names the project, the BioProject description is the P4 abstract, and P4 Table S1 lists all 17 sheet birds under PRJNA1024534 (including the Washington birds bird_Y and bird_Z_plus), so per-bird membership is now checked.
 
 **Rationale**  
-data statement plus BioProject description
+data statement plus per-bird table
 
 **Evidence**  
-P4; P6; P7; BioProject PRJNA1024534  
+P4 (Data availability statement, Table S1); P6 Table S1; BioProject PRJNA1024534  
 Policy 2
 
-## DEC13
+<details>
+<summary>Earlier decisions · DEC12</summary>
+
+**DEC12** · 2026-12-21 · agent  
+P4 (Blain et al. 2024), by its data statement and the BioProject description (the P4 abstract); P4 Table S1 not obtained, so per-bird membership is unchecked and some Washington birds may have been added for P6.
+
+</details>
+
+## DEC18
 
 **Which papers generated the two runs of SAMN42203754?**
 
-Metadata · Settled by an agent · 2026-12-21 · Affects SAMN42203754
+Metadata · Settled by an agent · 2026-12-23 · Affects SAMN42203754
 
-SRR29663737 (HiSeq 4000): P10 (Pegan et al. 2025) via the BioProject link to its preprint and the matching Dataset S1 yield. SRR32479977 (NovaSeq X): no source found.
+Both runs are P10 (Pegan et al. 2025): its data statement names PRJNA1130443; SRR29663737 (HiSeq 4000) matches the Dataset S1 yield, and SRR32479977 (NovaSeq X) is the high-coverage genome of specimen 72718 listed in Extended Data Table 2 (9.93x), resequenced from the leftover library.
 
 **Rationale**  
-yield match for one run only
+data statement plus per-specimen table
 
 **Evidence**  
-P10; P11; P12; P13; runs.tsv  
+P10 (Data availability, Methods, Extended Data Table 2); P11 Dataset S1; P12 Data S1; runs.tsv  
 Policy 2
+
+<details>
+<summary>Earlier decisions · DEC13</summary>
+
+**DEC13** · 2026-12-21 · agent  
+SRR29663737 (HiSeq 4000): P10 (Pegan et al. 2025) via the BioProject link to its preprint and the matching Dataset S1 yield. SRR32479977 (NovaSeq X): no source found.
+
+</details>

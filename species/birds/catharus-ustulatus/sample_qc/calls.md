@@ -5,20 +5,22 @@ Fresh review under SPEC 0.2 by v2-b41, 2026-12-21. 50 sheet samples in 7 BioProj
 
 ## Sources and attribution
 
-Every BioProject has a data statement or BioProject link except the VGP reference data (PRJNA1008127, none found)
-and one later run of the Minnesota specimen (SRR32479977, none found).
+Every BioProject has a data statement or BioProject link except the VGP reference data (PRJNA1008127, none found).
+Update 2026-12-23: the P10 article, P2 supplement and P4 Table S1 were filed (DEC16-DEC18); see the Sign-off line.
 
-- **PRJNA1024534 (DEC12).** P4's data statement names the project and its BioProject description is the P4
-  abstract, so P4 is the source. P4 Table S1, which lists the birds, was not obtained. Per-bird membership is
-  therefore unchecked: P6 Table S1 lists 13 of the 17 sheet birds in this project and P7 lists the hatch-year birds.
-  The unbanded Washington birds bird_Y and bird_Z_plus may have been added for P6, which names the same project. The
-  attribution does not affect any sample call.
+- **PRJNA1024534 (DEC12, superseded by DEC16).** P4's data statement names the project and its BioProject
+  description is the P4 abstract, so P4 is the source. P4 Table S1 (filed 2026-12-23) lists all 17 sheet birds under
+  PRJNA1024534, including the unbanded Washington birds bird_Y and bird_Z_plus, with release coordinates that agree
+  with the records. The earlier doubt that some Washington birds were added for P6 is resolved. The attribution does
+  not affect any sample call.
 - **PRJNA979932.** The high-coverage parental birds are described by P8's methods, but P8's own reads are RNA-seq
   in PRJNA960838 (D2). These WGS reads were released in PRJNA979932, which P3 names, and P3 sd03 lists all 22 sheet
   birds.
-- **PRJNA1130443 (DEC13).** The HiSeq run of specimen 72718 matches the P12/P11 yield (2.781 Gb). The NovaSeq X run
-  (15.9 Gb, 85% of the sample's bases) appears in no per-sample table, so it gets its own row with no source. Both
-  runs are one specimen, and the genetics show no sign of two animals (no outlier in any statistic).
+- **PRJNA1130443 (DEC13, superseded by DEC18).** The HiSeq run of specimen 72718 matches the P12/P11 yield
+  (2.781 Gb). The published P10 (filed 2026-12-23) names PRJNA1130443 in its data statement and explains the NovaSeq
+  X run (15.9 Gb, 85% of the sample's bases): P10 resequenced one male per species from the central boreal region
+  "using leftover sequencing libraries" on a NovaSeq X, and Extended Data Table 2 lists 72718 at 9.93x. Both runs are
+  P10's, of one specimen and library, now on one `bioprojects.tsv` row. The genetics show no sign of two animals.
 
 ## Pools and data types
 
@@ -53,9 +55,11 @@ and one later run of the Minnesota specimen (SRR32479977, none found).
   Canada. The coordinates lie in Washington and Alaska, P6 lists each bird in that population, and P3 places Cle Elum
   and Hyder in the USA. The country is corrected to USA and the record coordinates are kept (basis `paper`).
   BF24H02 has no record locality and takes its P6 coordinates.
-- **Locations, DEC11.** The PRJNA979932 juveniles have no record locality. P3 tagged juveniles only at Pemberton,
-  Tatlayoko and Bella Coola, so the shared precision is "Canada: British Columbia". LF09K01 gets no place, because
-  P3's adult tagging sites span British Columbia, Alaska and Washington.
+- **Locations, DEC11, superseded by DEC17.** The PRJNA979932 juveniles and LF09K01 have no record locality. DEC11
+  gave the juveniles only "Canada: British Columbia" and LF09K01 no place. P4 Table S1 (filed 2026-12-23) gives each
+  bird's release site and coordinates: the 10 juveniles at Pemberton and LF09K01 at Hope (49.38, -121.41). Birds
+  were caught, tagged and released at the site, as for the PRJNA1024534 juveniles, whose records already give
+  Pemberton. The juveniles' natal sites remain unknown (caught in August-September).
 - **SAMN35616344 (KF01K01)** has three accounts of where it was caught:
   - P1 and P6: Vancouver / Pacific Spirit, used here.
   - P14: Kamloops. The same P14 row calls the bird coastal C. u. ustulatus and its genome is coastal on PC1, so the
@@ -134,17 +138,16 @@ wording is used.
 
 ## Coverage of the Texas A&M libraries
 
-Most Texas A&M libraries, both the low-coverage Tn5 libraries and the high-depth Nextera Flex ones, leave many QC
-sites uncalled even at high depth:
-- F_MISS is 0.24-0.43 and covered bases 0.63-0.86 Gb, against 0.03-0.16 and 1.08-1.12 Gb for the other protocols.
-- Missingness rises from about 0.3 on chromosome 1 to 0.6-0.7 on the microchromosomes, with depth falling in step
-  (`chromosome_stats.tsv`; e.g. KF01K01 0.33 to 0.70).
-- KF14K02, from the same batch, is uniform (F_MISS 0.03).
+The 11 high-depth PRJNA979932 birds (17.67–29.35×) vary widely in coverage. Across the 94,789
+autosomal QC sites, missingness on chromosomes 20–40 ranges from 2.9% to 61.0% among these birds.
+In the later KF01K01 library it rises from 32.3% on chromosomes 1–5 to 61.0% on 20–40. The earlier
+mate-pair data from the same bird show 13.4% and 11.9%, respectively. These are uncalled genotypes
+divided by QC sites in each chromosome group, summed across sites before taking the ratio
+(`kinship/chromosome_stats.tsv`). The assembly has no numbered chromosome 19.
 
-This looks like a GC-related library bias. It reduces jointly callable sites but is not a sample failure. The two
-reviewers' "missingness > 0.2" flags are flags only (no fail), so criterion 3 is not met. Users should expect
-microchromosomes to be under-represented in these birds, and the cohort's summed depth is bimodal for the same
-reason: 31.7% of sites are removed by the depth filter (`filters.md`).
+The contrast within KF01K01 supports a library effect. Local GC dependence remains untested.
+Microchromosomes can be poorly represented even at high mean depth. Missingness flags alone do
+not meet criterion 3. The site depth filter removes 31.7% of sites (`kinship/filters.md`).
 
 ## Kinship (DEC5)
 
@@ -168,7 +171,7 @@ reason: 31.7% of sites are removed by the depth filter (`filters.md`).
   Each scores only 0.02-0.03 with the clean Kamloops bird KF14K02, and the strict setting gives 0.033. Two raised
   rows add up to the observed value. A third-degree link cannot be excluded. Fable read it the same way.
 
-## Identity: SAMN03353681 and SAMN35616344 (DEC6)
+## Identity: SAMN03353681 and SAMN35616344 (DEC19 supersedes DEC6)
 
 **Question.** Are the 2015 draft-genome bird (SAMN03353681, mate-pair libraries) and PRJNA979932 KF01K01
 (SAMN35616344) one animal?
@@ -182,14 +185,31 @@ reason: 31.7% of sites are removed by the depth filter (`filters.md`).
 - Depth sensitivity: stable at DP 6 (0.482), DP 10 (0.491), strict (0.489) and transversions only (0.485).
 - Parent and offspring could not share 98% of heterozygotes with 3% discordance.
 - SAMN35616344's private-site count is the cohort's lowest (63), as expected when its copy is in the cohort.
-- PLINK KING is 0.332 because the raw mate-pair calls are noisier.
+- Raw PLINK KING is 0.332. At 1,921 of the 2,142 discordant raw genotypes, one or both copies
+  have depth below eight. The filtered copies agree at 10,581 of 10,634 sites (99.50%). The
+  discordance statistic above uses sites with at least one non-reference genotype as its denominator.
 
-**Call.** Same genome, high confidence; records match. Keep SAMN35616344 by the SPEC 7.4 rule (17.67x against
-12.70x). SAMN03353681 fails as its duplicate.
+**Representative (DEC19).** Tim selected SAMN03353681 over SAMN35616344 under the SPEC 7.4
+exception for broader usable coverage. DEC6 had selected the higher mean depth. Both records
+represent KF01K01. SAMN35616344 fails as a duplicate only.
 
-The kept sample has higher missingness (0.43 against 0.15) from the Texas A&M coverage bias. The duplicate is a
-mate-pair library with 29% duplicates and noisier raw calls. Neither clearly outranks the other on quality, so no
-exception to the depth rule is made. Fable agreed.
+| Measure | SAMN03353681, mate-pair | SAMN35616344, later WGS |
+|---|---:|---:|
+| Mean depth | 12.70× | 17.67× |
+| Standard filtered autosomal calls | 34,972 | 20,001 |
+| Strict filtered calls | 9,282 | 6,993 |
+| Standard calls where ≥16 other default birds also pass | 14,771 | 14,379 |
+| Standard calls where ≥24 other default birds also pass | 5,580 | 5,879 |
+
+The mate-pair data give more filtered calls on 33 of 39 autosomes and more joint calls with 24
+of the 32 other default birds. The advantage largely disappears at high cohort call rates. For the
+peer counts, apply the standard kinship filters and count the other 32 birds at each autosomal
+QC site, excluding both copies of KF01K01. Compare the two copies on the same sites.
+
+As a dropout check, select standard filtered heterozygotes with GQ ≥40 and 35–65% alternate reads.
+Of 2,957 such mate-pair calls, 527 face a raw WGS homozygote, 505 with WGS depth below eight.
+Of 1,031 such WGS calls, 63 face a raw mate-pair homozygote, 55 with mate-pair depth below eight.
+The asymmetry is consistent with low-depth dropout. Neither copy is a truth set.
 
 ## Default cohort (DEC14)
 
@@ -214,16 +234,21 @@ Three populations:
   by PC1 position and breeding-season boreal origin.
 - **Coast Mountains hybrid zone (admixed):** defined by sampling in P3, P4 and P6, spread along PC1.
 
-PC1 (9.0% of variance in the report PCA, 14,947 sites, 33 fitted) is the coastal-inland axis. PC2 to PC4 (3.3-3.4%
+PC1 (9.0% of variance in the report PCA, 15,201 sites, 34 fitted including the reference) is the coastal-inland axis. PC2 to PC4 (3.2–3.4%
 each) mostly separate single low-coverage birds. The hybrid-zone population is not a genetic cluster; use per-bird
 ancestry (P6, P7) for analyses. The GBS lanes are unassigned.
 
+The default cohort includes five coastal, four inland and 24 hybrid-zone birds. For 23 of those
+24 birds (all except LF09K01), PC1 correlates with published coastal ancestry at r = 0.992.
+Use P7 MOESM6, Figure 2b/d source data for 18 matching birds, then P6 SWTH_trait_data for five
+additional matches. These estimates use overlapping sequencing data. The comparison checks the
+interpretation of PC1.
+
 ## Missing or unobtained material
 
-- P10 article text (paywalled; supplements and preprint read).
-- P2 Supplemental Experimental Procedures: GBS methods and how birds were split across lanes. No call depends on it.
-- P4 Table S1: per-bird list for PRJNA1024534.
-- Any source for run SRR32479977.
+- P2 per-bird lane assignment: the supplement (filed 2026-12-23) says only that all 195 birds "were run in two
+  lanes". It confirms DEC2 (each lane is many barcoded birds). No call depends on the split.
+- The P10 article, P2 supplement and P4 Table S1, listed here before, were filed on 2026-12-23.
 
 ## Sign-off
 
@@ -243,13 +268,16 @@ ancestry (P6, P7) for analyses. The GBS lanes are unassigned.
     quality).
   - Outstanding review need: a read-based contamination estimate for KF16K01 and KF14K01.
 - **Counts:** 50 sequenced; 36 pass QC; 36 passing wild; 33 candidates; 33 selected.
-  - Failures: 4 pools; 2 GBS lanes; 6 below 5x depth; 1 duplicate (SAMN03353681 of SAMN35616344); 1 DNA quality
+  - Failures: 4 pools; 2 GBS lanes; 6 below 5x depth; 1 duplicate (SAMN35616344 of SAMN03353681); 1 DNA quality
     failure by judgement (SAMN35616346).
   - Withheld from candidacy: the VGP reference bird and 2 DNA quality concerns.
 - **Open decisions:** none.
 - **Validation:** `validate.py` gives 0 errors and 0 warnings.
-- **Material notes:** the Texas A&M libraries are GC-biased (microchromosomes under-covered), and Washington and
+- **Material notes:** several Texas A&M libraries under-cover microchromosomes (GC dependence untested), and Washington and
   Alaska record countries were corrected.
 - **Report:** `report.html` and `papers.md` were generated and inspected. I checked the usable count trail
   (50 → 44 → 36 → 36 → 33 → 33), collection rows, QC failures and flags, figure captions, populations and
   reanalysis notes.
+- Updated: new papers (P2, P4, P10), 2026-12-23, f-30: P10 published article names PRJNA1130443 and its Extended Data Table 2 explains NovaSeq X run SRR32479977 as the high-coverage genome of specimen 72718, so both runs are P10 (DEC18 supersedes DEC13); P4 Table S1 confirms all 17 PRJNA1024534 sheet birds (DEC16 supersedes DEC12) and gives release sites and coordinates for the 10 PRJNA979932 radio juveniles (Pemberton) and LF09K01 (Hope) (DEC17 supersedes DEC11; location only); P2 supplement confirms DEC2 (195 birds in two GBS lanes), no change. No QC, identity or relationship call changed and no consequential change was made, so no independent reviewer was needed or run; counts unchanged (50 sequenced; 36 pass QC; 36 passing wild; 33 candidates; 33 selected); open decisions none; validate 0 errors, 0 warnings.
+
+- Human review, 2026-12-27. DEC19 reverses the duplicate representative choice in DEC6. Identity, population memberships, DNA quality decisions and cohort size are unchanged. PCA recomputed.

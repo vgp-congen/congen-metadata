@@ -1,6 +1,6 @@
 # *Catharus ustulatus* · Sample QC
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Provenance (JSON)](provenance.json)
 
 **33 of 50** samples in the default cohort across 3 populations. **36 of 50** pass QC.
 
@@ -37,10 +37,10 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [DH28H09](https://www.ncbi.nlm.nih.gov/biosample/SAMN37694826/) (SAMN37694826) | Coast Mountains hybrid zone (admixed) | **QC failure** | QC fail: depth below 5× (4.0×) |  |
 | [JF05K04](https://www.ncbi.nlm.nih.gov/biosample/SAMN37694631/) (SAMN37694631) | Coast Mountains hybrid zone (admixed) | **QC failure** | QC fail: depth below 5× (4.2×) |  |
 | [KF22K02](https://www.ncbi.nlm.nih.gov/biosample/SAMN37694689/) (SAMN37694689) | Coast Mountains hybrid zone (admixed) | **QC failure** | QC fail: depth below 5× (2.7×) |  |
+| [KF01K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616344/) (SAMN35616344) | coastal subspecies group | **QC failure** | duplicate of SAMN03353681 | [DEC19](decisions.md#dec19) |
 | [KF08K03](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616346/) (SAMN35616346) | coastal subspecies group | **QC failure** | QC fail: widespread allele-balance distortion with excess heterozygotes | [DEC7](decisions.md#dec7) |
 | [coastal_1](https://www.ncbi.nlm.nih.gov/biosample/SAMN03353677/) (SAMN03353677) | coastal subspecies group | **QC failure** | pool-seq | [DEC1](decisions.md#dec1) |
 | [coastal_2](https://www.ncbi.nlm.nih.gov/biosample/SAMN03353678/) (SAMN03353678) | coastal subspecies group | **QC failure** | pool-seq | [DEC1](decisions.md#dec1) |
-| [genome_reads](https://www.ncbi.nlm.nih.gov/biosample/SAMN03353681/) (SAMN03353681) | coastal subspecies group | **QC failure** | duplicate of SAMN35616344 | [DEC3](decisions.md#dec3), [DEC6](decisions.md#dec6) |
 | [KF14K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616348/) (SAMN35616348) | inland subspecies group | **DNA quality** | flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygotes rising with population frequency, with a raised kinship row). Check a read-based contamination estimate on the BAM | [DEC8](decisions.md#dec8) |
 | [KF16K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616351/) (SAMN35616351) | inland subspecies group | **DNA quality** | flag: DNA quality concern (allele-balance distortion and other-allele reads at homozygotes rising with population frequency, with excess heterozygotes). Check a read-based contamination estimate on the BAM | [DEC8](decisions.md#dec8) |
 | [Swainson's thrush sample for G10K-VGP reference genome](https://www.ncbi.nlm.nih.gov/biosample/SAMN12618602/) (SAMN12618602) | inland subspecies group | **Reference animal** | genome individual (mapped assembly animal) | [DEC4](decisions.md#dec4) |
@@ -80,9 +80,9 @@ Select `default_cohort = yes` in the [sample metadata (TSV)](../sample_metadata.
 | [bird_Z_plus](https://www.ncbi.nlm.nih.gov/biosample/SAMN37694654/) (SAMN37694654) | Coast Mountains hybrid zone (admixed) | pass |
 | [Catharus32](https://www.ncbi.nlm.nih.gov/biosample/SAMN21302709/) (SAMN21302709) | coastal subspecies group | pass |
 | [KE29K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616343/) (SAMN35616343) | coastal subspecies group | pass |
-| [KF01K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616344/) (SAMN35616344) | coastal subspecies group | pass |
 | [KF04K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616345/) (SAMN35616345) | coastal subspecies group | pass |
 | [KF09K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616347/) (SAMN35616347) | coastal subspecies group | pass with notes |
+| [genome_reads](https://www.ncbi.nlm.nih.gov/biosample/SAMN03353681/) (SAMN03353681) | coastal subspecies group | pass |
 | [C72718](https://www.ncbi.nlm.nih.gov/biosample/SAMN42203754/) (SAMN42203754) | inland subspecies group | pass |
 | [Catharus33](https://www.ncbi.nlm.nih.gov/biosample/SAMN21302710/) (SAMN21302710) | inland subspecies group | pass |
 | [KF14K02](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616349/) (SAMN35616349) | inland subspecies group | pass |
@@ -117,7 +117,7 @@ hybrid zone (coastal x inland subspecies groups); DNA quality note: other-allele
 
 Breeding-season sites in British Columbia, Alaska, Washington, Minnesota and Maine, plus one wintering bird from Costa Rica; parental coastal and inland birds lie either side of the Coast Mountains hybrid zone.
 
-17 of 50 samples have no coordinates and are not shown (Hybrid-zone juveniles with radio tags 10, Coastal and inland pools (migratory divide study) 4, Hybrid-zone GBS lanes 2, Hybrid-zone adults with archival tags 1). Marker size shows the number of samples at a site.
+6 of 50 samples have no coordinates and are not shown (Coastal and inland pools (migratory divide study) 4, Hybrid-zone GBS lanes 2). Marker size shows the number of samples at a site.
 
 ## Population structure
 
@@ -125,15 +125,15 @@ Breeding-season sites in British Columbia, Alaska, Washington, Minnesota and Mai
 
 PC1 separates coastal from inland ancestry, with hybrid-zone birds spread between the parental samples.
 
-34 fitted, 0 projected, 16 not in the PCA. 14,947 SNPs on the autosomal panel. Percentages show variance in the fit.
+34 fitted, 0 projected, 16 not in the PCA. 15,201 SNPs on the autosomal panel. Percentages show variance in the fit.
 
 [Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
 ## Depth and missingness
 
-![Most Texas A&amp;M libraries leave 24-43% of QC sites uncalled even at 18-29x; six low-coverage birds fall below 5x.](figures/qc.png)
+![Missingness varies widely among the 11 high-depth PRJNA979932 libraries. Six individual birds fall below 5×.](figures/qc.png)
 
-Most Texas A&amp;M libraries leave 24-43% of QC sites uncalled even at 18-29x; six low-coverage birds fall below 5x.
+Missingness varies widely among the 11 high-depth PRJNA979932 libraries. Six individual birds fall below 5×.
 
 50 of 50 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria.
 
@@ -145,19 +145,29 @@ Coastal parental birds are more homozygous than inland ones; KF08K03 and KF16K01
 
 44 of 50 samples have filtered estimates. Pipeline F is available for 44 of them.
 
+## Coverage
+
+![Coverage](figures/coverage.png)
+
+## Populations
+
+![Populations](figures/populations.png)
+
 ## Populations
 
 ### coastal subspecies group
 
-9 samples. Allopatric coastal parental birds named by P1 (Vancouver and Sunshine Coast pools, the Vancouver genome bird) and P3 (Porpoise Bay and Pacific Spirit Park parental adults); they form the negative end of PC1 in the report PCA (PC1 9% of variance), where the Costa Rica wintering bird SAMN21302709 falls with them (its breeding population is not recorded, so its membership rests on genetics alone). SAMN03353681 and SAMN35616344 are the same bird. P1 found the coastal and inland groups differentiated, with the hybrid zone between them.
+9 samples. Allopatric coastal parental birds named by P1 (Vancouver and Sunshine Coast pools, the Vancouver genome bird) and P3 (Porpoise Bay and Pacific Spirit Park parental adults); the fitted coastal birds form the positive end of PC1 in the report PCA (PC1 9% of variance), where the Costa Rica wintering bird SAMN21302709 falls with them (its breeding population is not recorded, so its membership rests on genetics alone). SAMN03353681 and SAMN35616344 are the same bird. P1 found the coastal and inland groups differentiated, with the hybrid zone between them.
 
 ### inland subspecies group
 
-9 samples. Allopatric inland birds named by P1 (Kelowna and Kamloops pools) and P3 (Kamloops parental adults), the Kamloops VGP reference bird, and the boreal museum birds from Minnesota and Maine; all lie at the positive end of PC1. Membership of the Minnesota and Maine birds rests on their PCA position and breeding-season boreal origin; the group spans a wide area from British Columbia to Maine, and finer structure is not resolved here.
+9 samples. Allopatric inland birds named by P1 (Kelowna and Kamloops pools) and P3 (Kamloops parental adults), the Kamloops VGP reference bird, and the boreal museum birds from Minnesota and Maine; the fitted inland birds lie at the negative end of PC1. Membership of the Minnesota and Maine birds rests on their PCA position and breeding-season boreal origin; the group spans a wide area from British Columbia to Maine, and finer structure is not resolved here.
 
 ### Coast Mountains hybrid zone (admixed)
 
 30 samples. Birds sampled in the coastal x inland hybrid zone at Pemberton, Hope, Tatlayoko or Bella Coola (British Columbia), Hyder (Alaska) and Cle Elum (Washington), which P3, P4 and P6 treat as hybrid populations. They spread along PC1 between the parental groups, and P7 and P6 give per-bird ancestry from nearly inland to nearly coastal; this is a sampling-defined admixed population, not a genetic cluster, so analyses should use per-bird ancestry.
+
+[Sample notes for *Catharus ustulatus*](notes.md)
 
 ## Evidence and history
 
@@ -165,4 +175,4 @@ Coastal parental birds are more homozygous than inland ones; KF08K03 and KF16K01
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.

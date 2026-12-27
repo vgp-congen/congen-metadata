@@ -1,6 +1,6 @@
 # *Catharus ustulatus* · Source papers
 
-Prepared by AI review agents on 2026-12-23 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Summary](README.md)
 
 Which study generated the reads in each BioProject, as established in the species review. Credit these studies when using the data. Papers that only reuse the data are listed under each project.
 
@@ -12,8 +12,7 @@ Which study generated the reads in each BioProject, as established in the specie
 | [PRJNA761298](#prjna761298) | 2 | Termignoni-Garcia et al. 2022, Genome Biology and Evolution |
 | [PRJNA979932](#prjna979932) | 22 | Justen et al. 2024, Proceedings of the National Academy of Sciences USA |
 | [PRJNA1024534](#prjna1024534) | 17 | Blain et al. 2024, Ecology Letters |
-| [PRJNA1130443 1](#prjna1130443-1) | 1 | Pegan et al. 2025, Nature Ecology &amp; Evolution |
-| [PRJNA1130443 2](#prjna1130443-2) | 1 | No source paper found |
+| [PRJNA1130443](#prjna1130443) | 1 | Pegan et al. 2025, Nature Ecology &amp; Evolution |
 
 ## PRJNA275819
 
@@ -115,7 +114,7 @@ Link: `data_availability`
 <details>
 <summary>Evidence linking these samples to the source</summary>
 
-P4 Data availability: "All sequences have been uploaded to the NCBI Sequence Read Archive under BioProject numbers PRJNA979932 and PRJNA1024534 (Table S1)" [P4:Data availability statement], and the BioProject description is the P4 abstract [BP(PRJNA1024534)] ("We provide the first direct test of the second prediction here with one of the largest existing avian tracking datasets"). P4 sequenced tagged adults (2010-2012, 2019-2022) and radio-tagged juveniles (2019-2022) from the hybrid zone to low coverage [P4:Methods], with permits for British Columbia, Alaska and Washington [P4:Methods]. P4 Table S1, which lists the birds, was not obtained, so membership of each sheet bird is not checked: P6 Table S1 lists 13 of the 17 sheet birds under PRJNA1024534 [P6:Table S1] and P7 lists the hatch-year birds [P7:MOESM6], e.g. [R(SAMN37694810):isolate="DH27H05"]. The Washington birds bird_Y and bird_Z_plus (not banded in P6) may instead have been added for P6, which names the same project.
+P4 Data availability: "All sequences have been uploaded to the NCBI Sequence Read Archive under BioProject numbers PRJNA979932 and PRJNA1024534 (Table S1)" [P4:Data availability statement], and the BioProject description is the P4 abstract [BP(PRJNA1024534)] ("We provide the first direct test of the second prediction here with one of the largest existing avian tracking datasets"). P4 sequenced tagged adults (2010-2012, 2019-2022) and radio-tagged juveniles (2019-2022) from the hybrid zone to low coverage [P4:Methods], with permits for British Columbia, Alaska and Washington [P4:Methods]. P4 Table S1 lists all 17 sheet birds with SRA BioProject PRJNA1024534 and release coordinates that agree with the records [P4:Table S1], including the Washington birds bird_Y and bird_Z_plus and the hatch-year birds, e.g. [R(SAMN37694810):isolate="DH27H05"]; P6 Table S1 lists 13 of them under the same project [P6:Table S1] and P7 lists the hatch-year birds [P7:MOESM6].
 
 </details>
 
@@ -126,44 +125,24 @@ P6 (10.1093/molbev/msaf044) and P7 (10.1038/s41467-025-63188-6) name PRJNA102453
 
 </details>
 
-## PRJNA1130443 1
+## PRJNA1130443
 
-[PRJNA1130443](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1130443/) · Comparative phylogeography of North American migratory birds · 1 sample · part of the project, assigned by run
+[PRJNA1130443](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1130443/) · Comparative phylogeography of North American migratory birds · 1 sample
 
 **P10** · [Pegan TM, Kimmitt AA, Benz BW, Weeks BC, Aubry Y, Burg TM, Hudon J, Jones AW, Kirchman JJ, Ruegg KC, Winger BM (2025). Long-distance seasonal migration to the tropics promotes genetic diversity but not gene flow in boreal birds. Nature Ecology &amp; Evolution](https://doi.org/10.1038/s41559-025-02699-3)  
-Link: `bioproject_link`
+Link: `data_availability`
 
 <details>
 <summary>Evidence linking these samples to the source</summary>
 
-The BioProject links the P10 preprint [BP(PRJNA1130443)] "Population genetic consequences of the seasonal migrations of birds" (P12). P12 Data S1 lists specimen 72718 (CMNH, Minnesota, 47.87173, -92.12053) with 2.781 Gb total bases [P12:Data S1 row 72718], and P11 Dataset S1 gives its SRA BioSample as SAMN42203754 [P11:Dataset S1 row 72718]; the HiSeq run [RUN(SAMN42203754):LibraryName="C72718"] has 2,782,361,400 bases. P12: "We sequenced DNA from 1673 samples" [P12:Methods]. P10 article text not obtained (P11 and P12 read instead).
+P10 Data availability: "The sequence data generated during the study have been uploaded to the NCBI Sequence Read Archive under BioProjects PRJNA1043688 and PRJNA1130443" [P10:Data availability], and the BioProject links the P10 preprint [BP(PRJNA1130443)] "Population genetic consequences of the seasonal migrations of birds" (P12). Low-coverage run: P12 Data S1 lists specimen 72718 (CMNH, Minnesota, 47.87173, -92.12053) with 2.781 Gb total bases [P12:Data S1 row 72718], and P11 Dataset S1 gives its SRA BioSample as SAMN42203754 [P11:Dataset S1 row 72718]; the HiSeq run [RUN(SAMN42203754):LibraryName="C72718"] has 2,782,361,400 bases. High-coverage run: P10 "re-sequenced one individual per species ... at high coverage using leftover sequencing libraries" and sequenced them "on a NovaSeq X" [P10:Methods]; Extended Data Table 2 lists "72718 CMNH Catharus ustulatus" at 9.93x mean BAM coverage [P10:Extended Data Table 2], matching the NovaSeq X run [RUN(SAMN42203754):LibraryName="72718"] (15.9 Gb). Dataset S1 totals count only the low-coverage run.
 
 </details>
 
 <details>
 <summary>Other candidates considered</summary>
 
-P13 (10.1093/gbe/evaf205) and 10.1111/eva.70163 reuse PRJNA1130443 data and attribute it to Pegan et al. 2025.
-
-</details>
-
-## PRJNA1130443 2
-
-[PRJNA1130443](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1130443/) · Comparative phylogeography of North American migratory birds · 1 sample · part of the project, assigned by run
-
-**No source paper found**
-
-<details>
-<summary>Evidence linking these samples to the source</summary>
-
-NovaSeq X run of the same specimen [RUN(SAMN42203754):LibraryName="72718"] (15.9 Gb, released 2025-02-25). Neither P11 nor P12 counts these bases (2.781 Gb total for 72718) [P11:Dataset S1 row 72718]; P13 and eva.70163 mention NovaSeq X sequencing in general but give no per-sample yield for 72718 [P13:Methods]. No source found for this run.
-
-</details>
-
-<details>
-<summary>Other candidates considered</summary>
-
-P13 (10.1093/gbe/evaf205): lists 72718 (SAMN42203754) in Dataset S4 but reports about 2.8x mean coverage and no top-up. 10.1111/eva.70163: new sequencing was of Appalachian samples; 72718 is from Minnesota.
+P13 (10.1093/gbe/evaf205) and 10.1111/eva.70163 reuse PRJNA1130443 data and attribute it to Pegan et al. 2025; neither describes the high-coverage run of 72718.
 
 </details>
 
