@@ -11,7 +11,7 @@
 
 [![Sampling locations and PCA](overview.png)](overview.png)
 
-The map shows **24 of 33** default samples. Larger symbols indicate more samples at a site. **8** have only a place name. **1** has no reported location. The PCA uses **34 fitted samples** and 14,947 SNPs. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
+The map shows **33 of 33** default samples. Larger symbols indicate more samples at a site. The PCA uses **34 fitted samples** and 15,201 SNPs. The PCA fit and default cohort differ. [PCA membership (TSV)](sample_qc/pca/pca_cohort.tsv)
 
 PC1 separates coastal from inland ancestry, with hybrid-zone birds spread between the parental samples.
 
@@ -19,30 +19,13 @@ PC1 separates coastal from inland ancestry, with hybrid-zone birds spread betwee
 
 | Population | Recorded origins | Sequenced | Default cohort | Mapped in cohort |
 |---|---|---:|---:|---:|
-| Coast Mountains hybrid zone (admixed) | Canada, USA, unknown | 30 | 24 | 15 |
+| Coast Mountains hybrid zone (admixed) | Canada, USA | 30 | 24 | 24 |
 | Unassigned | Unknown | 2 | 0 | 0 |
 | coastal subspecies group | Canada, Costa Rica | 9 | 5 | 5 |
 | inland subspecies group | Canada, USA | 9 | 4 | 4 |
-| **Total** | | **50** | **33** | **24** |
+| **Total** | | **50** | **33** | **33** |
 
 [How populations were assigned](sample_qc/README.md#populations)
-
-<details>
-<summary>Samples without coordinates (9)</summary>
-
-| Sample | Recorded origin | Location notes |
-|---|---|---|
-| [AH25H01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616070/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [BI05H03_S185_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616229/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [CH28H03_S42_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616267/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [CH28H04_S43_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616268/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [CH28H06_S44_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616269/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [CI03H02_S84_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616306/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [CI04H05_S93_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616313/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [CI04H08_S96_L001](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616316/) | Canada: British Columbia | Radio-tagged juvenile from the hybrid zone. P3 tagged juveniles at Pemberton, Tatlayoko and Bella Coola, all in British Columbia; the site of this bird is not given. |
-| [LF09K01](https://www.ncbi.nlm.nih.gov/biosample/SAMN35616355/) | Unknown | Hybrid-zone adult fitted with an archival tag; the study tagged adults at Hope and Pemberton (British Columbia), Hyder (Alaska) and Cle Elum (Washington), and no site is given for this bird in the sources read. |
-
-</details>
 
 ## Sample quality and selection
 
@@ -50,7 +33,7 @@ PC1 separates coastal from inland ancestry, with hybrid-zone birds spread betwee
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-27. [Review history](sample_qc/README.md#evidence-and-history)
 
 <details>
 <summary>Other exclusions (16)</summary>
@@ -63,10 +46,10 @@ The **default cohort** is a suggested starting set for population genetic analys
 | [DH28H09](sample_qc/README.md#choosing-samples) | Coast Mountains hybrid zone (admixed) | QC failure |
 | [JF05K04](sample_qc/README.md#choosing-samples) | Coast Mountains hybrid zone (admixed) | QC failure |
 | [KF22K02](sample_qc/README.md#choosing-samples) | Coast Mountains hybrid zone (admixed) | QC failure |
+| [KF01K01](sample_qc/decisions.md#dec19) | coastal subspecies group | QC failure |
 | [KF08K03](sample_qc/decisions.md#dec7) | coastal subspecies group | QC failure |
 | [coastal_1](sample_qc/decisions.md#dec1) | coastal subspecies group | QC failure |
 | [coastal_2](sample_qc/decisions.md#dec1) | coastal subspecies group | QC failure |
-| [genome_reads](sample_qc/README.md#choosing-samples) | coastal subspecies group | QC failure |
 | [KF14K01](sample_qc/decisions.md#dec8) | inland subspecies group | DNA quality |
 | [KF16K01](sample_qc/decisions.md#dec8) | inland subspecies group | DNA quality |
 | [inland_1](sample_qc/decisions.md#dec1) | inland subspecies group | QC failure |
@@ -82,6 +65,11 @@ The **default cohort** is a suggested starting set for population genetic analys
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
 [Individual QC results and plots](sample_qc/README.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
+
+**Additional findings**
+
+- [Population structure and hybrid ancestry](sample_qc/notes.md#population-structure-and-hybrid-ancestry)
+- [Uneven genome coverage](sample_qc/notes.md#uneven-genome-coverage)
 
 ## Getting the data
 
@@ -137,8 +125,7 @@ The VGP Conservation Genomics project called variants from public reads and publ
 - **1 sample** · [PRJNA1008127](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1008127)
   - *no publication found* · [evidence](sample_qc/papers.md#prjna1008127)
 - **1 sample** · [PRJNA1130443](https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1130443)
-  - Pegan TM, Kimmitt AA, Benz BW, Weeks BC, Aubry Y, Burg TM, Hudon J, Jones AW, Kirchman JJ, Ruegg KC, Winger BM (2025). Long-distance seasonal migration to the tropics promotes genetic diversity but not gene flow in boreal birds. Nature Ecology & Evolution [doi:10.1038/s41559-025-02699-3](https://doi.org/10.1038/s41559-025-02699-3) · 1 sample of this BioProject (matched by run) · [evidence](sample_qc/papers.md#prjna1130443-1)
-  - *no publication found* · 1 sample of this BioProject (matched by run) · [evidence](sample_qc/papers.md#prjna1130443-2)
+  - Pegan TM, Kimmitt AA, Benz BW, Weeks BC, Aubry Y, Burg TM, Hudon J, Jones AW, Kirchman JJ, Ruegg KC, Winger BM (2025). Long-distance seasonal migration to the tropics promotes genetic diversity but not gene flow in boreal birds. Nature Ecology & Evolution [doi:10.1038/s41559-025-02699-3](https://doi.org/10.1038/s41559-025-02699-3) · [evidence](sample_qc/papers.md#prjna1130443)
 
 </details>
 
