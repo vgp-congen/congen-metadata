@@ -1,6 +1,6 @@
 # *Capra hircus* · Review decisions
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README.md)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Summary](README.md)
 
 **13 current decisions** · 0 open · [Full history (TSV)](decisions.tsv) · [Working record](calls.md)
 
@@ -14,11 +14,11 @@ Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Summary](README
 | [DEC5](#dec5) | Other | Which P15 row is Iraq-1-11, for recorded sex? | settled |
 | [DEC6](#dec6) | Other | How should the conflicting sex of NZCH-BOE-0300 be recorded? | settled |
 | [DEC7](#dec7) | Other | Are the genotypes of SUR-63 usable for ordinary population genomics? | settled |
-| [DEC8](#dec8) | Other | Are the genotypes of ETCH-ABR-0034 usable for ordinary population genomics? | settled |
 | [DEC10](#dec10) | Relatedness | How do kinship statistics calibrate in this cohort, and are any pairs related? | settled |
 | [DEC13](#dec13) | Other | Should populations be assigned? | settled |
+| [DEC15](#dec15) | Other | Are the genotypes of ETCH-ABR-0034 usable for ordinary population genomics? | settled |
 | [DEC3](#dec3) | Metadata | Do the records' countries, coordinates and breed tracts give biological provenance? | settled |
-| [DEC12](#dec12) | Metadata | Which paper generated the Icelandic VarGoats genome in PRJEB50463? | settled |
+| [DEC14](#dec14) | Metadata | Which paper generated the Icelandic VarGoats genome in PRJEB50463? | settled |
 
 ## DEC1
 
@@ -140,21 +140,6 @@ Excess heterozygotes on all 29 autosomes, skewed heterozygote balance, partner-d
 kinship/samples_stats.tsv; kinship/hom_bins.tsv; kinship/chromosome_stats.tsv; kinship/pairs_stats.tsv; reviews.json; P7 Table S2; P8 Table S1; calls.md "SUR-63"  
 Policy 23, 47
 
-## DEC8
-
-**Are the genotypes of ETCH-ABR-0034 usable for ordinary population genomics?**
-
-Other · Settled by an agent · 2026-12-22 · Affects SAMEA6619284
-
-Pass with concern: low effective depth (median genotype DP 4, 63% proper pairs, 8567 filtered genotypes) and allele-balance distortion at its higher-depth sites; check per-site depth, read pairing and mapping in the BAM, then allele balance near its median depth
-
-**Rationale**  
-The distortion is measured only on its upper depth tail and depth-robust measures look like dropout, so a failure is not established; the risk is real and unresolved
-
-**Evidence**  
-kinship/samples_stats.tsv; kinship/substitutions.tsv; kinship/pairs_stats.tsv; qc_report.tsv; P1 Additional file 2; reviews.json; calls.md "ETCH-ABR-0034"  
-Policy 23, 47
-
 ## DEC10
 
 **How do kinship statistics calibrate in this cohort, and are any pairs related?**
@@ -185,6 +170,29 @@ SPEC 11.2 asks for biologically defensible populations; no study assigns these a
 P1; [DEC1](#dec1)  
 Policy 42
 
+## DEC15
+
+**Are the genotypes of ETCH-ABR-0034 usable for ordinary population genomics?**
+
+Other · Settled by Tim (human) · 2026-12-27 · Affects SAMEA6619284
+
+Fail by judgement for low effective depth and distorted allele balance in a set of calls dominated by repetitive sequence.
+
+**Rationale**  
+The repeat screen retained only 832 calls in low-repeat sequence. Soft-masked sites account for 89% of retained calls versus 53–56% in the other goats. Heterozygosity differs almost threefold between these classes. The surviving calls are unsuitable for ordinary genome-wide analysis.
+
+**Evidence**  
+kinship/samples_stats.tsv; qc_report.tsv; P1 Additional file 2; calls.md (ETCH-ABR-0034, repeat screen)  
+Policy 23, 47
+
+<details>
+<summary>Earlier decisions · DEC8</summary>
+
+**DEC8** · 2026-12-22 · agent  
+Pass with concern: low effective depth (median genotype DP 4, 63% proper pairs, 8567 filtered genotypes) and allele-balance distortion at its higher-depth sites; check per-site depth, read pairing and mapping in the BAM, then allele balance near its median depth
+
+</details>
+
 ## DEC3
 
 **Do the records' countries, coordinates and breed tracts give biological provenance?**
@@ -200,17 +208,25 @@ Domestic breeds have no documented wild founding population; a breed tract, farm
 biosamples.tsv; P1 Additional file 2; P2, P10, P12, P14, P17, P19  
 Policy 9
 
-## DEC12
+## DEC14
 
 **Which paper generated the Icelandic VarGoats genome in PRJEB50463?**
 
-Metadata · Settled by an agent · 2026-12-22 · Affects SAMEA12598460
+Metadata · Settled by an agent · 2026-12-23 · Affects SAMEA12598460
 
-P20 by sample_match, low confidence: VarGoats umbrella PRJEB37507 verified as its parent; P20 analyses male VarGoats genomes including Icelandic ones and cites PRJEB37507 for the fastq files; its sample table (P26) was not obtained
+P20 by sample_match, moderate confidence (raised from low): P20 Table S4 names ISCH-ICE-8100 (SAMEA12598460) among the male domestic goats whose VarGoats WGS were analysed; link stays sample_match because no data statement names PRJEB50463 and P20 credits the sequencing to the VarGoats project
 
 **Rationale**  
-Consortium, breed, sex, umbrella and timing agree; no paper names the project; the BioProject calls it an early release
+P26 Table S4 lists "ISCH-ICE-8100 Y1AB-21" among "Y-chromosomal haplotypes in domestic goats ... used for Figs. 1b and 2", built from "hemizygous male-specific SNPs extracted from the VarGoats WGSs" (P20 Figure 1 legend); exact label match to the sheet sample; P20 is the only publication found using this release
 
 **Evidence**  
-D3; P20 Abstract, Methods, Data availability; P1 Additional file 2; P26 not obtained; calls.md "PRJEB50463"  
+P26 Table S4; P20 Figure 1 legend, Data availability; D3; calls.md "PRJEB50463"  
 Policy 2
+
+<details>
+<summary>Earlier decisions · DEC12</summary>
+
+**DEC12** · 2026-12-22 · agent  
+P20 by sample_match, low confidence: VarGoats umbrella PRJEB37507 verified as its parent; P20 analyses male VarGoats genomes including Icelandic ones and cites PRJEB37507 for the fastq files; its sample table (P26) was not obtained
+
+</details>

@@ -5,29 +5,29 @@
   "group": "mammals",
   "assembly": "GCA_041735815.1",
   "review": {
-    "state": "review",
-    "status": "unreviewed",
-    "lead": "v2-b70",
-    "released_on": "2026-12-22",
-    "accepted_by": null,
-    "accepted_on": null,
-    "accepted_commit": null,
+    "state": "done",
+    "status": "accepted",
+    "lead": "codex",
+    "released_on": "2026-12-27",
+    "accepted_by": "Tim",
+    "accepted_on": "2026-12-27",
+    "accepted_commit": "a4b5719fe92ae707d36477afa7c21273b7123b91",
     "note": null
   },
   "agents": [
-    "v2-b70"
+    "v2-b70",
+    "f-48"
   ],
   "counts": {
     "sequenced": 17,
     "individual_wgs": 17,
-    "pass_qc": 16,
+    "pass_qc": 15,
     "wild_pass": 0,
     "eligible": 0,
     "selected": 0,
     "strict": 0,
     "dna_quality": {
-      "pass": 15,
-      "pass with concern": 1
+      "pass": 15
     }
   },
   "populations": [],
@@ -56,11 +56,11 @@
       "sample_id": "SAMEA6619284",
       "label": "ETCH-ABR-0034",
       "population": null,
-      "category": "DNA quality",
-      "reason": "flag: DNA quality concern (low effective depth and allele-balance distortion at its higher-depth sites). Check per-site depth, read pairing and mapping in the BAM, then allele balance at sites near its median depth",
+      "category": "QC failure",
+      "reason": "QC fail: low effective depth and distorted allele balance in a set of calls dominated by repetitive sequence",
       "retained": null,
       "decisions": [
-        "DEC8"
+        "DEC15"
       ]
     },
     {
@@ -511,7 +511,7 @@
     {
       "name": "qc",
       "file": "figures/qc.png",
-      "caption": "Depth against missingness: every sample passes the fixed criteria; the cross marks the Surti goat (SAMEA117791219), failed by judgement, and ETCH-ABR-0034 sits at the highest missingness with a DNA quality concern.",
+      "caption": "Depth against missingness: every sample passes the fixed criteria; SUR-63 and ETCH-ABR-0034 fail by judgement. ETCH-ABR-0034 has the highest missingness and few usable calls outside repetitive sequence.",
       "options": "",
       "color_by": "type",
       "note": "17 of 17 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria."
@@ -519,7 +519,7 @@
     {
       "name": "heterozygosity",
       "file": "figures/heterozygosity.png",
-      "caption": "Filtered F against median genotype depth: the Surti goat stands alone with excess heterozygosity (failed), the Icelandic goat is very homozygous at adequate depth (inbred breed, passes), and the low-depth Abergelle goat has few retained genotypes.",
+      "caption": "Filtered F against median genotype depth: the Surti goat stands alone with excess heterozygosity (failed), the Icelandic goat is very homozygous at adequate depth (inbred breed, passes), and the low-depth Abergelle goat fails because the retained calls are strongly biased toward repetitive sequence.",
       "options": "compare",
       "color_by": "type",
       "note": "17 of 17 samples have filtered estimates. Pipeline F is available for 17 of them."

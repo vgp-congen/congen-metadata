@@ -103,7 +103,7 @@ protocol effect cannot be tested because it is the only PRJEB86514 sample here; 
 heterozygote rate 0.27, sex unrecorded) is ambiguous with integer medians and was not used. High confidence. A
 same-batch Surti library showing the same pattern would point to a protocol effect and reopen the call.
 
-### ETCH-ABR-0034, SAMEA6619284: pass with concern (DEC8)
+### ETCH-ABR-0034, SAMEA6619284: fail by judgement (DEC15, superseding DEC8)
 
 **Observation.** Mean depth 9.36x by the pipeline, but median genotype depth 4, P1 MeanDP 6.43 and only 63.2%
 proper pairs (others 93-99%). It keeps 8,567 filtered genotypes (others 37,921-86,855) and 901 under strict filters.
@@ -119,15 +119,26 @@ Other-allele reads at homozygous calls show a raised error floor (err_hom) more 
 (c_hom 0.0054, similar to two ordinary samples). No damage signal (Ti/Tv 2.08, skew even across classes). No
 depth-matched peer exists: the 7-8x samples keep 38-48 thousand calls with shifts of at most 0.02.
 
-**Call.** Pass with concern. A user gets either dropout-biased raw calls or tail-selected filtered calls, and the
-distortion at the retained sites is a credible, unresolved risk; but the evidence comes from a small, depth-selected
-subset and does not establish sample-wide distortion, so a judgement failure is not supported. Next check: per-site
-depth, read pairing, insert size and mapping quality in the BAM, then allele balance at sites near its median depth.
-The three reviewer missingness flags are recorded as `below bar: high missingness (f_miss 0.21)`.
-Moderate confidence. My first reading leaned to failure on the combination of low effective depth and the shift; the
-independent reviewer read the measures as depth-selected (below) and I agree that a failure is not established. A
-§3.1 BAM check was not run: the sample is a bred line outside the default cohort, so the check could change only the
-published DNA quality outcome, and a pass with concern can stand without it.
+**Repeat screen and human review (DEC15).** The initial review recorded a concern because only the
+upper depth tail showed excess heterozygosity. A separate analysis of the thinned autosomal QC panel
+shows how unrepresentative those retained sites are.
+
+| Sequence class | Retained calls | Heterozygotes | Heterozygous | Peer median |
+|---|---:|---:|---:|---:|
+| Soft-masked | 6,761 | 2,175 | 32.2% | 18.2% |
+| Unmasked with less than 20% masking in the flanks | 832 | 92 | 11.1% | 19.4% |
+
+Soft masking is a proxy for repetitive sequence. Of the 7,593 calls in these two classes, 89.0% are at
+soft-masked sites. The other 16 goats range from 52.8% to 56.3%. The screen uses GQ ≥20, depth from 8
+to three times the sample median, and sites called in at least half of comparison animals. It omits
+unmasked sites with substantial masking within 100 bp. These filters differ from the main QC panel
+filters, which retain 8,567 genotypes. Counts come from the mixed-dna project, file
+`results/strata/raw/capra-hircus.0.tsv`, using `scripts/strata/strata_lib.py`.
+
+Tim judged that low effective depth, distorted allele balance and the severe bias in the remaining sites
+make the current calls unsuitable for ordinary genome-wide analysis. The data do not distinguish
+preferential recovery of repetitive sequence from mapping or library problems. No mixture is inferred.
+The three missingness flags alone remain below the automatic failure threshold.
 
 ### Icelandic goat, SAMEA12598460: pass (DEC9)
 
@@ -159,14 +170,14 @@ partners.
 
 ## Default cohort and populations (DEC11, DEC13)
 
-With no wild or possibly wild sample the default cohort is empty: sequenced 17, QC pass 16, passing wild 0,
+With no wild or possibly wild sample the default cohort is empty: sequenced 17, QC pass 15, passing wild 0,
 candidates 0, selected 0. This is the expected result for a domestic species, not a loss of samples. No populations
 are assigned: the animals are one or two per breed, all bred lines outside the cohort, and no study places them in a
 shared biological population. The report PCA (15 fitted goats, 58,788 sites) shows the expected breed geography:
 PC1 separates European breeds (Savoie, St. Gallen, Saanen-type dairy goats, Icelandic) from Boer, African and Asian
 goats, PC2 isolates the Icelandic goat, PC3 the Chinese breeds and PC4 the African indigenous goats.
 
-## PRJEB50463 source: sample_match to P20 (DEC12)
+## PRJEB50463 source: sample_match to P20 (DEC14, superseding DEC12)
 
 **Question.** Which paper generated the Icelandic VarGoats genome of PRJEB50463 (sheet sample SAMEA12598460)?
 
@@ -177,13 +188,20 @@ VarGoats goat genome project", uses 1372 VarGoats genomes (more than P1's 1159),
 files", and lists the Icelandic breed (ICL) and Iceland (IS). The sheet animal is a male Icelandic VarGoats genome
 released in February 2022, before P20. P1 has no Icelandic animal.
 
-**Against.** P20 describes no sequencing and credits the data to P1; the project holds five Icelandic animals, so
-P20's use of Icelandic genomes cannot be tied to ISCH-ICE-8100; P20's sample table (P26) could not be obtained (HTTP
-403); the project has a second parent, PRJEB90141, not examined.
+**Update 2026-12-23 (f-48).** P20's supporting information (P26), now obtained, settles the point left open: Table S4,
+"Y-chromosomal haplotypes in domestic goats ... used for Figs. 1b and 2", lists `ISCH-ICE-8100` with haplotype `Y1AB-21`,
+and the Figure 1 legend says those haplotypes come from "hemizygous male-specific SNPs extracted from the VarGoats WGSs".
+So P20 analysed this animal's genome by the sheet label. No other sheet animal appears in Tables S1-S7.
 
-**Call.** `sample_match` to P20 at low confidence: consortium, breed, sex, umbrella and timing agree, and it is the
-only publication covering the batch. The alternative is `unpublished` with `link = none`, which the "early release"
-wording would allow. P26 would settle it; it is listed as not obtained for a human.
+**Against.** P20 describes no sequencing and credits the data to P1; the project holds five Icelandic animals, so
+(before P26) P20's use of Icelandic genomes could not be tied to ISCH-ICE-8100; P26 now ties it. Still: P26 gives codes,
+not accessions, and no data statement names PRJEB50463; the project has a second parent, PRJEB90141, not examined.
+
+**Call.** `sample_match` to P20, now at moderate confidence (DEC14; DEC12 had low): consortium, breed, sex, umbrella and
+timing agree, and P20 names the animal. It stays `sample_match`, not `data_availability`, because P20 credits the
+sequencing to the VarGoats project and no statement names PRJEB50463; `unpublished` with `link = none` remains the
+alternative under the "early release" wording, now less likely. Not a consequential change (no QC, type, kinship or
+count effect); no independent reviewer was run in this filing run.
 
 ## Independent review
 
@@ -195,7 +213,7 @@ BoHuai composite and the imported Boer herd), provenance for breed animals and t
   excess heterozygosity (F -0.48)" and no "mixed DNA". Agreed and adopted.
 - SAMEA6619284: pass with concern, moderate confidence, adjacent outcome pass with a note. My first reading leaned to
   failure; the reviewer showed that every distorted measure samples the upper depth tail while depth-robust measures
-  look like dropout. Adopted pass with concern; the disagreement is recorded above.
+  look like dropout. This was the basis of DEC8, superseded after the repeat screen in DEC15.
 - SAMEA12598460: plain pass without a DNA quality note. I had considered an informational note; adopted the plain pass.
 - Sample types: `bred line` for all, the F1 with a cross flag (rule 1), the BoHuai without a cross flag, the Boer
   herd without notes. Agreed.
@@ -212,8 +230,9 @@ BoHuai composite and the imported Boer herd), provenance for breed animals and t
 - Gaps: P26 (P20 supporting tables) not obtained, HTTP 403; it would confirm or reject the PRJEB50463 attribution.
   P20's second parent project PRJEB90141 not examined. No breed or farm is given for the dairy goat SAMN33620009.
 - Independent check: Fable reviewed the DNA quality, sample type, provenance and PRJEB50463 calls (above); one
-  disagreement (SAMEA6619284, fail vs concern) resolved toward the reviewer's reading. No outstanding review need
-  beyond the optional BAM check for SAMEA6619284.
-- Counts: sequenced 17; QC pass 16; passing wild 0; candidates 0; selected 0.
+  disagreement (SAMEA6619284, fail vs concern) resolved toward the reviewer's reading. Tim revisited that decision with the repeat screen in DEC15.
+- Counts: sequenced 17; QC pass 15; passing wild 0; candidates 0; selected 0.
 - Open decisions: none.
-- Validation: `python3 src/validate.py capra-hircus` gives 0 errors and 0 warnings. Material notes: SAMEA117791219 fails by judgement, SAMEA6619284 passes with a DNA quality concern. I inspected `report.html` and `papers.md`: the counts run 17 sequenced, 16 pass, 0 wild, 0 selected; the report states that all samples are captive or bred lines; 13 settled decisions and no open ones are shown; source links resolve; the QC, heterozygosity and PCA figures and the reanalysis notes match the tables.
+- Validation: `python3 src/validate.py capra-hircus` gives 0 errors and 0 warnings. SUR-63 and ETCH-ABR-0034 fail by judgement.
+- Updated: new papers (P26), 2026-12-23, f-48: P26 (P20 supporting tables) filed; Table S4 names ISCH-ICE-8100, so DEC14 supersedes DEC12 and raises the PRJEB50463 sample_match to P20 from low to moderate confidence; no other change to calls; counts unchanged.
+- Human review, 2026-12-27. DEC15 supersedes DEC8. ETCH-ABR-0034 was already outside the PCA and the default cohort.

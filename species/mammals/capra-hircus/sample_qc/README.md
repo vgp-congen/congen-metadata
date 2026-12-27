@@ -1,8 +1,8 @@
 # *Capra hircus* · Sample QC
 
-Prepared by AI review agents on 2026-12-22 · **Unreviewed** · [Provenance (JSON)](provenance.json)
+Prepared by AI review agents on 2026-12-27 · **Reviewed by Tim on 2026-12-27** · [Provenance (JSON)](provenance.json)
 
-**No default cohort.** None of the 17 samples is a wild or possibly wild sample that passes QC. **16 of 17** pass QC.
+**No default cohort.** None of the 17 samples is a wild or possibly wild sample that passes QC. **15 of 17** pass QC.
 
 The **default cohort** is a suggested starting set for population genetic analyses, drawn from wild or possibly wild samples that pass QC without a DNA quality concern and pruned for close relatives. Some relatives may remain.
 
@@ -14,8 +14,8 @@ The **default cohort** is a suggested starting set for population genetic analys
 | --- | --- | --- |
 | Sequenced | **17** |  |
 | Individual WGS of this species | **17** |  |
-| Pass QC | **16** | −1 failed QC |
-| Wild or possibly wild | **0** | −16 captive, bred line or unknown |
+| Pass QC | **15** | −2 failed QC |
+| Wild or possibly wild | **0** | −15 captive, bred line or unknown |
 | Eligible for selection | **0** |  |
 | Default cohort | **0** |  |
 | Strict subset (also `dna_quality = pass`) | **0** |  |
@@ -26,7 +26,7 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 | --- | --- | --- | --- |
 | [B34](https://www.ncbi.nlm.nih.gov/biosample/SAMN17776788/) (SAMN17776788) | **Sample type** | type bred line | [DEC4](decisions.md#dec4) |
 | [C01M4](https://www.ncbi.nlm.nih.gov/biosample/SAMN40876990/) (SAMN40876990) | **Sample type** | type bred line |  |
-| [ETCH-ABR-0034](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6619284/) (SAMEA6619284) | **DNA quality** | flag: DNA quality concern (low effective depth and allele-balance distortion at its higher-depth sites). Check per-site depth, read pairing and mapping in the BAM, then allele balance at sites near its median depth | [DEC8](decisions.md#dec8) |
+| [ETCH-ABR-0034](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6619284/) (SAMEA6619284) | **QC failure** | QC fail: low effective depth and distorted allele balance in a set of calls dominated by repetitive sequence | [DEC15](decisions.md#dec15) |
 | [FRCH-SAV-0022](https://www.ncbi.nlm.nih.gov/biosample/SAMEA6675403/) (SAMEA6675403) | **Sample type** | type bred line |  |
 | [Fellata goat 18](https://www.ncbi.nlm.nih.gov/biosample/SAMN39410416/) (SAMN39410416) | **Sample type** | type bred line |  |
 | [ISCH-ICE-8100](https://www.ncbi.nlm.nih.gov/biosample/SAMEA12598460/) (SAMEA12598460) | **Sample type** | type bred line | [DEC9](decisions.md#dec9) |
@@ -47,24 +47,21 @@ No samples are in the default cohort. The [sample metadata (TSV)](../sample_meta
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-Among samples that pass QC: 15 pass · 1 pass with concern.
-
-**ETCH-ABR-0034** (SAMEA6619284) · pass with concern · outside the cohort  
-flag: DNA quality concern (low effective depth and allele-balance distortion at its higher-depth sites). Check per-site depth, read pairing and mapping in the BAM, then allele balance at sites near its median depth
+Among samples that pass QC: 15 pass.
 
 ## Depth and missingness
 
-![Depth against missingness: every sample passes the fixed criteria; the cross marks the Surti goat (SAMEA117791219), failed by judgement, and ETCH-ABR-0034 sits at the highest missingness with a DNA quality concern.](figures/qc.png)
+![Depth against missingness: every sample passes the fixed criteria; SUR-63 and ETCH-ABR-0034 fail by judgement. ETCH-ABR-0034 has the highest missingness and few usable calls outside repetitive sequence.](figures/qc.png)
 
-Depth against missingness: every sample passes the fixed criteria; the cross marks the Surti goat (SAMEA117791219), failed by judgement, and ETCH-ABR-0034 sits at the highest missingness with a DNA quality concern.
+Depth against missingness: every sample passes the fixed criteria; SUR-63 and ETCH-ABR-0034 fail by judgement. ETCH-ABR-0034 has the highest missingness and few usable calls outside repetitive sequence.
 
 17 of 17 samples have pipeline values. Dashed lines mark the depth (5×) and missingness (0.50) criteria.
 
 ## Heterozygosity
 
-![Filtered F against median genotype depth: the Surti goat stands alone with excess heterozygosity (failed), the Icelandic goat is very homozygous at adequate depth (inbred breed, passes), and the low-depth Abergelle goat has few retained genotypes.](figures/heterozygosity.png)
+![Filtered F against median genotype depth: the Surti goat stands alone with excess heterozygosity (failed), the Icelandic goat is very homozygous at adequate depth (inbred breed, passes), and the low-depth Abergelle goat fails because the retained calls are strongly biased toward repetitive sequence.](figures/heterozygosity.png)
 
-Filtered F against median genotype depth: the Surti goat stands alone with excess heterozygosity (failed), the Icelandic goat is very homozygous at adequate depth (inbred breed, passes), and the low-depth Abergelle goat has few retained genotypes.
+Filtered F against median genotype depth: the Surti goat stands alone with excess heterozygosity (failed), the Icelandic goat is very homozygous at adequate depth (inbred breed, passes), and the low-depth Abergelle goat fails because the retained calls are strongly biased toward repetitive sequence.
 
 17 of 17 samples have filtered estimates. Pipeline F is available for 17 of them.
 
@@ -78,10 +75,12 @@ Genetic structure of the passing goats by study group; all are bred-line domesti
 
 [Sample roles (TSV)](pca/pca_cohort.tsv) · [Scores (TSV)](pca/pca.tsv) · [Axes (TSV)](pca/pca_axes.tsv)
 
+[Sample notes for *Capra hircus*](notes.md)
+
 ## Evidence and history
 
 [Current decisions](decisions.md) · [Decision log (TSV)](decisions.tsv) · [Source papers](papers.md) · [Working record](calls.md)
 
 The working record preserves earlier assessments, disagreements and superseded decisions. Use the current tables and decisions. Some file references in it point to the evidence repository.
 
-The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded. “Unreviewed” means that no person has yet signed off on the species as a whole.
+The review agents are listed by ID in [provenance (JSON)](provenance.json); which AI models they ran was not recorded.
