@@ -3,7 +3,7 @@
 
 **Reference assembly**  [GCA_041735815.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCA_041735815.1/) · **T2T-goat2.0** · Complete Genome level &nbsp; · &nbsp; ✅ [GenomeArk validation passed](VALIDATION.md)
 
-**17 samples** · **16** pass individual QC · **14.6×** median depth among samples passing QC (7.9–27.3×)
+**17 samples** · **15** pass individual QC · **14.7×** median depth among samples passing QC (7.9–27.3×)
 
 [Download data](#getting-the-data) · [Sample metadata (TSV)](sample_metadata.tsv) · [Detailed QC report](sample_qc/README.md) · [Citations](#data-sources-and-citations)
 
@@ -49,20 +49,25 @@ No sample has coordinates for a map. The sample table includes location notes fo
 
 ## Sample quality and selection
 
-DNA quality among samples passing QC · **15** pass · **1** pass with concern
+DNA quality among samples passing QC · **15** pass
 
-**1 sample failed QC.** [Sample-level reasons](sample_qc/README.md#choosing-samples)
+**2 samples failed QC.** [Sample-level reasons](sample_qc/README.md#choosing-samples)
 
 > [!CAUTION]
 > **DNA quality filtering is experimental.** The contamination screen draws on theory and simulated mixtures of sequencing reads. It has yet to be validated against known DNA mixtures prepared in the lab. A flag alone cannot establish contamination: low coverage and mapping errors can produce similar signals.
 
-**Review status** · AI review agents prepared sample selections and paper matches. **Unreviewed** · awaiting human review. [Review history](sample_qc/README.md#evidence-and-history)
+**Review status** · AI review agents prepared sample selections and paper matches. **Reviewed** by Tim on 2026-12-27. [Review history](sample_qc/README.md#evidence-and-history)
 
 [Detailed QC report](sample_qc/README.md) · [Review decisions](sample_qc/decisions.md) · [Kinship estimates (TSV)](sample_qc/kinship.tsv) · [How QC works](../../../SAMPLE_QC.md)
 
+**Additional findings**
+
+- [DNA quality](sample_qc/notes.md#dna-quality)
+- [Metadata discrepancies](sample_qc/notes.md#metadata-discrepancies)
+
 ## Getting the data
 
-The VCFs contain **all 17 samples**. Select `qc = pass` in the [sample table (TSV)](sample_metadata.tsv) to obtain the 16 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
+The VCFs contain **all 17 samples**. Select `qc = pass` in the [sample table (TSV)](sample_metadata.tsv) to obtain the 15 passing samples. This selection can include relatives and individuals with ancestry flags. The file inventory lists no filtered whole-genome VCF.
 
 > [!WARNING]
 > **Recalculate allele frequencies after changing samples or masking genotypes.** The original `INFO/AF` and other site statistics can still describe the full release. Run [bcftools +fill-tags](https://samtools.github.io/bcftools/howtos/plugin.fill-tags.html) on the final genotypes before filtering by frequency or missingness.
@@ -89,7 +94,7 @@ Run from this species directory with `sample_metadata.tsv` available locally.
 
 ```bash
 awk -F '\t' 'NR > 1 && $5 == "pass" {print $1}' sample_metadata.tsv > pass.txt
-wc -l pass.txt   # expected 16
+wc -l pass.txt   # expected 15
 ```
 
 </details>
@@ -169,7 +174,7 @@ GenomeArk validation · passed on 2026-12-03. This checks consistency between me
 | Reference | T2T-goat2.0 · `GCA_041735815.1` |
 | Pipeline | snpArcher · GATK 4.6.2.0 · ploidy 2 · heterozygosity prior 0.005 |
 | Dataset | 17 sheet rows · 17 samples · 31 contigs |
-| Depth | Median and range of mean mapped read depth across 16 samples passing individual QC |
+| Depth | Median and range of mean mapped read depth across 15 samples passing individual QC |
 | Evidence | [Decisions](sample_qc/decisions.md) · [Pair reviews (TSV)](sample_qc/pairs.tsv) · [Working record](sample_qc/calls.md) · [Dataset description](README.txt) |
 
 </details>
